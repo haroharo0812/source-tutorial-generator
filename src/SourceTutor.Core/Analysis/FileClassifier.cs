@@ -664,8 +664,13 @@ public static class FileClassifier
             return CodeLayer.Repository;
         }
 
+        // 型名は「Database で始まる／終わる」「DbContext で終わる」ときだけ DB 接続とみなす。
+        // AlterDatabaseStmt（構文木のノード）のように途中に Database を含むだけの名前は別物
         if (Contains(haystack, "\\data\\", "\\infrastructure\\", "\\persistence\\")
-            || allNames.Contains("database") || allNames.Contains("dbcontext"))
+            || (jsSyntax is not null && allNames.Contains("database"))
+            || typeNames.Any(n => n.StartsWith("Database", StringComparison.Ordinal)
+                                  || n.EndsWith("Database", StringComparison.Ordinal)
+                                  || n.EndsWith("DbContext", StringComparison.Ordinal)))
         {
             return CodeLayer.DataAccess;
         }
@@ -704,15 +709,122 @@ public static class FileClassifier
             return CodeLayer.Model;
         }
 
+        // 定数だけを持つ static クラス（画面に出す文章など）とインターフェース（処理の約束）はデータの形ではないので対象外
         if (syntax is not null && syntax.TypeDeclarations.Any()
-            && syntax.TypeDeclarations.All(t => t.Children.All(c =>
+            && syntax.TypeDeclarations.All(t => !IsStatic(t) && t.Kind != CodeElementKind.Interface && t.Children.All(c =>
                 c.Kind is CodeElementKind.Property or CodeElementKind.Field or CodeElementKind.EnumMember)))
         {
             return CodeLayer.Model;
         }
 
+        if (syntax is not null && syntax.TypeDeclarations.Any())
+        {
+            var byType = DetectLayerFromMainType(relativePath, syntax);
+            if (byType is not null)
+            {
+                return byType.Value;
+            }
+        }
+
         return CodeLayer.Other;
     }
+
+    /* フォルダー名が層を表していないソース（1 つのクラス ライブラリに全部入っているエンジン類）向けに、
+       「そのファイルの主役の型」を見て層を決める。語尾は PascalCase の語で比べる（DateFmt → Fmt） */
+
+    private static readonly string[] RepositoryWords = ["Store", "Storage", "Repository", "Repo"];
+
+    private static readonly string[] ModelWords =
+        ["Value", "Values", "Type", "Types", "Info", "Dto", "Entity", "Entities", "Options", "Settings", "Result",
+         "Results", "Kind", "Model", "Models", "Config", "Configuration", "Contracts"];
+
+    private static readonly string[] UiWords = ["Ui", "UI", "Dialog", "Dialogs"];
+
+    private static readonly string[] UtilityWords =
+        ["Fmt", "Format", "Formats", "Json", "Util", "Utils", "Utility", "Utilities", "Helper", "Helpers",
+         "Extensions", "Converter", "Converters", "Math"];
+
+    private static readonly string[] ServiceWords =
+        ["Lexer", "Parser", "Tokenizer", "Scanner", "Executor", "Interpreter", "Evaluator", "Compiler", "Planner",
+         "Optimizer", "Formatter", "Checker", "Validator", "Analyzer", "Generator", "Builder", "Renderer", "Engine",
+         "Server", "Session", "Processor", "Handler", "Manager", "Runner", "Calculator", "Simulator", "Exporter",
+         "Importer", "Loader", "Writer", "Reader", "Context", "Dispatcher", "Scheduler", "Worker", "Client",
+         "Fetcher", "Downloader", "Collector", "Installer", "Printer", "Sender", "Notifier", "Normalizer",
+         "Transformer", "Mapper", "Resolver"];
+
+    /// <summary>メソッドがこれ以上あるファイルは、名前で分からなくても「処理の流れ」とみなす。</summary>
+    private const int ServiceMethodThreshold = 8;
+
+    private static CodeLayer? DetectLayerFromMainType(string relativePath, CSharpSyntaxSummary syntax)
+    {
+        var types = syntax.TypeDeclarations.ToList();
+        var fileBase = Path.GetFileNameWithoutExtension(relativePath);
+        var firstSegment = fileBase.Split('.')[0]; // Executor.Query.cs → Executor（partial の分割ファイル）
+        var main = types.FirstOrDefault(t => t.Name == firstSegment)
+                   ?? types.OrderByDescending(t => t.Children.Count).First();
+        var mainName = CSharpParser.StripGenerics(main.Name);
+
+        // 例外クラスが主役のファイル（エラーの型と、それを作る関数）は、あちこちから使う共通の道具
+        if (main.BaseTypeList.Select(CSharpParser.StripGenerics)
+            .Any(b => b.EndsWith("Exception", StringComparison.Ordinal)))
+        {
+            return CodeLayer.Utility;
+        }
+
+        bool NameEndsWith(string[] words) =>
+            words.Any(w => mainName.EndsWith(w, StringComparison.Ordinal)
+                           || firstSegment.EndsWith(w, StringComparison.Ordinal));
+
+        // 名前の語尾は役割をはっきり表すので、中身の形（メソッドの数）より先に見る
+        if (NameEndsWith(RepositoryWords))
+        {
+            return CodeLayer.Repository;
+        }
+
+        if (NameEndsWith(UiWords))
+        {
+            return CodeLayer.UiSupport;
+        }
+
+        if (NameEndsWith(ServiceWords))
+        {
+            return CodeLayer.Service;
+        }
+
+        // 型の過半数が record / struct（Vec3・Tri のような値の型）ならデータの形
+        if (types.Count >= 2
+            && types.Count(t => t.Kind is CodeElementKind.Record or CodeElementKind.Struct) * 2 > types.Count)
+        {
+            return CodeLayer.Model;
+        }
+
+        if (NameEndsWith(ModelWords))
+        {
+            return CodeLayer.Model;
+        }
+
+        if (IsStatic(main) && NameEndsWith(UtilityWords))
+        {
+            return CodeLayer.Utility;
+        }
+
+        // 型が複数あって、処理（メソッド）が型の数より少ない＝データの入れ物が中心
+        var methodCount = types.Sum(t => t.Children.Count(c => c.Kind == CodeElementKind.Method));
+        if (types.Count >= 2 && methodCount <= types.Count)
+        {
+            return CodeLayer.Model;
+        }
+
+        if (methodCount >= ServiceMethodThreshold)
+        {
+            return CodeLayer.Service;
+        }
+
+        return null;
+    }
+
+    private static bool IsStatic(CodeElementNode type) =>
+        (type.Modifiers ?? string.Empty).Split(' ').Contains("static");
 
     /// <summary>層の日本語名。</summary>
     public static string DescribeLayer(CodeLayer layer) => layer switch

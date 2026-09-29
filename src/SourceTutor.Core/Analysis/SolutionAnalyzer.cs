@@ -77,6 +77,7 @@ public sealed class SolutionAnalyzer
         DetectStack(analysis);
         DetectAspNet(analysis);
         AssignOwningProjects(analysis);
+        MoveLeftoversIntoUiLayer(analysis);
 
         // 4) 依存関係と教える順番
         DependencyAnalyzer.AddTypeReferences(analysis, analysis.CSharpSyntax);
@@ -298,6 +299,51 @@ public sealed class SolutionAnalyzer
     }
 
     /// <summary>各ファイルが、どの .csproj のフォルダー配下にあるかを求める。</summary>
+    /// <summary>
+    /// Windows フォームのプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。
+    /// 画面プロジェクトに置かれた補助クラス（画面に出す文章・自動操作の台本など）は画面と一緒に作る方が分かりやすい。
+    /// </summary>
+    internal static void MoveLeftoversIntoUiLayer(AnalysisResult analysis)
+    {
+        // partial で分けたファイル（MainForm.Actions.cs など）は、本体（MainForm.cs）と同じ章で教える。
+        // 分割ファイル側には「: Form」が書かれていないので、単独で見ると画面だと分からない
+        foreach (var file in analysis.Files.Where(f => f.Role == FileRole.Source))
+        {
+            var baseName = Path.GetFileNameWithoutExtension(file.FileName);
+            var dot = baseName.IndexOf('.');
+            if (dot <= 0)
+            {
+                continue;
+            }
+
+            var typeName = baseName[..dot];
+            var primary = analysis.Files.FirstOrDefault(f =>
+                !ReferenceEquals(f, file)
+                && string.Equals(f.FileName, typeName + ".cs", StringComparison.OrdinalIgnoreCase)
+                && string.Equals(f.OwningProject, file.OwningProject, StringComparison.OrdinalIgnoreCase)
+                && analysis.CSharpSyntax.TryGetValue(f.RelativePath, out var s)
+                && s.DeclaredTypeNames.Contains(typeName));
+            if (primary is not null && primary.Role is not (FileRole.Test or FileRole.BuildGenerated))
+            {
+                file.Layer = primary.Layer;
+            }
+        }
+
+        var uiProjects = analysis.Files
+            .Where(f => f.OwningProject is not null && f.Role is FileRole.WinFormsForm or FileRole.UserControl)
+            .Select(f => f.OwningProject!)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        foreach (var file in analysis.Files)
+        {
+            if (file.Layer == CodeLayer.Other && file.Role == FileRole.Source
+                && file.OwningProject is not null && uiProjects.Contains(file.OwningProject))
+            {
+                file.Layer = CodeLayer.UiSupport;
+            }
+        }
+    }
+
     internal static void AssignOwningProjects(AnalysisResult analysis)
     {
         var projectDirectories = analysis.Files
