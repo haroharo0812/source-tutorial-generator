@@ -95,8 +95,8 @@ powershell -ExecutionPolicy Bypass -File build\run-app.ps1
 
 | サンプル | 元にしたソース | 中身 |
 | --- | --- | --- |
-| `サンプル_SourceTutorialGenerator.*` | **このアプリ自身**（C# / WinForms、89 ファイル / 26,705 行） | 20 章 / 129 手順。Visual Studio の操作で作る手順書 |
-| `サンプル_ReactBrowserApp.*` | **React + Vite のブラウザーアプリ**（96 ファイル / 30,247 行） | 14 章 / 123 手順。npm と VS Code で作る手順書 |
+| `サンプル_SourceTutorialGenerator.*` | **このアプリ自身**（C# / WinForms、104 ファイル / 31,542 行） | 20 章 / 144 手順。Visual Studio の操作で作る手順書 |
+| `サンプル_ReactBrowserApp.*` | **React + Vite のブラウザーアプリ**（103 ファイル / 32,485 行） | 14 章 / 130 手順。npm と VS Code で作る手順書 |
 | `サンプル_VueBrowserApp.*` | **Vue 3 + Vite のブラウザーアプリ**（18 ファイル / 2,431 行） | 14 章 / 44 手順。単一ファイルコンポーネント（.vue）の手順書 |
 | `サンプル_AspNetCoreWebApp.*` | **ASP.NET Core の Web アプリ**（Razor Pages、313 ファイル / 43,008 行） | 13 章 / 335 手順。.cshtml と .cshtml.cs を 2 枚 1 組で作り、ページごとの URL で確認する手順書 |
 
