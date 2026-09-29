@@ -1,0 +1,2558 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vue ブラウザーアプリ（vue-task-sample） を作る手順書（ゼロから作る）</title>
+<style>
+:root{--fg:#1f2328;--muted:#6b7280;--line:#d8dee4;--bg:#ffffff;--accent:#0b5394;--code-bg:#f6f8fa;--gen:#8a6d1f;--gen-bg:#fff8e1;}
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Yu Gothic UI','Meiryo',sans-serif;color:var(--fg);background:var(--bg);line-height:1.8;}
+.page-header{padding:24px 32px;border-bottom:2px solid var(--accent);}
+.page-header h1{margin:0 0 4px;font-size:1.6rem;}
+.subtitle{margin:0;color:var(--muted);}
+.meta{margin:8px 0 0;color:var(--muted);font-size:.85rem;}
+.layout{display:flex;align-items:flex-start;}
+.toc{width:330px;flex:0 0 330px;position:sticky;top:0;max-height:100vh;overflow:auto;padding:16px;border-right:1px solid var(--line);font-size:.85rem;}
+.toc input{width:100%;padding:6px 8px;margin-bottom:8px;border:1px solid var(--line);border-radius:4px;}
+.toc .progress{margin:0 0 8px;color:var(--accent);font-weight:bold;}
+.toc-chapter>a{display:block;font-weight:bold;color:var(--accent);text-decoration:none;margin-top:10px;}
+.toc ul{list-style:none;margin:4px 0 0;padding-left:12px;}
+.toc li{margin:2px 0;}
+.toc li a{color:var(--fg);text-decoration:none;}
+.toc li a:hover{text-decoration:underline;}
+.toc li.generated a{color:var(--gen);}
+.content{flex:1 1 auto;min-width:0;padding:16px 32px 80px;}
+.chapter>h2{margin-top:32px;padding:8px 12px;background:var(--accent);color:#fff;border-radius:4px;font-size:1.2rem;}
+.step{border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:16px 0;}
+.step.generated{background:var(--gen-bg);border-color:#e6cf8b;}
+.step.done{opacity:.55;}
+.step h3{margin:0 0 8px;font-size:1.05rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.step h3 .label{color:var(--accent);}
+.step h3 label{cursor:pointer;flex:1 1 auto;}
+.kind{font-size:.7rem;padding:2px 6px;border:1px solid var(--line);border-radius:10px;color:var(--muted);}
+.badge{font-size:.7rem;padding:2px 6px;border-radius:10px;background:var(--gen);color:#fff;}
+.goal{margin:4px 0 8px;}
+.target{margin:0 0 8px;font-size:.85rem;color:var(--muted);}
+h4{margin:14px 0 4px;font-size:.95rem;border-left:4px solid var(--accent);padding-left:8px;}
+.lines{font-weight:normal;color:var(--muted);font-size:.8rem;}
+ol.operations{margin:4px 0;padding-left:24px;}
+ol.operations li.note{list-style:none;margin-left:-18px;color:var(--muted);}
+pre.code{background:var(--code-bg);border:1px solid var(--line);border-radius:4px;padding:10px;overflow:auto;font-size:.82rem;line-height:1.5;max-height:620px;}
+pre.code .ln{color:#9aa4ae;user-select:none;}
+code{font-family:Consolas,'Courier New',monospace;}
+.body,.explain{white-space:pre-wrap;}
+.explain{background:#fbfcfd;border:1px dashed var(--line);border-radius:4px;padding:8px 12px;font-size:.9rem;}
+ul.checks li{list-style:'☐ ';}
+ul.pitfalls li{list-style:'⚠ ';}
+table.terms{border-collapse:collapse;width:100%;font-size:.85rem;}
+table.terms th,table.terms td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;}
+table.terms th{background:var(--code-bg);}
+.hidden{display:none;}
+@media print{.toc{display:none;}.content{padding:0;}.step{page-break-inside:avoid;}}
+@media (max-width:900px){.layout{display:block;}.toc{width:auto;position:static;max-height:none;border-right:none;border-bottom:1px solid var(--line);}}
+</style>
+</head>
+<body>
+<header class="page-header">
+<h1>Vue ブラウザーアプリ（vue-task-sample） を作る手順書（ゼロから作る）</h1>
+<p class="subtitle">Visual Studio Code + Node.js / Vue のブラウザーアプリ + Vite + テストあり</p>
+<p class="meta">生成日時 2026-09-24 21:53 ／ 14 章 ／ 44 手順</p>
+</header>
+<div class="layout">
+<nav class="toc">
+<input type="search" id="filter" placeholder="キーワードで絞り込み">
+<p class="progress" id="progress"></p>
+<div class="toc-chapter"><a href="#chapter-1">第 1 章　この手順書で作るもの</a><ul>
+<li><a href="#step-1">手順 1 完成するとどうなるか</a></li>
+<li><a href="#step-2">手順 2 作業の流れ（章の一覧）</a></li>
+<li><a href="#step-3">手順 3 この手順書の読み方</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-2">第 2 章　開発環境を用意する（Node.js）</a><ul>
+<li><a href="#step-4">手順 4 Node.js を入れる</a></li>
+<li><a href="#step-5">手順 5 Visual Studio Code を入れる</a></li>
+<li><a href="#step-6">手順 6 作業フォルダーを開いてターミナルを出す</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-3">第 3 章　プロジェクトを作る（npm）</a><ul>
+<li><a href="#step-7">手順 7 どんな構成にするかを確認する</a></li>
+<li><a href="#step-8">手順 8 vue-task-sample を作る（Vue（Vite））</a></li>
+<li><a href="#step-9">手順 9 vue-task-sample にパッケージを入れる（6 件）</a></li>
+<li><a href="#step-10">手順 10 package.json の中身を確認する</a></li>
+<li><a href="#step-11">手順 11 vite.config.js を作る（ビルドの設定）</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-4">第 4 章　フォルダーを作る</a><ul>
+<li><a href="#step-12">手順 12 vue-task-sample の中にフォルダーを作る（8 件）</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-5">第 5 章　API を呼ぶ部分・サーバーの処理を作る</a><ul>
+<li><a href="#step-13">手順 13 この章で作るファイル（1 件）</a></li>
+<li><a href="#step-14">手順 14 src\api\client.js を作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-6">第 6 章　画面部品とスタイルを作る</a><ul>
+<li><a href="#step-15">手順 15 この章で作るファイル（6 件）</a></li>
+<li><a href="#step-16">手順 16 src\components\TaskForm.vue を作る</a></li>
+<li><a href="#step-17">手順 17 src\components\TaskItem.vue を作る</a></li>
+<li><a href="#step-18">手順 18 src\composables\useAsync.js を作る</a></li>
+<li><a href="#step-19">手順 19 src\router\index.js を作る</a></li>
+<li><a href="#step-20">手順 20 src\stores\tasks.js を作る</a></li>
+<li><a href="#step-21">手順 21 src\styles.css を作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-7">第 7 章　画面（ビュー）を作る</a><ul>
+<li><a href="#step-22">手順 22 この章で作るファイル（4 件）</a></li>
+<li><a href="#step-23">手順 23 src\App.vue を作る</a></li>
+<li><a href="#step-24">手順 24 src\views\AboutView.vue を作る</a></li>
+<li><a href="#step-25">手順 25 src\views\TaskDetailView.vue を作る</a></li>
+<li><a href="#step-26">手順 26 src\views\TaskListView.vue を作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-8">第 8 章　入口（HTML と起動スクリプト）を作る</a><ul>
+<li><a href="#step-27">手順 27 この章で作るファイル（2 件）</a></li>
+<li><a href="#step-28">手順 28 index.html を作る</a></li>
+<li><a href="#step-29">手順 29 src\main.js を作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-9">第 9 章　単体テストを書く</a><ul>
+<li><a href="#step-30">手順 30 この章で作るファイル（1 件）</a></li>
+<li><a href="#step-31">手順 31 tests\tasks.test.js を作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-10">第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）</a><ul>
+<li class="generated"><a href="#step-32">手順 32 何が自動で作られるのかを知る</a></li>
+<li class="generated"><a href="#step-33">手順 33 読み込んだソースに含まれていた自動生成ファイル（1 件）</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-11">第 11 章　ビルドする（npm run build）</a><ul>
+<li><a href="#step-34">手順 34 本番用のファイルを作る</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-12">第 12 章　実行して動きを確かめる</a><ul>
+<li><a href="#step-35">手順 35 開発サーバーを起動する</a></li>
+<li><a href="#step-36">手順 36 うまく動かないときの調べ方</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-13">第 13 章　テストを動かす</a><ul>
+<li><a href="#step-37">手順 37 テストを実行する</a></li>
+</ul></div>
+<div class="toc-chapter"><a href="#chapter-14">第 14 章　用語集</a><ul>
+<li><a href="#step-38">手順 38 このソースで使っている JavaScript のキーワード・API（36 語）</a></li>
+<li><a href="#step-39">手順 39 言語文法（14 語）</a></li>
+<li><a href="#step-40">手順 40 .NET（2 語）</a></li>
+<li><a href="#step-41">手順 41 設計（1 語）</a></li>
+<li><a href="#step-42">手順 42 JS操作（1 語）</a></li>
+<li><a href="#step-43">手順 43 React/Vue（3 語）</a></li>
+<li><a href="#step-44">手順 44 ブラウザー（2 語）</a></li>
+</ul></div>
+</nav>
+<main class="content">
+<section class="chapter" id="chapter-1">
+<h2>第 1 章　この手順書で作るもの</h2>
+<article class="step" id="step-1" data-step="1">
+<h3>
+<label><input type="checkbox" class="done" data-step="1"> <span class="label">手順 1</span> 完成するとどうなるか</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　これから作るものの全体像をつかむ。</p>
+<div class="body">■ 作るもの: Vue ブラウザーアプリ（vue-task-sample）
+■ 種別: Vue のブラウザーアプリ + Vite + テストあり
+
+■ 規模
+・プロジェクト: 1 個
+・自分で書くファイル: 17 個（670 行）
+・自動生成されるファイル: 1 個（手で作らない）
+・宣言する型（クラスなど）: 1 個
+
+■ プロジェクトの構成
+● vue-task-sample　（Vue（Vite） / ）
+　ファイル 18 個 / NuGet 6 件
+
+■ 作る順番の考え方
+下の層（他から使われるもの）から上の層（使う側）へ向かって作ります。
+こうすると、コードを書いた時点で必要な相手がすでにあるので、途中でビルドが通らなくなりません。
+
+　 1. プロジェクト設定　（1 ファイル）
+　 2. 設定ファイル　（1 ファイル）
+　 3. 処理の流れ　（1 ファイル）
+　 4. 画面の部品・土台　（6 ファイル）
+　 5. 画面（フォーム）　（4 ファイル）
+　 6. 起動処理　（2 ファイル）
+　 7. 単体テスト　（1 ファイル）
+　 8. ドキュメント　（1 ファイル）</div>
+</article>
+<article class="step" id="step-2" data-step="2">
+<h3>
+<label><input type="checkbox" class="done" data-step="2"> <span class="label">手順 2</span> 作業の流れ（章の一覧）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　どの順番で進めるかを確認する。上から順に進めれば、作った時点で必ず動く状態になる。</p>
+<div class="body">全部で 14 章 / 44 手順です。
+
+第 1 章　この手順書で作るもの　（手順 1 〜 3 / 3 手順）
+第 2 章　開発環境を用意する（Node.js）　（手順 4 〜 6 / 3 手順）
+第 3 章　プロジェクトを作る（npm）　（手順 7 〜 11 / 5 手順）
+第 4 章　フォルダーを作る　（手順 12 〜 12 / 1 手順）
+第 5 章　API を呼ぶ部分・サーバーの処理を作る　（手順 13 〜 14 / 2 手順）
+第 6 章　画面部品とスタイルを作る　（手順 15 〜 21 / 7 手順）
+第 7 章　画面（ビュー）を作る　（手順 22 〜 26 / 5 手順）
+第 8 章　入口（HTML と起動スクリプト）を作る　（手順 27 〜 29 / 3 手順）
+第 9 章　単体テストを書く　（手順 30 〜 31 / 2 手順）
+第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 32 〜 33 / 2 手順）
+第 11 章　ビルドする（npm run build）　（手順 34 〜 34 / 1 手順）
+第 12 章　実行して動きを確かめる　（手順 35 〜 36 / 2 手順）
+第 13 章　テストを動かす　（手順 37 〜 37 / 1 手順）
+第 14 章　用語集　（手順 38 〜 44 / 7 手順）
+
+※ 章はこの順に進める前提で書いています。飛ばすと、参照先が無くてビルドできない状態になります。</div>
+</article>
+<article class="step" id="step-3" data-step="3">
+<h3>
+<label><input type="checkbox" class="done" data-step="3"> <span class="label">手順 3</span> この手順書の読み方</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　記号の意味と、つまずいたときの戻り方を知る。</p>
+<div class="body">この手順書は、1 つの「手順」に次の 5 つが入っています。
+
+1. ねらい　… この手順で何ができるようになるか。
+2. Visual Studio の操作　… クリックする場所と入力する文字。上から順に 1 行ずつ実行します。
+3. 入力するコード　… そのまま貼り付けて構いません。全文が載っています。
+4. コードの解説　… 何のための行なのか。用語は都度説明します。
+5. 確認とつまずき　… ここまでで確認できること／よくある失敗。
+
+◆ IDE が自動生成するファイルについて
+Visual Studio が自動で作るファイル（.sln、.csproj、*.Designer.cs、*.resx、obj フォルダーの中身など）は、
+「自動生成」と明記し、手で作らないことが分かるようにしています。
+内容は確認用に載せていますが、書き写す必要はありません。
+
+◆ うまくいかないときは
+・エラーは上から 1 件ずつ直します（1 つの原因で複数のエラーが出ることがよくあります）。
+・手順を飛ばしていないかを確認します。特にフォルダーの作成とプロジェクト参照の追加は忘れやすい場所です。
+・この手順書には「困ったときは」の章があります（ビルドエラーと実行時エラーの一覧）。
+
+◆ 解説の細かさ: ゼロベースの初心者向け（操作・用語・コードの読み方まで書く）</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>手順の番号は通し番号です。中断したら、最後に終えた手順番号を覚えておくと再開しやすくなります。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-2">
+<h2>第 2 章　開発環境を用意する（Node.js）</h2>
+<article class="step" id="step-4" data-step="4">
+<h3>
+<label><input type="checkbox" class="done" data-step="4"> <span class="label">手順 4</span> Node.js を入れる</label>
+<span class="kind">環境準備</span>
+</h3>
+<p class="goal"><b>ねらい</b>　JavaScript をブラウザーの外でも動かせるようにする。npm（パッケージ管理）も一緒に入る。</p>
+<div class="body">ブラウザーアプリでも、開発中は Node.js を使います。役割は 2 つです。
+
+・npm … 他の人が作った部品（パッケージ）を入れる・管理する。
+・開発サーバー … ソースを保存すると自動で画面へ反映し、複数ファイルを 1 つにまとめて配る。
+
+版は LTS（長期サポート版）を選んでおけば問題ありません。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ブラウザーで <a href="https://nodejs.org/ja" target="_blank" rel="noopener">https://nodejs.org/ja</a> を開く。</li>
+<li>[LTS]（長期サポート版）と書かれた方のボタンを押して、インストーラーをダウンロードする。</li>
+<li>ダウンロードした .msi を実行し、既定のまま [Next] を押していく（「Add to PATH」のチェックは付けたままにする）。</li>
+<li>インストールが終わったら、いったんターミナル（コマンド プロンプト / PowerShell）を開き直す。</li>
+<li>node -v と入力して Enter。v22.x のようにバージョンが出れば成功。</li>
+<li>npm -v と入力して Enter。10.x のように出れば、パッケージ管理の npm も使える。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>node -v と npm -v の両方がバージョンを返す。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>インストール後にターミナルを開き直さないと、node コマンドが見つからないことがある。</li>
+<li>会社の端末でプロキシがある場合、npm install が失敗する。npm config set proxy で設定するか、情報システム部門に確認する。</li>
+</ul>
+</article>
+<article class="step" id="step-5" data-step="5">
+<h3>
+<label><input type="checkbox" class="done" data-step="5"> <span class="label">手順 5</span> Visual Studio Code を入れる</label>
+<span class="kind">環境準備</span>
+</h3>
+<p class="goal"><b>ねらい</b>　JavaScript を書くエディターを用意する。Visual Studio ではなく、軽い方の VS Code を使う。</p>
+<div class="body">JavaScript のブラウザーアプリは、Visual Studio の「画面デザイナー」のような仕組みを使いません。画面もコードで書くので、エディターとターミナルがあれば作れます。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ブラウザーで <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">https://code.visualstudio.com/</a> を開き、[Download for Windows] を押す。</li>
+<li>ダウンロードしたインストーラーを実行する。「PATH への追加」にチェックが入っていることを確認して進める。</li>
+<li>Visual Studio Code を起動し、左端の [拡張機能]（四角が 4 つのアイコン）を開く。</li>
+<li>検索ボックスに「Vue」と入力し、[Vue - Official] を入れる（.vue ファイルの色分けと補完に必要）。</li>
+<li>[ファイル] &gt; [フォルダーを開く] で、これから作る作業用フォルダーを開けるようにしておく。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>VS Code でフォルダーを開き、Ctrl+@ でターミナルが出る。</li>
+</ul>
+</article>
+<article class="step" id="step-6" data-step="6">
+<h3>
+<label><input type="checkbox" class="done" data-step="6"> <span class="label">手順 6</span> 作業フォルダーを開いてターミナルを出す</label>
+<span class="kind">環境準備</span>
+</h3>
+<p class="goal"><b>ねらい</b>　これ以降のコマンドをすべてこのターミナルで実行する。</p>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>エクスプローラーで、作業用のフォルダー（例: C:\work\Vue ブラウザーアプリ（vue-task-sample））を作る。深い階層や日本語を含むパスは避ける。</li>
+<li>Visual Studio Code で [ファイル] &gt; [フォルダーを開く] を選び、作ったフォルダーを開く。</li>
+<li>[表示] &gt; [ターミナル]（または Ctrl+@）でターミナルを開く。以降のコマンドはここに入力する。</li>
+<li>ターミナルの左側に、いま開いているフォルダーのパスが出ていることを確認する。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>ターミナルの現在位置が、作業フォルダーになっている。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>フォルダーを開かずにターミナルを開くと、別の場所でコマンドを実行してしまう。npm ERR! code ENOENT が出たらここを疑う。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-3">
+<h2>第 3 章　プロジェクトを作る（npm）</h2>
+<article class="step" id="step-7" data-step="7">
+<h3>
+<label><input type="checkbox" class="done" data-step="7"> <span class="label">手順 7</span> どんな構成にするかを確認する</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　作るものが 1 つなのか、画面とサーバーの 2 つなのかを先に決める。</p>
+<div class="body">このアプリは package.json が 1 個あります。package.json 1 個が「1 つの npm プロジェクト」です。
+
+・package.json　… vue-task-sample（Vue（Vite））
+　　ブラウザーで動く画面。Vue の単一ファイルコンポーネントで作る。
+　　コマンド: npm run dev / npm run build / npm run preview / npm run test</div>
+</article>
+<article class="step" id="step-8" data-step="8">
+<h3>
+<label><input type="checkbox" class="done" data-step="8"> <span class="label">手順 8</span> vue-task-sample を作る（Vue（Vite））</label>
+<span class="kind">プロジェクト作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　ブラウザーで動く画面。Vue の単一ファイルコンポーネントで作る。</p>
+<p class="target">対象ファイル: <code>package.json</code></p>
+<div class="body">ブラウザーで動く画面。Vue の単一ファイルコンポーネントで作る。
+
+■ このプロジェクトの設定
+・name: vue-task-sample
+・type: module　（import / export で書く。ES モジュール）
+・ビルドツール: vite
+
+■ 使えるコマンド
+・npm run dev　→　vite
+・npm run build　→　vite build
+・npm run preview　→　vite preview
+・npm run test　→　vitest run</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ターミナルで次を実行する: npm create vite@latest vue-task-sample -- --template vue</li>
+<li>「Ok to proceed? (y)」と聞かれたら y を入力して Enter。</li>
+<li>作られた vue-task-sample フォルダーへ移動する: cd vue-task-sample</li>
+<li>npm install と入力して Enter。package.json に書かれたパッケージが node_modules に入る（数十秒かかる）。</li>
+<li>npm run dev と入力して Enter。<a href="http://localhost:5173/" target="_blank" rel="noopener">http://localhost:5173/</a> が出たらブラウザーで開き、雛形の画面が出ることを確認する。</li>
+<li>確認できたらターミナルで Ctrl+C を押して、いったん開発サーバーを止める。</li>
+<li>Visual Studio Code で、この後の手順に合わせて src の中身を作り替えていく。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>package.json ができている。</li>
+<li>npm run dev で雛形の画面がブラウザーに出る。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>npm create vite の途中でテンプレートを選び間違えると、後で構成が合わなくなる。作り直すのが早い。</li>
+</ul>
+</article>
+<article class="step" id="step-9" data-step="9">
+<h3>
+<label><input type="checkbox" class="done" data-step="9"> <span class="label">手順 9</span> vue-task-sample にパッケージを入れる（6 件）</label>
+<span class="kind">NuGet</span>
+</h3>
+<p class="goal"><b>ねらい</b>　他の人が作った部品を取り込む。これが無いと import で読み込めない。</p>
+<p class="target">対象ファイル: <code>package.json</code></p>
+<div class="body">■ アプリの動作に必要なもの（dependencies）
+・pinia　^2.2.0
+　　Vue の画面どうしで共有する状態（データ）を置く場所。
+・vue　^3.5.0
+　　画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・vue-router　^4.4.0
+　　Vue で URL に応じて表示を切り替える（画面遷移）。
+
+■ 開発のときだけ使うもの（devDependencies）
+・@vitejs/plugin-vue　^5.1.0
+　　Vite で .vue ファイルを扱えるようにするプラグイン。（開発時だけ使う）
+・vite　^5.4.0
+　　開発サーバーとビルドの道具。保存するとブラウザーへ即反映される。（開発時だけ使う）
+・vitest　^2.1.0
+　　Vite と同じ設定のまま動く単体テストの実行ツール。（開発時だけ使う）
+
+devDependencies は、配るときの中身には含まれません（ビルドや開発サーバーのための道具）。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ターミナルで次を実行する: npm install pinia vue vue-router</li>
+<li>終わると package.json の &quot;dependencies&quot; に追加され、node_modules の中に本体が入る。</li>
+<li>package-lock.json も自動で更新される（実際に入れた版の記録。手では書き換えない）。</li>
+<li>ターミナルで次を実行する: npm install --save-dev @vitejs/plugin-vue vite vitest</li>
+<li>終わると package.json の &quot;devDependencies&quot; に追加され、node_modules の中に本体が入る。</li>
+<li>package-lock.json も自動で更新される（実際に入れた版の記録。手では書き換えない）。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>package.json の dependencies / devDependencies が上の表と同じになっている。</li>
+<li>node_modules フォルダーができている（中身は見なくてよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>node_modules はソース管理に入れない。数万ファイルになるうえ、npm install で復元できる。</li>
+<li>バージョンの ^ は「その範囲で新しいもの」の意味。まったく同じ版を入れたいときは package-lock.json ごと配る。</li>
+</ul>
+</article>
+<article class="step" id="step-10" data-step="10">
+<h3>
+<label><input type="checkbox" class="done" data-step="10"> <span class="label">手順 10</span> package.json の中身を確認する</label>
+<span class="kind">設定確認</span>
+</h3>
+<p class="goal"><b>ねらい</b>　npm が書き換えるファイル。何が書いてあるかを読めるようにする。</p>
+<p class="target">対象ファイル: <code>package.json</code></p>
+<div class="body">package.json は「このプロジェクトの名札と取扱説明書」です。
+npm install や npm uninstall を実行すると、dependencies の部分が自動で書き換わります。
+scripts の部分は手で書きます（よく使うコマンドに短い名前を付けておく場所）。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで package.json を開く。</li>
+<li>name（プロジェクト名）と version を確認する。</li>
+<li>&quot;type&quot;: &quot;module&quot; があることを確認する。import / export（ES モジュール）で書く設定。</li>
+<li>&quot;scripts&quot; の &quot;dev&quot;: &quot;vite&quot; … npm run dev で実行できる。</li>
+<li>&quot;scripts&quot; の &quot;build&quot;: &quot;vite build&quot; … npm run build で実行できる。</li>
+<li>&quot;scripts&quot; の &quot;preview&quot;: &quot;vite preview&quot; … npm run preview で実行できる。</li>
+<li>&quot;scripts&quot; の &quot;test&quot;: &quot;vitest run&quot; … npm run test で実行できる（npm test でも可）。</li>
+</ol>
+<h4>入力するコード　<span class="lines">24 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> {
+<span class="ln">    2</span>   &quot;name&quot;: &quot;vue-task-sample&quot;,
+<span class="ln">    3</span>   &quot;version&quot;: &quot;1.0.0&quot;,
+<span class="ln">    4</span>   &quot;description&quot;: &quot;作業メモを登録・完了できる小さな Vue アプリ（手順書ジェネレーターの動作確認用）&quot;,
+<span class="ln">    5</span>   &quot;private&quot;: true,
+<span class="ln">    6</span>   &quot;type&quot;: &quot;module&quot;,
+<span class="ln">    7</span>   &quot;scripts&quot;: {
+<span class="ln">    8</span>     &quot;dev&quot;: &quot;vite&quot;,
+<span class="ln">    9</span>     &quot;build&quot;: &quot;vite build&quot;,
+<span class="ln">   10</span>     &quot;preview&quot;: &quot;vite preview&quot;,
+<span class="ln">   11</span>     &quot;test&quot;: &quot;vitest run&quot;
+<span class="ln">   12</span>   },
+<span class="ln">   13</span>   &quot;dependencies&quot;: {
+<span class="ln">   14</span>     &quot;pinia&quot;: &quot;^2.2.0&quot;,
+<span class="ln">   15</span>     &quot;vue&quot;: &quot;^3.5.0&quot;,
+<span class="ln">   16</span>     &quot;vue-router&quot;: &quot;^4.4.0&quot;
+<span class="ln">   17</span>   },
+<span class="ln">   18</span>   &quot;devDependencies&quot;: {
+<span class="ln">   19</span>     &quot;@vitejs/plugin-vue&quot;: &quot;^5.1.0&quot;,
+<span class="ln">   20</span>     &quot;vite&quot;: &quot;^5.4.0&quot;,
+<span class="ln">   21</span>     &quot;vitest&quot;: &quot;^2.1.0&quot;
+<span class="ln">   22</span>   }
+<span class="ln">   23</span> }
+<span class="ln">   24</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+npm のプロジェクト定義です。名前・依存パッケージ・実行コマンドを書きます。
+
+■ 主な項目
+・name　… vue-task-sample
+・type　… module（import / export で書く。Node.js では拡張子まで書く必要がある）
+
+■ scripts（npm run で呼ぶコマンド）
+・dev　… vite
+　　開発サーバーを起動する（保存すると自動で反映される）。
+・build　… vite build
+　　本番用のファイルを dist に作る。
+・preview　… vite preview
+　　開発サーバーを起動する（保存すると自動で反映される）。
+・test　… vitest run
+　　npm test だけで実行できる。
+
+■ 依存パッケージ
+・pinia ^2.2.0（実行に必要）
+　　Vue の画面どうしで共有する状態（データ）を置く場所。
+・vue ^3.5.0（実行に必要）
+　　画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・vue-router ^4.4.0（実行に必要）
+　　Vue で URL に応じて表示を切り替える（画面遷移）。
+・@vitejs/plugin-vue ^5.1.0（開発用）
+　　Vite で .vue ファイルを扱えるようにするプラグイン。（開発時だけ使う）
+・vite ^5.4.0（開発用）
+　　開発サーバーとビルドの道具。保存するとブラウザーへ即反映される。（開発時だけ使う）
+・vitest ^2.1.0（開発用）
+　　Vite と同じ設定のまま動く単体テストの実行ツール。（開発時だけ使う）</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>JSON なので、末尾のカンマや コメント は書けない（書くと npm がエラーになる）。</li>
+</ul>
+</article>
+<article class="step" id="step-11" data-step="11">
+<h3>
+<label><input type="checkbox" class="done" data-step="11"> <span class="label">手順 11</span> vite.config.js を作る（ビルドの設定）</label>
+<span class="kind">設定確認</span>
+</h3>
+<p class="goal"><b>ねらい</b>　開発サーバーとビルドの動きを決める。</p>
+<p class="target">対象ファイル: <code>vite.config.js</code></p>
+<div class="body">Vite（開発サーバーとビルドの道具）の設定ファイルです。
+・plugins … JSX や .vue を扱えるようにするプラグインを並べる。
+・server.proxy … 開発中に /api への通信をサーバー側のポートへ転送する（CORS を避けられる）。
+・build … 出力先（既定は dist）やチャンクの分け方。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで、いちばん上のフォルダー名の右にある [新しいファイル] のアイコンを押す。</li>
+<li>ファイル名に vite.config.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">21 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> import { defineConfig } from 'vite';
+<span class="ln">    2</span> import vue from '@vitejs/plugin-vue';
+<span class="ln">    3</span> 
+<span class="ln">    4</span> /**
+<span class="ln">    5</span>  * 開発サーバーとビルドの設定。
+<span class="ln">    6</span>  * plugins に @vitejs/plugin-vue を入れると .vue ファイルを扱えるようになる。
+<span class="ln">    7</span>  */
+<span class="ln">    8</span> export default defineConfig({
+<span class="ln">    9</span>   plugins: [vue()],
+<span class="ln">   10</span>   server: {
+<span class="ln">   11</span>     port: 5173,
+<span class="ln">   12</span>     proxy: {
+<span class="ln">   13</span>       // 開発中は /api への通信を、別ポートで動く API サーバーへ転送する（CORS を避ける）
+<span class="ln">   14</span>       '/api': {
+<span class="ln">   15</span>         target: 'http://localhost:3000',
+<span class="ln">   16</span>         changeOrigin: true,
+<span class="ln">   17</span>       },
+<span class="ln">   18</span>     },
+<span class="ln">   19</span>   },
+<span class="ln">   20</span> });
+<span class="ln">   21</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+ビルドと開発サーバーの設定ファイルです。
+
+■ 先頭の import（使う道具の読み込み）
+・import { defineConfig } from 'vite'
+　　npm で入れたパッケージ。開発サーバーとビルドの道具。保存するとブラウザーへ即反映される。
+・import vue from '@vitejs/plugin-vue'
+　　npm で入れたパッケージ。Vite で .vue ファイルを扱えるようにするプラグイン。
+
+■ このファイルが公開するもの（export）
+　default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ このファイルに出てくる書き方
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>保存したあと npm run dev を実行し直すと、設定が反映される。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-4">
+<h2>第 4 章　フォルダーを作る</h2>
+<article class="step" id="step-12" data-step="12">
+<h3>
+<label><input type="checkbox" class="done" data-step="12"> <span class="label">手順 12</span> vue-task-sample の中にフォルダーを作る（8 件）</label>
+<span class="kind">フォルダー作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　ファイルを置く場所を先に用意する。import のパスはこのフォルダー構成がそのまま出る。</p>
+<div class="body">作るフォルダーと、そこに入るものの役割は次のとおりです。
+
+・src　… 画面の部品・土台／画面（フォーム）／起動処理（3 ファイル）
+・src\api　… 処理の流れ（1 ファイル）
+・src\components　… 画面の部品・土台（2 ファイル）
+・src\composables　… 画面の部品・土台（1 ファイル）
+・src\router　… 画面の部品・土台（1 ファイル）
+・src\stores　… 画面の部品・土台（1 ファイル）
+・src\views　… 画面（フォーム）（3 ファイル）
+・tests　… 単体テスト（1 ファイル）</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に src と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に tests と入力して Enter。</li>
+<li>（ターミナル派なら mkdir tests でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に api と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/api でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に components と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/components でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に composables と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/composables でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に router と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/router でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に stores と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/stores でも同じ）</li>
+<li>Visual Studio Code の左のエクスプローラーで、作りたい場所を右クリックし [新しいフォルダー] を選ぶ。</li>
+<li>フォルダー名に views と入力して Enter。</li>
+<li>（ターミナル派なら mkdir src/views でも同じ）</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>エディターの左のツリーが、上の一覧と同じ形になっている。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>エクスプローラー（Windows）で作ったフォルダーは、Visual Studio 側に自動では出ないことがある。ソリューション エクスプローラーから作るのが確実。</li>
+<li>フォルダーを作ると、そこに追加するクラスの名前空間に自動でフォルダー名が付く。名前空間を揃えたくない場合は、貼り付け後に namespace 行を直す。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-5">
+<h2>第 5 章　API を呼ぶ部分・サーバーの処理を作る</h2>
+<article class="step" id="step-13" data-step="13">
+<h3>
+<label><input type="checkbox" class="done" data-step="13"> <span class="label">手順 13</span> この章で作るファイル（1 件）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　複数の部品を呼び分けて、業務としての 1 つの処理を組み立てる。</p>
+<div class="body">・src\api\client.js
+　　クラス ApiError、関数 request</div>
+</article>
+<article class="step" id="step-14" data-step="14">
+<h3>
+<label><input type="checkbox" class="done" data-step="14"> <span class="label">手順 14</span> src\api\client.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　クラス ApiError、関数 request</p>
+<p class="target">対象ファイル: <code>src\api\client.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは tasks.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\api
+ファイル名: client.js
+行数: 42 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\api フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に client.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">42 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * サーバーとのやり取りをまとめた窓口。
+<span class="ln">    3</span>  * 画面からは fetch を直接呼ばず、この api だけを使う。
+<span class="ln">    4</span>  */
+<span class="ln">    5</span> 
+<span class="ln">    6</span> export class ApiError extends Error {
+<span class="ln">    7</span>   constructor(message, status) {
+<span class="ln">    8</span>     super(message);
+<span class="ln">    9</span>     this.name = 'ApiError';
+<span class="ln">   10</span>     this.status = status;
+<span class="ln">   11</span>   }
+<span class="ln">   12</span> }
+<span class="ln">   13</span> 
+<span class="ln">   14</span> async function request(method, path, body) {
+<span class="ln">   15</span>   let response;
+<span class="ln">   16</span>   try {
+<span class="ln">   17</span>     response = await fetch(path, {
+<span class="ln">   18</span>       method,
+<span class="ln">   19</span>       headers: body === undefined ? {} : { 'Content-Type': 'application/json' },
+<span class="ln">   20</span>       body: body === undefined ? undefined : JSON.stringify(body),
+<span class="ln">   21</span>     });
+<span class="ln">   22</span>   } catch {
+<span class="ln">   23</span>     throw new ApiError('サーバーに接続できませんでした。', 0);
+<span class="ln">   24</span>   }
+<span class="ln">   25</span> 
+<span class="ln">   26</span>   const text = await response.text();
+<span class="ln">   27</span>   const payload = text ? JSON.parse(text) : null;
+<span class="ln">   28</span> 
+<span class="ln">   29</span>   if (!response.ok) {
+<span class="ln">   30</span>     throw new ApiError(payload?.error ?? `HTTP ${response.status}`, response.status);
+<span class="ln">   31</span>   }
+<span class="ln">   32</span> 
+<span class="ln">   33</span>   return payload;
+<span class="ln">   34</span> }
+<span class="ln">   35</span> 
+<span class="ln">   36</span> export const api = {
+<span class="ln">   37</span>   get: (path) =&gt; request('GET', path),
+<span class="ln">   38</span>   post: (path, body) =&gt; request('POST', path, body ?? {}),
+<span class="ln">   39</span>   put: (path, body) =&gt; request('PUT', path, body ?? {}),
+<span class="ln">   40</span>   del: (path) =&gt; request('DELETE', path),
+<span class="ln">   41</span> };
+<span class="ln">   42</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+処理をまとめたモジュールです。export した関数を、ほかのファイルから import して使います。
+
+■ このファイルが公開するもの（export）
+　ApiError、api
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・クラス ApiError（6〜12 行）　export
+　　Error を継承したクラス。
+　　- コンストラクター constructor
+・関数 request（14〜34 行）　async
+・変数 api（36〜41 行）　export
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSON.stringify　… オブジェクトを JSON の文字列にする。
+・JSON.parse　… JSON の文字列をオブジェクトに戻す。
+・fetch　… サーバーへ HTTP 要求を送る。戻り値は Promise。
+・try / catch　… 失敗する可能性のある処理を囲み、失敗時の処理を書く。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>宣言されている型: ApiError。ファイル名と主な型の名前が一致していることを確認する。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-6">
+<h2>第 6 章　画面部品とスタイルを作る</h2>
+<article class="step" id="step-15" data-step="15">
+<h3>
+<label><input type="checkbox" class="done" data-step="15"> <span class="label">手順 15</span> この章で作るファイル（6 件）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　画面で共通に使う部品・見た目の設定を作る。</p>
+<div class="body">・src\components\TaskForm.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）
+・src\components\TaskItem.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）
+・src\composables\useAsync.js
+　　カスタムフック useAsync
+・src\router\index.js
+　　4 件の import をまとめたモジュール
+・src\stores\tasks.js
+　　関数 load、関数 find、関数 add ほか 1 件
+・src\styles.css
+　　スタイルシート</div>
+</article>
+<article class="step" id="step-16" data-step="16">
+<h3>
+<label><input type="checkbox" class="done" data-step="16"> <span class="label">手順 16</span> src\components\TaskForm.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\components\TaskForm.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは TaskListView.vue から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\components
+ファイル名: TaskForm.vue
+行数: 41 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\components フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に TaskForm.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">41 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * 作業メモを 1 件追加する入力欄。
+<span class="ln">    4</span>  * v-model で入力値を持ち、Enter または [追加] で親へ知らせる。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { ref } from 'vue';
+<span class="ln">    7</span> 
+<span class="ln">    8</span> const emit = defineEmits(['add']);
+<span class="ln">    9</span> 
+<span class="ln">   10</span> const title = ref('');
+<span class="ln">   11</span> 
+<span class="ln">   12</span> function submit() {
+<span class="ln">   13</span>   if (title.value.trim().length === 0) {
+<span class="ln">   14</span>     return;
+<span class="ln">   15</span>   }
+<span class="ln">   16</span> 
+<span class="ln">   17</span>   emit('add', title.value);
+<span class="ln">   18</span>   title.value = '';
+<span class="ln">   19</span> }
+<span class="ln">   20</span> &lt;/script&gt;
+<span class="ln">   21</span> 
+<span class="ln">   22</span> &lt;template&gt;
+<span class="ln">   23</span>   &lt;form class=&quot;task-form&quot; @submit.prevent=&quot;submit&quot;&gt;
+<span class="ln">   24</span>     &lt;input v-model=&quot;title&quot; type=&quot;text&quot; placeholder=&quot;やることを入力&quot; /&gt;
+<span class="ln">   25</span>     &lt;button type=&quot;submit&quot; :disabled=&quot;title.trim().length === 0&quot;&gt;追加&lt;/button&gt;
+<span class="ln">   26</span>   &lt;/form&gt;
+<span class="ln">   27</span> &lt;/template&gt;
+<span class="ln">   28</span> 
+<span class="ln">   29</span> &lt;style scoped&gt;
+<span class="ln">   30</span> .task-form {
+<span class="ln">   31</span>   display: flex;
+<span class="ln">   32</span>   gap: 8px;
+<span class="ln">   33</span>   margin-bottom: 12px;
+<span class="ln">   34</span> }
+<span class="ln">   35</span> 
+<span class="ln">   36</span> .task-form input {
+<span class="ln">   37</span>   flex: 1;
+<span class="ln">   38</span>   padding: 6px 8px;
+<span class="ln">   39</span> }
+<span class="ln">   40</span> &lt;/style&gt;
+<span class="ln">   41</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+画面部品（コンポーネント）のファイルです。ほかの画面から呼び出して使い回します。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { ref } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+
+■ 定義している中身
+・変数 emit（8〜8 行）
+・変数 title（10〜10 行）
+・関数 submit（12〜19 行）
+
+■ 使っている Vue の API
+・ref()　… 1 つの値を持つ箱。.value で読み書きし、変えると画面が更新される。
+・defineEmits()　… 親へ知らせるイベントの宣言（script setup の中で使う）。
+
+■ このファイルに出てくる書き方
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-17" data-step="17">
+<h3>
+<label><input type="checkbox" class="done" data-step="17"> <span class="label">手順 17</span> src\components\TaskItem.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\components\TaskItem.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは TaskListView.vue から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\components
+ファイル名: TaskItem.vue
+行数: 46 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\components フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に TaskItem.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">46 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * 一覧の 1 行分。
+<span class="ln">    4</span>  * 受け取った値（props）は書き換えず、押されたことだけを親へ知らせる（emit）。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { computed } from 'vue';
+<span class="ln">    7</span> import { RouterLink } from 'vue-router';
+<span class="ln">    8</span> 
+<span class="ln">    9</span> const props = defineProps({
+<span class="ln">   10</span>   task: { type: Object, required: true },
+<span class="ln">   11</span> });
+<span class="ln">   12</span> 
+<span class="ln">   13</span> const emit = defineEmits(['toggle']);
+<span class="ln">   14</span> 
+<span class="ln">   15</span> const label = computed(() =&gt; (props.task.done ? '完了' : '未完了'));
+<span class="ln">   16</span> &lt;/script&gt;
+<span class="ln">   17</span> 
+<span class="ln">   18</span> &lt;template&gt;
+<span class="ln">   19</span>   &lt;li class=&quot;task&quot; :class=&quot;{ done: task.done }&quot;&gt;
+<span class="ln">   20</span>     &lt;input type=&quot;checkbox&quot; :checked=&quot;task.done&quot; @change=&quot;emit('toggle', task.id)&quot; /&gt;
+<span class="ln">   21</span>     &lt;RouterLink :to=&quot;`/tasks/${task.id}`&quot;&gt;{{ task.title }}&lt;/RouterLink&gt;
+<span class="ln">   22</span>     &lt;span class=&quot;state&quot;&gt;{{ label }}&lt;/span&gt;
+<span class="ln">   23</span>   &lt;/li&gt;
+<span class="ln">   24</span> &lt;/template&gt;
+<span class="ln">   25</span> 
+<span class="ln">   26</span> &lt;style scoped&gt;
+<span class="ln">   27</span> .task {
+<span class="ln">   28</span>   display: flex;
+<span class="ln">   29</span>   align-items: center;
+<span class="ln">   30</span>   gap: 8px;
+<span class="ln">   31</span>   padding: 6px 0;
+<span class="ln">   32</span>   border-bottom: 1px solid #e6e8ec;
+<span class="ln">   33</span> }
+<span class="ln">   34</span> 
+<span class="ln">   35</span> .task.done a {
+<span class="ln">   36</span>   color: #8a8f98;
+<span class="ln">   37</span>   text-decoration: line-through;
+<span class="ln">   38</span> }
+<span class="ln">   39</span> 
+<span class="ln">   40</span> .state {
+<span class="ln">   41</span>   margin-left: auto;
+<span class="ln">   42</span>   font-size: 12px;
+<span class="ln">   43</span>   color: #69707a;
+<span class="ln">   44</span> }
+<span class="ln">   45</span> &lt;/style&gt;
+<span class="ln">   46</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+画面部品（コンポーネント）のファイルです。ほかの画面から呼び出して使い回します。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { computed } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import { RouterLink } from 'vue-router'
+　　npm で入れたパッケージ。Vue で URL に応じて表示を切り替える（画面遷移）。
+
+■ 定義している中身
+・変数 props（9〜11 行）
+・変数 emit（13〜13 行）
+・変数 label（15〜15 行）
+
+■ 使っている Vue の API
+・computed()　… 他の値から計算して求まる値。元が変わったときだけ計算し直す。
+・defineProps()　… 親から受け取る値の宣言（script setup の中で使う）。
+・defineEmits()　… 親へ知らせるイベントの宣言（script setup の中で使う）。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-18" data-step="18">
+<h3>
+<label><input type="checkbox" class="done" data-step="18"> <span class="label">手順 18</span> src\composables\useAsync.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　カスタムフック useAsync</p>
+<p class="target">対象ファイル: <code>src\composables\useAsync.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは AboutView.vue から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\composables
+ファイル名: useAsync.js
+行数: 30 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\composables フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に useAsync.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">30 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * 「読み込み中」「失敗した」を毎回書かなくて済むようにまとめた関数。
+<span class="ln">    3</span>  * 複数の画面から使い回すので composables フォルダーに置く。
+<span class="ln">    4</span>  */
+<span class="ln">    5</span> import { onMounted, ref } from 'vue';
+<span class="ln">    6</span> 
+<span class="ln">    7</span> export function useAsync(load, { immediate = true } = {}) {
+<span class="ln">    8</span>   const data = ref(null);
+<span class="ln">    9</span>   const loading = ref(false);
+<span class="ln">   10</span>   const error = ref(null);
+<span class="ln">   11</span> 
+<span class="ln">   12</span>   async function run() {
+<span class="ln">   13</span>     loading.value = true;
+<span class="ln">   14</span>     error.value = null;
+<span class="ln">   15</span>     try {
+<span class="ln">   16</span>       data.value = await load();
+<span class="ln">   17</span>     } catch (e) {
+<span class="ln">   18</span>       error.value = e.message ?? String(e);
+<span class="ln">   19</span>     } finally {
+<span class="ln">   20</span>       loading.value = false;
+<span class="ln">   21</span>     }
+<span class="ln">   22</span>   }
+<span class="ln">   23</span> 
+<span class="ln">   24</span>   if (immediate) {
+<span class="ln">   25</span>     onMounted(run);
+<span class="ln">   26</span>   }
+<span class="ln">   27</span> 
+<span class="ln">   28</span>   return { data, loading, error, run };
+<span class="ln">   29</span> }
+<span class="ln">   30</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+画面から使い回す処理（カスタムフック）をまとめたファイルです。
+
+■ 先頭の import（使う道具の読み込み）
+・import { onMounted, ref } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+
+■ このファイルが公開するもの（export）
+　useAsync
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・カスタムフック useAsync（7〜29 行）　export
+　　カスタムフック。複数の部品で使い回す処理をまとめたもの。名前は use で始めます。
+
+■ 使っている React のフック
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ 使っている Vue の API
+・ref()　… 1 つの値を持つ箱。.value で読み書きし、変えると画面が更新される。
+・onMounted()　… 画面に出た直後に 1 回だけ動く処理。
+
+■ このファイルに出てくる書き方
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・try / catch　… 失敗する可能性のある処理を囲み、失敗時の処理を書く。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-19" data-step="19">
+<h3>
+<label><input type="checkbox" class="done" data-step="19"> <span class="label">手順 19</span> src\router\index.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　4 件の import をまとめたモジュール</p>
+<p class="target">対象ファイル: <code>src\router\index.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+まだ作っていない TaskListView.vue、TaskDetailView.vue、AboutView.vue も使うため、ここではビルドが通りません（後の手順で解消します）。
+逆に、このファイルは main.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\router
+ファイル名: index.js
+行数: 37 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\router フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に index.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">37 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * URL と画面の対応を決める。
+<span class="ln">    3</span>  * ページ全体を読み込み直さずに、&lt;RouterView /&gt; の中身だけが入れ替わる。
+<span class="ln">    4</span>  */
+<span class="ln">    5</span> import { createRouter, createWebHistory } from 'vue-router';
+<span class="ln">    6</span> 
+<span class="ln">    7</span> import TaskListView from '../views/TaskListView.vue';
+<span class="ln">    8</span> 
+<span class="ln">    9</span> const routes = [
+<span class="ln">   10</span>   {
+<span class="ln">   11</span>     path: '/',
+<span class="ln">   12</span>     name: 'tasks',
+<span class="ln">   13</span>     component: TaskListView,
+<span class="ln">   14</span>     meta: { title: '作業メモ' },
+<span class="ln">   15</span>   },
+<span class="ln">   16</span>   {
+<span class="ln">   17</span>     path: '/tasks/:id',
+<span class="ln">   18</span>     name: 'task-detail',
+<span class="ln">   19</span>     // 必要になったときだけ読み込む（初回表示を軽くする）
+<span class="ln">   20</span>     component: () =&gt; import('../views/TaskDetailView.vue'),
+<span class="ln">   21</span>     meta: { title: '作業メモの詳細' },
+<span class="ln">   22</span>   },
+<span class="ln">   23</span>   {
+<span class="ln">   24</span>     path: '/about',
+<span class="ln">   25</span>     name: 'about',
+<span class="ln">   26</span>     component: () =&gt; import('../views/AboutView.vue'),
+<span class="ln">   27</span>     meta: { title: 'このアプリについて' },
+<span class="ln">   28</span>   },
+<span class="ln">   29</span> ];
+<span class="ln">   30</span> 
+<span class="ln">   31</span> const router = createRouter({
+<span class="ln">   32</span>   history: createWebHistory(),
+<span class="ln">   33</span>   routes,
+<span class="ln">   34</span> });
+<span class="ln">   35</span> 
+<span class="ln">   36</span> export default router;
+<span class="ln">   37</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+処理をまとめたモジュールです。export した関数を、ほかのファイルから import して使います。
+
+■ 先頭の import（使う道具の読み込み）
+・import { createRouter, createWebHistory } from 'vue-router'
+　　npm で入れたパッケージ。Vue で URL に応じて表示を切り替える（画面遷移）。
+・import TaskListView from '../views/TaskListView.vue'
+　　同じプロジェクトの src\views\TaskListView.vue（画面（ビュー））。
+・import '../views/TaskDetailView.vue'
+　　同じプロジェクトの src\views\TaskDetailView.vue（画面（ビュー））。
+・import '../views/AboutView.vue'
+　　同じプロジェクトの src\views\AboutView.vue（画面（ビュー））。
+
+■ このファイルが公開するもの（export）
+　default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 routes（9〜15 行）
+・変数 router（31〜34 行）
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: TaskListView、../views/TaskDetailView.vue、../views/AboutView.vue</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-20" data-step="20">
+<h3>
+<label><input type="checkbox" class="done" data-step="20"> <span class="label">手順 20</span> src\stores\tasks.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　関数 load、関数 find、関数 add ほか 1 件</p>
+<p class="target">対象ファイル: <code>src\stores\tasks.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js を使います。
+逆に、このファイルは App.vue、TaskDetailView.vue、TaskListView.vue、tasks.test.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\stores
+ファイル名: tasks.js
+行数: 69 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\stores フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に tasks.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">69 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * 画面をまたいで共有する「作業メモ」の置き場（Pinia のストア）。
+<span class="ln">    3</span>  * どの画面からも useTaskStore() で同じ 1 つの入れ物を取り出せる。
+<span class="ln">    4</span>  */
+<span class="ln">    5</span> import { defineStore } from 'pinia';
+<span class="ln">    6</span> import { computed, ref } from 'vue';
+<span class="ln">    7</span> 
+<span class="ln">    8</span> import { api } from '../api/client.js';
+<span class="ln">    9</span> 
+<span class="ln">   10</span> export const useTaskStore = defineStore('tasks', () =&gt; {
+<span class="ln">   11</span>   const items = ref([]);
+<span class="ln">   12</span>   const loading = ref(false);
+<span class="ln">   13</span>   const error = ref(null);
+<span class="ln">   14</span> 
+<span class="ln">   15</span>   const remaining = computed(() =&gt; items.value.filter((t) =&gt; !t.done).length);
+<span class="ln">   16</span>   const sorted = computed(() =&gt;
+<span class="ln">   17</span>     [...items.value].sort((a, b) =&gt; Number(a.done) - Number(b.done) || a.title.localeCompare(b.title)),
+<span class="ln">   18</span>   );
+<span class="ln">   19</span> 
+<span class="ln">   20</span>   async function load() {
+<span class="ln">   21</span>     loading.value = true;
+<span class="ln">   22</span>     error.value = null;
+<span class="ln">   23</span>     try {
+<span class="ln">   24</span>       items.value = await api.get('/api/tasks');
+<span class="ln">   25</span>     } catch (e) {
+<span class="ln">   26</span>       error.value = e.message;
+<span class="ln">   27</span>       // サーバーが無いときでも画面を確認できるように、最初の数件を入れておく
+<span class="ln">   28</span>       items.value = [
+<span class="ln">   29</span>         { id: 1, title: '見積書を作る', done: false, note: '先方の様式に合わせる' },
+<span class="ln">   30</span>         { id: 2, title: '検収書を送る', done: true, note: '' },
+<span class="ln">   31</span>       ];
+<span class="ln">   32</span>     } finally {
+<span class="ln">   33</span>       loading.value = false;
+<span class="ln">   34</span>     }
+<span class="ln">   35</span>   }
+<span class="ln">   36</span> 
+<span class="ln">   37</span>   function find(id) {
+<span class="ln">   38</span>     return items.value.find((t) =&gt; t.id === Number(id)) ?? null;
+<span class="ln">   39</span>   }
+<span class="ln">   40</span> 
+<span class="ln">   41</span>   async function add(title) {
+<span class="ln">   42</span>     const trimmed = title.trim();
+<span class="ln">   43</span>     if (trimmed.length === 0) {
+<span class="ln">   44</span>       return;
+<span class="ln">   45</span>     }
+<span class="ln">   46</span> 
+<span class="ln">   47</span>     const created = { id: Date.now(), title: trimmed, done: false, note: '' };
+<span class="ln">   48</span>     items.value = [...items.value, created];
+<span class="ln">   49</span> 
+<span class="ln">   50</span>     try {
+<span class="ln">   51</span>       await api.post('/api/tasks', created);
+<span class="ln">   52</span>     } catch {
+<span class="ln">   53</span>       // 送信に失敗しても、画面の一覧はそのまま残す
+<span class="ln">   54</span>     }
+<span class="ln">   55</span>   }
+<span class="ln">   56</span> 
+<span class="ln">   57</span>   async function toggle(id) {
+<span class="ln">   58</span>     const task = find(id);
+<span class="ln">   59</span>     if (!task) {
+<span class="ln">   60</span>       return;
+<span class="ln">   61</span>     }
+<span class="ln">   62</span> 
+<span class="ln">   63</span>     task.done = !task.done;
+<span class="ln">   64</span>     await api.put(`/api/tasks/${id}`, task).catch(() =&gt; {});
+<span class="ln">   65</span>   }
+<span class="ln">   66</span> 
+<span class="ln">   67</span>   return { items, loading, error, remaining, sorted, load, find, add, toggle };
+<span class="ln">   68</span> });
+<span class="ln">   69</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+処理をまとめたモジュールです。export した関数を、ほかのファイルから import して使います。
+
+■ 先頭の import（使う道具の読み込み）
+・import { defineStore } from 'pinia'
+　　npm で入れたパッケージ。Vue の画面どうしで共有する状態（データ）を置く場所。
+・import { computed, ref } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+
+■ このファイルが公開するもの（export）
+　useTaskStore
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 useTaskStore（10〜10 行）　export
+・変数 items（11〜11 行）
+・変数 loading（12〜12 行）
+・変数 error（13〜13 行）
+・変数 remaining（15〜15 行）
+・変数 sorted（16〜18 行）
+・関数 load（20〜20 行）　async
+・関数 find（37〜37 行）
+・関数 add（41〜41 行）　async
+・変数 trimmed（42〜42 行）
+・変数 created（47〜47 行）
+・関数 toggle（57〜57 行）　async
+・変数 task（58〜58 行）
+
+■ 使っている Vue の API
+・ref()　… 1 つの値を持つ箱。.value で読み書きし、変えると画面が更新される。
+・computed()　… 他の値から計算して求まる値。元が変わったときだけ計算し直す。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・filter　… 条件に合う要素だけを残す。
+・try / catch　… 失敗する可能性のある処理を囲み、失敗時の処理を書く。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-21" data-step="21">
+<h3>
+<label><input type="checkbox" class="done" data-step="21"> <span class="label">手順 21</span> src\styles.css を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　スタイルシート</p>
+<p class="target">対象ファイル: <code>src\styles.css</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは main.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src
+ファイル名: styles.css
+行数: 18 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に styles.css と入力して Enter。</li>
+<li>.css は見た目（色・余白・並べ方）を決めるファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">18 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> :root {
+<span class="ln">    2</span>   font-family: &quot;Yu Gothic UI&quot;, system-ui, sans-serif;
+<span class="ln">    3</span>   color: #1f2329;
+<span class="ln">    4</span>   background: #ffffff;
+<span class="ln">    5</span> }
+<span class="ln">    6</span> 
+<span class="ln">    7</span> body {
+<span class="ln">    8</span>   margin: 0;
+<span class="ln">    9</span> }
+<span class="ln">   10</span> 
+<span class="ln">   11</span> a {
+<span class="ln">   12</span>   color: #0b5394;
+<span class="ln">   13</span> }
+<span class="ln">   14</span> 
+<span class="ln">   15</span> button {
+<span class="ln">   16</span>   padding: 4px 10px;
+<span class="ln">   17</span> }
+<span class="ln">   18</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+見た目（色・余白・文字の大きさ・並べ方）を決めるファイルです。
+JavaScript 側で import './styles.css' のように読み込むと、ページ全体に適用されます。
+
+■ 読むときの要点
+・「セレクター { プロパティ: 値; }」の並びでできている。
+・.クラス名 は class=&quot;…&quot; を付けた要素に効く。React では className=&quot;…&quot; と書く。
+・同じ要素に複数の指定が当たるときは、後に書いた方・より具体的な方が勝つ。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-7">
+<h2>第 7 章　画面（ビュー）を作る</h2>
+<article class="step" id="step-22" data-step="22">
+<h3>
+<label><input type="checkbox" class="done" data-step="22"> <span class="label">手順 22</span> この章で作るファイル（4 件）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　ユーザーが触る画面を作る。ここまで作れば動きが目で見える。</p>
+<div class="body">・src\App.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）
+・src\views\AboutView.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）
+・src\views\TaskDetailView.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）
+・src\views\TaskListView.vue
+　　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</div>
+</article>
+<article class="step" id="step-23" data-step="23">
+<h3>
+<label><input type="checkbox" class="done" data-step="23"> <span class="label">手順 23</span> src\App.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\App.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った tasks.js を使います。
+逆に、このファイルは main.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src
+ファイル名: App.vue
+行数: 64 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に App.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">64 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * いちばん外側の画面。
+<span class="ln">    4</span>  * 上に見出しとメニューを出し、下の &lt;RouterView /&gt; に各画面を差し込む。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { computed } from 'vue';
+<span class="ln">    7</span> import { RouterLink, RouterView, useRoute } from 'vue-router';
+<span class="ln">    8</span> import { useTaskStore } from './stores/tasks.js';
+<span class="ln">    9</span> 
+<span class="ln">   10</span> const route = useRoute();
+<span class="ln">   11</span> const store = useTaskStore();
+<span class="ln">   12</span> 
+<span class="ln">   13</span> const remaining = computed(() =&gt; store.remaining);
+<span class="ln">   14</span> const title = computed(() =&gt; route.meta.title ?? '作業メモ');
+<span class="ln">   15</span> &lt;/script&gt;
+<span class="ln">   16</span> 
+<span class="ln">   17</span> &lt;template&gt;
+<span class="ln">   18</span>   &lt;div class=&quot;app&quot;&gt;
+<span class="ln">   19</span>     &lt;header class=&quot;app-header&quot;&gt;
+<span class="ln">   20</span>       &lt;h1&gt;{{ title }}&lt;/h1&gt;
+<span class="ln">   21</span>       &lt;p class=&quot;badge&quot; v-if=&quot;remaining &gt; 0&quot;&gt;未完了 {{ remaining }} 件&lt;/p&gt;
+<span class="ln">   22</span>       &lt;p class=&quot;badge done&quot; v-else&gt;すべて完了&lt;/p&gt;
+<span class="ln">   23</span>     &lt;/header&gt;
+<span class="ln">   24</span> 
+<span class="ln">   25</span>     &lt;nav class=&quot;app-nav&quot;&gt;
+<span class="ln">   26</span>       &lt;RouterLink to=&quot;/&quot;&gt;一覧&lt;/RouterLink&gt;
+<span class="ln">   27</span>       &lt;RouterLink to=&quot;/about&quot;&gt;このアプリについて&lt;/RouterLink&gt;
+<span class="ln">   28</span>     &lt;/nav&gt;
+<span class="ln">   29</span> 
+<span class="ln">   30</span>     &lt;main class=&quot;app-main&quot;&gt;
+<span class="ln">   31</span>       &lt;RouterView /&gt;
+<span class="ln">   32</span>     &lt;/main&gt;
+<span class="ln">   33</span>   &lt;/div&gt;
+<span class="ln">   34</span> &lt;/template&gt;
+<span class="ln">   35</span> 
+<span class="ln">   36</span> &lt;style scoped&gt;
+<span class="ln">   37</span> .app {
+<span class="ln">   38</span>   max-width: 720px;
+<span class="ln">   39</span>   margin: 0 auto;
+<span class="ln">   40</span>   padding: 16px;
+<span class="ln">   41</span> }
+<span class="ln">   42</span> 
+<span class="ln">   43</span> .app-header {
+<span class="ln">   44</span>   display: flex;
+<span class="ln">   45</span>   align-items: baseline;
+<span class="ln">   46</span>   gap: 12px;
+<span class="ln">   47</span> }
+<span class="ln">   48</span> 
+<span class="ln">   49</span> .badge {
+<span class="ln">   50</span>   font-size: 13px;
+<span class="ln">   51</span>   color: #b02a2a;
+<span class="ln">   52</span> }
+<span class="ln">   53</span> 
+<span class="ln">   54</span> .badge.done {
+<span class="ln">   55</span>   color: #147846;
+<span class="ln">   56</span> }
+<span class="ln">   57</span> 
+<span class="ln">   58</span> .app-nav {
+<span class="ln">   59</span>   display: flex;
+<span class="ln">   60</span>   gap: 12px;
+<span class="ln">   61</span>   margin: 12px 0;
+<span class="ln">   62</span> }
+<span class="ln">   63</span> &lt;/style&gt;
+<span class="ln">   64</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { computed } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import { RouterLink, RouterView, useRoute } from 'vue-router'
+　　npm で入れたパッケージ。Vue で URL に応じて表示を切り替える（画面遷移）。
+・import { useTaskStore } from './stores/tasks.js'
+　　同じプロジェクトの src\stores\tasks.js（JavaScript モジュール）。
+
+■ 定義している中身
+・変数 route（10〜10 行）
+・変数 store（11〜11 行）
+・変数 remaining（13〜13 行）
+・変数 title（14〜14 行）
+
+■ 使っている React のフック
+・useRoute　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useTaskStore　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ 使っている Vue の API
+・computed()　… 他の値から計算して求まる値。元が変わったときだけ計算し直す。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-24" data-step="24">
+<h3>
+<label><input type="checkbox" class="done" data-step="24"> <span class="label">手順 24</span> src\views\AboutView.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\views\AboutView.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った useAsync.js を使います。
+逆に、このファイルは index.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: AboutView.vue
+行数: 44 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に AboutView.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">44 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * このアプリの説明。
+<span class="ln">    4</span>  * 画面の中で変わる値が無いので、script は読み込みだけで済む。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { useAsync } from '../composables/useAsync.js';
+<span class="ln">    7</span> 
+<span class="ln">    8</span> const { data, loading } = useAsync(async () =&gt; ({
+<span class="ln">    9</span>   name: 'vue-task-sample',
+<span class="ln">   10</span>   framework: 'Vue 3 + Vite',
+<span class="ln">   11</span> }));
+<span class="ln">   12</span> &lt;/script&gt;
+<span class="ln">   13</span> 
+<span class="ln">   14</span> &lt;template&gt;
+<span class="ln">   15</span>   &lt;section&gt;
+<span class="ln">   16</span>     &lt;!-- data は最初 null なので、入ってから表示する（v-else だけだと null を読んで落ちる） --&gt;
+<span class="ln">   17</span>     &lt;p v-if=&quot;loading || !data&quot;&gt;読み込み中…&lt;/p&gt;
+<span class="ln">   18</span>     &lt;dl v-else&gt;
+<span class="ln">   19</span>       &lt;dt&gt;名前&lt;/dt&gt;
+<span class="ln">   20</span>       &lt;dd&gt;{{ data.name }}&lt;/dd&gt;
+<span class="ln">   21</span>       &lt;dt&gt;使っているもの&lt;/dt&gt;
+<span class="ln">   22</span>       &lt;dd&gt;{{ data.framework }}&lt;/dd&gt;
+<span class="ln">   23</span>     &lt;/dl&gt;
+<span class="ln">   24</span> 
+<span class="ln">   25</span>     &lt;Teleport to=&quot;body&quot;&gt;
+<span class="ln">   26</span>       &lt;p class=&quot;footer&quot;&gt;手順書ジェネレーターの動作確認用サンプル&lt;/p&gt;
+<span class="ln">   27</span>     &lt;/Teleport&gt;
+<span class="ln">   28</span>   &lt;/section&gt;
+<span class="ln">   29</span> &lt;/template&gt;
+<span class="ln">   30</span> 
+<span class="ln">   31</span> &lt;style scoped&gt;
+<span class="ln">   32</span> dt {
+<span class="ln">   33</span>   font-weight: bold;
+<span class="ln">   34</span> }
+<span class="ln">   35</span> 
+<span class="ln">   36</span> .footer {
+<span class="ln">   37</span>   position: fixed;
+<span class="ln">   38</span>   right: 12px;
+<span class="ln">   39</span>   bottom: 8px;
+<span class="ln">   40</span>   font-size: 12px;
+<span class="ln">   41</span>   color: #8a8f98;
+<span class="ln">   42</span> }
+<span class="ln">   43</span> &lt;/style&gt;
+<span class="ln">   44</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useAsync } from '../composables/useAsync.js'
+　　同じプロジェクトの src\composables\useAsync.js（JavaScript モジュール）。
+
+■ 使っている React のフック
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-25" data-step="25">
+<h3>
+<label><input type="checkbox" class="done" data-step="25"> <span class="label">手順 25</span> src\views\TaskDetailView.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\views\TaskDetailView.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った tasks.js を使います。
+逆に、このファイルは index.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: TaskDetailView.vue
+行数: 79 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に TaskDetailView.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">79 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * 作業メモ 1 件の詳細画面。
+<span class="ln">    4</span>  * URL の /tasks/:id から id を取り出し、ストアから対象を探す。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { computed, onMounted, watch, ref } from 'vue';
+<span class="ln">    7</span> import { useRoute, useRouter } from 'vue-router';
+<span class="ln">    8</span> 
+<span class="ln">    9</span> import { useTaskStore } from '../stores/tasks.js';
+<span class="ln">   10</span> 
+<span class="ln">   11</span> const route = useRoute();
+<span class="ln">   12</span> const router = useRouter();
+<span class="ln">   13</span> const store = useTaskStore();
+<span class="ln">   14</span> 
+<span class="ln">   15</span> onMounted(() =&gt; {
+<span class="ln">   16</span>   // この URL を直接開いたときは、一覧をまだ読んでいないので取りに行く
+<span class="ln">   17</span>   if (store.items.length === 0) {
+<span class="ln">   18</span>     store.load();
+<span class="ln">   19</span>   }
+<span class="ln">   20</span> });
+<span class="ln">   21</span> 
+<span class="ln">   22</span> const task = computed(() =&gt; store.find(route.params.id));
+<span class="ln">   23</span> const note = ref('');
+<span class="ln">   24</span> 
+<span class="ln">   25</span> watch(
+<span class="ln">   26</span>   task,
+<span class="ln">   27</span>   (value) =&gt; {
+<span class="ln">   28</span>     note.value = value?.note ?? '';
+<span class="ln">   29</span>   },
+<span class="ln">   30</span>   { immediate: true },
+<span class="ln">   31</span> );
+<span class="ln">   32</span> 
+<span class="ln">   33</span> function back() {
+<span class="ln">   34</span>   router.push('/');
+<span class="ln">   35</span> }
+<span class="ln">   36</span> &lt;/script&gt;
+<span class="ln">   37</span> 
+<span class="ln">   38</span> &lt;template&gt;
+<span class="ln">   39</span>   &lt;section v-if=&quot;task&quot;&gt;
+<span class="ln">   40</span>     &lt;h2&gt;{{ task.title }}&lt;/h2&gt;
+<span class="ln">   41</span>     &lt;p&gt;状態: {{ task.done ? '完了' : '未完了' }}&lt;/p&gt;
+<span class="ln">   42</span> 
+<span class="ln">   43</span>     &lt;label class=&quot;note&quot;&gt;
+<span class="ln">   44</span>       メモ
+<span class="ln">   45</span>       &lt;textarea v-model=&quot;note&quot; rows=&quot;4&quot;&gt;&lt;/textarea&gt;
+<span class="ln">   46</span>     &lt;/label&gt;
+<span class="ln">   47</span> 
+<span class="ln">   48</span>     &lt;div class=&quot;actions&quot;&gt;
+<span class="ln">   49</span>       &lt;button type=&quot;button&quot; @click=&quot;store.toggle(task.id)&quot;&gt;
+<span class="ln">   50</span>         {{ task.done ? '未完了に戻す' : '完了にする' }}
+<span class="ln">   51</span>       &lt;/button&gt;
+<span class="ln">   52</span>       &lt;button type=&quot;button&quot; @click=&quot;back&quot;&gt;一覧へ戻る&lt;/button&gt;
+<span class="ln">   53</span>     &lt;/div&gt;
+<span class="ln">   54</span>   &lt;/section&gt;
+<span class="ln">   55</span> 
+<span class="ln">   56</span>   &lt;section v-else&gt;
+<span class="ln">   57</span>     &lt;p&gt;この作業メモは見つかりませんでした。&lt;/p&gt;
+<span class="ln">   58</span>     &lt;button type=&quot;button&quot; @click=&quot;back&quot;&gt;一覧へ戻る&lt;/button&gt;
+<span class="ln">   59</span>   &lt;/section&gt;
+<span class="ln">   60</span> &lt;/template&gt;
+<span class="ln">   61</span> 
+<span class="ln">   62</span> &lt;style scoped&gt;
+<span class="ln">   63</span> .note {
+<span class="ln">   64</span>   display: block;
+<span class="ln">   65</span>   margin: 12px 0;
+<span class="ln">   66</span> }
+<span class="ln">   67</span> 
+<span class="ln">   68</span> .note textarea {
+<span class="ln">   69</span>   display: block;
+<span class="ln">   70</span>   width: 100%;
+<span class="ln">   71</span>   margin-top: 4px;
+<span class="ln">   72</span> }
+<span class="ln">   73</span> 
+<span class="ln">   74</span> .actions {
+<span class="ln">   75</span>   display: flex;
+<span class="ln">   76</span>   gap: 8px;
+<span class="ln">   77</span> }
+<span class="ln">   78</span> &lt;/style&gt;
+<span class="ln">   79</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { computed, onMounted, watch, ref } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import { useRoute, useRouter } from 'vue-router'
+　　npm で入れたパッケージ。Vue で URL に応じて表示を切り替える（画面遷移）。
+・import { useTaskStore } from '../stores/tasks.js'
+　　同じプロジェクトの src\stores\tasks.js（JavaScript モジュール）。
+
+■ 定義している中身
+・変数 route（11〜11 行）
+・変数 router（12〜12 行）
+・変数 store（13〜13 行）
+・変数 task（22〜22 行）
+・変数 note（23〜23 行）
+・関数 back（33〜35 行）
+
+■ 使っている React のフック
+・useRoute　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useRouter　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useTaskStore　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ 使っている Vue の API
+・ref()　… 1 つの値を持つ箱。.value で読み書きし、変えると画面が更新される。
+・computed()　… 他の値から計算して求まる値。元が変わったときだけ計算し直す。
+・watch()　… 指定した値が変わったときに処理を動かす。
+・onMounted()　… 画面に出た直後に 1 回だけ動く処理。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-26" data-step="26">
+<h3>
+<label><input type="checkbox" class="done" data-step="26"> <span class="label">手順 26</span> src\views\TaskListView.vue を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　Vue の単一ファイルコンポーネント（script setup / template / style scoped）</p>
+<p class="target">対象ファイル: <code>src\views\TaskListView.vue</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った TaskForm.vue、TaskItem.vue、tasks.js を使います。
+逆に、このファイルは index.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: TaskListView.vue
+行数: 61 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に TaskListView.vue と入力して Enter。</li>
+<li>.vue は「1 つのファイルに template / script / style をまとめて書く」Vue の書き方。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+<li class="note">※ [名前] に拡張子 .vue まで含めて入力する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">61 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;script setup&gt;
+<span class="ln">    2</span> /**
+<span class="ln">    3</span>  * 作業メモの一覧画面。
+<span class="ln">    4</span>  * 表示した直後にストアの load() を呼び、その中身を v-for で並べる。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { onMounted, ref, computed } from 'vue';
+<span class="ln">    7</span> 
+<span class="ln">    8</span> import TaskForm from '../components/TaskForm.vue';
+<span class="ln">    9</span> import TaskItem from '../components/TaskItem.vue';
+<span class="ln">   10</span> import { useTaskStore } from '../stores/tasks.js';
+<span class="ln">   11</span> 
+<span class="ln">   12</span> const store = useTaskStore();
+<span class="ln">   13</span> const keyword = ref('');
+<span class="ln">   14</span> 
+<span class="ln">   15</span> const shown = computed(() =&gt;
+<span class="ln">   16</span>   store.sorted.filter((t) =&gt; t.title.includes(keyword.value.trim())),
+<span class="ln">   17</span> );
+<span class="ln">   18</span> 
+<span class="ln">   19</span> onMounted(() =&gt; {
+<span class="ln">   20</span>   store.load();
+<span class="ln">   21</span> });
+<span class="ln">   22</span> &lt;/script&gt;
+<span class="ln">   23</span> 
+<span class="ln">   24</span> &lt;template&gt;
+<span class="ln">   25</span>   &lt;section&gt;
+<span class="ln">   26</span>     &lt;TaskForm @add=&quot;store.add&quot; /&gt;
+<span class="ln">   27</span> 
+<span class="ln">   28</span>     &lt;input v-model=&quot;keyword&quot; class=&quot;search&quot; type=&quot;search&quot; placeholder=&quot;絞り込み&quot; /&gt;
+<span class="ln">   29</span> 
+<span class="ln">   30</span>     &lt;p v-if=&quot;store.loading&quot;&gt;読み込み中…&lt;/p&gt;
+<span class="ln">   31</span>     &lt;p v-else-if=&quot;store.error&quot; class=&quot;error&quot;&gt;{{ store.error }}（保存していない内容で表示しています）&lt;/p&gt;
+<span class="ln">   32</span> 
+<span class="ln">   33</span>     &lt;ul v-if=&quot;shown.length &gt; 0&quot; class=&quot;tasks&quot;&gt;
+<span class="ln">   34</span>       &lt;TaskItem v-for=&quot;task in shown&quot; :key=&quot;task.id&quot; :task=&quot;task&quot; @toggle=&quot;store.toggle&quot; /&gt;
+<span class="ln">   35</span>     &lt;/ul&gt;
+<span class="ln">   36</span>     &lt;p v-else class=&quot;empty&quot;&gt;該当する作業メモはありません。&lt;/p&gt;
+<span class="ln">   37</span>   &lt;/section&gt;
+<span class="ln">   38</span> &lt;/template&gt;
+<span class="ln">   39</span> 
+<span class="ln">   40</span> &lt;style scoped&gt;
+<span class="ln">   41</span> .search {
+<span class="ln">   42</span>   width: 100%;
+<span class="ln">   43</span>   padding: 6px 8px;
+<span class="ln">   44</span>   margin-bottom: 8px;
+<span class="ln">   45</span> }
+<span class="ln">   46</span> 
+<span class="ln">   47</span> .tasks {
+<span class="ln">   48</span>   list-style: none;
+<span class="ln">   49</span>   padding: 0;
+<span class="ln">   50</span>   margin: 0;
+<span class="ln">   51</span> }
+<span class="ln">   52</span> 
+<span class="ln">   53</span> .error {
+<span class="ln">   54</span>   color: #b02a2a;
+<span class="ln">   55</span> }
+<span class="ln">   56</span> 
+<span class="ln">   57</span> .empty {
+<span class="ln">   58</span>   color: #69707a;
+<span class="ln">   59</span> }
+<span class="ln">   60</span> &lt;/style&gt;
+<span class="ln">   61</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ .vue の構成
+・&lt;script setup&gt;　… 処理の部分。script setup の中で書いた変数と関数は、そのまま template から使える。
+・&lt;template&gt;　… 画面に出す HTML。v-if / v-for などの指示をここに書く。
+・&lt;style scoped&gt;　… この部品だけに効くスタイル（scoped）。ほかの画面には影響しない。
+
+■ 先頭の import（使う道具の読み込み）
+・import { onMounted, ref, computed } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import TaskForm from '../components/TaskForm.vue'
+　　同じプロジェクトの src\components\TaskForm.vue（画面部品（コンポーネント））。
+・import TaskItem from '../components/TaskItem.vue'
+　　同じプロジェクトの src\components\TaskItem.vue（画面部品（コンポーネント））。
+・import { useTaskStore } from '../stores/tasks.js'
+　　同じプロジェクトの src\stores\tasks.js（JavaScript モジュール）。
+
+■ 定義している中身
+・変数 store（12〜12 行）
+・変数 keyword（13〜13 行）
+・変数 shown（15〜17 行）
+
+■ 使っている React のフック
+・useTaskStore　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ 使っている Vue の API
+・ref()　… 1 つの値を持つ箱。.value で読み書きし、変えると画面が更新される。
+・computed()　… 他の値から計算して求まる値。元が変わったときだけ計算し直す。
+・onMounted()　… 画面に出た直後に 1 回だけ動く処理。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・filter　… 条件に合う要素だけを残す。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-8">
+<h2>第 8 章　入口（HTML と起動スクリプト）を作る</h2>
+<article class="step" id="step-27" data-step="27">
+<h3>
+<label><input type="checkbox" class="done" data-step="27"> <span class="label">手順 27</span> この章で作るファイル（2 件）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　アプリの起動処理を書いて、最初に開く画面を決める。</p>
+<div class="body">・index.html
+　　HTML（ブラウザーの入口）
+・src\main.js
+　　5 件の import をまとめたモジュール</div>
+</article>
+<article class="step" id="step-28" data-step="28">
+<h3>
+<label><input type="checkbox" class="done" data-step="28"> <span class="label">手順 28</span> index.html を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　HTML（ブラウザーの入口）</p>
+<p class="target">対象ファイル: <code>index.html</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: プロジェクトの直下
+ファイル名: index.html
+行数: 14 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで、いちばん上のフォルダー名の右にある [新しいファイル] のアイコンを押す。</li>
+<li>ファイル名に index.html と入力して Enter。</li>
+<li>.html はブラウザーが最初に読むファイル。ここから JavaScript が読み込まれる。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">14 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> &lt;!doctype html&gt;
+<span class="ln">    2</span> &lt;html lang=&quot;ja&quot;&gt;
+<span class="ln">    3</span>   &lt;head&gt;
+<span class="ln">    4</span>     &lt;meta charset=&quot;UTF-8&quot; /&gt;
+<span class="ln">    5</span>     &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+<span class="ln">    6</span>     &lt;title&gt;作業メモ&lt;/title&gt;
+<span class="ln">    7</span>   &lt;/head&gt;
+<span class="ln">    8</span>   &lt;body&gt;
+<span class="ln">    9</span>     &lt;!-- ここに Vue が画面を描く。中身は空でよい --&gt;
+<span class="ln">   10</span>     &lt;div id=&quot;app&quot;&gt;&lt;/div&gt;
+<span class="ln">   11</span>     &lt;script type=&quot;module&quot; src=&quot;/src/main.js&quot;&gt;&lt;/script&gt;
+<span class="ln">   12</span>   &lt;/body&gt;
+<span class="ln">   13</span> &lt;/html&gt;
+<span class="ln">   14</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+ブラウザーが最初に読む HTML です。中身はほとんど空で、
+&lt;div id=&quot;root&quot;&gt;&lt;/div&gt; のような差し込み先と、JavaScript の読み込みだけを書きます。
+画面の中身は JavaScript 側（React / Vue）がここへ描きます。
+
+■ 読むときの要点
+・&lt;div id=&quot;…&quot;&gt; … JavaScript がこの中へ画面を描く。id を変えたら JavaScript 側も直す。
+・&lt;script type=&quot;module&quot; src=&quot;/src/main.jsx&quot;&gt; … 入口のファイル。type=&quot;module&quot; は import が使える印。
+・&lt;title&gt; … ブラウザーのタブに出る文字。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>&lt;script&gt; の src を書き換えるときは、入口のファイル名（main.jsx など）と一致させる。</li>
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+<article class="step" id="step-29" data-step="29">
+<h3>
+<label><input type="checkbox" class="done" data-step="29"> <span class="label">手順 29</span> src\main.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　5 件の import をまとめたモジュール</p>
+<p class="target">対象ファイル: <code>src\main.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った App.vue、index.js、styles.css を使います。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src
+ファイル名: main.js
+行数: 19 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで src フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に main.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">19 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * アプリの入口。
+<span class="ln">    3</span>  * Vue の本体を作り、状態の置き場（Pinia）と画面遷移（Vue Router）を組み込んでから
+<span class="ln">    4</span>  * index.html の &lt;div id=&quot;app&quot;&gt; の中へ描く。
+<span class="ln">    5</span>  */
+<span class="ln">    6</span> import { createApp } from 'vue';
+<span class="ln">    7</span> import { createPinia } from 'pinia';
+<span class="ln">    8</span> 
+<span class="ln">    9</span> import App from './App.vue';
+<span class="ln">   10</span> import router from './router/index.js';
+<span class="ln">   11</span> import './styles.css';
+<span class="ln">   12</span> 
+<span class="ln">   13</span> const app = createApp(App);
+<span class="ln">   14</span> 
+<span class="ln">   15</span> app.use(createPinia());
+<span class="ln">   16</span> app.use(router);
+<span class="ln">   17</span> 
+<span class="ln">   18</span> app.mount('#app');
+<span class="ln">   19</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+アプリの入口です。ここから実行が始まります。
+
+■ 先頭の import（使う道具の読み込み）
+・import { createApp } from 'vue'
+　　npm で入れたパッケージ。画面を部品（単一ファイルコンポーネント）に分けて組み立てるためのライブラリ。
+・import { createPinia } from 'pinia'
+　　npm で入れたパッケージ。Vue の画面どうしで共有する状態（データ）を置く場所。
+・import App from './App.vue'
+　　同じプロジェクトの src\App.vue（画面（ビュー））。
+・import router from './router/index.js'
+　　同じプロジェクトの src\router\index.js（JavaScript モジュール）。
+・import './styles.css'
+　　同じプロジェクトの src\styles.css（スタイルシート）。
+
+■ 定義している中身
+・変数 app（13〜13 行）
+
+■ このファイルに出てくる書き方
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-9">
+<h2>第 9 章　単体テストを書く</h2>
+<article class="step" id="step-30" data-step="30">
+<h3>
+<label><input type="checkbox" class="done" data-step="30"> <span class="label">手順 30</span> この章で作るファイル（1 件）</label>
+<span class="kind">概要</span>
+</h3>
+<p class="goal"><b>ねらい</b>　作った処理が期待どおり動くことを、自動で確認できるようにする。</p>
+<div class="body">・tests\tasks.test.js
+　　3 件の import をまとめたモジュール</div>
+</article>
+<article class="step" id="step-31" data-step="31">
+<h3>
+<label><input type="checkbox" class="done" data-step="31"> <span class="label">手順 31</span> tests\tasks.test.js を作る</label>
+<span class="kind">ファイル作成</span>
+</h3>
+<p class="goal"><b>ねらい</b>　3 件の import をまとめたモジュール</p>
+<p class="target">対象ファイル: <code>tests\tasks.test.js</code></p>
+<div class="body">■ なぜ、この順番で作るのか
+このファイルは、すでに作った tasks.js を使います。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: tests
+ファイル名: tasks.test.js
+行数: 42 行</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>Visual Studio Code の左のエクスプローラーで tests フォルダーを右クリックし、[新しいファイル] を選ぶ。</li>
+<li>ファイル名に tasks.test.js と入力して Enter。</li>
+<li>.js はそのままブラウザーや Node.js が読める JavaScript のファイル。</li>
+<li>下のコードをそのまま貼り付けて、Ctrl+S で保存する。</li>
+</ol>
+<h4>入力するコード　<span class="lines">42 行</span></h4>
+<pre class="code"><code>
+<span class="ln">    1</span> /**
+<span class="ln">    2</span>  * ストアの動きを確かめるテスト。
+<span class="ln">    3</span>  * 画面を出さずに、値の出入りだけを見る。
+<span class="ln">    4</span>  */
+<span class="ln">    5</span> import { describe, expect, it, beforeEach } from 'vitest';
+<span class="ln">    6</span> import { createPinia, setActivePinia } from 'pinia';
+<span class="ln">    7</span> 
+<span class="ln">    8</span> import { useTaskStore } from '../src/stores/tasks.js';
+<span class="ln">    9</span> 
+<span class="ln">   10</span> describe('作業メモのストア', () =&gt; {
+<span class="ln">   11</span>   beforeEach(() =&gt; {
+<span class="ln">   12</span>     setActivePinia(createPinia());
+<span class="ln">   13</span>   });
+<span class="ln">   14</span> 
+<span class="ln">   15</span>   it('追加すると未完了の件数が増える', async () =&gt; {
+<span class="ln">   16</span>     const store = useTaskStore();
+<span class="ln">   17</span>     expect(store.remaining).toBe(0);
+<span class="ln">   18</span> 
+<span class="ln">   19</span>     await store.add('見積書を作る');
+<span class="ln">   20</span> 
+<span class="ln">   21</span>     expect(store.items).toHaveLength(1);
+<span class="ln">   22</span>     expect(store.remaining).toBe(1);
+<span class="ln">   23</span>   });
+<span class="ln">   24</span> 
+<span class="ln">   25</span>   it('空白だけの入力は追加しない', async () =&gt; {
+<span class="ln">   26</span>     const store = useTaskStore();
+<span class="ln">   27</span>     await store.add('   ');
+<span class="ln">   28</span>     expect(store.items).toHaveLength(0);
+<span class="ln">   29</span>   });
+<span class="ln">   30</span> 
+<span class="ln">   31</span>   it('完了にすると未完了の件数が減る', async () =&gt; {
+<span class="ln">   32</span>     const store = useTaskStore();
+<span class="ln">   33</span>     await store.add('検収書を送る');
+<span class="ln">   34</span>     const id = store.items[0].id;
+<span class="ln">   35</span> 
+<span class="ln">   36</span>     await store.toggle(id);
+<span class="ln">   37</span> 
+<span class="ln">   38</span>     expect(store.find(id).done).toBe(true);
+<span class="ln">   39</span>     expect(store.remaining).toBe(0);
+<span class="ln">   40</span>   });
+<span class="ln">   41</span> });
+<span class="ln">   42</span> 
+</code></pre>
+<h4>コードの解説</h4>
+<div class="explain">■ このファイルの役割
+テストのファイルです。期待する結果を書いておき、変更で壊れていないかを確認します。
+
+■ 先頭の import（使う道具の読み込み）
+・import { describe, expect, it, beforeEach } from 'vitest'
+　　npm で入れたパッケージ。Vite と同じ設定のまま動く単体テストの実行ツール。
+・import { createPinia, setActivePinia } from 'pinia'
+　　npm で入れたパッケージ。Vue の画面どうしで共有する状態（データ）を置く場所。
+・import { useTaskStore } from '../src/stores/tasks.js'
+　　同じプロジェクトの src\stores\tasks.js（JavaScript モジュール）。
+
+■ 定義している中身
+・変数 store（16〜16 行）
+・変数 store（26〜26 行）
+・変数 store（32〜32 行）
+・変数 id（34〜34 行）
+
+■ 使っている React のフック
+・useTaskStore　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) =&gt; a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。</li>
+<li>ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-10">
+<h2>第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）</h2>
+<article class="step generated" id="step-32" data-step="32">
+<h3>
+<label><input type="checkbox" class="done" data-step="32"> <span class="label">手順 32</span> 何が自動で作られるのかを知る</label>
+<span class="kind">自動生成</span>
+<span class="badge">自動生成／手で作らない</span>
+</h3>
+<p class="goal"><b>ねらい</b>　「自分で書くファイル」と「勝手に増えるファイル」を区別できるようにする。</p>
+<div class="body">ビルドすると、次のファイル・フォルダーが自動で作られます。いずれも手で作る必要はなく、消しても次のビルドで作り直されます。
+
+● node_modules フォルダー（npm install が作る）
+　・package.json に書いた依存パッケージの実体。数万ファイルになることもある。
+　・ソース管理には入れない（.gitignore に書く）。消しても npm install で元に戻る。
+
+● package-lock.json（npm install が作る）
+　・実際に入れた版の記録。手で書き換えない。
+　・これはソース管理に入れる。別の端末でも同じ版を再現するため。
+
+● dist フォルダー（npm run build が作る）
+　・配布用にまとめた HTML / JavaScript / CSS。ファイル名にハッシュが付く。
+　・ビルドのたびに作り直されるので、手で編集しない。ソース管理にも入れない。
+
+● node_modules/.vite（Vite のキャッシュ）
+　・変換結果の使い回し。動きがおかしいときは、このフォルダーを消すと直ることがある。</div>
+<h4>確認</h4>
+<ul class="checks">
+<li>npm install の後に node_modules、npm run build の後に dist ができている。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>node_modules と dist はソース管理に入れない（.gitignore に書く）。package-lock.json は入れる。</li>
+<li>動きが怪しいときは node_modules を消して npm install からやり直すと直ることがある。</li>
+</ul>
+</article>
+<article class="step generated" id="step-33" data-step="33">
+<h3>
+<label><input type="checkbox" class="done" data-step="33"> <span class="label">手順 33</span> 読み込んだソースに含まれていた自動生成ファイル（1 件）</label>
+<span class="kind">自動生成</span>
+<span class="badge">自動生成／手で作らない</span>
+</h3>
+<p class="goal"><b>ねらい</b>　元のソースツリーに入っていた生成物。作成手順は不要。</p>
+<div class="body">・package-lock.json
+　　npm install が作る「実際に入れた版の記録」。手で書かず、npm のコマンドで更新する。ソース管理には入れる。</div>
+</article>
+</section>
+<section class="chapter" id="chapter-11">
+<h2>第 11 章　ビルドする（npm run build）</h2>
+<article class="step" id="step-34" data-step="34">
+<h3>
+<label><input type="checkbox" class="done" data-step="34"> <span class="label">手順 34</span> 本番用のファイルを作る</label>
+<span class="kind">ビルド</span>
+</h3>
+<p class="goal"><b>ねらい</b>　書いた複数のファイルを、ブラウザーが読める形に 1 つへまとめる。</p>
+<div class="body">開発中（npm run dev）は、保存するたびに必要な分だけ変換してブラウザーへ渡しています。
+配るときは、まとめて変換したファイルを作ります。これがビルドです。
+
+・出力先は dist フォルダー（既定）。
+・ファイル名に英数字の並び（ハッシュ）が付くのは、古いキャッシュを読ませないため。
+・dist の中身は毎回作り直されるので、手で編集しない。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ターミナルで npm run build と入力して Enter。</li>
+<li>dist フォルダーに、本番用にまとめられたファイルが作られる。</li>
+<li>「built in ○○ms」のように表示されれば成功。赤いエラーが出たら、ファイル名と行番号が出ているので、そこを直してもう一度実行する。</li>
+<li>dist の中身は毎回作り直されるので、手で編集しない。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>dist フォルダーに index.html と assets フォルダーができている。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>開発中は動いていたのにビルドで落ちる場合、import のパスの大文字小文字が違っていることが多い（Windows は区別しないが、配布先のサーバーは区別する）。</li>
+<li>Cannot find module './xxx.js'　… 原因: import のパスが違う／拡張子が抜けている　対処: 相対パスを確認する。ES モジュール（&quot;type&quot;: &quot;module&quot;）では、自分で書いたファイルの拡張子（.js）まで書く必要がある。</li>
+<li>Cannot find package 'react'　… 原因: npm install をしていない　対処: そのフォルダーで npm install を実行する。node_modules が無い状態ではどのパッケージも読めない。</li>
+<li>Error [ERR_REQUIRE_ESM]　… 原因: ESM のパッケージを require で読んでいる　対処: package.json に &quot;type&quot;: &quot;module&quot; を足して import で書くか、動的 import を使う。</li>
+<li>SyntaxError: Unexpected token '&lt;'　… 原因: JSX を扱えない設定のまま .js に JSX を書いた　対処: ファイル名を .jsx にするか、Vite の React プラグインが入っているかを確認する。</li>
+<li>EADDRINUSE: address already in use　… 原因: 同じポートで別のサーバーが動いている　対処: 前に起動したターミナルで Ctrl+C を押して止める。止まらないときはポート番号を変える。</li>
+<li>CORS policy でブロックされた　… 原因: 画面（5173 番）と API（3000 番など）でポートが違う　対処: サーバー側で cors を有効にするか、Vite の proxy 設定で同じポートから配るようにする。</li>
+<li>npm ERR! code ENOENT　… 原因: package.json の無いフォルダーで npm コマンドを実行した　対処: cd で正しいフォルダーへ移動してから実行する。ターミナルの現在位置を確認する。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-12">
+<h2>第 12 章　実行して動きを確かめる</h2>
+<article class="step" id="step-35" data-step="35">
+<h3>
+<label><input type="checkbox" class="done" data-step="35"> <span class="label">手順 35</span> 開発サーバーを起動する</label>
+<span class="kind">実行</span>
+</h3>
+<p class="goal"><b>ねらい</b>　ブラウザーで画面を開いて、作ったものを動かす。</p>
+<div class="body">開発サーバーを起動すると、ブラウザーから画面を開けるようになります。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ターミナルで npm run dev と入力して Enter。</li>
+<li>「Local: <a href="http://localhost:5173/」のような行が出る" target="_blank" rel="noopener">http://localhost:5173/」のような行が出る</a>。Ctrl を押しながらそのリンクを押すとブラウザーで開く。</li>
+<li>ソースを保存すると、ブラウザーが自動で更新される（ホットリロード）。</li>
+<li>止めるときは、そのターミナルで Ctrl+C を押す。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>ブラウザーに画面が出る。</li>
+</ul>
+</article>
+<article class="step" id="step-36" data-step="36">
+<h3>
+<label><input type="checkbox" class="done" data-step="36"> <span class="label">手順 36</span> うまく動かないときの調べ方</label>
+<span class="kind">動作確認</span>
+</h3>
+<p class="goal"><b>ねらい</b>　どこで止まっているかを自分で切り分けられるようにする。</p>
+<div class="body">調べる順番を決めておくと早く直せます。
+
+1. ターミナル　… 起動時のエラー（構文の誤り、モジュールが無い）はここに出る。
+2. ブラウザーの [コンソール]　… 実行時のエラー（undefined を読んだなど）はここ。
+3. ブラウザーの [ネットワーク]　… 通信が失敗しているか、何が返ってきたか。
+4. サーバー側のターミナル　… API がエラーを返した理由。</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ブラウザーで F12 を押して開発者ツールを開く。</li>
+<li>[コンソール] タブに赤いエラーが出ていないことを確認する。</li>
+<li>[要素] タブで、画面に出ている文字が HTML のどこに対応するかを確認できる。</li>
+</ol>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>画面が真っ白　… 原因: JavaScript の実行時エラー　対処: ブラウザーで F12 を押し、[コンソール] の赤い文字を読む。ファイル名と行番号が出る。</li>
+<li>変更が反映されない　… 原因: ブラウザーのキャッシュ　対処: Ctrl+F5 で再読み込みする。開発サーバーが動いているかも確認する。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-13">
+<h2>第 13 章　テストを動かす</h2>
+<article class="step" id="step-37" data-step="37">
+<h3>
+<label><input type="checkbox" class="done" data-step="37"> <span class="label">手順 37</span> テストを実行する</label>
+<span class="kind">動作確認</span>
+</h3>
+<p class="goal"><b>ねらい</b>　書いたテストがすべて通ることを確認する。</p>
+<div class="body">テストのファイルは 1 件あります。
+・tests\tasks.test.js</div>
+<h4>ターミナル / エディターでの操作</h4>
+<ol class="operations">
+<li>ターミナルで npm test と入力して Enter（中身は vitest run が動く）。</li>
+<li>すべて pass と出れば成功。fail が出たら、その下に「期待した値」と「実際の値」が出ている。</li>
+<li>テストだけを直すのではなく、まず本体のどこが違うかを確認する。</li>
+</ol>
+<h4>確認</h4>
+<ul class="checks">
+<li>fail が 0 件である。</li>
+</ul>
+<h4>つまずきやすい点</h4>
+<ul class="pitfalls">
+<li>テストが 1 件も見つからない場合は、ファイル名の付け方（*.test.js）と、実行するフォルダーを確認する。</li>
+</ul>
+</article>
+</section>
+<section class="chapter" id="chapter-14">
+<h2>第 14 章　用語集</h2>
+<article class="step" id="step-38" data-step="38">
+<h3>
+<label><input type="checkbox" class="done" data-step="38"> <span class="label">手順 38</span> このソースで使っている JavaScript のキーワード・API（36 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。</p>
+<div class="body">分類は MDN・Node.js・React・Vue の公式ドキュメントに従っています。
+予約語は識別子に使えません。文脈キーワードは決まった場所でだけ特別な意味になり、それ以外の場所では変数名などに使えます。
+
+■ JavaScript の予約語（24 語）
+・await（モジュール／async 関数の中でのみ予約）　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await</a>
+・catch　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch</a>
+・class　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class</a>
+・const　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const</a>
+・default　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch</a>
+・else　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else</a>
+・export　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export</a>
+・extends　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends</a>
+・false　
+・finally　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch</a>
+・for　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for</a>
+・function　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function</a>
+・if　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else</a>
+・import　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import</a>
+・in　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in</a>
+・let（strict モードでのみ予約 / also reserved in const, let, and class declarations）　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let</a>
+・new　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/new" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/new</a>
+・null　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/null" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/null</a>
+・return　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return</a>
+・super　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/super" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/super</a>
+・this　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/this" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/this</a>
+・throw　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw</a>
+・true　
+・try　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch</a>
+
+■ JavaScript の文脈キーワード（3 語）
+・async（文脈によって意味を持つ語）　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function</a>
+・from（文脈によって意味を持つ語）　
+・get（文脈によって意味を持つ語）　<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/get" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/get</a>
+
+■ Vue の API（4 語）
+・computed()（Takes a getter function and returns a readonly reactive ref object for the returned value from the getter. It can also take an object with get and set functions to create a writable ref object.）　<a href="https://ja.vuejs.org/api/reactivity-core.html#computed" target="_blank" rel="noopener">https://ja.vuejs.org/api/reactivity-core.html#computed</a>
+・onMounted()（Registers a callback to be called after the component has been mounted.）　<a href="https://ja.vuejs.org/api/composition-api-lifecycle.html#onmounted" target="_blank" rel="noopener">https://ja.vuejs.org/api/composition-api-lifecycle.html#onmounted</a>
+・ref()（Takes an inner value and returns a reactive and mutable ref object, which has a single property .value that points to the inner value.）　<a href="https://ja.vuejs.org/api/reactivity-core.html#ref" target="_blank" rel="noopener">https://ja.vuejs.org/api/reactivity-core.html#ref</a>
+・watch()（Watches one or more reactive data sources and invokes a callback function when the sources change.）　<a href="https://ja.vuejs.org/api/reactivity-core.html#watch" target="_blank" rel="noopener">https://ja.vuejs.org/api/reactivity-core.html#watch</a>
+
+■ Vue のディレクティブ（5 語）
+・v-else（Denote the &quot;else block&quot; for v-if or a v-if / v-else-if chain.）　<a href="https://ja.vuejs.org/api/built-in-directives.html#v-else" target="_blank" rel="noopener">https://ja.vuejs.org/api/built-in-directives.html#v-else</a>
+・v-else-if（Denote the &quot;else if block&quot; for v-if. Can be chained.）　<a href="https://ja.vuejs.org/api/built-in-directives.html#v-else-if" target="_blank" rel="noopener">https://ja.vuejs.org/api/built-in-directives.html#v-else-if</a>
+・v-for（Render the element or template block multiple times based on the source data.）　<a href="https://ja.vuejs.org/api/built-in-directives.html#v-for" target="_blank" rel="noopener">https://ja.vuejs.org/api/built-in-directives.html#v-for</a>
+・v-if（Conditionally render an element or a template fragment based on the truthy-ness of the expression value.）　<a href="https://ja.vuejs.org/api/built-in-directives.html#v-if" target="_blank" rel="noopener">https://ja.vuejs.org/api/built-in-directives.html#v-if</a>
+・v-model（Create a two-way binding on a form input element or a component.）　<a href="https://ja.vuejs.org/api/built-in-directives.html#v-model" target="_blank" rel="noopener">https://ja.vuejs.org/api/built-in-directives.html#v-model</a></div>
+<h4>確認</h4>
+<ul class="checks">
+<li>知らない語があれば、URL を開いて公式の説明を読む。</li>
+</ul>
+</article>
+<article class="step" id="step-39" data-step="39">
+<h3>
+<label><input type="checkbox" class="done" data-step="39"> <span class="label">手順 39</span> 言語文法（14 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● ES モジュール（いーえすもじゅーる）
+　import / export でファイル同士をつなぐ、JavaScript の標準のモジュール方式。package.json に &quot;type&quot;: &quot;module&quot; と書くと有効になる。
+
+● null 合体演算子（ぬるがったいえんざんし）
+　a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+
+● null 条件演算子（ぬるじょうけんえんざんし）
+　a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+
+● null 許容参照型（ぬるきょようさんしょうがた）
+　string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+
+● アロー関数（あろーかんすう）
+　(a) =&gt; a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+
+● クラス（くらす）
+　データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+
+● コンストラクター（こんすとらくたー）
+　クラス名と同じ名前のメソッド。new したときに 1 回だけ呼ばれ、必要な値を受け取って初期状態を作る。
+
+● スプレッド構文（すぷれっどこうぶん）
+　{ ...obj, a: 1 } や [...list, x] のように、中身を展開して新しい値を作る書き方。元の値は変えない。
+
+● メソッド（めそっど）
+　処理のまとまり。戻り値の型 メソッド名(引数) の形で宣言し、呼び出すと中の処理が動く。
+
+● ラムダ式（らむだしき）
+　x =&gt; x.Name のような short な関数の書き方。=&gt; の左が引数、右が処理。LINQ やイベント登録でよく使う。
+
+● 例外処理（れいがいしょり）
+　try / catch / finally。異常が起きたときに catch で受け止め、finally で必ず後片付けをする。
+
+● 分割代入（ぶんかつだいにゅう）
+　const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+
+● 非同期処理（ひどうきしょり）
+　async / await を使って「待っている間に画面を固まらせない」書き方。await を書く場所で処理を中断・再開できる。
+
+● 非同期処理（async / await）（ひどうきしょり）
+　時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。</div>
+</article>
+<article class="step" id="step-40" data-step="40">
+<h3>
+<label><input type="checkbox" class="done" data-step="40"> <span class="label">手順 40</span> .NET（2 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● Task（たすく）
+　「あとで終わる処理」を表す型。Task&lt;T&gt; は結果が T 型になる。await すると終わるまで待つ。
+
+● Windows フォーム（うぃんどうずふぉーむ）
+　画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。</div>
+</article>
+<article class="step" id="step-41" data-step="41">
+<h3>
+<label><input type="checkbox" class="done" data-step="41"> <span class="label">手順 41</span> 設計（1 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● 依存関係の注入（いぞんかんけいのちゅうにゅう）
+　必要な相手をコンストラクターで受け取る作り方。テスト時に差し替えられるようになる。</div>
+</article>
+<article class="step" id="step-42" data-step="42">
+<h3>
+<label><input type="checkbox" class="done" data-step="42"> <span class="label">手順 42</span> JS操作（1 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● 開発サーバー（かいはつさーばー）
+　npm run dev で起動する、開発中だけ使うサーバー。ソースを保存するとブラウザーへ即反映する（ホットリロード）。</div>
+</article>
+<article class="step" id="step-43" data-step="43">
+<h3>
+<label><input type="checkbox" class="done" data-step="43"> <span class="label">手順 43</span> React/Vue（3 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● props（ぷろっぷす）
+　親の部品から子の部品へ渡す値。子の側では書き換えない（書き換えたいときは親に知らせる）。
+
+● フック（ふっく）
+　use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+
+● ルーティング（るーてぃんぐ）
+　URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。</div>
+</article>
+<article class="step" id="step-44" data-step="44">
+<h3>
+<label><input type="checkbox" class="done" data-step="44"> <span class="label">手順 44</span> ブラウザー（2 語）</label>
+<span class="kind">用語</span>
+</h3>
+<p class="goal"><b>ねらい</b>　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。</p>
+<div class="body">● fetch（ふぇっち）
+　ブラウザーからサーバーへ要求を送る関数。戻り値は Promise なので await で受ける。
+
+● 開発者ツール（かいはつしゃつーる）
+　ブラウザーで F12 を押すと出る調査用の画面。[コンソール] でエラー、[ネットワーク] で通信、[要素] で HTML を確認できる。</div>
+</article>
+</section>
+<section class="chapter" id="appendix">
+<h2>付録　用語一覧</h2>
+<table class="terms"><thead><tr><th>用語</th><th>分類</th><th>説明</th></tr></thead><tbody>
+<tr><td>ES モジュール</td><td>言語文法</td><td>import / export でファイル同士をつなぐ、JavaScript の標準のモジュール方式。package.json に &quot;type&quot;: &quot;module&quot; と書くと有効になる。</td></tr>
+<tr><td>Task</td><td>.NET</td><td>「あとで終わる処理」を表す型。Task&lt;T&gt; は結果が T 型になる。await すると終わるまで待つ。</td></tr>
+<tr><td>Windows フォーム</td><td>.NET</td><td>画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。</td></tr>
+<tr><td>fetch</td><td>ブラウザー</td><td>ブラウザーからサーバーへ要求を送る関数。戻り値は Promise なので await で受ける。</td></tr>
+<tr><td>null 合体演算子</td><td>言語文法</td><td>a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。</td></tr>
+<tr><td>null 条件演算子</td><td>言語文法</td><td>a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。</td></tr>
+<tr><td>null 許容参照型</td><td>言語文法</td><td>string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。</td></tr>
+<tr><td>props</td><td>React/Vue</td><td>親の部品から子の部品へ渡す値。子の側では書き換えない（書き換えたいときは親に知らせる）。</td></tr>
+<tr><td>アロー関数</td><td>言語文法</td><td>(a) =&gt; a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。</td></tr>
+<tr><td>クラス</td><td>言語文法</td><td>データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。</td></tr>
+<tr><td>コンストラクター</td><td>言語文法</td><td>クラス名と同じ名前のメソッド。new したときに 1 回だけ呼ばれ、必要な値を受け取って初期状態を作る。</td></tr>
+<tr><td>スプレッド構文</td><td>言語文法</td><td>{ ...obj, a: 1 } や [...list, x] のように、中身を展開して新しい値を作る書き方。元の値は変えない。</td></tr>
+<tr><td>フック</td><td>React/Vue</td><td>use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。</td></tr>
+<tr><td>メソッド</td><td>言語文法</td><td>処理のまとまり。戻り値の型 メソッド名(引数) の形で宣言し、呼び出すと中の処理が動く。</td></tr>
+<tr><td>ラムダ式</td><td>言語文法</td><td>x =&gt; x.Name のような short な関数の書き方。=&gt; の左が引数、右が処理。LINQ やイベント登録でよく使う。</td></tr>
+<tr><td>ルーティング</td><td>React/Vue</td><td>URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。</td></tr>
+<tr><td>例外処理</td><td>言語文法</td><td>try / catch / finally。異常が起きたときに catch で受け止め、finally で必ず後片付けをする。</td></tr>
+<tr><td>依存関係の注入</td><td>設計</td><td>必要な相手をコンストラクターで受け取る作り方。テスト時に差し替えられるようになる。</td></tr>
+<tr><td>分割代入</td><td>言語文法</td><td>const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。</td></tr>
+<tr><td>開発サーバー</td><td>JS操作</td><td>npm run dev で起動する、開発中だけ使うサーバー。ソースを保存するとブラウザーへ即反映する（ホットリロード）。</td></tr>
+<tr><td>開発者ツール</td><td>ブラウザー</td><td>ブラウザーで F12 を押すと出る調査用の画面。[コンソール] でエラー、[ネットワーク] で通信、[要素] で HTML を確認できる。</td></tr>
+<tr><td>非同期処理</td><td>言語文法</td><td>async / await を使って「待っている間に画面を固まらせない」書き方。await を書く場所で処理を中断・再開できる。</td></tr>
+<tr><td>非同期処理（async / await）</td><td>言語文法</td><td>時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。</td></tr>
+</tbody></table>
+</section>
+</main>
+</div>
+<script>
+(function(){
+  var steps = Array.prototype.slice.call(document.querySelectorAll('.step'));
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input.done'));
+  var progress = document.getElementById('progress');
+  var key = 'sourcetutor:' + document.title;
+  function load(){ try { return JSON.parse(localStorage.getItem(key)) || {}; } catch(e){ return {}; } }
+  function save(state){ try { localStorage.setItem(key, JSON.stringify(state)); } catch(e){} }
+  var state = load();
+  function render(){
+    var done = 0;
+    boxes.forEach(function(box){
+      var checked = !!state[box.dataset.step];
+      box.checked = checked;
+      box.closest('.step').classList.toggle('done', checked);
+      if (checked) { done++; }
+    });
+    if (progress) { progress.textContent = '進捗 ' + done + ' / ' + boxes.length; }
+  }
+  boxes.forEach(function(box){
+    box.addEventListener('change', function(){
+      state[box.dataset.step] = box.checked;
+      save(state); render();
+    });
+  });
+  render();
+  var filter = document.getElementById('filter');
+  if (filter) {
+    filter.addEventListener('input', function(){
+      var word = filter.value.trim().toLowerCase();
+      steps.forEach(function(step){
+        var hit = word.length === 0 || step.textContent.toLowerCase().indexOf(word) >= 0;
+        step.classList.toggle('hidden', !hit);
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
