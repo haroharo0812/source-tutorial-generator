@@ -2,8 +2,8 @@
 
 > Visual Studio Community 2022（ASP.NET と Web 開発） / ASP.NET Core Web アプリ（Razor Pages）
 
-- 生成日時: 2026-09-29 12:34
-- 章: 14 章 / 手順: 336 件
+- 生成日時: 2026-09-29 16:44
+- 章: 13 章 / 手順: 335 件
 
 ---
 
@@ -33,332 +33,330 @@
     - 手順 16　この章で作るファイル（2 件）
     - 手順 17　Pages\Construction\JvMemberRow.cs を作る
     - 手順 18　Pages\Expense\ExpenseLineRow.cs を作る
-- **第 7 章　そのほかのファイルを作る**
-    - 手順 19　この章で作るファイル（2 件）
-    - 手順 20　Pages\Procurement\RowAttrs.cs を作る
-    - 手順 21　Pages\Reports\SlipLinks.cs を作る
-- **第 8 章　画面の土台（レイアウト・静的ファイル）を作る**
-    - 手順 22　この章で作るファイル（47 件）
-    - 手順 23　Infrastructure\ChartSvg.cs を作る
-    - 手順 24　Infrastructure\KikanSession.cs を作る
-    - 手順 25　Infrastructure\EdiSchedulerService.cs を作る
-    - 手順 26　Infrastructure\Settings.cs を作る
-    - 手順 27　Infrastructure\EntraAuth.cs を作る
-    - 手順 28　Infrastructure\EvidenceBox.cs を作る
-    - 手順 29　Infrastructure\EvidenceUpload.cs を作る
-    - 手順 30　Infrastructure\FeatureRoutes.cs を作る
-    - 手順 31　Infrastructure\GridModel.cs を作る
-    - 手順 32　Infrastructure\ReportExport.cs を作る
-    - 手順 33　Infrastructure\KikanPageModel.cs を作る
-    - 手順 34　Infrastructure\KikanPageFilter.cs を作る
-    - 手順 35　Infrastructure\ReportButtons.cs を作る
-    - 手順 36　Infrastructure\StatusBar.cs を作る
-    - 手順 37　Pages\Accounting\AccountingUi.cs を作る
-    - 手順 38　Pages\Accounting\_CheckGrid.cshtml を作る
-    - 手順 39　Pages\Accounting\_CodePickerScript.cshtml を作る
-    - 手順 40　Pages\Accounting\_DueDetail.cshtml を作る
-    - 手順 41　Pages\Approval\_CheckGrid.cshtml を作る
-    - 手順 42　Pages\Bi\_BudgetLine.cshtml を作る
-    - 手順 43　Pages\Board\_TargetRow.cshtml を作る
-    - 手順 44　Pages\Construction\_BudgetLine.cshtml を作る
-    - 手順 45　Pages\Construction\_EstimateLine.cshtml を作る
-    - 手順 46　Pages\Construction\_JvMember.cshtml を作る
-    - 手順 47　Pages\Expense\_ExpenseLine.cshtml を作る
-    - 手順 48　Pages\Hr\_PayRow.cshtml を作る
-    - 手順 49　Pages\Manufacturing\_PlanLine.cshtml を作る
-    - 手順 50　Pages\Manufacturing\_SubcontractLine.cshtml を作る
-    - 手順 51　Pages\Procurement\_EdiField.cshtml を作る
-    - 手順 52　Pages\Procurement\_OrderLine.cshtml を作る
-    - 手順 53　Pages\Procurement\_QuotationLine.cshtml を作る
-    - 手順 54　Pages\Procurement\_RowAttrs.cshtml を作る
-    - 手順 55　Pages\Reports\LayoutEditorBase.cs を作る
-    - 手順 56　Pages\Reports\_LayoutEditor.cshtml を作る
-    - 手順 57　Pages\Sales\_EbField.cshtml を作る
-    - 手順 58　Pages\Shared\_Evidence.cshtml を作る
-    - 手順 59　Pages\Shared\_Flash.cshtml を作る
-    - 手順 60　Pages\Shared\_Grid.cshtml を作る
-    - 手順 61　Pages\Shared\_Layout.cshtml を作る
-    - 手順 62　Pages\Shared\_PrintReport.cshtml を作る
-    - 手順 63　Pages\Shared\_ReportButtons.cshtml を作る
-    - 手順 64　Pages\Spa\_ViewImports.cshtml を作る
-    - 手順 65　Pages\System\_ViewImports.cshtml を作る
-    - 手順 66　Pages\_ViewImports.cshtml を作る
-    - 手順 67　Pages\_ViewStart.cshtml を作る
-    - 手順 68　wwwroot\css\site.css を作る
-    - 手順 69　wwwroot\js\site.js を作る
-- **第 9 章　画面（Razor ページ）を作る**
-    - 手順 70　この章で作るファイル（125 件）
-    - 手順 71　Pages\Accounting\DueSchedule.cshtml を作る
-    - 手順 72　Pages\Accounting\DueSchedule.cshtml.cs を作る
-    - 手順 73　Pages\Accounting\JournalEdit.cshtml を作る
-    - 手順 74　Pages\Accounting\JournalEdit.cshtml.cs を作る
-    - 手順 75　Pages\Accounting\Journalize.cshtml を作る
-    - 手順 76　Pages\Accounting\Journalize.cshtml.cs を作る
-    - 手順 77　Pages\Accounting\JournalPreview.cshtml を作る
-    - 手順 78　Pages\Accounting\JournalPreview.cshtml.cs を作る
-    - 手順 79　Pages\Accounting\Journals.cshtml を作る
-    - 手順 80　Pages\Accounting\Journals.cshtml.cs を作る
-    - 手順 81　Pages\Accounting\NoteAction.cshtml を作る
-    - 手順 82　Pages\Accounting\NoteAction.cshtml.cs を作る
-    - 手順 83　Pages\Accounting\NoteEdit.cshtml を作る
-    - 手順 84　Pages\Accounting\NoteEdit.cshtml.cs を作る
-    - 手順 85　Pages\Accounting\Notes.cshtml を作る
-    - 手順 86　Pages\Accounting\Notes.cshtml.cs を作る
-    - 手順 87　Pages\Accounting\Opening.cshtml を作る
-    - 手順 88　Pages\Accounting\Opening.cshtml.cs を作る
-    - 手順 89　Pages\Accounting\Payables.cshtml を作る
-    - 手順 90　Pages\Accounting\Payables.cshtml.cs を作る
-    - 手順 91　Pages\Accounting\Voucher.cshtml を作る
-    - 手順 92　Pages\Accounting\Voucher.cshtml.cs を作る
-    - 手順 93　Pages\Admin\Audit.cshtml を作る
-    - 手順 94　Pages\Admin\Audit.cshtml.cs を作る
-    - 手順 95　Pages\Admin\Master.cshtml を作る
-    - 手順 96　Pages\Admin\Master.cshtml.cs を作る
-    - 手順 97　Pages\Admin\MasterEdit.cshtml を作る
-    - 手順 98　Pages\Admin\MasterEdit.cshtml.cs を作る
-    - 手順 99　Pages\Approval\Index.cshtml を作る
-    - 手順 100　Pages\Approval\Index.cshtml.cs を作る
-    - 手順 101　Pages\Bi\BudgetEdit.cshtml を作る
-    - 手順 102　Pages\Bi\BudgetEdit.cshtml.cs を作る
-    - 手順 103　Pages\Bi\Budgets.cshtml を作る
-    - 手順 104　Pages\Bi\Budgets.cshtml.cs を作る
-    - 手順 105　Pages\Bi\Dashboard.cshtml を作る
-    - 手順 106　Pages\Bi\Dashboard.cshtml.cs を作る
-    - 手順 107　Pages\Bi\DashboardLayout.cshtml を作る
-    - 手順 108　Pages\Bi\DashboardLayout.cshtml.cs を作る
-    - 手順 109　Pages\Bi\Export.cshtml を作る
-    - 手順 110　Pages\Bi\Export.cshtml.cs を作る
-    - 手順 111　Pages\Bi\Management.cshtml を作る
-    - 手順 112　Pages\Bi\Management.cshtml.cs を作る
-    - 手順 113　Pages\Bi\Variance.cshtml を作る
-    - 手順 114　Pages\Bi\Variance.cshtml.cs を作る
-    - 手順 115　Pages\Board\Edit.cshtml を作る
-    - 手順 116　Pages\Board\Edit.cshtml.cs を作る
-    - 手順 117　Pages\Board\Index.cshtml を作る
-    - 手順 118　Pages\Board\Index.cshtml.cs を作る
-    - 手順 119　Pages\Board\Readers.cshtml を作る
-    - 手順 120　Pages\Board\Readers.cshtml.cs を作る
-    - 手順 121　Pages\ChangePassword.cshtml を作る
-    - 手順 122　Pages\ChangePassword.cshtml.cs を作る
-    - 手順 123　Pages\Closing\Index.cshtml を作る
-    - 手順 124　Pages\Closing\Index.cshtml.cs を作る
-    - 手順 125　Pages\Closing\TaxReturn.cshtml を作る
-    - 手順 126　Pages\Closing\TaxReturn.cshtml.cs を作る
-    - 手順 127　Pages\Construction\Acceptance.cshtml を作る
-    - 手順 128　Pages\Construction\Acceptance.cshtml.cs を作る
-    - 手順 129　Pages\Construction\Cost.cshtml を作る
-    - 手順 130　Pages\Construction\Cost.cshtml.cs を作る
-    - 手順 131　Pages\Construction\EngineerEdit.cshtml を作る
-    - 手順 132　Pages\Construction\EngineerEdit.cshtml.cs を作る
-    - 手順 133　Pages\Construction\EstimateEdit.cshtml を作る
-    - 手順 134　Pages\Construction\EstimateEdit.cshtml.cs を作る
-    - 手順 135　Pages\Construction\Estimates.cshtml を作る
-    - 手順 136　Pages\Construction\Estimates.cshtml.cs を作る
-    - 手順 137　Pages\Construction\Keishin.cshtml を作る
-    - 手順 138　Pages\Construction\Keishin.cshtml.cs を作る
-    - 手順 139　Pages\Construction\Labor.cshtml を作る
-    - 手順 140　Pages\Construction\Labor.cshtml.cs を作る
-    - 手順 141　Pages\Construction\Progress.cshtml を作る
-    - 手順 142　Pages\Construction\Progress.cshtml.cs を作る
-    - 手順 143　Pages\Construction\ProgressEdit.cshtml を作る
-    - 手順 144　Pages\Construction\ProgressEdit.cshtml.cs を作る
-    - 手順 145　Pages\Construction\ProjectBudget.cshtml を作る
-    - 手順 146　Pages\Construction\ProjectBudget.cshtml.cs を作る
-    - 手順 147　Pages\Construction\ProjectEdit.cshtml を作る
-    - 手順 148　Pages\Construction\ProjectEdit.cshtml.cs を作る
-    - 手順 149　Pages\Construction\Projects.cshtml を作る
-    - 手順 150　Pages\Construction\Projects.cshtml.cs を作る
-    - 手順 151　Pages\Dashboard.cshtml を作る
-    - 手順 152　Pages\Dashboard.cshtml.cs を作る
-    - 手順 153　Pages\Denied.cshtml を作る
-    - 手順 154　Pages\Denied.cshtml.cs を作る
-    - 手順 155　Pages\EntraLink.cshtml を作る
-    - 手順 156　Pages\EntraLink.cshtml.cs を作る
-    - 手順 157　Pages\Error.cshtml を作る
-    - 手順 158　Pages\Error.cshtml.cs を作る
-    - 手順 159　Pages\Evidence.cshtml を作る
-    - 手順 160　Pages\Evidence.cshtml.cs を作る
-    - 手順 161　Pages\Expense\Detail.cshtml を作る
-    - 手順 162　Pages\Expense\Detail.cshtml.cs を作る
-    - 手順 163　Pages\Expense\Edit.cshtml を作る
-    - 手順 164　Pages\Expense\Edit.cshtml.cs を作る
-    - 手順 165　Pages\Expense\Index.cshtml を作る
-    - 手順 166　Pages\Expense\Index.cshtml.cs を作る
-    - 手順 167　Pages\General\Detail.cshtml を作る
-    - 手順 168　Pages\General\Detail.cshtml.cs を作る
-    - 手順 169　Pages\General\Edit.cshtml を作る
-    - 手順 170　Pages\General\Edit.cshtml.cs を作る
-    - 手順 171　Pages\General\Index.cshtml を作る
-    - 手順 172　Pages\General\Index.cshtml.cs を作る
-    - 手順 173　Pages\General\New.cshtml を作る
-    - 手順 174　Pages\General\New.cshtml.cs を作る
-    - 手順 175　Pages\Group\Bi.cshtml を作る
-    - 手順 176　Pages\Group\Bi.cshtml.cs を作る
-    - 手順 177　Pages\Group\Companies.cshtml を作る
-    - 手順 178　Pages\Group\Companies.cshtml.cs を作る
-    - 手順 179　Pages\Group\CompanyEdit.cshtml を作る
-    - 手順 180　Pages\Group\CompanyEdit.cshtml.cs を作る
-    - 手順 181　Pages\Group\Consolidation.cshtml を作る
-    - 手順 182　Pages\Group\Consolidation.cshtml.cs を作る
-    - 手順 183　Pages\Group\Elimination.cshtml を作る
-    - 手順 184　Pages\Group\Elimination.cshtml.cs を作る
-    - 手順 185　Pages\Group\Tax.cshtml を作る
-    - 手順 186　Pages\Group\Tax.cshtml.cs を作る
-    - 手順 187　Pages\Group\Worksheet.cshtml を作る
-    - 手順 188　Pages\Group\Worksheet.cshtml.cs を作る
-    - 手順 189　Pages\Hr\AssignmentEdit.cshtml を作る
-    - 手順 190　Pages\Hr\AssignmentEdit.cshtml.cs を作る
-    - 手順 191　Pages\Hr\Assignments.cshtml を作る
-    - 手順 192　Pages\Hr\Assignments.cshtml.cs を作る
-    - 手順 193　Pages\Hr\EmployeeEdit.cshtml を作る
-    - 手順 194　Pages\Hr\EmployeeEdit.cshtml.cs を作る
-    - 手順 195　Pages\Hr\EmployeeHistory.cshtml を作る
-    - 手順 196　Pages\Hr\EmployeeHistory.cshtml.cs を作る
-    - 手順 197　Pages\Hr\Employees.cshtml を作る
-    - 手順 198　Pages\Hr\Employees.cshtml.cs を作る
-    - 手順 199　Pages\Hr\Payroll.cshtml を作る
-    - 手順 200　Pages\Hr\Payroll.cshtml.cs を作る
-    - 手順 201　Pages\Hr\PayrollInput.cshtml を作る
-    - 手順 202　Pages\Hr\PayrollInput.cshtml.cs を作る
-    - 手順 203　Pages\Hr\PaySlip.cshtml を作る
-    - 手順 204　Pages\Hr\PaySlip.cshtml.cs を作る
-    - 手順 205　Pages\Hr\Withholding.cshtml を作る
-    - 手順 206　Pages\Hr\Withholding.cshtml.cs を作る
-    - 手順 207　Pages\Hr\WithholdingSlip.cshtml を作る
-    - 手順 208　Pages\Hr\WithholdingSlip.cshtml.cs を作る
-    - 手順 209　Pages\Login.cshtml を作る
-    - 手順 210　Pages\Login.cshtml.cs を作る
-    - 手順 211　Pages\Logout.cshtml を作る
-    - 手順 212　Pages\Logout.cshtml.cs を作る
-    - 手順 213　Pages\Manufacturing\Inventory.cshtml を作る
-    - 手順 214　Pages\Manufacturing\Inventory.cshtml.cs を作る
-    - 手順 215　Pages\Manufacturing\Load.cshtml を作る
-    - 手順 216　Pages\Manufacturing\Load.cshtml.cs を作る
-    - 手順 217　Pages\Manufacturing\LotEdit.cshtml を作る
-    - 手順 218　Pages\Manufacturing\LotEdit.cshtml.cs を作る
-    - 手順 219　Pages\Manufacturing\Lots.cshtml を作る
-    - 手順 220　Pages\Manufacturing\Lots.cshtml.cs を作る
-    - 手順 221　Pages\Manufacturing\Mrp.cshtml を作る
-    - 手順 222　Pages\Manufacturing\Mrp.cshtml.cs を作る
-    - 手順 223　Pages\Manufacturing\Plan.cshtml を作る
-    - 手順 224　Pages\Manufacturing\Plan.cshtml.cs を作る
-    - 手順 225　Pages\Manufacturing\PlanEdit.cshtml を作る
-    - 手順 226　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
-    - 手順 227　Pages\Manufacturing\ProcessEdit.cshtml を作る
-    - 手順 228　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
-    - 手順 229　Pages\Manufacturing\Processes.cshtml を作る
-    - 手順 230　Pages\Manufacturing\Processes.cshtml.cs を作る
-    - 手順 231　Pages\Manufacturing\Subcontract.cshtml を作る
-    - 手順 232　Pages\Manufacturing\Subcontract.cshtml.cs を作る
-    - 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml を作る
-    - 手順 234　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
-    - 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml を作る
-    - 手順 236　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
-    - 手順 237　Pages\Procurement\Edi.cshtml を作る
-    - 手順 238　Pages\Procurement\Edi.cshtml.cs を作る
-    - 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
-    - 手順 240　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
-    - 手順 241　Pages\Procurement\EdiJob.cshtml を作る
-    - 手順 242　Pages\Procurement\EdiJob.cshtml.cs を作る
-    - 手順 243　Pages\Procurement\OrderEdit.cshtml を作る
-    - 手順 244　Pages\Procurement\OrderEdit.cshtml.cs を作る
-    - 手順 245　Pages\Procurement\Orders.cshtml を作る
-    - 手順 246　Pages\Procurement\Orders.cshtml.cs を作る
-    - 手順 247　Pages\Procurement\QuotationEdit.cshtml を作る
-    - 手順 248　Pages\Procurement\QuotationEdit.cshtml.cs を作る
-    - 手順 249　Pages\Procurement\Quotations.cshtml を作る
-    - 手順 250　Pages\Procurement\Quotations.cshtml.cs を作る
-    - 手順 251　Pages\Procurement\Receive.cshtml を作る
-    - 手順 252　Pages\Procurement\Receive.cshtml.cs を作る
-    - 手順 253　Pages\Reports\DetailDrill.cshtml を作る
-    - 手順 254　Pages\Reports\DetailDrill.cshtml.cs を作る
-    - 手順 255　Pages\Reports\DetailSearch.cshtml を作る
-    - 手順 256　Pages\Reports\DetailSearch.cshtml.cs を作る
-    - 手順 257　Pages\Reports\ExpenseSummary.cshtml を作る
-    - 手順 258　Pages\Reports\ExpenseSummary.cshtml.cs を作る
-    - 手順 259　Pages\Reports\Layout.cshtml を作る
-    - 手順 260　Pages\Reports\Layout.cshtml.cs を作る
-    - 手順 261　Pages\Reports\LayoutEdit.cshtml を作る
-    - 手順 262　Pages\Reports\LayoutEdit.cshtml.cs を作る
-    - 手順 263　Pages\Reports\Ledger.cshtml を作る
-    - 手順 264　Pages\Reports\Ledger.cshtml.cs を作る
-    - 手順 265　Pages\Reports\Statement.cshtml を作る
-    - 手順 266　Pages\Reports\Statement.cshtml.cs を作る
-    - 手順 267　Pages\Reports\TrialBalance.cshtml を作る
-    - 手順 268　Pages\Reports\TrialBalance.cshtml.cs を作る
-    - 手順 269　Pages\Sales\EbAccountEdit.cshtml を作る
-    - 手順 270　Pages\Sales\EbAccountEdit.cshtml.cs を作る
-    - 手順 271　Pages\Sales\EbCandidate.cshtml を作る
-    - 手順 272　Pages\Sales\EbCandidate.cshtml.cs を作る
-    - 手順 273　Pages\Sales\EbFormat.cshtml を作る
-    - 手順 274　Pages\Sales\EbFormat.cshtml.cs を作る
-    - 手順 275　Pages\Sales\EbFormatEdit.cshtml を作る
-    - 手順 276　Pages\Sales\EbFormatEdit.cshtml.cs を作る
-    - 手順 277　Pages\Sales\EbImport.cshtml を作る
-    - 手順 278　Pages\Sales\EbImport.cshtml.cs を作る
-    - 手順 279　Pages\Sales\InvoiceEdit.cshtml を作る
-    - 手順 280　Pages\Sales\InvoiceEdit.cshtml.cs を作る
-    - 手順 281　Pages\Sales\InvoiceIssue.cshtml を作る
-    - 手順 282　Pages\Sales\InvoiceIssue.cshtml.cs を作る
-    - 手順 283　Pages\Sales\Invoices.cshtml を作る
-    - 手順 284　Pages\Sales\Invoices.cshtml.cs を作る
-    - 手順 285　Pages\Sales\ProductEdit.cshtml を作る
-    - 手順 286　Pages\Sales\ProductEdit.cshtml.cs を作る
-    - 手順 287　Pages\Sales\Products.cshtml を作る
-    - 手順 288　Pages\Sales\Products.cshtml.cs を作る
-    - 手順 289　Pages\Sales\Profit.cshtml を作る
-    - 手順 290　Pages\Sales\Profit.cshtml.cs を作る
-    - 手順 291　Pages\Sales\QuotationEdit.cshtml を作る
-    - 手順 292　Pages\Sales\QuotationEdit.cshtml.cs を作る
-    - 手順 293　Pages\Sales\Quotations.cshtml を作る
-    - 手順 294　Pages\Sales\Quotations.cshtml.cs を作る
-    - 手順 295　Pages\Sales\ReceiptEdit.cshtml を作る
-    - 手順 296　Pages\Sales\ReceiptEdit.cshtml.cs を作る
-    - 手順 297　Pages\Sales\Receipts.cshtml を作る
-    - 手順 298　Pages\Sales\Receipts.cshtml.cs を作る
-    - 手順 299　Pages\Spa\SalesPlan.cshtml を作る
-    - 手順 300　Pages\Spa\SalesPlan.cshtml.cs を作る
-    - 手順 301　Pages\Spa\SellThrough.cshtml を作る
-    - 手順 302　Pages\Spa\SellThrough.cshtml.cs を作る
-    - 手順 303　Pages\Spa\Stores.cshtml を作る
-    - 手順 304　Pages\Spa\Stores.cshtml.cs を作る
-    - 手順 305　Pages\System\Cluster.cshtml を作る
-    - 手順 306　Pages\System\Cluster.cshtml.cs を作る
-    - 手順 307　Pages\System\DbLoad.cshtml を作る
-    - 手順 308　Pages\System\DbLoad.cshtml.cs を作る
-    - 手順 309　Pages\System\DbUsage.cshtml を作る
-    - 手順 310　Pages\System\DbUsage.cshtml.cs を作る
-    - 手順 311　Pages\System\DemoData.cshtml を作る
-    - 手順 312　Pages\System\DemoData.cshtml.cs を作る
-    - 手順 313　Pages\Tasks\Assign.cshtml を作る
-    - 手順 314　Pages\Tasks\Assign.cshtml.cs を作る
-    - 手順 315　Pages\Tasks\Edit.cshtml を作る
-    - 手順 316　Pages\Tasks\Edit.cshtml.cs を作る
-    - 手順 317　Pages\Tasks\Index.cshtml を作る
-    - 手順 318　Pages\Tasks\Index.cshtml.cs を作る
-    - 手順 319　Pages\Tasks\Progress.cshtml を作る
-    - 手順 320　Pages\Tasks\Progress.cshtml.cs を作る
-- **第 10 章　起動処理（Program.cs）を作る**
-    - 手順 321　この章で作るファイル（1 件）
-    - 手順 322　Program.cs を作る
-- **第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）**
-    - 手順 323　何が自動で作られるのかを知る 〔自動生成〕
-    - 手順 324　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
-- **第 12 章　ビルドする**
-    - 手順 325　ソリューション全体をビルドする
-    - 手順 326　ビルドエラーが出たときの読み方
-- **第 13 章　実行してブラウザーで確かめる**
-    - 手順 327　実行する（F5）
-    - 手順 328　画面ごとの動作確認（125 ページ）
-    - 手順 329　うまく動かないときの調べ方
-- **第 14 章　用語集**
-    - 手順 330　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
-    - 手順 331　VS操作（4 語）
-    - 手順 332　言語文法（25 語）
-    - 手順 333　.NET（6 語）
-    - 手順 334　SQL（1 語）
-    - 手順 335　設計（2 語）
-    - 手順 336　ASP.NET（13 語）
+- **第 7 章　画面の土台（レイアウト・静的ファイル）を作る**
+    - 手順 19　この章で作るファイル（49 件）
+    - 手順 20　Infrastructure\ChartSvg.cs を作る
+    - 手順 21　Infrastructure\KikanSession.cs を作る
+    - 手順 22　Infrastructure\EdiSchedulerService.cs を作る
+    - 手順 23　Infrastructure\Settings.cs を作る
+    - 手順 24　Infrastructure\EntraAuth.cs を作る
+    - 手順 25　Infrastructure\EvidenceBox.cs を作る
+    - 手順 26　Infrastructure\EvidenceUpload.cs を作る
+    - 手順 27　Infrastructure\FeatureRoutes.cs を作る
+    - 手順 28　Infrastructure\GridModel.cs を作る
+    - 手順 29　Infrastructure\ReportExport.cs を作る
+    - 手順 30　Infrastructure\KikanPageModel.cs を作る
+    - 手順 31　Infrastructure\KikanPageFilter.cs を作る
+    - 手順 32　Infrastructure\ReportButtons.cs を作る
+    - 手順 33　Infrastructure\StatusBar.cs を作る
+    - 手順 34　Pages\Accounting\AccountingUi.cs を作る
+    - 手順 35　Pages\Accounting\_CheckGrid.cshtml を作る
+    - 手順 36　Pages\Accounting\_CodePickerScript.cshtml を作る
+    - 手順 37　Pages\Accounting\_DueDetail.cshtml を作る
+    - 手順 38　Pages\Approval\_CheckGrid.cshtml を作る
+    - 手順 39　Pages\Bi\_BudgetLine.cshtml を作る
+    - 手順 40　Pages\Board\_TargetRow.cshtml を作る
+    - 手順 41　Pages\Construction\_BudgetLine.cshtml を作る
+    - 手順 42　Pages\Construction\_EstimateLine.cshtml を作る
+    - 手順 43　Pages\Construction\_JvMember.cshtml を作る
+    - 手順 44　Pages\Expense\_ExpenseLine.cshtml を作る
+    - 手順 45　Pages\Hr\_PayRow.cshtml を作る
+    - 手順 46　Pages\Manufacturing\_PlanLine.cshtml を作る
+    - 手順 47　Pages\Manufacturing\_SubcontractLine.cshtml を作る
+    - 手順 48　Pages\Procurement\RowAttrs.cs を作る
+    - 手順 49　Pages\Procurement\_EdiField.cshtml を作る
+    - 手順 50　Pages\Procurement\_OrderLine.cshtml を作る
+    - 手順 51　Pages\Procurement\_QuotationLine.cshtml を作る
+    - 手順 52　Pages\Procurement\_RowAttrs.cshtml を作る
+    - 手順 53　Pages\Reports\LayoutEditorBase.cs を作る
+    - 手順 54　Pages\Reports\SlipLinks.cs を作る
+    - 手順 55　Pages\Reports\_LayoutEditor.cshtml を作る
+    - 手順 56　Pages\Sales\_EbField.cshtml を作る
+    - 手順 57　Pages\Shared\_Evidence.cshtml を作る
+    - 手順 58　Pages\Shared\_Flash.cshtml を作る
+    - 手順 59　Pages\Shared\_Grid.cshtml を作る
+    - 手順 60　Pages\Shared\_Layout.cshtml を作る
+    - 手順 61　Pages\Shared\_PrintReport.cshtml を作る
+    - 手順 62　Pages\Shared\_ReportButtons.cshtml を作る
+    - 手順 63　Pages\Spa\_ViewImports.cshtml を作る
+    - 手順 64　Pages\System\_ViewImports.cshtml を作る
+    - 手順 65　Pages\_ViewImports.cshtml を作る
+    - 手順 66　Pages\_ViewStart.cshtml を作る
+    - 手順 67　wwwroot\css\site.css を作る
+    - 手順 68　wwwroot\js\site.js を作る
+- **第 8 章　画面（Razor ページ）を作る**
+    - 手順 69　この章で作るファイル（125 件）
+    - 手順 70　Pages\Accounting\DueSchedule.cshtml を作る
+    - 手順 71　Pages\Accounting\DueSchedule.cshtml.cs を作る
+    - 手順 72　Pages\Accounting\JournalEdit.cshtml を作る
+    - 手順 73　Pages\Accounting\JournalEdit.cshtml.cs を作る
+    - 手順 74　Pages\Accounting\Journalize.cshtml を作る
+    - 手順 75　Pages\Accounting\Journalize.cshtml.cs を作る
+    - 手順 76　Pages\Accounting\JournalPreview.cshtml を作る
+    - 手順 77　Pages\Accounting\JournalPreview.cshtml.cs を作る
+    - 手順 78　Pages\Accounting\Journals.cshtml を作る
+    - 手順 79　Pages\Accounting\Journals.cshtml.cs を作る
+    - 手順 80　Pages\Accounting\NoteAction.cshtml を作る
+    - 手順 81　Pages\Accounting\NoteAction.cshtml.cs を作る
+    - 手順 82　Pages\Accounting\NoteEdit.cshtml を作る
+    - 手順 83　Pages\Accounting\NoteEdit.cshtml.cs を作る
+    - 手順 84　Pages\Accounting\Notes.cshtml を作る
+    - 手順 85　Pages\Accounting\Notes.cshtml.cs を作る
+    - 手順 86　Pages\Accounting\Opening.cshtml を作る
+    - 手順 87　Pages\Accounting\Opening.cshtml.cs を作る
+    - 手順 88　Pages\Accounting\Payables.cshtml を作る
+    - 手順 89　Pages\Accounting\Payables.cshtml.cs を作る
+    - 手順 90　Pages\Accounting\Voucher.cshtml を作る
+    - 手順 91　Pages\Accounting\Voucher.cshtml.cs を作る
+    - 手順 92　Pages\Admin\Audit.cshtml を作る
+    - 手順 93　Pages\Admin\Audit.cshtml.cs を作る
+    - 手順 94　Pages\Admin\Master.cshtml を作る
+    - 手順 95　Pages\Admin\Master.cshtml.cs を作る
+    - 手順 96　Pages\Admin\MasterEdit.cshtml を作る
+    - 手順 97　Pages\Admin\MasterEdit.cshtml.cs を作る
+    - 手順 98　Pages\Approval\Index.cshtml を作る
+    - 手順 99　Pages\Approval\Index.cshtml.cs を作る
+    - 手順 100　Pages\Bi\BudgetEdit.cshtml を作る
+    - 手順 101　Pages\Bi\BudgetEdit.cshtml.cs を作る
+    - 手順 102　Pages\Bi\Budgets.cshtml を作る
+    - 手順 103　Pages\Bi\Budgets.cshtml.cs を作る
+    - 手順 104　Pages\Bi\Dashboard.cshtml を作る
+    - 手順 105　Pages\Bi\Dashboard.cshtml.cs を作る
+    - 手順 106　Pages\Bi\DashboardLayout.cshtml を作る
+    - 手順 107　Pages\Bi\DashboardLayout.cshtml.cs を作る
+    - 手順 108　Pages\Bi\Export.cshtml を作る
+    - 手順 109　Pages\Bi\Export.cshtml.cs を作る
+    - 手順 110　Pages\Bi\Management.cshtml を作る
+    - 手順 111　Pages\Bi\Management.cshtml.cs を作る
+    - 手順 112　Pages\Bi\Variance.cshtml を作る
+    - 手順 113　Pages\Bi\Variance.cshtml.cs を作る
+    - 手順 114　Pages\Board\Edit.cshtml を作る
+    - 手順 115　Pages\Board\Edit.cshtml.cs を作る
+    - 手順 116　Pages\Board\Index.cshtml を作る
+    - 手順 117　Pages\Board\Index.cshtml.cs を作る
+    - 手順 118　Pages\Board\Readers.cshtml を作る
+    - 手順 119　Pages\Board\Readers.cshtml.cs を作る
+    - 手順 120　Pages\ChangePassword.cshtml を作る
+    - 手順 121　Pages\ChangePassword.cshtml.cs を作る
+    - 手順 122　Pages\Closing\Index.cshtml を作る
+    - 手順 123　Pages\Closing\Index.cshtml.cs を作る
+    - 手順 124　Pages\Closing\TaxReturn.cshtml を作る
+    - 手順 125　Pages\Closing\TaxReturn.cshtml.cs を作る
+    - 手順 126　Pages\Construction\Acceptance.cshtml を作る
+    - 手順 127　Pages\Construction\Acceptance.cshtml.cs を作る
+    - 手順 128　Pages\Construction\Cost.cshtml を作る
+    - 手順 129　Pages\Construction\Cost.cshtml.cs を作る
+    - 手順 130　Pages\Construction\EngineerEdit.cshtml を作る
+    - 手順 131　Pages\Construction\EngineerEdit.cshtml.cs を作る
+    - 手順 132　Pages\Construction\EstimateEdit.cshtml を作る
+    - 手順 133　Pages\Construction\EstimateEdit.cshtml.cs を作る
+    - 手順 134　Pages\Construction\Estimates.cshtml を作る
+    - 手順 135　Pages\Construction\Estimates.cshtml.cs を作る
+    - 手順 136　Pages\Construction\Keishin.cshtml を作る
+    - 手順 137　Pages\Construction\Keishin.cshtml.cs を作る
+    - 手順 138　Pages\Construction\Labor.cshtml を作る
+    - 手順 139　Pages\Construction\Labor.cshtml.cs を作る
+    - 手順 140　Pages\Construction\Progress.cshtml を作る
+    - 手順 141　Pages\Construction\Progress.cshtml.cs を作る
+    - 手順 142　Pages\Construction\ProgressEdit.cshtml を作る
+    - 手順 143　Pages\Construction\ProgressEdit.cshtml.cs を作る
+    - 手順 144　Pages\Construction\ProjectBudget.cshtml を作る
+    - 手順 145　Pages\Construction\ProjectBudget.cshtml.cs を作る
+    - 手順 146　Pages\Construction\ProjectEdit.cshtml を作る
+    - 手順 147　Pages\Construction\ProjectEdit.cshtml.cs を作る
+    - 手順 148　Pages\Construction\Projects.cshtml を作る
+    - 手順 149　Pages\Construction\Projects.cshtml.cs を作る
+    - 手順 150　Pages\Dashboard.cshtml を作る
+    - 手順 151　Pages\Dashboard.cshtml.cs を作る
+    - 手順 152　Pages\Denied.cshtml を作る
+    - 手順 153　Pages\Denied.cshtml.cs を作る
+    - 手順 154　Pages\EntraLink.cshtml を作る
+    - 手順 155　Pages\EntraLink.cshtml.cs を作る
+    - 手順 156　Pages\Error.cshtml を作る
+    - 手順 157　Pages\Error.cshtml.cs を作る
+    - 手順 158　Pages\Evidence.cshtml を作る
+    - 手順 159　Pages\Evidence.cshtml.cs を作る
+    - 手順 160　Pages\Expense\Detail.cshtml を作る
+    - 手順 161　Pages\Expense\Detail.cshtml.cs を作る
+    - 手順 162　Pages\Expense\Edit.cshtml を作る
+    - 手順 163　Pages\Expense\Edit.cshtml.cs を作る
+    - 手順 164　Pages\Expense\Index.cshtml を作る
+    - 手順 165　Pages\Expense\Index.cshtml.cs を作る
+    - 手順 166　Pages\General\Detail.cshtml を作る
+    - 手順 167　Pages\General\Detail.cshtml.cs を作る
+    - 手順 168　Pages\General\Edit.cshtml を作る
+    - 手順 169　Pages\General\Edit.cshtml.cs を作る
+    - 手順 170　Pages\General\Index.cshtml を作る
+    - 手順 171　Pages\General\Index.cshtml.cs を作る
+    - 手順 172　Pages\General\New.cshtml を作る
+    - 手順 173　Pages\General\New.cshtml.cs を作る
+    - 手順 174　Pages\Group\Bi.cshtml を作る
+    - 手順 175　Pages\Group\Bi.cshtml.cs を作る
+    - 手順 176　Pages\Group\Companies.cshtml を作る
+    - 手順 177　Pages\Group\Companies.cshtml.cs を作る
+    - 手順 178　Pages\Group\CompanyEdit.cshtml を作る
+    - 手順 179　Pages\Group\CompanyEdit.cshtml.cs を作る
+    - 手順 180　Pages\Group\Consolidation.cshtml を作る
+    - 手順 181　Pages\Group\Consolidation.cshtml.cs を作る
+    - 手順 182　Pages\Group\Elimination.cshtml を作る
+    - 手順 183　Pages\Group\Elimination.cshtml.cs を作る
+    - 手順 184　Pages\Group\Tax.cshtml を作る
+    - 手順 185　Pages\Group\Tax.cshtml.cs を作る
+    - 手順 186　Pages\Group\Worksheet.cshtml を作る
+    - 手順 187　Pages\Group\Worksheet.cshtml.cs を作る
+    - 手順 188　Pages\Hr\AssignmentEdit.cshtml を作る
+    - 手順 189　Pages\Hr\AssignmentEdit.cshtml.cs を作る
+    - 手順 190　Pages\Hr\Assignments.cshtml を作る
+    - 手順 191　Pages\Hr\Assignments.cshtml.cs を作る
+    - 手順 192　Pages\Hr\EmployeeEdit.cshtml を作る
+    - 手順 193　Pages\Hr\EmployeeEdit.cshtml.cs を作る
+    - 手順 194　Pages\Hr\EmployeeHistory.cshtml を作る
+    - 手順 195　Pages\Hr\EmployeeHistory.cshtml.cs を作る
+    - 手順 196　Pages\Hr\Employees.cshtml を作る
+    - 手順 197　Pages\Hr\Employees.cshtml.cs を作る
+    - 手順 198　Pages\Hr\Payroll.cshtml を作る
+    - 手順 199　Pages\Hr\Payroll.cshtml.cs を作る
+    - 手順 200　Pages\Hr\PayrollInput.cshtml を作る
+    - 手順 201　Pages\Hr\PayrollInput.cshtml.cs を作る
+    - 手順 202　Pages\Hr\PaySlip.cshtml を作る
+    - 手順 203　Pages\Hr\PaySlip.cshtml.cs を作る
+    - 手順 204　Pages\Hr\Withholding.cshtml を作る
+    - 手順 205　Pages\Hr\Withholding.cshtml.cs を作る
+    - 手順 206　Pages\Hr\WithholdingSlip.cshtml を作る
+    - 手順 207　Pages\Hr\WithholdingSlip.cshtml.cs を作る
+    - 手順 208　Pages\Login.cshtml を作る
+    - 手順 209　Pages\Login.cshtml.cs を作る
+    - 手順 210　Pages\Logout.cshtml を作る
+    - 手順 211　Pages\Logout.cshtml.cs を作る
+    - 手順 212　Pages\Manufacturing\Inventory.cshtml を作る
+    - 手順 213　Pages\Manufacturing\Inventory.cshtml.cs を作る
+    - 手順 214　Pages\Manufacturing\Load.cshtml を作る
+    - 手順 215　Pages\Manufacturing\Load.cshtml.cs を作る
+    - 手順 216　Pages\Manufacturing\LotEdit.cshtml を作る
+    - 手順 217　Pages\Manufacturing\LotEdit.cshtml.cs を作る
+    - 手順 218　Pages\Manufacturing\Lots.cshtml を作る
+    - 手順 219　Pages\Manufacturing\Lots.cshtml.cs を作る
+    - 手順 220　Pages\Manufacturing\Mrp.cshtml を作る
+    - 手順 221　Pages\Manufacturing\Mrp.cshtml.cs を作る
+    - 手順 222　Pages\Manufacturing\Plan.cshtml を作る
+    - 手順 223　Pages\Manufacturing\Plan.cshtml.cs を作る
+    - 手順 224　Pages\Manufacturing\PlanEdit.cshtml を作る
+    - 手順 225　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
+    - 手順 226　Pages\Manufacturing\ProcessEdit.cshtml を作る
+    - 手順 227　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
+    - 手順 228　Pages\Manufacturing\Processes.cshtml を作る
+    - 手順 229　Pages\Manufacturing\Processes.cshtml.cs を作る
+    - 手順 230　Pages\Manufacturing\Subcontract.cshtml を作る
+    - 手順 231　Pages\Manufacturing\Subcontract.cshtml.cs を作る
+    - 手順 232　Pages\Manufacturing\SubcontractEdit.cshtml を作る
+    - 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
+    - 手順 234　Pages\Manufacturing\SubcontractReceive.cshtml を作る
+    - 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
+    - 手順 236　Pages\Procurement\Edi.cshtml を作る
+    - 手順 237　Pages\Procurement\Edi.cshtml.cs を作る
+    - 手順 238　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
+    - 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
+    - 手順 240　Pages\Procurement\EdiJob.cshtml を作る
+    - 手順 241　Pages\Procurement\EdiJob.cshtml.cs を作る
+    - 手順 242　Pages\Procurement\OrderEdit.cshtml を作る
+    - 手順 243　Pages\Procurement\OrderEdit.cshtml.cs を作る
+    - 手順 244　Pages\Procurement\Orders.cshtml を作る
+    - 手順 245　Pages\Procurement\Orders.cshtml.cs を作る
+    - 手順 246　Pages\Procurement\QuotationEdit.cshtml を作る
+    - 手順 247　Pages\Procurement\QuotationEdit.cshtml.cs を作る
+    - 手順 248　Pages\Procurement\Quotations.cshtml を作る
+    - 手順 249　Pages\Procurement\Quotations.cshtml.cs を作る
+    - 手順 250　Pages\Procurement\Receive.cshtml を作る
+    - 手順 251　Pages\Procurement\Receive.cshtml.cs を作る
+    - 手順 252　Pages\Reports\DetailDrill.cshtml を作る
+    - 手順 253　Pages\Reports\DetailDrill.cshtml.cs を作る
+    - 手順 254　Pages\Reports\DetailSearch.cshtml を作る
+    - 手順 255　Pages\Reports\DetailSearch.cshtml.cs を作る
+    - 手順 256　Pages\Reports\ExpenseSummary.cshtml を作る
+    - 手順 257　Pages\Reports\ExpenseSummary.cshtml.cs を作る
+    - 手順 258　Pages\Reports\Layout.cshtml を作る
+    - 手順 259　Pages\Reports\Layout.cshtml.cs を作る
+    - 手順 260　Pages\Reports\LayoutEdit.cshtml を作る
+    - 手順 261　Pages\Reports\LayoutEdit.cshtml.cs を作る
+    - 手順 262　Pages\Reports\Ledger.cshtml を作る
+    - 手順 263　Pages\Reports\Ledger.cshtml.cs を作る
+    - 手順 264　Pages\Reports\Statement.cshtml を作る
+    - 手順 265　Pages\Reports\Statement.cshtml.cs を作る
+    - 手順 266　Pages\Reports\TrialBalance.cshtml を作る
+    - 手順 267　Pages\Reports\TrialBalance.cshtml.cs を作る
+    - 手順 268　Pages\Sales\EbAccountEdit.cshtml を作る
+    - 手順 269　Pages\Sales\EbAccountEdit.cshtml.cs を作る
+    - 手順 270　Pages\Sales\EbCandidate.cshtml を作る
+    - 手順 271　Pages\Sales\EbCandidate.cshtml.cs を作る
+    - 手順 272　Pages\Sales\EbFormat.cshtml を作る
+    - 手順 273　Pages\Sales\EbFormat.cshtml.cs を作る
+    - 手順 274　Pages\Sales\EbFormatEdit.cshtml を作る
+    - 手順 275　Pages\Sales\EbFormatEdit.cshtml.cs を作る
+    - 手順 276　Pages\Sales\EbImport.cshtml を作る
+    - 手順 277　Pages\Sales\EbImport.cshtml.cs を作る
+    - 手順 278　Pages\Sales\InvoiceEdit.cshtml を作る
+    - 手順 279　Pages\Sales\InvoiceEdit.cshtml.cs を作る
+    - 手順 280　Pages\Sales\InvoiceIssue.cshtml を作る
+    - 手順 281　Pages\Sales\InvoiceIssue.cshtml.cs を作る
+    - 手順 282　Pages\Sales\Invoices.cshtml を作る
+    - 手順 283　Pages\Sales\Invoices.cshtml.cs を作る
+    - 手順 284　Pages\Sales\ProductEdit.cshtml を作る
+    - 手順 285　Pages\Sales\ProductEdit.cshtml.cs を作る
+    - 手順 286　Pages\Sales\Products.cshtml を作る
+    - 手順 287　Pages\Sales\Products.cshtml.cs を作る
+    - 手順 288　Pages\Sales\Profit.cshtml を作る
+    - 手順 289　Pages\Sales\Profit.cshtml.cs を作る
+    - 手順 290　Pages\Sales\QuotationEdit.cshtml を作る
+    - 手順 291　Pages\Sales\QuotationEdit.cshtml.cs を作る
+    - 手順 292　Pages\Sales\Quotations.cshtml を作る
+    - 手順 293　Pages\Sales\Quotations.cshtml.cs を作る
+    - 手順 294　Pages\Sales\ReceiptEdit.cshtml を作る
+    - 手順 295　Pages\Sales\ReceiptEdit.cshtml.cs を作る
+    - 手順 296　Pages\Sales\Receipts.cshtml を作る
+    - 手順 297　Pages\Sales\Receipts.cshtml.cs を作る
+    - 手順 298　Pages\Spa\SalesPlan.cshtml を作る
+    - 手順 299　Pages\Spa\SalesPlan.cshtml.cs を作る
+    - 手順 300　Pages\Spa\SellThrough.cshtml を作る
+    - 手順 301　Pages\Spa\SellThrough.cshtml.cs を作る
+    - 手順 302　Pages\Spa\Stores.cshtml を作る
+    - 手順 303　Pages\Spa\Stores.cshtml.cs を作る
+    - 手順 304　Pages\System\Cluster.cshtml を作る
+    - 手順 305　Pages\System\Cluster.cshtml.cs を作る
+    - 手順 306　Pages\System\DbLoad.cshtml を作る
+    - 手順 307　Pages\System\DbLoad.cshtml.cs を作る
+    - 手順 308　Pages\System\DbUsage.cshtml を作る
+    - 手順 309　Pages\System\DbUsage.cshtml.cs を作る
+    - 手順 310　Pages\System\DemoData.cshtml を作る
+    - 手順 311　Pages\System\DemoData.cshtml.cs を作る
+    - 手順 312　Pages\Tasks\Assign.cshtml を作る
+    - 手順 313　Pages\Tasks\Assign.cshtml.cs を作る
+    - 手順 314　Pages\Tasks\Edit.cshtml を作る
+    - 手順 315　Pages\Tasks\Edit.cshtml.cs を作る
+    - 手順 316　Pages\Tasks\Index.cshtml を作る
+    - 手順 317　Pages\Tasks\Index.cshtml.cs を作る
+    - 手順 318　Pages\Tasks\Progress.cshtml を作る
+    - 手順 319　Pages\Tasks\Progress.cshtml.cs を作る
+- **第 9 章　起動処理（Program.cs）を作る**
+    - 手順 320　この章で作るファイル（1 件）
+    - 手順 321　Program.cs を作る
+- **第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）**
+    - 手順 322　何が自動で作られるのかを知る 〔自動生成〕
+    - 手順 323　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
+- **第 11 章　ビルドする**
+    - 手順 324　ソリューション全体をビルドする
+    - 手順 325　ビルドエラーが出たときの読み方
+- **第 12 章　実行してブラウザーで確かめる**
+    - 手順 326　実行する（F5）
+    - 手順 327　画面ごとの動作確認（125 ページ）
+    - 手順 328　うまく動かないときの調べ方
+- **第 13 章　用語集**
+    - 手順 329　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
+    - 手順 330　VS操作（4 語）
+    - 手順 331　言語文法（25 語）
+    - 手順 332　.NET（6 語）
+    - 手順 333　SQL（1 語）
+    - 手順 334　設計（2 語）
+    - 手順 335　ASP.NET（13 語）
 
 ---
 
@@ -387,18 +385,17 @@
 
 　 1. 設定ファイル　（2 ファイル）
 　 2. データの形（モデル）　（2 ファイル）
-　 3. その他　（2 ファイル）
-　 4. 画面の部品・土台　（47 ファイル）
-　 5. 画面（フォーム）　（250 ファイル）
-　 6. 起動処理　（1 ファイル）
-　 7. ドキュメント　（7 ファイル）
+　 3. 画面の部品・土台　（49 ファイル）
+　 4. 画面（フォーム）　（250 ファイル）
+　 5. 起動処理　（1 ファイル）
+　 6. ドキュメント　（7 ファイル）
 
 
 ### 手順 2　作業の流れ（章の一覧）
 
 **ねらい**　どの順番で進めるかを確認する。上から順に進めれば、作った時点で必ず動く状態になる。
 
-全部で 14 章 / 336 手順です。
+全部で 13 章 / 335 手順です。
 
 第 1 章　この手順書で作るもの　（手順 1 〜 3 / 3 手順）
 第 2 章　開発環境を用意する　（手順 4 〜 6 / 3 手順）
@@ -406,14 +403,13 @@
 第 4 章　フォルダーを作る　（手順 12 〜 12 / 1 手順）
 第 5 章　設定ファイルを作る　（手順 13 〜 15 / 3 手順）
 第 6 章　データの形（モデル）を作る　（手順 16 〜 18 / 3 手順）
-第 7 章　そのほかのファイルを作る　（手順 19 〜 21 / 3 手順）
-第 8 章　画面の土台（レイアウト・静的ファイル）を作る　（手順 22 〜 69 / 48 手順）
-第 9 章　画面（Razor ページ）を作る　（手順 70 〜 320 / 251 手順）
-第 10 章　起動処理（Program.cs）を作る　（手順 321 〜 322 / 2 手順）
-第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 323 〜 324 / 2 手順）
-第 12 章　ビルドする　（手順 325 〜 326 / 2 手順）
-第 13 章　実行してブラウザーで確かめる　（手順 327 〜 329 / 3 手順）
-第 14 章　用語集　（手順 330 〜 336 / 7 手順）
+第 7 章　画面の土台（レイアウト・静的ファイル）を作る　（手順 19 〜 68 / 50 手順）
+第 8 章　画面（Razor ページ）を作る　（手順 69 〜 319 / 251 手順）
+第 9 章　起動処理（Program.cs）を作る　（手順 320 〜 321 / 2 手順）
+第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 322 〜 323 / 2 手順）
+第 11 章　ビルドする　（手順 324 〜 325 / 2 手順）
+第 12 章　実行してブラウザーで確かめる　（手順 326 〜 328 / 3 手順）
+第 13 章　用語集　（手順 329 〜 335 / 7 手順）
 
 ※ 章はこの順に進める前提で書いています。飛ばすと、参照先が無くてビルドできない状態になります。
 
@@ -760,8 +756,8 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
 ・Pages\Group　… 画面（フォーム）（14 ファイル）
 ・Pages\Hr　… 画面（フォーム）／画面の部品・土台（21 ファイル）
 ・Pages\Manufacturing　… 画面（フォーム）／画面の部品・土台（26 ファイル）
-・Pages\Procurement　… 画面（フォーム）／その他／画面の部品・土台（21 ファイル）
-・Pages\Reports　… 画面（フォーム）／画面の部品・土台／その他（19 ファイル）
+・Pages\Procurement　… 画面（フォーム）／画面の部品・土台（21 ファイル）
+・Pages\Reports　… 画面（フォーム）／画面の部品・土台（19 ファイル）
 ・Pages\Sales　… 画面（フォーム）／画面の部品・土台（31 ファイル）
 ・Pages\Shared　… 画面の部品・土台（6 ファイル）
 ・Pages\Spa　… 画面（フォーム）／画面の部品・土台（7 ファイル）
@@ -1166,231 +1162,9 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-## 第 7 章　そのほかのファイルを作る
+## 第 7 章　画面の土台（レイアウト・静的ファイル）を作る
 
-### 手順 19　この章で作るファイル（2 件）
-
-**ねらい**　残りのファイルを用意する。
-
-・Pages\Procurement\RowAttrs.cs
-　　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
-・Pages\Reports\SlipLinks.cs
-　　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
-
-
-### 手順 20　Pages\Procurement\RowAttrs.cs を作る
-
-**ねらい**　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
-
-**対象ファイル**　`Pages\Procurement\RowAttrs.cs`
-
-■ なぜ、この順番で作るのか
-このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは Edi.cshtml.cs、Orders.cshtml.cs、Quotations.cshtml.cs、_RowAttrs.cshtml から使われます。
-
-■ 追加のしかた
-テンプレート: クラス　（[C#] > [コード] > [クラス]）
-置き場所: Pages\Procurement
-ファイル名: RowAttrs.cs
-行数: 29 行
-
-**Visual Studio での操作**
-
-1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Procurement フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
-2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
-3. [名前] に RowAttrs.cs と入力して [追加] を押す。
-4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
-5. Ctrl+S で保存する。
-    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
-
-**入力するコード**
-
-```csharp
-namespace ExpenseAccounting.Web.Pages.Procurement;
-
-/// <summary>
-/// 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。
-///
-/// WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた
-/// (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。
-/// Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。
-/// ボタン側は <c>data-row-attrs="confirm=del;prompt=adopt"</c> のように「属性名=値のキー」を並べる。
-/// 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
-/// </summary>
-public sealed class RowAttrs
-{
-    public RowAttrs(string gridId) { GridId = gridId; }
-
-    public string GridId { get; }
-
-    /// <summary>行のキー → (値のキー → 値)。</summary>
-    public Dictionary<string, Dictionary<string, object?>> Rows { get; } = new();
-
-    public RowAttrs Set(object key, string name, object? value)
-    {
-        var k = key.ToString() ?? "";
-        if (!Rows.TryGetValue(k, out var d)) Rows[k] = d = new();
-        d[name] = value;
-        return this;
-    }
-}
-```
-
-**コードの解説**
-
-■ このファイルの役割
-Pages\Procurement\RowAttrs.cs は「その他」にあたるソースコードです。 クラス RowAttrs を 1 つ宣言しています。 役割は「一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。」です。
-
-■ 名前空間
-namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
-
-■ 宣言している型
-● クラス RowAttrs
-　目的: 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
-　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 12 行目 〜 28 行目
-　メンバー: コンストラクター 1 件、メソッド 1 件、プロパティ 2 件
-　　- コンストラクター RowAttrs（14 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ GridId（16 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Rows（19 行目）… 行のキー → (値のキー → 値)。
-　　- メソッド Set（21 行目）… この型が提供する処理
-
-■ 行ごとの読み進め方
-・12 〜 28 行目: クラス RowAttrs … 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
-・14 行目: コンストラクター RowAttrs … この型を new したときに 1 回だけ動く初期化処理
-・16 行目: プロパティ GridId … この型が持つ値の出し入れ口
-・19 行目: プロパティ Rows … 行のキー → (値のキー → 値)。
-・21 〜 27 行目: メソッド Set … この型が提供する処理
-
-■ このファイルに出てくる C# の書き方
-・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
-・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
-・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
-・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
-・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
-・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
-
-**確認**
-
-- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: RowAttrs。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
-
-**つまずきやすい点**
-
-- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
-
-
-### 手順 21　Pages\Reports\SlipLinks.cs を作る
-
-**ねらい**　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
-
-**対象ファイル**　`Pages\Reports\SlipLinks.cs`
-
-■ なぜ、この順番で作るのか
-まだ作っていない ReceiptEdit.cshtml.cs、FeatureRoutes.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
-逆に、このファイルは DetailDrill.cshtml.cs、DetailSearch.cshtml.cs から使われます。
-
-■ 追加のしかた
-テンプレート: クラス　（[C#] > [コード] > [クラス]）
-置き場所: Pages\Reports
-ファイル名: SlipLinks.cs
-行数: 30 行
-
-**Visual Studio での操作**
-
-1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Reports フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
-2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
-3. [名前] に SlipLinks.cs と入力して [追加] を押す。
-4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
-5. Ctrl+S で保存する。
-    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
-
-**入力するコード**
-
-```csharp
-namespace ExpenseAccounting.Web.Pages.Reports;
-
-/// <summary>
-/// 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。
-/// 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
-/// </summary>
-public static class SlipLinks
-{
-    /// <summary>元伝票の画面の URL。開く画面が無い種類は null。</summary>
-    public static string? For(DetailRow r, string returnUrl)
-    {
-        var back = Uri.EscapeDataString(returnUrl);
-        return r.SourceType switch
-        {
-            Codes.SrcJournal => $"/Accounting/Voucher?id={r.SourceId}&returnUrl={back}",
-            Codes.SrcExpense => $"/Expense/Detail?id={r.SourceId}&returnUrl={back}",
-            Codes.SrcInvoice => $"/Sales/InvoiceEdit?id={r.SourceId}&returnUrl={back}",
-            Codes.SrcOrder => $"/Procurement/OrderEdit?id={r.SourceId}&returnUrl={back}",
-            Codes.SrcReceipt => $"/Sales/ReceiptEdit?id={r.SourceId}&returnUrl={back}",
-            /* 支払・手形は 1 件を開く画面の URL が決まっていないので、一覧の画面へ */
-            Codes.SrcPayment => FeatureRoutes.PathOf(Codes.Features.AccPayable),
-            Codes.SrcNote => FeatureRoutes.PathOf(Codes.Features.FinNote),
-            _ => null,
-        };
-    }
-
-    /// <summary>行のキー (種類・伝票・明細で一意にする)。</summary>
-    public static string KeyOf(DetailRow r) => $"{r.SourceType}:{r.SourceId}:{r.LineId}";
-}
-```
-
-**コードの解説**
-
-■ このファイルの役割
-Pages\Reports\SlipLinks.cs は「その他」にあたるソースコードです。 クラス SlipLinks を 1 つ宣言しています。 役割は「明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。」です。
-
-■ 名前空間
-namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
-
-■ 宣言している型
-● クラス SlipLinks
-　目的: 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
-　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 7 行目 〜 29 行目
-　メンバー: メソッド 2 件
-　　- メソッド For（10 行目）… 元伝票の画面の URL。開く画面が無い種類は null。
-　　- メソッド KeyOf（28 行目）… 行のキー (種類・伝票・明細で一意にする)。
-
-■ 行ごとの読み進め方
-・7 〜 29 行目: クラス SlipLinks … 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
-・10 〜 25 行目: メソッド For … 元伝票の画面の URL。開く画面が無い種類は null。
-・28 行目: メソッド KeyOf … 行のキー (種類・伝票・明細で一意にする)。
-
-■ このファイルに出てくる C# の書き方
-・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
-・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
-・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
-・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
-・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
-・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
-・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
-・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
-
-■ このファイルが使っている、自分で作った型
-・FeatureRoutes（Infrastructure\FeatureRoutes.cs）
-・DetailRow（Pages\Sales\ReceiptEdit.cshtml.cs）
-これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
-
-**確認**
-
-- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: SlipLinks。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: DetailRow、FeatureRoutes
-
-**つまずきやすい点**
-
-- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
-
-
-## 第 8 章　画面の土台（レイアウト・静的ファイル）を作る
-
-### 手順 22　この章で作るファイル（47 件）
+### 手順 19　この章で作るファイル（49 件）
 
 **ねらい**　全ページ共通の枠（レイアウト）と、そのまま配られる静的ファイルを用意する。
 
@@ -1450,6 +1224,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Manufacturing.PlanEditModel.LineInput Line, List<Product> Products)
 ・Pages\Manufacturing\_SubcontractLine.cshtml
 　　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Manufacturing.SubcontractEditModel.LineInput Line, List<Product> Products)
+・Pages\Procurement\RowAttrs.cs
+　　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
 ・Pages\Procurement\_EdiField.cshtml
 　　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiFieldRow
 ・Pages\Procurement\_OrderLine.cshtml
@@ -1460,6 +1236,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.RowAttrs
 ・Pages\Reports\LayoutEditorBase.cs
 　　クラス LayoutEditorBase、クラス ColInput — 帳票レイアウトの設定 (WinForms 版 Controls/ReportLayoutEditor)。 左に列の一覧 (出す / 出さない・順・見出し・幅・寄せ・書式・合計)、 右に用紙の設定を置く。どちらも画面の中だけで完結し、 保存するまでデータベースには触らない。 この部品を、帳票の画面から開くページ (/Reports/LayoutEdit : WinForms 版 ReportLayoutForm) と、 メニューの「帳票レイアウト設定」(/Reports/Layout : WinForms 版 ReportLayoutView) の両方で使う。 Web 版では、編集中の内容はフォームに持ち、[保存] [この設定を削除] [既定に戻す] [見本を印刷プレビュー] のときだけサーバーへ送る。列の上下移動・全部出す/隠す・幅を用紙に合わせる・幅の合計の表示は 画面の中 (JavaScript) で WinForms 版と同じ計算をする。
+・Pages\Reports\SlipLinks.cs
+　　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
 ・Pages\Reports\_LayoutEditor.cshtml
 　　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutEditorBase — タグヘルパー 1 種
 ・Pages\Sales\_EbField.cshtml
@@ -1490,7 +1268,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　関数 selectRow、関数 selectedRow、関数 sortBy ほか 10 件
 
 
-### 手順 23　Infrastructure\ChartSvg.cs を作る
+### 手順 20　Infrastructure\ChartSvg.cs を作る
 
 **ねらい**　列挙型 ChartKind、クラス ChartSeries、クラス ChartSvg — グラフの種類。WinForms 版の ChartKind と同じ。
 
@@ -2044,7 +1822,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 24　Infrastructure\KikanSession.cs を作る
+### 手順 21　Infrastructure\KikanSession.cs を作る
 
 **ねらい**　クラス KikanSession — 1 回の要求 (リクエスト) の間だけ使う、業務サービスの入れ物。 WinForms 版の Session と同じ組み立てをする。違いは寿命だけで、 WinForms 版は起動中ずっと 1 つを使い回すが、Web 版は要求のたびに Cookie に入っている「会社コード」と「利用者 ID」から作り直す。 こうすると、利用者の無効化・権限の変更が次の要求からすぐ効く。 サービスは会社のデータベースを指す  を受け取るだけの軽い オブジェクトなので、要求ごとに作っても負担にならない。
 
@@ -2516,7 +2294,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 25　Infrastructure\EdiSchedulerService.cs を作る
+### 手順 22　Infrastructure\EdiSchedulerService.cs を作る
 
 **ねらい**　クラス EdiSchedulerService — EDI 連携のスケジュール実行。WinForms 版の MainForm にあった 1 分ごとのタイマーに当たる。 会社ごとに  を呼ぶ。実行対象は DB 側で UPDATE TOP(1) ... OUTPUT により 1 件ずつ確保するので、WinForms 版や EdiRunner が 同時に動いていても二重に処理しない。 失敗しても止めない (次の 1 分でまた見る)。結果は最後の状態として持ち、画面の下端に出す。
 
@@ -2688,7 +2466,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 26　Infrastructure\Settings.cs を作る
+### 手順 23　Infrastructure\Settings.cs を作る
 
 **ねらい**　クラス WebSettings、クラス KikanSettings — Web 版だけの設定 (appsettings.json の "web" セクション)。 業務の設定 (接続先など) は WinForms 版と同じ形で "kikan" セクションに置く。
 
@@ -2841,7 +2619,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 27　Infrastructure\EntraAuth.cs を作る
+### 手順 24　Infrastructure\EntraAuth.cs を作る
 
 **ねらい**　クラス EntraAuth — ログインの確定 (Cookie の発行) と、Entra ID の受け口。
 
@@ -2999,7 +2777,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 28　Infrastructure\EvidenceBox.cs を作る
+### 手順 25　Infrastructure\EvidenceBox.cs を作る
 
 **ねらい**　レコード EvidenceBox — _Evidence (証憑の一覧と操作) に渡すもの。 EvidenceSource の値 (EXPENSE_REQUEST など)。 申請・見積などの ID。 追加・登録解除をさせない (詳細画面・編集できない状態)。 操作のあとに戻る画面。
 
@@ -3069,7 +2847,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 29　Infrastructure\EvidenceUpload.cs を作る
+### 手順 26　Infrastructure\EvidenceUpload.cs を作る
 
 **ねらい**　クラス EvidenceUpload — ブラウザから送られた証憑ファイルを EvidenceService に渡す。 EvidenceService.Register はファイルのパスを受け取る作り (WinForms 版はローカルのファイルを選ぶ) なので、 いったん一時フォルダに元の名前で置いてから「保管フォルダへ取込 (COPY)」で登録し、一時ファイルは消す。 登録後のファイル名・SHA-256・保管場所は WinForms 版で添付したものと同じ規則になる。
 
@@ -3172,7 +2950,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 30　Infrastructure\FeatureRoutes.cs を作る
+### 手順 27　Infrastructure\FeatureRoutes.cs を作る
 
 **ねらい**　クラス FeatureRoutes — 機能キー (m_feature.FeatureKey) と画面の URL の対応。 WinForms 版の MainForm.CreateView に当たる。メニューはここを引いて作るので、 画面を足したらここに 1 行足す。対応が無い機能はメニューに出さない (押しても何も起きないボタンを作らないため)。
 
@@ -3350,7 +3128,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 31　Infrastructure\GridModel.cs を作る
+### 手順 28　Infrastructure\GridModel.cs を作る
 
 **ねらい**　列挙型 GridKind、クラス GridColumn、クラス GridRow ほか 1 件 — 列の値の出し方。
 
@@ -3681,7 +3459,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 32　Infrastructure\ReportExport.cs を作る
+### 手順 29　Infrastructure\ReportExport.cs を作る
 
 **ねらい**　レコード PrintModel、クラス ReportExport — 印刷用の文書に渡すもの。
 
@@ -3854,7 +3632,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 33　Infrastructure\KikanPageModel.cs を作る
+### 手順 30　Infrastructure\KikanPageModel.cs を作る
 
 **ねらい**　クラス FeatureAttribute、クラス AnonymousPageAttribute、レコード ReportSource ほか 1 件
 
@@ -4225,7 +4003,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 34　Infrastructure\KikanPageFilter.cs を作る
+### 手順 31　Infrastructure\KikanPageFilter.cs を作る
 
 **ねらい**　クラス KikanPageFilter — すべての画面の前に動く。 1. Cookie から会社と利用者を復元する (無効化された利用者はここで締め出す) 2. 画面の [Feature] と、利用者に見えている機能 (m_feature × m_user_feature) を突き合わせる
 
@@ -4370,7 +4148,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 35　Infrastructure\ReportButtons.cs を作る
+### 手順 32　Infrastructure\ReportButtons.cs を作る
 
 **ねらい**　レコード ReportButtons — _ReportButtons に渡すもの。 帳票の種類 (ReportCatalog のキー)。レイアウト画面を開くのに使う。 1 つの画面に表が複数あるとき、どの表か (GetReport の引数になる)。
 
@@ -4439,7 +4217,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 36　Infrastructure\StatusBar.cs を作る
+### 手順 33　Infrastructure\StatusBar.cs を作る
 
 **ねらい**　クラス StatusBar — 画面下端の状態表示。WinForms 版 MainForm.UpdateStatus と同じ内容。
 
@@ -4559,7 +4337,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 37　Pages\Accounting\AccountingUi.cs を作る
+### 手順 34　Pages\Accounting\AccountingUi.cs を作る
 
 **ねらい**　レコード CodeItem、クラス AccountingUi — コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
 
@@ -4753,7 +4531,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 38　Pages\Accounting\_CheckGrid.cshtml を作る
+### 手順 35　Pages\Accounting\_CheckGrid.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル GridModel
 
@@ -4922,7 +4700,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 39　Pages\Accounting\_CodePickerScript.cshtml を作る
+### 手順 36　Pages\Accounting\_CodePickerScript.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない）
 
@@ -5067,7 +4845,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 40　Pages\Accounting\_DueDetail.cshtml を作る
+### 手順 37　Pages\Accounting\_DueDetail.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Accounting.DueDetailView — タグヘルパー 1 種
 
@@ -5131,7 +4909,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 41　Pages\Approval\_CheckGrid.cshtml を作る
+### 手順 38　Pages\Approval\_CheckGrid.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル GridModel
 
@@ -5244,7 +5022,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 42　Pages\Bi\_BudgetLine.cshtml を作る
+### 手順 39　Pages\Bi\_BudgetLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Bi.BudgetLineRow
 
@@ -5337,7 +5115,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 43　Pages\Board\_TargetRow.cshtml を作る
+### 手順 40　Pages\Board\_TargetRow.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Board.TargetRow
 
@@ -5447,7 +5225,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 44　Pages\Construction\_BudgetLine.cshtml を作る
+### 手順 41　Pages\Construction\_BudgetLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Construction.ProjectBudgetModel.LineInput Line)
 
@@ -5531,7 +5309,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 45　Pages\Construction\_EstimateLine.cshtml を作る
+### 手順 42　Pages\Construction\_EstimateLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Construction.EstimateEditModel.LineInput Line)
 
@@ -5623,7 +5401,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 46　Pages\Construction\_JvMember.cshtml を作る
+### 手順 43　Pages\Construction\_JvMember.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Construction.JvMemberRow
 
@@ -5709,7 +5487,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 47　Pages\Expense\_ExpenseLine.cshtml を作る
+### 手順 44　Pages\Expense\_ExpenseLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Expense.ExpenseLineRow
 
@@ -5856,7 +5634,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 48　Pages\Hr\_PayRow.cshtml を作る
+### 手順 45　Pages\Hr\_PayRow.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Hr.PayRow
 
@@ -5946,7 +5724,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 49　Pages\Manufacturing\_PlanLine.cshtml を作る
+### 手順 46　Pages\Manufacturing\_PlanLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Manufacturing.PlanEditModel.LineInput Line, List<Product> Products)
 
@@ -6037,7 +5815,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 50　Pages\Manufacturing\_SubcontractLine.cshtml を作る
+### 手順 47　Pages\Manufacturing\_SubcontractLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル (string Key, ExpenseAccounting.Web.Pages.Manufacturing.SubcontractEditModel.LineInput Line, List<Product> Products)
 
@@ -6120,7 +5898,110 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 51　Pages\Procurement\_EdiField.cshtml を作る
+### 手順 48　Pages\Procurement\RowAttrs.cs を作る
+
+**ねらい**　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
+
+**対象ファイル**　`Pages\Procurement\RowAttrs.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは Edi.cshtml.cs、Orders.cshtml.cs、Quotations.cshtml.cs、_RowAttrs.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: Pages\Procurement
+ファイル名: RowAttrs.cs
+行数: 29 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Procurement フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に RowAttrs.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+namespace ExpenseAccounting.Web.Pages.Procurement;
+
+/// <summary>
+/// 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。
+///
+/// WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた
+/// (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。
+/// Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。
+/// ボタン側は <c>data-row-attrs="confirm=del;prompt=adopt"</c> のように「属性名=値のキー」を並べる。
+/// 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
+/// </summary>
+public sealed class RowAttrs
+{
+    public RowAttrs(string gridId) { GridId = gridId; }
+
+    public string GridId { get; }
+
+    /// <summary>行のキー → (値のキー → 値)。</summary>
+    public Dictionary<string, Dictionary<string, object?>> Rows { get; } = new();
+
+    public RowAttrs Set(object key, string name, object? value)
+    {
+        var k = key.ToString() ?? "";
+        if (!Rows.TryGetValue(k, out var d)) Rows[k] = d = new();
+        d[name] = value;
+        return this;
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Procurement\RowAttrs.cs は「画面の部品・土台」にあたるソースコードです。 クラス RowAttrs を 1 つ宣言しています。 役割は「一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。」です。
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス RowAttrs
+　目的: 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 12 行目 〜 28 行目
+　メンバー: コンストラクター 1 件、メソッド 1 件、プロパティ 2 件
+　　- コンストラクター RowAttrs（14 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ GridId（16 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Rows（19 行目）… 行のキー → (値のキー → 値)。
+　　- メソッド Set（21 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・12 〜 28 行目: クラス RowAttrs … 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
+・14 行目: コンストラクター RowAttrs … この型を new したときに 1 回だけ動く初期化処理
+・16 行目: プロパティ GridId … この型が持つ値の出し入れ口
+・19 行目: プロパティ Rows … 行のキー → (値のキー → 値)。
+・21 〜 27 行目: メソッド Set … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: RowAttrs。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 49　Pages\Procurement\_EdiField.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiFieldRow
 
@@ -6226,7 +6107,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 52　Pages\Procurement\_OrderLine.cshtml を作る
+### 手順 50　Pages\Procurement\_OrderLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.OrderLineRow
 
@@ -6322,7 +6203,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 53　Pages\Procurement\_QuotationLine.cshtml を作る
+### 手順 51　Pages\Procurement\_QuotationLine.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.QuotationLineRow
 
@@ -6410,7 +6291,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 54　Pages\Procurement\_RowAttrs.cshtml を作る
+### 手順 52　Pages\Procurement\_RowAttrs.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Procurement.RowAttrs
 
@@ -6495,7 +6376,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 55　Pages\Reports\LayoutEditorBase.cs を作る
+### 手順 53　Pages\Reports\LayoutEditorBase.cs を作る
 
 **ねらい**　クラス LayoutEditorBase、クラス ColInput — 帳票レイアウトの設定 (WinForms 版 Controls/ReportLayoutEditor)。 左に列の一覧 (出す / 出さない・順・見出し・幅・寄せ・書式・合計)、 右に用紙の設定を置く。どちらも画面の中だけで完結し、 保存するまでデータベースには触らない。 この部品を、帳票の画面から開くページ (/Reports/LayoutEdit : WinForms 版 ReportLayoutForm) と、 メニューの「帳票レイアウト設定」(/Reports/Layout : WinForms 版 ReportLayoutView) の両方で使う。 Web 版では、編集中の内容はフォームに持ち、[保存] [この設定を削除] [既定に戻す] [見本を印刷プレビュー] のときだけサーバーへ送る。列の上下移動・全部出す/隠す・幅を用紙に合わせる・幅の合計の表示は 画面の中 (JavaScript) で WinForms 版と同じ計算をする。
 
@@ -7041,7 +6922,115 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 56　Pages\Reports\_LayoutEditor.cshtml を作る
+### 手順 54　Pages\Reports\SlipLinks.cs を作る
+
+**ねらい**　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
+
+**対象ファイル**　`Pages\Reports\SlipLinks.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った FeatureRoutes.cs を使います。
+まだ作っていない ReceiptEdit.cshtml.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
+逆に、このファイルは DetailDrill.cshtml.cs、DetailSearch.cshtml.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: Pages\Reports
+ファイル名: SlipLinks.cs
+行数: 30 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Reports フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に SlipLinks.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+namespace ExpenseAccounting.Web.Pages.Reports;
+
+/// <summary>
+/// 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。
+/// 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
+/// </summary>
+public static class SlipLinks
+{
+    /// <summary>元伝票の画面の URL。開く画面が無い種類は null。</summary>
+    public static string? For(DetailRow r, string returnUrl)
+    {
+        var back = Uri.EscapeDataString(returnUrl);
+        return r.SourceType switch
+        {
+            Codes.SrcJournal => $"/Accounting/Voucher?id={r.SourceId}&returnUrl={back}",
+            Codes.SrcExpense => $"/Expense/Detail?id={r.SourceId}&returnUrl={back}",
+            Codes.SrcInvoice => $"/Sales/InvoiceEdit?id={r.SourceId}&returnUrl={back}",
+            Codes.SrcOrder => $"/Procurement/OrderEdit?id={r.SourceId}&returnUrl={back}",
+            Codes.SrcReceipt => $"/Sales/ReceiptEdit?id={r.SourceId}&returnUrl={back}",
+            /* 支払・手形は 1 件を開く画面の URL が決まっていないので、一覧の画面へ */
+            Codes.SrcPayment => FeatureRoutes.PathOf(Codes.Features.AccPayable),
+            Codes.SrcNote => FeatureRoutes.PathOf(Codes.Features.FinNote),
+            _ => null,
+        };
+    }
+
+    /// <summary>行のキー (種類・伝票・明細で一意にする)。</summary>
+    public static string KeyOf(DetailRow r) => $"{r.SourceType}:{r.SourceId}:{r.LineId}";
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Reports\SlipLinks.cs は「画面の部品・土台」にあたるソースコードです。 クラス SlipLinks を 1 つ宣言しています。 役割は「明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。」です。
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス SlipLinks
+　目的: 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 7 行目 〜 29 行目
+　メンバー: メソッド 2 件
+　　- メソッド For（10 行目）… 元伝票の画面の URL。開く画面が無い種類は null。
+　　- メソッド KeyOf（28 行目）… 行のキー (種類・伝票・明細で一意にする)。
+
+■ 行ごとの読み進め方
+・7 〜 29 行目: クラス SlipLinks … 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
+・10 〜 25 行目: メソッド For … 元伝票の画面の URL。開く画面が無い種類は null。
+・28 行目: メソッド KeyOf … 行のキー (種類・伝票・明細で一意にする)。
+
+■ このファイルに出てくる C# の書き方
+・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・FeatureRoutes（Infrastructure\FeatureRoutes.cs）
+・DetailRow（Pages\Sales\ReceiptEdit.cshtml.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: SlipLinks。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: DetailRow
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 55　Pages\Reports\_LayoutEditor.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutEditorBase — タグヘルパー 1 種
 
@@ -7391,7 +7380,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 57　Pages\Sales\_EbField.cshtml を作る
+### 手順 56　Pages\Sales\_EbField.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ExpenseAccounting.Web.Pages.Sales.EbFieldRow
 
@@ -7503,7 +7492,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 58　Pages\Shared\_Evidence.cshtml を作る
+### 手順 57　Pages\Shared\_Evidence.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル EvidenceBox — @inject 1 件 — タグヘルパー 2 種
 
@@ -7653,7 +7642,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 59　Pages\Shared\_Flash.cshtml を作る
+### 手順 58　Pages\Shared\_Flash.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない）
 
@@ -7728,7 +7717,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 60　Pages\Shared\_Grid.cshtml を作る
+### 手順 59　Pages\Shared\_Grid.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル GridModel
 
@@ -7852,7 +7841,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 61　Pages\Shared\_Layout.cshtml を作る
+### 手順 60　Pages\Shared\_Layout.cshtml を作る
 
 **ねらい**　全ページ共通の枠（ヘッダー・メニュー・読み込む CSS / JS） — @inject 1 件 — タグヘルパー 2 種
 
@@ -8033,7 +8022,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 62　Pages\Shared\_PrintReport.cshtml を作る
+### 手順 61　Pages\Shared\_PrintReport.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル PrintModel
 
@@ -8214,7 +8203,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 63　Pages\Shared\_ReportButtons.cshtml を作る
+### 手順 62　Pages\Shared\_ReportButtons.cshtml を作る
 
 **ねらい**　画面の土台（直接 URL では開かない） — モデル ReportButtons
 
@@ -8288,7 +8277,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 64　Pages\Spa\_ViewImports.cshtml を作る
+### 手順 63　Pages\Spa\_ViewImports.cshtml を作る
 
 **ねらい**　全ページ共通の @using とタグヘルパーの登録
 
@@ -8337,7 +8326,7 @@ else
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 65　Pages\System\_ViewImports.cshtml を作る
+### 手順 64　Pages\System\_ViewImports.cshtml を作る
 
 **ねらい**　全ページ共通の @using とタグヘルパーの登録
 
@@ -8395,7 +8384,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 66　Pages\_ViewImports.cshtml を作る
+### 手順 65　Pages\_ViewImports.cshtml を作る
 
 **ねらい**　全ページ共通の @using とタグヘルパーの登録
 
@@ -8453,7 +8442,7 @@ else
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 67　Pages\_ViewStart.cshtml を作る
+### 手順 66　Pages\_ViewStart.cshtml を作る
 
 **ねらい**　全ページに適用するレイアウトの指定
 
@@ -8504,7 +8493,7 @@ else
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 68　wwwroot\css\site.css を作る
+### 手順 67　wwwroot\css\site.css を作る
 
 **ねらい**　静的ファイル（wwwroot）
 
@@ -8881,7 +8870,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 69　wwwroot\js\site.js を作る
+### 手順 68　wwwroot\js\site.js を作る
 
 **ねらい**　関数 selectRow、関数 selectedRow、関数 sortBy ほか 10 件
 
@@ -9270,9 +9259,9 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-## 第 9 章　画面（Razor ページ）を作る
+## 第 8 章　画面（Razor ページ）を作る
 
-### 手順 70　この章で作るファイル（125 件）
+### 手順 69　この章で作るファイル（125 件）
 
 **ねらい**　ブラウザーで開く画面を作る。1 ページは .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組。
 
@@ -9528,7 +9517,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.ProgressModel — セクション Scripts — タグヘルパー 1 種
 
 
-### 手順 71　Pages\Accounting\DueSchedule.cshtml を作る
+### 手順 70　Pages\Accounting\DueSchedule.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.DueScheduleModel — セクション Scripts — タグヘルパー 2 種
 
@@ -9718,7 +9707,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 72　Pages\Accounting\DueSchedule.cshtml.cs を作る
+### 手順 71　Pages\Accounting\DueSchedule.cshtml.cs を作る
 
 **ねらい**　レコード DueDetailView、クラス DueScheduleModel — 内訳の表と、その見出し (_DueDetail に渡す)。
 
@@ -10139,7 +10128,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 73　Pages\Accounting\JournalEdit.cshtml を作る
+### 手順 72　Pages\Accounting\JournalEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -10435,7 +10424,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 74　Pages\Accounting\JournalEdit.cshtml.cs を作る
+### 手順 73　Pages\Accounting\JournalEdit.cshtml.cs を作る
 
 **ねらい**　クラス JournalEditModel、クラス LineInput
 
@@ -10801,7 +10790,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 75　Pages\Accounting\Journalize.cshtml を作る
+### 手順 74　Pages\Accounting\Journalize.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalizeModel — セクション Scripts — タグヘルパー 3 種
 
@@ -10953,7 +10942,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 76　Pages\Accounting\Journalize.cshtml.cs を作る
+### 手順 75　Pages\Accounting\Journalize.cshtml.cs を作る
 
 **ねらい**　クラス JournalizeModel
 
@@ -11264,7 +11253,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 77　Pages\Accounting\JournalPreview.cshtml を作る
+### 手順 76　Pages\Accounting\JournalPreview.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalPreviewModel — タグヘルパー 2 種
 
@@ -11359,7 +11348,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 78　Pages\Accounting\JournalPreview.cshtml.cs を作る
+### 手順 77　Pages\Accounting\JournalPreview.cshtml.cs を作る
 
 **ねらい**　クラス JournalPreviewModel
 
@@ -11549,7 +11538,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 79　Pages\Accounting\Journals.cshtml を作る
+### 手順 78　Pages\Accounting\Journals.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalsModel — セクション Scripts — タグヘルパー 3 種
 
@@ -11744,7 +11733,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 80　Pages\Accounting\Journals.cshtml.cs を作る
+### 手順 79　Pages\Accounting\Journals.cshtml.cs を作る
 
 **ねらい**　クラス JournalsModel
 
@@ -12100,7 +12089,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 81　Pages\Accounting\NoteAction.cshtml を作る
+### 手順 80　Pages\Accounting\NoteAction.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteActionModel — セクション Scripts — タグヘルパー 1 種
 
@@ -12269,7 +12258,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 82　Pages\Accounting\NoteAction.cshtml.cs を作る
+### 手順 81　Pages\Accounting\NoteAction.cshtml.cs を作る
 
 **ねらい**　クラス NoteActionModel、列挙型 ActionMode
 
@@ -12579,7 +12568,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 83　Pages\Accounting\NoteEdit.cshtml を作る
+### 手順 82　Pages\Accounting\NoteEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -12793,7 +12782,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 84　Pages\Accounting\NoteEdit.cshtml.cs を作る
+### 手順 83　Pages\Accounting\NoteEdit.cshtml.cs を作る
 
 **ねらい**　クラス NoteEditModel、クラス ApplyInput
 
@@ -13083,7 +13072,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 85　Pages\Accounting\Notes.cshtml を作る
+### 手順 84　Pages\Accounting\Notes.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NotesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -13266,7 +13255,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 86　Pages\Accounting\Notes.cshtml.cs を作る
+### 手順 85　Pages\Accounting\Notes.cshtml.cs を作る
 
 **ねらい**　クラス NotesModel
 
@@ -13568,7 +13557,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 87　Pages\Accounting\Opening.cshtml を作る
+### 手順 86　Pages\Accounting\Opening.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.OpeningModel — セクション Scripts — タグヘルパー 2 種
 
@@ -14077,7 +14066,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 88　Pages\Accounting\Opening.cshtml.cs を作る
+### 手順 87　Pages\Accounting\Opening.cshtml.cs を作る
 
 **ねらい**　クラス OpeningModel
 
@@ -14649,7 +14638,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 89　Pages\Accounting\Payables.cshtml を作る
+### 手順 88　Pages\Accounting\Payables.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.PayablesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -14898,7 +14887,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 90　Pages\Accounting\Payables.cshtml.cs を作る
+### 手順 89　Pages\Accounting\Payables.cshtml.cs を作る
 
 **ねらい**　クラス PayablesModel
 
@@ -15359,7 +15348,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 91　Pages\Accounting\Voucher.cshtml を作る
+### 手順 90　Pages\Accounting\Voucher.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.VoucherModel — セクション Head、Scripts — タグヘルパー 3 種
 
@@ -15795,7 +15784,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 92　Pages\Accounting\Voucher.cshtml.cs を作る
+### 手順 91　Pages\Accounting\Voucher.cshtml.cs を作る
 
 **ねらい**　クラス VoucherModel、クラス RowInput
 
@@ -16458,7 +16447,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 93　Pages\Admin\Audit.cshtml を作る
+### 手順 92　Pages\Admin\Audit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.AuditModel — タグヘルパー 2 種
 
@@ -16560,7 +16549,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 94　Pages\Admin\Audit.cshtml.cs を作る
+### 手順 93　Pages\Admin\Audit.cshtml.cs を作る
 
 **ねらい**　クラス AuditModel
 
@@ -16731,7 +16720,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 95　Pages\Admin\Master.cshtml を作る
+### 手順 94　Pages\Admin\Master.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.MasterModel — セクション Scripts — タグヘルパー 2 種
 
@@ -17039,7 +17028,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 96　Pages\Admin\Master.cshtml.cs を作る
+### 手順 95　Pages\Admin\Master.cshtml.cs を作る
 
 **ねらい**　クラス MasterModel
 
@@ -17663,7 +17652,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 97　Pages\Admin\MasterEdit.cshtml を作る
+### 手順 96　Pages\Admin\MasterEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.MasterEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -18090,7 +18079,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 98　Pages\Admin\MasterEdit.cshtml.cs を作る
+### 手順 97　Pages\Admin\MasterEdit.cshtml.cs を作る
 
 **ねらい**　クラス MasterEditModel、クラス UserInput、クラス DeptInput ほか 4 件
 
@@ -19071,7 +19060,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 99　Pages\Approval\Index.cshtml を作る
+### 手順 98　Pages\Approval\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Approval.IndexModel — セクション Scripts — タグヘルパー 2 種
 
@@ -19213,7 +19202,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 100　Pages\Approval\Index.cshtml.cs を作る
+### 手順 99　Pages\Approval\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -19436,7 +19425,7 @@ namespace ExpenseAccounting.Web.Pages.Approval … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 101　Pages\Bi\BudgetEdit.cshtml を作る
+### 手順 100　Pages\Bi\BudgetEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.BudgetEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -19653,7 +19642,7 @@ namespace ExpenseAccounting.Web.Pages.Approval … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 102　Pages\Bi\BudgetEdit.cshtml.cs を作る
+### 手順 101　Pages\Bi\BudgetEdit.cshtml.cs を作る
 
 **ねらい**　レコード BudgetLineRow、クラス BudgetEditModel、クラス LineInput — 予算の登録・編集 (WinForms 版 BudgetEditForm)。勘定科目ごとに 12 か月分を横に並べて入力する。 年額を入れて「12 か月へ均等割り」を押すと、各月へ配分する。 WinForms 版は表を直接編集し、セルを抜けるたびに行の合計を出し直した。 Web 版も表の中で直接入力し、合計は入力中に画面で出すほか、[再計算] と保存のときに サーバーで出し直す (保存するのはサーバーで組み立て直した明細)。 均等割りは行ごとのボタンにした (WinForms 版は選んだ行に対して 1 つのボタン)。 明細 1 行を描く部分ビュー (_BudgetLine) に渡すもの。
 
@@ -20134,7 +20123,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 103　Pages\Bi\Budgets.cshtml を作る
+### 手順 102　Pages\Bi\Budgets.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.BudgetsModel — セクション Scripts — タグヘルパー 2 種
 
@@ -20309,7 +20298,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 104　Pages\Bi\Budgets.cshtml.cs を作る
+### 手順 103　Pages\Bi\Budgets.cshtml.cs を作る
 
 **ねらい**　クラス BudgetsModel
 
@@ -20603,7 +20592,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 105　Pages\Bi\Dashboard.cshtml を作る
+### 手順 104　Pages\Bi\Dashboard.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.DashboardModel — セクション Head — タグヘルパー 1 種
 
@@ -20755,7 +20744,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 106　Pages\Bi\Dashboard.cshtml.cs を作る
+### 手順 105　Pages\Bi\Dashboard.cshtml.cs を作る
 
 **ねらい**　クラス DashboardModel、クラス CardView、クラス MetricData ほか 1 件
 
@@ -21215,7 +21204,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 107　Pages\Bi\DashboardLayout.cshtml を作る
+### 手順 106　Pages\Bi\DashboardLayout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.DashboardLayoutModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -21463,7 +21452,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 108　Pages\Bi\DashboardLayout.cshtml.cs を作る
+### 手順 107　Pages\Bi\DashboardLayout.cshtml.cs を作る
 
 **ねらい**　クラス DashboardLayoutModel、クラス CardInput
 
@@ -21890,7 +21879,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 109　Pages\Bi\Export.cshtml を作る
+### 手順 108　Pages\Bi\Export.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.ExportModel — セクション Scripts — タグヘルパー 2 種
 
@@ -22039,7 +22028,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 110　Pages\Bi\Export.cshtml.cs を作る
+### 手順 109　Pages\Bi\Export.cshtml.cs を作る
 
 **ねらい**　クラス ExportModel
 
@@ -22301,7 +22290,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 111　Pages\Bi\Management.cshtml を作る
+### 手順 110　Pages\Bi\Management.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.ManagementModel — タグヘルパー 1 種
 
@@ -22437,7 +22426,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 112　Pages\Bi\Management.cshtml.cs を作る
+### 手順 111　Pages\Bi\Management.cshtml.cs を作る
 
 **ねらい**　クラス ManagementModel
 
@@ -22714,7 +22703,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 113　Pages\Bi\Variance.cshtml を作る
+### 手順 112　Pages\Bi\Variance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.VarianceModel — セクション Head — タグヘルパー 1 種
 
@@ -22861,7 +22850,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 114　Pages\Bi\Variance.cshtml.cs を作る
+### 手順 113　Pages\Bi\Variance.cshtml.cs を作る
 
 **ねらい**　クラス VarianceModel
 
@@ -23099,7 +23088,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 115　Pages\Board\Edit.cshtml を作る
+### 手順 114　Pages\Board\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -23302,7 +23291,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 116　Pages\Board\Edit.cshtml.cs を作る
+### 手順 115　Pages\Board\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel、クラス TargetInput、レコード TargetRow
 
@@ -23713,7 +23702,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 117　Pages\Board\Index.cshtml を作る
+### 手順 116　Pages\Board\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.IndexModel — セクション Scripts — タグヘルパー 3 種
 
@@ -23886,7 +23875,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 118　Pages\Board\Index.cshtml.cs を作る
+### 手順 117　Pages\Board\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -24134,7 +24123,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 119　Pages\Board\Readers.cshtml を作る
+### 手順 118　Pages\Board\Readers.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.ReadersModel
 
@@ -24214,7 +24203,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 120　Pages\Board\Readers.cshtml.cs を作る
+### 手順 119　Pages\Board\Readers.cshtml.cs を作る
 
 **ねらい**　クラス ReadersModel
 
@@ -24364,7 +24353,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 121　Pages\ChangePassword.cshtml を作る
+### 手順 120　Pages\ChangePassword.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ChangePasswordModel — タグヘルパー 1 種
 
@@ -24459,7 +24448,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 122　Pages\ChangePassword.cshtml.cs を作る
+### 手順 121　Pages\ChangePassword.cshtml.cs を作る
 
 **ねらい**　クラス ChangePasswordModel — パスワード変更 (WinForms 版 ChangePasswordForm)。強度の判定は AuthService.ChangePassword。
 
@@ -24600,7 +24589,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 123　Pages\Closing\Index.cshtml を作る
+### 手順 122　Pages\Closing\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Closing.IndexModel — セクション Scripts — タグヘルパー 2 種
 
@@ -24812,7 +24801,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 124　Pages\Closing\Index.cshtml.cs を作る
+### 手順 123　Pages\Closing\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -25319,7 +25308,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 125　Pages\Closing\TaxReturn.cshtml を作る
+### 手順 124　Pages\Closing\TaxReturn.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Closing.TaxReturnModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -25606,7 +25595,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 126　Pages\Closing\TaxReturn.cshtml.cs を作る
+### 手順 125　Pages\Closing\TaxReturn.cshtml.cs を作る
 
 **ねらい**　クラス TaxReturnModel
 
@@ -26272,7 +26261,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 127　Pages\Construction\Acceptance.cshtml を作る
+### 手順 126　Pages\Construction\Acceptance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.AcceptanceModel — セクション Scripts — タグヘルパー 3 種
 
@@ -26484,7 +26473,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 128　Pages\Construction\Acceptance.cshtml.cs を作る
+### 手順 127　Pages\Construction\Acceptance.cshtml.cs を作る
 
 **ねらい**　クラス AcceptanceModel
 
@@ -26883,7 +26872,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 129　Pages\Construction\Cost.cshtml を作る
+### 手順 128　Pages\Construction\Cost.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.CostModel — セクション Scripts — タグヘルパー 3 種
 
@@ -27041,7 +27030,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 130　Pages\Construction\Cost.cshtml.cs を作る
+### 手順 129　Pages\Construction\Cost.cshtml.cs を作る
 
 **ねらい**　クラス CostModel
 
@@ -27470,7 +27459,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 131　Pages\Construction\EngineerEdit.cshtml を作る
+### 手順 130　Pages\Construction\EngineerEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EngineerEditModel — タグヘルパー 2 種
 
@@ -27624,7 +27613,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 132　Pages\Construction\EngineerEdit.cshtml.cs を作る
+### 手順 131　Pages\Construction\EngineerEdit.cshtml.cs を作る
 
 **ねらい**　クラス EngineerEditModel
 
@@ -27875,7 +27864,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 133　Pages\Construction\EstimateEdit.cshtml を作る
+### 手順 132　Pages\Construction\EstimateEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EstimateEditModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -28271,7 +28260,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 134　Pages\Construction\EstimateEdit.cshtml.cs を作る
+### 手順 133　Pages\Construction\EstimateEdit.cshtml.cs を作る
 
 **ねらい**　クラス EstimateEditModel、クラス LineInput
 
@@ -28809,7 +28798,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 135　Pages\Construction\Estimates.cshtml を作る
+### 手順 134　Pages\Construction\Estimates.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EstimatesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -28948,7 +28937,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 136　Pages\Construction\Estimates.cshtml.cs を作る
+### 手順 135　Pages\Construction\Estimates.cshtml.cs を作る
 
 **ねらい**　クラス EstimatesModel
 
@@ -29229,7 +29218,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 137　Pages\Construction\Keishin.cshtml を作る
+### 手順 136　Pages\Construction\Keishin.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.KeishinModel — セクション Scripts — タグヘルパー 3 種
 
@@ -29421,7 +29410,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 138　Pages\Construction\Keishin.cshtml.cs を作る
+### 手順 137　Pages\Construction\Keishin.cshtml.cs を作る
 
 **ねらい**　クラス KeishinModel
 
@@ -29958,7 +29947,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 139　Pages\Construction\Labor.cshtml を作る
+### 手順 138　Pages\Construction\Labor.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.LaborModel — セクション Scripts — タグヘルパー 3 種
 
@@ -30170,7 +30159,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 140　Pages\Construction\Labor.cshtml.cs を作る
+### 手順 139　Pages\Construction\Labor.cshtml.cs を作る
 
 **ねらい**　クラス LaborModel
 
@@ -30601,7 +30590,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 141　Pages\Construction\Progress.cshtml を作る
+### 手順 140　Pages\Construction\Progress.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProgressModel — セクション Scripts — タグヘルパー 3 種
 
@@ -30752,7 +30741,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 142　Pages\Construction\Progress.cshtml.cs を作る
+### 手順 141　Pages\Construction\Progress.cshtml.cs を作る
 
 **ねらい**　クラス ProgressModel
 
@@ -31118,7 +31107,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 143　Pages\Construction\ProgressEdit.cshtml を作る
+### 手順 142　Pages\Construction\ProgressEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProgressEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -31252,7 +31241,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 144　Pages\Construction\ProgressEdit.cshtml.cs を作る
+### 手順 143　Pages\Construction\ProgressEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProgressEditModel
 
@@ -31501,7 +31490,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 145　Pages\Construction\ProjectBudget.cshtml を作る
+### 手順 144　Pages\Construction\ProjectBudget.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectBudgetModel — セクション Scripts — タグヘルパー 2 種
 
@@ -31735,7 +31724,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 146　Pages\Construction\ProjectBudget.cshtml.cs を作る
+### 手順 145　Pages\Construction\ProjectBudget.cshtml.cs を作る
 
 **ねらい**　クラス ProjectBudgetModel、クラス LineInput
 
@@ -32202,7 +32191,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 147　Pages\Construction\ProjectEdit.cshtml を作る
+### 手順 146　Pages\Construction\ProjectEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -32460,7 +32449,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 148　Pages\Construction\ProjectEdit.cshtml.cs を作る
+### 手順 147　Pages\Construction\ProjectEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProjectEditModel、クラス JvInput
 
@@ -32908,7 +32897,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 149　Pages\Construction\Projects.cshtml を作る
+### 手順 148　Pages\Construction\Projects.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectsModel — タグヘルパー 3 種
 
@@ -33044,7 +33033,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 150　Pages\Construction\Projects.cshtml.cs を作る
+### 手順 149　Pages\Construction\Projects.cshtml.cs を作る
 
 **ねらい**　クラス ProjectsModel
 
@@ -33420,7 +33409,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 151　Pages\Dashboard.cshtml を作る
+### 手順 150　Pages\Dashboard.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル DashboardModel — タグヘルパー 1 種
 
@@ -33530,7 +33519,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 152　Pages\Dashboard.cshtml.cs を作る
+### 手順 151　Pages\Dashboard.cshtml.cs を作る
 
 **ねらい**　クラス DashboardModel、レコード Tile
 
@@ -33706,7 +33695,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 153　Pages\Denied.cshtml を作る
+### 手順 152　Pages\Denied.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル DeniedModel
 
@@ -33782,7 +33771,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 154　Pages\Denied.cshtml.cs を作る
+### 手順 153　Pages\Denied.cshtml.cs を作る
 
 **ねらい**　クラス DeniedModel
 
@@ -33860,7 +33849,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - ファイル名（Denied.cshtml.cs）と型名（DeniedModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
 
 
-### 手順 155　Pages\EntraLink.cshtml を作る
+### 手順 154　Pages\EntraLink.cshtml を作る
 
 **ねらい**　Razor ページ（@page "/EntraLink/{handler?}"） — モデル EntraLinkModel — タグヘルパー 2 種
 
@@ -33970,7 +33959,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 156　Pages\EntraLink.cshtml.cs を作る
+### 手順 155　Pages\EntraLink.cshtml.cs を作る
 
 **ねらい**　クラス EntraLinkModel
 
@@ -34208,7 +34197,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 157　Pages\Error.cshtml を作る
+### 手順 156　Pages\Error.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ErrorModel
 
@@ -34287,7 +34276,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 158　Pages\Error.cshtml.cs を作る
+### 手順 157　Pages\Error.cshtml.cs を作る
 
 **ねらい**　クラス ErrorModel
 
@@ -34385,7 +34374,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - ファイル名（Error.cshtml.cs）と型名（ErrorModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
 
 
-### 手順 159　Pages\Evidence.cshtml を作る
+### 手順 158　Pages\Evidence.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル EvidenceModel
 
@@ -34444,7 +34433,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 160　Pages\Evidence.cshtml.cs を作る
+### 手順 159　Pages\Evidence.cshtml.cs を作る
 
 **ねらい**　クラス EvidenceModel — 証憑の操作 (WinForms 版 EvidencePanel の各ボタン)。画面は持たず、処理して戻り先へ返す。 権限の判定 (ロック解除は経理・管理者のみ、など) は EvidenceService が行う。
 
@@ -34669,7 +34658,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 161　Pages\Expense\Detail.cshtml を作る
+### 手順 160　Pages\Expense\Detail.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.DetailModel — タグヘルパー 2 種
 
@@ -34791,7 +34780,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 162　Pages\Expense\Detail.cshtml.cs を作る
+### 手順 161　Pages\Expense\Detail.cshtml.cs を作る
 
 **ねらい**　クラス DetailModel
 
@@ -35070,7 +35059,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 163　Pages\Expense\Edit.cshtml を作る
+### 手順 162　Pages\Expense\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -35383,7 +35372,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 164　Pages\Expense\Edit.cshtml.cs を作る
+### 手順 163　Pages\Expense\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel、クラス LineInput
 
@@ -36030,7 +36019,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 165　Pages\Expense\Index.cshtml を作る
+### 手順 164　Pages\Expense\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.IndexModel — タグヘルパー 3 種
 
@@ -36152,7 +36141,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 166　Pages\Expense\Index.cshtml.cs を作る
+### 手順 165　Pages\Expense\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -36391,7 +36380,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 167　Pages\General\Detail.cshtml を作る
+### 手順 166　Pages\General\Detail.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.DetailModel — タグヘルパー 2 種
 
@@ -36518,7 +36507,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 168　Pages\General\Detail.cshtml.cs を作る
+### 手順 167　Pages\General\Detail.cshtml.cs を作る
 
 **ねらい**　クラス DetailModel
 
@@ -36798,7 +36787,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 169　Pages\General\Edit.cshtml を作る
+### 手順 168　Pages\General\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.EditModel — セクション Scripts — タグヘルパー 4 種
 
@@ -37072,7 +37061,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 170　Pages\General\Edit.cshtml.cs を作る
+### 手順 169　Pages\General\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel
 
@@ -37576,7 +37565,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 171　Pages\General\Index.cshtml を作る
+### 手順 170　Pages\General\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.IndexModel — タグヘルパー 3 種
 
@@ -37705,7 +37694,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 172　Pages\General\Index.cshtml.cs を作る
+### 手順 171　Pages\General\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -37943,7 +37932,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 173　Pages\General\New.cshtml を作る
+### 手順 172　Pages\General\New.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.NewModel — セクション Scripts
 
@@ -38085,7 +38074,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 174　Pages\General\New.cshtml.cs を作る
+### 手順 173　Pages\General\New.cshtml.cs を作る
 
 **ねらい**　クラス NewModel
 
@@ -38258,7 +38247,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 175　Pages\Group\Bi.cshtml を作る
+### 手順 174　Pages\Group\Bi.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.BiModel — タグヘルパー 2 種
 
@@ -38369,7 +38358,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 176　Pages\Group\Bi.cshtml.cs を作る
+### 手順 175　Pages\Group\Bi.cshtml.cs を作る
 
 **ねらい**　クラス BiModel
 
@@ -38558,7 +38547,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 177　Pages\Group\Companies.cshtml を作る
+### 手順 176　Pages\Group\Companies.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.CompaniesModel — タグヘルパー 1 種
 
@@ -38651,7 +38640,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 178　Pages\Group\Companies.cshtml.cs を作る
+### 手順 177　Pages\Group\Companies.cshtml.cs を作る
 
 **ねらい**　クラス CompaniesModel
 
@@ -38798,7 +38787,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 179　Pages\Group\CompanyEdit.cshtml を作る
+### 手順 178　Pages\Group\CompanyEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.CompanyEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -39019,7 +39008,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 180　Pages\Group\CompanyEdit.cshtml.cs を作る
+### 手順 179　Pages\Group\CompanyEdit.cshtml.cs を作る
 
 **ねらい**　クラス CompanyEditModel
 
@@ -39460,7 +39449,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 181　Pages\Group\Consolidation.cshtml を作る
+### 手順 180　Pages\Group\Consolidation.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.ConsolidationModel — セクション Scripts — タグヘルパー 3 種
 
@@ -39637,7 +39626,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 182　Pages\Group\Consolidation.cshtml.cs を作る
+### 手順 181　Pages\Group\Consolidation.cshtml.cs を作る
 
 **ねらい**　クラス ConsolidationModel
 
@@ -40073,7 +40062,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 183　Pages\Group\Elimination.cshtml を作る
+### 手順 182　Pages\Group\Elimination.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.EliminationModel — セクション Scripts — タグヘルパー 2 種
 
@@ -40264,7 +40253,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 184　Pages\Group\Elimination.cshtml.cs を作る
+### 手順 183　Pages\Group\Elimination.cshtml.cs を作る
 
 **ねらい**　クラス EliminationModel、クラス LineInput
 
@@ -40569,7 +40558,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 185　Pages\Group\Tax.cshtml を作る
+### 手順 184　Pages\Group\Tax.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.TaxModel — タグヘルパー 2 種
 
@@ -40679,7 +40668,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 186　Pages\Group\Tax.cshtml.cs を作る
+### 手順 185　Pages\Group\Tax.cshtml.cs を作る
 
 **ねらい**　クラス TaxModel
 
@@ -40869,7 +40858,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 187　Pages\Group\Worksheet.cshtml を作る
+### 手順 186　Pages\Group\Worksheet.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.WorksheetModel — タグヘルパー 2 種
 
@@ -40983,7 +40972,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 188　Pages\Group\Worksheet.cshtml.cs を作る
+### 手順 187　Pages\Group\Worksheet.cshtml.cs を作る
 
 **ねらい**　クラス WorksheetModel
 
@@ -41223,7 +41212,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 189　Pages\Hr\AssignmentEdit.cshtml を作る
+### 手順 188　Pages\Hr\AssignmentEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -41439,7 +41428,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 190　Pages\Hr\AssignmentEdit.cshtml.cs を作る
+### 手順 189　Pages\Hr\AssignmentEdit.cshtml.cs を作る
 
 **ねらい**　クラス AssignmentEditModel
 
@@ -41786,7 +41775,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 191　Pages\Hr\Assignments.cshtml を作る
+### 手順 190　Pages\Hr\Assignments.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentsModel — セクション Head — タグヘルパー 3 種
 
@@ -41922,7 +41911,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 192　Pages\Hr\Assignments.cshtml.cs を作る
+### 手順 191　Pages\Hr\Assignments.cshtml.cs を作る
 
 **ねらい**　クラス AssignmentsModel
 
@@ -42202,7 +42191,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 193　Pages\Hr\EmployeeEdit.cshtml を作る
+### 手順 192　Pages\Hr\EmployeeEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeeEditModel — セクション Scripts — タグヘルパー 4 種
 
@@ -42484,7 +42473,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 194　Pages\Hr\EmployeeEdit.cshtml.cs を作る
+### 手順 193　Pages\Hr\EmployeeEdit.cshtml.cs を作る
 
 **ねらい**　クラス EmployeeEditModel、クラス PayInput、レコード PayRow
 
@@ -42971,7 +42960,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 195　Pages\Hr\EmployeeHistory.cshtml を作る
+### 手順 194　Pages\Hr\EmployeeHistory.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeeHistoryModel — セクション Scripts — タグヘルパー 2 種
 
@@ -43117,7 +43106,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 196　Pages\Hr\EmployeeHistory.cshtml.cs を作る
+### 手順 195　Pages\Hr\EmployeeHistory.cshtml.cs を作る
 
 **ねらい**　クラス EmployeeHistoryModel
 
@@ -43339,7 +43328,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 197　Pages\Hr\Employees.cshtml を作る
+### 手順 196　Pages\Hr\Employees.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeesModel — セクション Scripts — タグヘルパー 2 種
 
@@ -43490,7 +43479,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 198　Pages\Hr\Employees.cshtml.cs を作る
+### 手順 197　Pages\Hr\Employees.cshtml.cs を作る
 
 **ねらい**　クラス EmployeesModel
 
@@ -43739,7 +43728,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 199　Pages\Hr\Payroll.cshtml を作る
+### 手順 198　Pages\Hr\Payroll.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PayrollModel — セクション Scripts — タグヘルパー 3 種
 
@@ -43946,7 +43935,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 200　Pages\Hr\Payroll.cshtml.cs を作る
+### 手順 199　Pages\Hr\Payroll.cshtml.cs を作る
 
 **ねらい**　クラス PayrollModel
 
@@ -44292,7 +44281,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 201　Pages\Hr\PayrollInput.cshtml を作る
+### 手順 200　Pages\Hr\PayrollInput.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PayrollInputModel — タグヘルパー 1 種
 
@@ -44399,7 +44388,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 202　Pages\Hr\PayrollInput.cshtml.cs を作る
+### 手順 201　Pages\Hr\PayrollInput.cshtml.cs を作る
 
 **ねらい**　クラス PayrollInputModel
 
@@ -44602,7 +44591,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 203　Pages\Hr\PaySlip.cshtml を作る
+### 手順 202　Pages\Hr\PaySlip.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PaySlipModel — セクション Head — タグヘルパー 1 種
 
@@ -44754,7 +44743,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 204　Pages\Hr\PaySlip.cshtml.cs を作る
+### 手順 203　Pages\Hr\PaySlip.cshtml.cs を作る
 
 **ねらい**　クラス PaySlipModel
 
@@ -44909,7 +44898,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 205　Pages\Hr\Withholding.cshtml を作る
+### 手順 204　Pages\Hr\Withholding.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.WithholdingModel — セクション Scripts — タグヘルパー 2 種
 
@@ -45040,7 +45029,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 206　Pages\Hr\Withholding.cshtml.cs を作る
+### 手順 205　Pages\Hr\Withholding.cshtml.cs を作る
 
 **ねらい**　クラス WithholdingModel
 
@@ -45256,7 +45245,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 207　Pages\Hr\WithholdingSlip.cshtml を作る
+### 手順 206　Pages\Hr\WithholdingSlip.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.WithholdingSlipModel — セクション Head — タグヘルパー 1 種
 
@@ -45389,7 +45378,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 208　Pages\Hr\WithholdingSlip.cshtml.cs を作る
+### 手順 207　Pages\Hr\WithholdingSlip.cshtml.cs を作る
 
 **ねらい**　クラス WithholdingSlipModel
 
@@ -45541,7 +45530,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 209　Pages\Login.cshtml を作る
+### 手順 208　Pages\Login.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル LoginModel — セクション Scripts — タグヘルパー 1 種
 
@@ -45697,7 +45686,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 210　Pages\Login.cshtml.cs を作る
+### 手順 209　Pages\Login.cshtml.cs を作る
 
 **ねらい**　クラス LoginModel
 
@@ -45956,7 +45945,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 211　Pages\Logout.cshtml を作る
+### 手順 210　Pages\Logout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル LogoutModel
 
@@ -46015,7 +46004,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 212　Pages\Logout.cshtml.cs を作る
+### 手順 211　Pages\Logout.cshtml.cs を作る
 
 **ねらい**　クラス LogoutModel — ログアウト。監査ログに残してからログイン画面へ戻す (WinForms 版 MainForm.Logout)。
 
@@ -46127,7 +46116,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 213　Pages\Manufacturing\Inventory.cshtml を作る
+### 手順 212　Pages\Manufacturing\Inventory.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.InventoryModel — セクション Scripts — タグヘルパー 3 種
 
@@ -46337,7 +46326,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 214　Pages\Manufacturing\Inventory.cshtml.cs を作る
+### 手順 213　Pages\Manufacturing\Inventory.cshtml.cs を作る
 
 **ねらい**　クラス InventoryModel
 
@@ -46641,7 +46630,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 215　Pages\Manufacturing\Load.cshtml を作る
+### 手順 214　Pages\Manufacturing\Load.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LoadModel — セクション Scripts — タグヘルパー 2 種
 
@@ -46777,7 +46766,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 216　Pages\Manufacturing\Load.cshtml.cs を作る
+### 手順 215　Pages\Manufacturing\Load.cshtml.cs を作る
 
 **ねらい**　クラス LoadModel
 
@@ -47024,7 +47013,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 217　Pages\Manufacturing\LotEdit.cshtml を作る
+### 手順 216　Pages\Manufacturing\LotEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LotEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -47312,7 +47301,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 218　Pages\Manufacturing\LotEdit.cshtml.cs を作る
+### 手順 217　Pages\Manufacturing\LotEdit.cshtml.cs を作る
 
 **ねらい**　クラス LotEditModel
 
@@ -47865,7 +47854,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 219　Pages\Manufacturing\Lots.cshtml を作る
+### 手順 218　Pages\Manufacturing\Lots.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LotsModel — タグヘルパー 3 種
 
@@ -47985,7 +47974,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 220　Pages\Manufacturing\Lots.cshtml.cs を作る
+### 手順 219　Pages\Manufacturing\Lots.cshtml.cs を作る
 
 **ねらい**　クラス LotsModel
 
@@ -48224,7 +48213,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 221　Pages\Manufacturing\Mrp.cshtml を作る
+### 手順 220　Pages\Manufacturing\Mrp.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.MrpModel — セクション Scripts — タグヘルパー 2 種
 
@@ -48355,7 +48344,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 222　Pages\Manufacturing\Mrp.cshtml.cs を作る
+### 手順 221　Pages\Manufacturing\Mrp.cshtml.cs を作る
 
 **ねらい**　クラス MrpModel
 
@@ -48697,7 +48686,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 223　Pages\Manufacturing\Plan.cshtml を作る
+### 手順 222　Pages\Manufacturing\Plan.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.PlanModel — セクション Scripts — タグヘルパー 2 種
 
@@ -48828,7 +48817,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 224　Pages\Manufacturing\Plan.cshtml.cs を作る
+### 手順 223　Pages\Manufacturing\Plan.cshtml.cs を作る
 
 **ねらい**　クラス PlanModel
 
@@ -49095,7 +49084,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 225　Pages\Manufacturing\PlanEdit.cshtml を作る
+### 手順 224　Pages\Manufacturing\PlanEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.PlanEditModel — タグヘルパー 2 種
 
@@ -49243,7 +49232,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 226　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
+### 手順 225　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
 
 **ねらい**　クラス PlanEditModel、クラス LineInput
 
@@ -49564,7 +49553,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 227　Pages\Manufacturing\ProcessEdit.cshtml を作る
+### 手順 226　Pages\Manufacturing\ProcessEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.ProcessEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -49725,7 +49714,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 228　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
+### 手順 227　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProcessEditModel
 
@@ -49949,7 +49938,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 229　Pages\Manufacturing\Processes.cshtml を作る
+### 手順 228　Pages\Manufacturing\Processes.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.ProcessesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -50145,7 +50134,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 230　Pages\Manufacturing\Processes.cshtml.cs を作る
+### 手順 229　Pages\Manufacturing\Processes.cshtml.cs を作る
 
 **ねらい**　クラス ProcessesModel、クラス RouteInput
 
@@ -50385,7 +50374,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 231　Pages\Manufacturing\Subcontract.cshtml を作る
+### 手順 230　Pages\Manufacturing\Subcontract.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractModel — セクション Scripts — タグヘルパー 2 種
 
@@ -50536,7 +50525,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 232　Pages\Manufacturing\Subcontract.cshtml.cs を作る
+### 手順 231　Pages\Manufacturing\Subcontract.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractModel
 
@@ -50845,7 +50834,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml を作る
+### 手順 232　Pages\Manufacturing\SubcontractEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -51094,7 +51083,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 234　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
+### 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractEditModel、クラス LineInput
 
@@ -51447,7 +51436,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml を作る
+### 手順 234　Pages\Manufacturing\SubcontractReceive.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractReceiveModel — タグヘルパー 2 種
 
@@ -51552,7 +51541,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 236　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
+### 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractReceiveModel
 
@@ -51749,7 +51738,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 237　Pages\Procurement\Edi.cshtml を作る
+### 手順 236　Pages\Procurement\Edi.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiModel — タグヘルパー 3 種
 
@@ -51889,7 +51878,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 238　Pages\Procurement\Edi.cshtml.cs を作る
+### 手順 237　Pages\Procurement\Edi.cshtml.cs を作る
 
 **ねらい**　クラス EdiModel
 
@@ -52265,7 +52254,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
+### 手順 238　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiInterfaceEditModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -52663,7 +52652,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 240　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
+### 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
 
 **ねらい**　クラス EdiInterfaceEditModel、クラス FieldInput、レコード EdiFieldRow
 
@@ -53299,7 +53288,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 241　Pages\Procurement\EdiJob.cshtml を作る
+### 手順 240　Pages\Procurement\EdiJob.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiJobModel — セクション Scripts — タグヘルパー 2 種
 
@@ -53441,7 +53430,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 242　Pages\Procurement\EdiJob.cshtml.cs を作る
+### 手順 241　Pages\Procurement\EdiJob.cshtml.cs を作る
 
 **ねらい**　クラス EdiJobModel
 
@@ -53696,7 +53685,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 243　Pages\Procurement\OrderEdit.cshtml を作る
+### 手順 242　Pages\Procurement\OrderEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.OrderEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -54001,7 +53990,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 244　Pages\Procurement\OrderEdit.cshtml.cs を作る
+### 手順 243　Pages\Procurement\OrderEdit.cshtml.cs を作る
 
 **ねらい**　クラス OrderEditModel、クラス LineInput、レコード OrderLineRow
 
@@ -54648,7 +54637,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 245　Pages\Procurement\Orders.cshtml を作る
+### 手順 244　Pages\Procurement\Orders.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.OrdersModel — タグヘルパー 3 種
 
@@ -54776,7 +54765,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 246　Pages\Procurement\Orders.cshtml.cs を作る
+### 手順 245　Pages\Procurement\Orders.cshtml.cs を作る
 
 **ねらい**　クラス OrdersModel
 
@@ -55043,7 +55032,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 247　Pages\Procurement\QuotationEdit.cshtml を作る
+### 手順 246　Pages\Procurement\QuotationEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.QuotationEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -55312,7 +55301,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 248　Pages\Procurement\QuotationEdit.cshtml.cs を作る
+### 手順 247　Pages\Procurement\QuotationEdit.cshtml.cs を作る
 
 **ねらい**　クラス QuotationEditModel、クラス LineInput、レコード QuotationLineRow
 
@@ -55866,7 +55855,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 249　Pages\Procurement\Quotations.cshtml を作る
+### 手順 248　Pages\Procurement\Quotations.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.QuotationsModel — タグヘルパー 3 種
 
@@ -56000,7 +55989,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 250　Pages\Procurement\Quotations.cshtml.cs を作る
+### 手順 249　Pages\Procurement\Quotations.cshtml.cs を作る
 
 **ねらい**　クラス QuotationsModel
 
@@ -56329,7 +56318,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 251　Pages\Procurement\Receive.cshtml を作る
+### 手順 250　Pages\Procurement\Receive.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.ReceiveModel — タグヘルパー 2 種
 
@@ -56451,7 +56440,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 252　Pages\Procurement\Receive.cshtml.cs を作る
+### 手順 251　Pages\Procurement\Receive.cshtml.cs を作る
 
 **ねらい**　クラス ReceiveModel
 
@@ -56673,7 +56662,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 253　Pages\Reports\DetailDrill.cshtml を作る
+### 手順 252　Pages\Reports\DetailDrill.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.DetailDrillModel — タグヘルパー 1 種
 
@@ -56770,7 +56759,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 254　Pages\Reports\DetailDrill.cshtml.cs を作る
+### 手順 253　Pages\Reports\DetailDrill.cshtml.cs を作る
 
 **ねらい**　クラス DetailDrillModel
 
@@ -57077,7 +57066,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 255　Pages\Reports\DetailSearch.cshtml を作る
+### 手順 254　Pages\Reports\DetailSearch.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.DetailSearchModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -57289,7 +57278,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 256　Pages\Reports\DetailSearch.cshtml.cs を作る
+### 手順 255　Pages\Reports\DetailSearch.cshtml.cs を作る
 
 **ねらい**　クラス DetailSearchModel
 
@@ -57667,7 +57656,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 257　Pages\Reports\ExpenseSummary.cshtml を作る
+### 手順 256　Pages\Reports\ExpenseSummary.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.ExpenseSummaryModel — タグヘルパー 2 種
 
@@ -57768,7 +57757,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 258　Pages\Reports\ExpenseSummary.cshtml.cs を作る
+### 手順 257　Pages\Reports\ExpenseSummary.cshtml.cs を作る
 
 **ねらい**　クラス ExpenseSummaryModel
 
@@ -57979,7 +57968,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 259　Pages\Reports\Layout.cshtml を作る
+### 手順 258　Pages\Reports\Layout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutModel — タグヘルパー 1 種
 
@@ -58059,7 +58048,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 260　Pages\Reports\Layout.cshtml.cs を作る
+### 手順 259　Pages\Reports\Layout.cshtml.cs を作る
 
 **ねらい**　クラス LayoutModel
 
@@ -58151,7 +58140,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 261　Pages\Reports\LayoutEdit.cshtml を作る
+### 手順 260　Pages\Reports\LayoutEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutEditModel — タグヘルパー 1 種
 
@@ -58232,7 +58221,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 262　Pages\Reports\LayoutEdit.cshtml.cs を作る
+### 手順 261　Pages\Reports\LayoutEdit.cshtml.cs を作る
 
 **ねらい**　クラス LayoutEditModel — 帳票レイアウトの設定 (帳票の画面から開くほう。WinForms 版 ReportLayoutForm)。 開いた画面の帳票に固定して出すので、帳票の選択は動かせない。 共通の [レイアウト] ボタン (_ReportButtons) の行き先 : /Reports/LayoutEdit?key=帳票のキー&amp;returnUrl=戻り先。 帳票を出せる画面ならどこからでも開くので、機能 (メニュー) による制限は掛けない (ログインしていれば開ける)。 全社の設定として保存できるかどうかは、WinForms 版と同じくサービス (LayoutService) が判定する。
 
@@ -58347,7 +58336,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 263　Pages\Reports\Ledger.cshtml を作る
+### 手順 262　Pages\Reports\Ledger.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LedgerModel — セクション Scripts — タグヘルパー 1 種
 
@@ -58496,7 +58485,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 264　Pages\Reports\Ledger.cshtml.cs を作る
+### 手順 263　Pages\Reports\Ledger.cshtml.cs を作る
 
 **ねらい**　クラス LedgerModel
 
@@ -58766,7 +58755,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 265　Pages\Reports\Statement.cshtml を作る
+### 手順 264　Pages\Reports\Statement.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.StatementModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -58912,7 +58901,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 266　Pages\Reports\Statement.cshtml.cs を作る
+### 手順 265　Pages\Reports\Statement.cshtml.cs を作る
 
 **ねらい**　クラス StatementModel
 
@@ -59212,7 +59201,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 267　Pages\Reports\TrialBalance.cshtml を作る
+### 手順 266　Pages\Reports\TrialBalance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.TrialBalanceModel — セクション Scripts — タグヘルパー 1 種
 
@@ -59355,7 +59344,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 268　Pages\Reports\TrialBalance.cshtml.cs を作る
+### 手順 267　Pages\Reports\TrialBalance.cshtml.cs を作る
 
 **ねらい**　クラス TrialBalanceModel
 
@@ -59709,7 +59698,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 269　Pages\Sales\EbAccountEdit.cshtml を作る
+### 手順 268　Pages\Sales\EbAccountEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbAccountEditModel — セクション Scripts
 
@@ -59854,7 +59843,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 270　Pages\Sales\EbAccountEdit.cshtml.cs を作る
+### 手順 269　Pages\Sales\EbAccountEdit.cshtml.cs を作る
 
 **ねらい**　クラス EbAccountEditModel
 
@@ -60086,7 +60075,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 271　Pages\Sales\EbCandidate.cshtml を作る
+### 手順 270　Pages\Sales\EbCandidate.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbCandidateModel — セクション Scripts — タグヘルパー 1 種
 
@@ -60236,7 +60225,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 272　Pages\Sales\EbCandidate.cshtml.cs を作る
+### 手順 271　Pages\Sales\EbCandidate.cshtml.cs を作る
 
 **ねらい**　クラス EbCandidateModel
 
@@ -60463,7 +60452,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 273　Pages\Sales\EbFormat.cshtml を作る
+### 手順 272　Pages\Sales\EbFormat.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbFormatModel — タグヘルパー 2 種
 
@@ -60558,7 +60547,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 274　Pages\Sales\EbFormat.cshtml.cs を作る
+### 手順 273　Pages\Sales\EbFormat.cshtml.cs を作る
 
 **ねらい**　クラス EbFormatModel
 
@@ -60717,7 +60706,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 275　Pages\Sales\EbFormatEdit.cshtml を作る
+### 手順 274　Pages\Sales\EbFormatEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbFormatEditModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -61032,7 +61021,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 276　Pages\Sales\EbFormatEdit.cshtml.cs を作る
+### 手順 275　Pages\Sales\EbFormatEdit.cshtml.cs を作る
 
 **ねらい**　レコード EbFieldRow、クラス EbFormatEditModel、クラス FieldInput — 取込形式 1 つの編集 (WinForms 版 EbFormatEditForm)。 上にファイルの読み方、下に項目の一覧を置く。 固定長なら「開始位置 + 長さ」、CSV なら「列の位置」を入れる。 ?code=     既存の形式を編集 ?copyFrom= 既存の形式を写して新規 (WinForms 版の [複製]) どちらも無し 新規作成 (勘定日・取引金額・振込依頼人名の 3 項目を入れて始める) 項目 1 行を描く部分ビュー (_EbField) に渡すもの。
 
@@ -61542,7 +61531,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 277　Pages\Sales\EbImport.cshtml を作る
+### 手順 276　Pages\Sales\EbImport.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbImportModel — セクション Scripts — タグヘルパー 2 種
 
@@ -61797,7 +61786,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 278　Pages\Sales\EbImport.cshtml.cs を作る
+### 手順 277　Pages\Sales\EbImport.cshtml.cs を作る
 
 **ねらい**　クラス EbImportModel
 
@@ -62324,7 +62313,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 279　Pages\Sales\InvoiceEdit.cshtml を作る
+### 手順 278　Pages\Sales\InvoiceEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoiceEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -62646,7 +62635,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 280　Pages\Sales\InvoiceEdit.cshtml.cs を作る
+### 手順 279　Pages\Sales\InvoiceEdit.cshtml.cs を作る
 
 **ねらい**　クラス InvoiceEditModel、クラス LineInput
 
@@ -63297,7 +63286,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 281　Pages\Sales\InvoiceIssue.cshtml を作る
+### 手順 280　Pages\Sales\InvoiceIssue.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoiceIssueModel — タグヘルパー 2 種
 
@@ -63405,7 +63394,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 282　Pages\Sales\InvoiceIssue.cshtml.cs を作る
+### 手順 281　Pages\Sales\InvoiceIssue.cshtml.cs を作る
 
 **ねらい**　クラス InvoiceIssueModel
 
@@ -63624,7 +63613,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 283　Pages\Sales\Invoices.cshtml を作る
+### 手順 282　Pages\Sales\Invoices.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoicesModel — タグヘルパー 3 種
 
@@ -63751,7 +63740,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 284　Pages\Sales\Invoices.cshtml.cs を作る
+### 手順 283　Pages\Sales\Invoices.cshtml.cs を作る
 
 **ねらい**　クラス InvoicesModel
 
@@ -64022,7 +64011,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 285　Pages\Sales\ProductEdit.cshtml を作る
+### 手順 284　Pages\Sales\ProductEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProductEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -64445,7 +64434,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 286　Pages\Sales\ProductEdit.cshtml.cs を作る
+### 手順 285　Pages\Sales\ProductEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProductEditModel、クラス SupplierInput、クラス ComponentInput
 
@@ -65089,7 +65078,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 287　Pages\Sales\Products.cshtml を作る
+### 手順 286　Pages\Sales\Products.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProductsModel — タグヘルパー 3 種
 
@@ -65209,7 +65198,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 288　Pages\Sales\Products.cshtml.cs を作る
+### 手順 287　Pages\Sales\Products.cshtml.cs を作る
 
 **ねらい**　クラス ProductsModel
 
@@ -65523,7 +65512,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 289　Pages\Sales\Profit.cshtml を作る
+### 手順 288　Pages\Sales\Profit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProfitModel — タグヘルパー 2 種
 
@@ -65636,7 +65625,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 290　Pages\Sales\Profit.cshtml.cs を作る
+### 手順 289　Pages\Sales\Profit.cshtml.cs を作る
 
 **ねらい**　クラス ProfitModel
 
@@ -65878,7 +65867,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 291　Pages\Sales\QuotationEdit.cshtml を作る
+### 手順 290　Pages\Sales\QuotationEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.QuotationEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -66275,7 +66264,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 292　Pages\Sales\QuotationEdit.cshtml.cs を作る
+### 手順 291　Pages\Sales\QuotationEdit.cshtml.cs を作る
 
 **ねらい**　クラス QuotationEditModel、クラス LineInput
 
@@ -67075,7 +67064,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 293　Pages\Sales\Quotations.cshtml を作る
+### 手順 292　Pages\Sales\Quotations.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.QuotationsModel — タグヘルパー 3 種
 
@@ -67196,7 +67185,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 294　Pages\Sales\Quotations.cshtml.cs を作る
+### 手順 293　Pages\Sales\Quotations.cshtml.cs を作る
 
 **ねらい**　クラス QuotationsModel
 
@@ -67432,7 +67421,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 295　Pages\Sales\ReceiptEdit.cshtml を作る
+### 手順 294　Pages\Sales\ReceiptEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -67670,7 +67659,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 296　Pages\Sales\ReceiptEdit.cshtml.cs を作る
+### 手順 295　Pages\Sales\ReceiptEdit.cshtml.cs を作る
 
 **ねらい**　クラス ReceiptEditModel、クラス DetailInput、クラス DetailRow
 
@@ -68348,7 +68337,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 297　Pages\Sales\Receipts.cshtml を作る
+### 手順 296　Pages\Sales\Receipts.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptsModel — セクション Scripts — タグヘルパー 3 種
 
@@ -68498,7 +68487,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 298　Pages\Sales\Receipts.cshtml.cs を作る
+### 手順 297　Pages\Sales\Receipts.cshtml.cs を作る
 
 **ねらい**　クラス ReceiptsModel
 
@@ -68788,7 +68777,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 299　Pages\Spa\SalesPlan.cshtml を作る
+### 手順 298　Pages\Spa\SalesPlan.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SalesPlanModel — セクション Scripts — タグヘルパー 2 種
 
@@ -69079,7 +69068,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 300　Pages\Spa\SalesPlan.cshtml.cs を作る
+### 手順 299　Pages\Spa\SalesPlan.cshtml.cs を作る
 
 **ねらい**　クラス SalesPlanModel
 
@@ -69498,7 +69487,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 301　Pages\Spa\SellThrough.cshtml を作る
+### 手順 300　Pages\Spa\SellThrough.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SellThroughModel — セクション Scripts — タグヘルパー 3 種
 
@@ -69747,7 +69736,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 302　Pages\Spa\SellThrough.cshtml.cs を作る
+### 手順 301　Pages\Spa\SellThrough.cshtml.cs を作る
 
 **ねらい**　クラス SellThroughModel
 
@@ -70202,7 +70191,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 303　Pages\Spa\Stores.cshtml を作る
+### 手順 302　Pages\Spa\Stores.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.StoresModel — セクション Scripts — タグヘルパー 3 種
 
@@ -70487,7 +70476,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 304　Pages\Spa\Stores.cshtml.cs を作る
+### 手順 303　Pages\Spa\Stores.cshtml.cs を作る
 
 **ねらい**　クラス StoresModel
 
@@ -70931,7 +70920,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 305　Pages\System\Cluster.cshtml を作る
+### 手順 304　Pages\System\Cluster.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.ClusterModel — セクション Scripts — タグヘルパー 3 種
 
@@ -71119,7 +71108,7 @@ namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 306　Pages\System\Cluster.cshtml.cs を作る
+### 手順 305　Pages\System\Cluster.cshtml.cs を作る
 
 **ねらい**　クラス ClusterModel
 
@@ -71521,7 +71510,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 307　Pages\System\DbLoad.cshtml を作る
+### 手順 306　Pages\System\DbLoad.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbLoadModel — セクション Scripts — タグヘルパー 3 種
 
@@ -71678,7 +71667,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 308　Pages\System\DbLoad.cshtml.cs を作る
+### 手順 307　Pages\System\DbLoad.cshtml.cs を作る
 
 **ねらい**　クラス DbLoadModel
 
@@ -72017,7 +72006,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 309　Pages\System\DbUsage.cshtml を作る
+### 手順 308　Pages\System\DbUsage.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbUsageModel — タグヘルパー 3 種
 
@@ -72163,7 +72152,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 310　Pages\System\DbUsage.cshtml.cs を作る
+### 手順 309　Pages\System\DbUsage.cshtml.cs を作る
 
 **ねらい**　クラス DbUsageModel
 
@@ -72553,7 +72542,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 311　Pages\System\DemoData.cshtml を作る
+### 手順 310　Pages\System\DemoData.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel — セクション Scripts — タグヘルパー 2 種
 
@@ -72741,7 +72730,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 312　Pages\System\DemoData.cshtml.cs を作る
+### 手順 311　Pages\System\DemoData.cshtml.cs を作る
 
 **ねらい**　クラス DemoDataModel
 
@@ -73024,7 +73013,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 313　Pages\Tasks\Assign.cshtml を作る
+### 手順 312　Pages\Tasks\Assign.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.AssignModel — タグヘルパー 1 種
 
@@ -73128,7 +73117,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 314　Pages\Tasks\Assign.cshtml.cs を作る
+### 手順 313　Pages\Tasks\Assign.cshtml.cs を作る
 
 **ねらい**　クラス AssignModel
 
@@ -73288,7 +73277,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 315　Pages\Tasks\Edit.cshtml を作る
+### 手順 314　Pages\Tasks\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -73526,7 +73515,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 316　Pages\Tasks\Edit.cshtml.cs を作る
+### 手順 315　Pages\Tasks\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel
 
@@ -73979,7 +73968,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 317　Pages\Tasks\Index.cshtml を作る
+### 手順 316　Pages\Tasks\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.IndexModel — タグヘルパー 3 種
 
@@ -74113,7 +74102,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 318　Pages\Tasks\Index.cshtml.cs を作る
+### 手順 317　Pages\Tasks\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -74402,7 +74391,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 319　Pages\Tasks\Progress.cshtml を作る
+### 手順 318　Pages\Tasks\Progress.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.ProgressModel — セクション Scripts — タグヘルパー 1 種
 
@@ -74540,7 +74529,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 320　Pages\Tasks\Progress.cshtml.cs を作る
+### 手順 319　Pages\Tasks\Progress.cshtml.cs を作る
 
 **ねらい**　クラス ProgressModel
 
@@ -74715,9 +74704,9 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-## 第 10 章　起動処理（Program.cs）を作る
+## 第 9 章　起動処理（Program.cs）を作る
 
-### 手順 321　この章で作るファイル（1 件）
+### 手順 320　この章で作るファイル（1 件）
 
 **ねらい**　使う機能の登録（DI）と、要求の通り道（ミドルウェア）を決める。ここが Web アプリの起点になる。
 
@@ -74725,7 +74714,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 　　クラス Program — 統合テストから WebApplicationFactory で起動するため。
 
 
-### 手順 322　Program.cs を作る
+### 手順 321　Program.cs を作る
 
 **ねらい**　クラス Program — 統合テストから WebApplicationFactory で起動するため。
 
@@ -74961,9 +74950,9 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-## 第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）
+## 第 10 章　ビルドで自動生成されるファイル（作らなくてよいもの）
 
-### 手順 323　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
+### 手順 322　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　「自分で書くファイル」と「勝手に増えるファイル」を区別できるようにする。
 
@@ -75004,7 +74993,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - 挙動が怪しいときは obj と bin を削除してからビルドし直すと直ることがある（[ビルド] > [ソリューションのクリーン]）。
 
 
-### 手順 324　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
+### 手順 323　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　元のソースツリーに入っていた生成物。作成手順は不要。
 
@@ -75012,9 +75001,9 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 　　ASP.NET Core のデータ保護（Cookie などの暗号化）が、実行時に自動で作る鍵ファイル。環境ごとに異なる内容になるので、手で作らずソース管理にも入れない。
 
 
-## 第 12 章　ビルドする
+## 第 11 章　ビルドする
 
-### 手順 325　ソリューション全体をビルドする
+### 手順 324　ソリューション全体をビルドする
 
 **ねらい**　書いたコードが、実行できる形になるかを確かめる。
 
@@ -75037,7 +75026,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - [ ] bin フォルダーに .exe（または .dll）ができている。
 
 
-### 手順 326　ビルドエラーが出たときの読み方
+### 手順 325　ビルドエラーが出たときの読み方
 
 **ねらい**　エラーメッセージから原因を特定できるようにする。
 
@@ -75076,9 +75065,9 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - [ ] エラー一覧の [説明] 列をダブルクリックすると、その行へ飛べる。
 
 
-## 第 13 章　実行してブラウザーで確かめる
+## 第 12 章　実行してブラウザーで確かめる
 
-### 手順 327　実行する（F5）
+### 手順 326　実行する（F5）
 
 **ねらい**　ブラウザーでアプリを開く。ここまでの手順が正しければ、トップページが表示される。
 
@@ -75116,7 +75105,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - ブラウザーを閉じてもアプリは動いたまま。必ず Shift+F5 で止める（止めないと次の実行でポートが使用中になる）。
 
 
-### 手順 328　画面ごとの動作確認（125 ページ）
+### 手順 327　画面ごとの動作確認（125 ページ）
 
 **ねらい**　作ったページが、想定どおりの URL で開くかを 1 つずつ確かめる。
 
@@ -75254,7 +75243,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - 404 になるページは、.cshtml の 1 行目に @page が無いか、ファイルの場所が違う。
 
 
-### 手順 329　うまく動かないときの調べ方
+### 手順 328　うまく動かないときの調べ方
 
 **ねらい**　Web アプリ特有のつまずきを切り分ける。
 
@@ -75300,9 +75289,9 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - [ ] 例外が出た行は、F9 でブレークポイントを置いて F5 で再実行すると追える。
 
 
-## 第 14 章　用語集
+## 第 13 章　用語集
 
-### 手順 330　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
+### 手順 329　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
 
 **ねらい**　コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。
 
@@ -75421,7 +75410,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - [ ] 知らない語があれば、URL を開いて公式の説明を読む。
 
 
-### 手順 331　VS操作（4 語）
+### 手順 330　VS操作（4 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -75438,7 +75427,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　1 つの成果物（exe や dll）を作る単位。拡張子は .csproj で、対象の .NET バージョンや使う外部部品（NuGet）が書かれている。
 
 
-### 手順 332　言語文法（25 語）
+### 手順 331　言語文法（25 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -75518,7 +75507,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
 
 
-### 手順 333　.NET（6 語）
+### 手順 332　.NET（6 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -75541,7 +75530,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　メソッドそのものを変数のように渡す型。Action は戻り値なし、Func<T> は戻り値あり。
 
 
-### 手順 334　SQL（1 語）
+### 手順 333　SQL（1 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -75549,7 +75538,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　SQL に値を直接埋め込まず @名前 で渡す書き方。SQL インジェクションを防ぐ基本。
 
 
-### 手順 335　設計（2 語）
+### 手順 334　設計（2 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -75560,7 +75549,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　必要な相手をコンストラクターで受け取る作り方。テスト時に差し替えられるようになる。
 
 
-### 手順 336　ASP.NET（13 語）
+### 手順 335　ASP.NET（13 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 

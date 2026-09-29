@@ -298,10 +298,10 @@ public sealed class SolutionAnalyzer
         return project is null ? AspNetStyle.None : AspNetStyle.MinimalApi;
     }
 
-    /// <summary>各ファイルが、どの .csproj のフォルダー配下にあるかを求める。</summary>
     /// <summary>
-    /// Windows フォームのプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。
-    /// 画面プロジェクトに置かれた補助クラス（画面に出す文章・自動操作の台本など）は画面と一緒に作る方が分かりやすい。
+    /// 画面のプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。
+    /// Windows フォームはプロジェクト内の残り全部、ASP.NET Core（Razor Pages / MVC）は Pages 配下の残りが対象。
+    /// 画面の近くに置かれた補助クラス（画面に出す文章・自動操作の台本・行の表示属性など）は画面と一緒に作る方が分かりやすい。
     /// </summary>
     internal static void MoveLeftoversIntoUiLayer(AnalysisResult analysis)
     {
@@ -329,21 +329,32 @@ public sealed class SolutionAnalyzer
             }
         }
 
-        var uiProjects = analysis.Files
-            .Where(f => f.OwningProject is not null && f.Role is FileRole.WinFormsForm or FileRole.UserControl)
+        HashSet<string> ProjectsHaving(Func<FileRole, bool> predicate) => analysis.Files
+            .Where(f => f.OwningProject is not null && predicate(f.Role))
             .Select(f => f.OwningProject!)
             .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
+        var formProjects = ProjectsHaving(r => r is FileRole.WinFormsForm or FileRole.UserControl);
+        var webProjects = ProjectsHaving(r => r is FileRole.RazorPage or FileRole.RazorPageModel or FileRole.MvcController);
+
         foreach (var file in analysis.Files)
         {
-            if (file.Layer == CodeLayer.Other && file.Role == FileRole.Source
-                && file.OwningProject is not null && uiProjects.Contains(file.OwningProject))
+            if (file.Layer != CodeLayer.Other || file.Role != FileRole.Source || file.OwningProject is null)
+            {
+                continue;
+            }
+
+            // Web 版は Pages 配下だけ（プロジェクト直下などの残りは画面と関係ないことがある）
+            var isUnderPages = ("\\" + file.RelativePath).Contains("\\Pages\\", StringComparison.OrdinalIgnoreCase);
+            if (formProjects.Contains(file.OwningProject)
+                || (webProjects.Contains(file.OwningProject) && isUnderPages))
             {
                 file.Layer = CodeLayer.UiSupport;
             }
         }
     }
 
+    /// <summary>各ファイルが、どの .csproj のフォルダー配下にあるかを求める。</summary>
     internal static void AssignOwningProjects(AnalysisResult analysis)
     {
         var projectDirectories = analysis.Files

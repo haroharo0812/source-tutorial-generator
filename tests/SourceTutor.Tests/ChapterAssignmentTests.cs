@@ -131,6 +131,26 @@ public class ChapterAssignmentTests
         Assert.Equal(CodeLayer.Other, LayerOf(@"src\Sim.Engine\Tour2.cs"));
     }
 
+    [Fact]
+    public void Web版はPages配下の残りだけを画面の土台に寄せる()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\Web" };
+        Add(scan, @"Web.App\Web.App.csproj", "<Project Sdk=\"Microsoft.NET.Sdk.Web\"></Project>");
+        Add(scan, @"Web.App\Pages\Index.cshtml", "@page\n@model IndexModel\n<h1>Hello</h1>");
+        Add(scan, @"Web.App\Pages\Index.cshtml.cs",
+            "namespace Web.App.Pages;\npublic class IndexModel : PageModel { public void OnGet() { } }");
+        Add(scan, @"Web.App\Pages\Procurement\RowAttrs.cs",
+            "namespace Web.App.Pages;\npublic static class RowAttrs { public static string For(int s) { return null; } }");
+        Add(scan, @"Web.App\Misc.cs", "namespace Web.App;\ninternal static class Misc { public static void Run() { } }");
+
+        var analysis = new SolutionAnalyzer().Analyze(scan, "Web");
+        CodeLayer LayerOf(string path) => analysis.Files.Single(f => f.RelativePath == path).Layer;
+
+        Assert.Equal(CodeLayer.UiSupport, LayerOf(@"Web.App\Pages\Procurement\RowAttrs.cs"));
+        // Pages の外の残りは画面と関係ないことがあるので「その他」のまま
+        Assert.Equal(CodeLayer.Other, LayerOf(@"Web.App\Misc.cs"));
+    }
+
     private static void Add(ScanResult scan, string relativePath, string content)
     {
         var extension = Path.GetExtension(relativePath).ToLowerInvariant();
