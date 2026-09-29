@@ -2,8 +2,8 @@
 
 > Visual Studio Community 2022 / Windows フォーム アプリ + クラス ライブラリ + テスト プロジェクト + SQL Server 利用
 
-- 生成日時: 2026-09-24 21:53
-- 章: 20 章 / 手順: 129 件
+- 生成日時: 2026-09-29 17:02
+- 章: 20 章 / 手順: 144 件
 
 ---
 
@@ -51,113 +51,128 @@
     - 手順 33　src\SourceTutor.Core\Models\ScanModels.cs を作る
     - 手順 34　src\SourceTutor.Core\Models\TutorialModels.cs を作る
 - **第 8 章　データベースに接続する部分を作る**
-    - 手順 35　この章で作るファイル（2 件）
+    - 手順 35　この章で作るファイル（3 件）
     - 手順 36　src\SourceTutor.Core\Data\AppConfig.cs を作る
     - 手順 37　src\SourceTutor.Core\Data\SqlDatabase.cs を作る
+    - 手順 38　src\SourceTutor.Core\Services\MaintenanceService.cs を作る
 - **第 9 章　データの出し入れ（リポジトリ）を作る**
-    - 手順 38　この章で作るファイル（4 件）
-    - 手順 39　src\SourceTutor.Core\Repositories\ProjectRepository.cs を作る
-    - 手順 40　src\SourceTutor.Core\Repositories\LanguageDefinitionRepository.cs を作る
-    - 手順 41　src\SourceTutor.Core\Repositories\MasterRepository.cs を作る
-    - 手順 42　src\SourceTutor.Core\Repositories\TutorialRepository.cs を作る
+    - 手順 39　この章で作るファイル（4 件）
+    - 手順 40　src\SourceTutor.Core\Repositories\ProjectRepository.cs を作る
+    - 手順 41　src\SourceTutor.Core\Repositories\LanguageDefinitionRepository.cs を作る
+    - 手順 42　src\SourceTutor.Core\Repositories\MasterRepository.cs を作る
+    - 手順 43　src\SourceTutor.Core\Repositories\TutorialRepository.cs を作る
 - **第 10 章　処理の流れ（サービス）を作る**
-    - 手順 43　この章で作るファイル（29 件）
-    - 手順 44　src\SourceTutor.Core\Analysis\CodeMasker.cs を作る
-    - 手順 45　src\SourceTutor.Core\Analysis\CSharpParser.cs を作る
-    - 手順 46　src\SourceTutor.Core\Analysis\JsCodeMasker.cs を作る
-    - 手順 47　src\SourceTutor.Core\Analysis\JavaScriptParser.cs を作る
-    - 手順 48　src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs を作る
-    - 手順 49　src\SourceTutor.Core\Analysis\FileClassifier.cs を作る
-    - 手順 50　src\SourceTutor.Core\Analysis\PackageJsonParser.cs を作る
-    - 手順 51　src\SourceTutor.Core\Analysis\ProjectFileParser.cs を作る
-    - 手順 52　src\SourceTutor.Core\Analysis\SqlScriptParser.cs を作る
-    - 手順 53　src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs を作る
-    - 手順 54　src\SourceTutor.Core\Analysis\SourceScanner.cs を作る
-    - 手順 55　src\SourceTutor.Core\Definitions\DefinitionDownloader.cs を作る
-    - 手順 56　src\SourceTutor.Core\Definitions\JsDocsParser.cs を作る
-    - 手順 57　src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs を作る
-    - 手順 58　src\SourceTutor.Core\Export\HtmlExporter.cs を作る
-    - 手順 59　src\SourceTutor.Core\Export\MarkdownExporter.cs を作る
-    - 手順 60　src\SourceTutor.Core\Export\TextExporter.cs を作る
-    - 手順 61　src\SourceTutor.Core\Generation\CodeExplainer.cs を作る
-    - 手順 62　src\SourceTutor.Core\Generation\CodeExplainer.JavaScript.cs を作る
-    - 手順 63　src\SourceTutor.Core\Generation\ItemTemplateResolver.cs を作る
-    - 手順 64　src\SourceTutor.Core\Generation\NodeGuide.cs を作る
+    - 手順 44　この章で作るファイル（35 件）
+    - 手順 45　src\SourceTutor.Core\Analysis\CodeMasker.cs を作る
+    - 手順 46　src\SourceTutor.Core\Analysis\CSharpParser.cs を作る
+    - 手順 47　src\SourceTutor.Core\Analysis\JsCodeMasker.cs を作る
+    - 手順 48　src\SourceTutor.Core\Analysis\JavaScriptParser.cs を作る
+    - 手順 49　src\SourceTutor.Core\Analysis\RazorParser.cs を作る
+    - 手順 50　src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs を作る
+    - 手順 51　src\SourceTutor.Core\Analysis\FileClassifier.cs を作る
+    - 手順 52　src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs を作る
+    - 手順 53　src\SourceTutor.Core\Analysis\PackageJsonParser.cs を作る
+    - 手順 54　src\SourceTutor.Core\Analysis\ProjectFileParser.cs を作る
+    - 手順 55　src\SourceTutor.Core\Analysis\SqlScriptParser.cs を作る
+    - 手順 56　src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs を作る
+    - 手順 57　src\SourceTutor.Core\Analysis\SourceScanner.cs を作る
+    - 手順 58　src\SourceTutor.Core\Definitions\JsDocsParser.cs を作る
+    - 手順 59　src\SourceTutor.Core\Definitions\AspNetDocsParser.cs を作る
+    - 手順 60　src\SourceTutor.Core\Definitions\DefinitionDownloader.cs を作る
+    - 手順 61　src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs を作る
+    - 手順 62　src\SourceTutor.Core\Export\HtmlExporter.cs を作る
+    - 手順 63　src\SourceTutor.Core\Export\MarkdownExporter.cs を作る
+    - 手順 64　src\SourceTutor.Core\Export\TextExporter.cs を作る
     - 手順 65　src\SourceTutor.Core\Generation\VisualStudioGuide.cs を作る
-    - 手順 66　src\SourceTutor.Core\Generation\TutorialBuilder.cs を作る
-    - 手順 67　src\SourceTutor.Core\Generation\TutorialBuilder.JavaScript.cs を作る
-    - 手順 68　src\SourceTutor.Core\Services\RegistrationService.cs を作る
-    - 手順 69　src\SourceTutor.Core\Services\BulkRegistrationService.cs を作る
-    - 手順 70　src\SourceTutor.Core\Services\TutorialService.cs を作る
-    - 手順 71　src\SourceTutor.Core\Services\LanguageDefinitionService.cs を作る
-    - 手順 72　src\SourceTutor.Core\Services\AppServices.cs を作る
+    - 手順 66　src\SourceTutor.Core\Generation\AspNetGuide.cs を作る
+    - 手順 67　src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs を作る
+    - 手順 68　src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs を作る
+    - 手順 69　src\SourceTutor.Core\Generation\CodeExplainer.cs を作る
+    - 手順 70　src\SourceTutor.Core\Generation\CodeExplainer.JavaScript.cs を作る
+    - 手順 71　src\SourceTutor.Core\Generation\ItemTemplateResolver.cs を作る
+    - 手順 72　src\SourceTutor.Core\Generation\NodeGuide.cs を作る
+    - 手順 73　src\SourceTutor.Core\Generation\TutorialBuilder.cs を作る
+    - 手順 74　src\SourceTutor.Core\Generation\TutorialBuilder.JavaScript.cs を作る
+    - 手順 75　src\SourceTutor.Core\Services\RegistrationService.cs を作る
+    - 手順 76　src\SourceTutor.Core\Services\BulkRegistrationService.cs を作る
+    - 手順 77　src\SourceTutor.Core\Services\TutorialService.cs を作る
+    - 手順 78　src\SourceTutor.Core\Services\LanguageDefinitionService.cs を作る
+    - 手順 79　src\SourceTutor.Core\Services\AppServices.cs を作る
 - **第 11 章　画面の土台と部品を作る**
-    - 手順 73　この章で作るファイル（10 件）
-    - 手順 74　src\SourceTutor.App\UiTheme.cs を作る
-    - 手順 75　src\SourceTutor.App\Controls\CodeViewer.cs を作る
-    - 手順 76　src\SourceTutor.App\Views\ViewBase.cs を作る
-    - 手順 77　src\SourceTutor.App\Views\AnalysisView.cs を作る
-    - 手順 78　src\SourceTutor.App\Views\DefinitionView.cs を作る
-    - 手順 79　src\SourceTutor.App\Views\ExportView.cs を作る
-    - 手順 80　src\SourceTutor.App\Views\GenerateView.cs を作る
-    - 手順 81　src\SourceTutor.App\Views\ReaderView.cs を作る
-    - 手順 82　src\SourceTutor.App\Views\RegisterView.cs を作る
-    - 手順 83　src\SourceTutor.App\Views\SourceBrowserView.cs を作る
+    - 手順 80　この章で作るファイル（10 件）
+    - 手順 81　src\SourceTutor.App\UiTheme.cs を作る
+    - 手順 82　src\SourceTutor.App\Controls\CodeViewer.cs を作る
+    - 手順 83　src\SourceTutor.App\Views\ViewBase.cs を作る
+    - 手順 84　src\SourceTutor.App\Views\AnalysisView.cs を作る
+    - 手順 85　src\SourceTutor.App\Views\DefinitionView.cs を作る
+    - 手順 86　src\SourceTutor.App\Views\ExportView.cs を作る
+    - 手順 87　src\SourceTutor.App\Views\GenerateView.cs を作る
+    - 手順 88　src\SourceTutor.App\Views\ReaderView.cs を作る
+    - 手順 89　src\SourceTutor.App\Views\RegisterView.cs を作る
+    - 手順 90　src\SourceTutor.App\Views\SourceBrowserView.cs を作る
 - **第 12 章　画面（フォーム）を作る**
-    - 手順 84　この章で作るファイル（2 件）
-    - 手順 85　src\SourceTutor.App\Forms\BulkRegisterForm.cs を作る
-    - 手順 86　src\SourceTutor.App\Forms\MainForm.cs を作る
+    - 手順 91　この章で作るファイル（3 件）
+    - 手順 92　src\SourceTutor.App\Forms\BulkRegisterForm.cs を作る
+    - 手順 93　src\SourceTutor.App\Forms\MainForm.cs を作る
+    - 手順 94　src\SourceTutor.App\Forms\ResetDatabaseForm.cs を作る
 - **第 13 章　起動処理を作る**
-    - 手順 87　この章で作るファイル（1 件）
-    - 手順 88　src\SourceTutor.App\Program.cs を作る
+    - 手順 95　この章で作るファイル（1 件）
+    - 手順 96　src\SourceTutor.App\Program.cs を作る
 - **第 14 章　単体テストを書く**
-    - 手順 89　この章で作るファイル（21 件）
-    - 手順 90　tests\SourceTutor.Tests\TestData.cs を作る
-    - 手順 91　tests\SourceTutor.Tests\AnalysisTests.cs を作る
-    - 手順 92　tests\SourceTutor.Tests\DatabaseFixture.cs を作る
-    - 手順 93　tests\SourceTutor.Tests\BulkRegistrationTests.cs を作る
-    - 手順 94　tests\SourceTutor.Tests\ClassifierTests.cs を作る
-    - 手順 95　tests\SourceTutor.Tests\CodeMaskerTests.cs を作る
-    - 手順 96　tests\SourceTutor.Tests\CSharpParserTests.cs を作る
-    - 手順 97　tests\SourceTutor.Tests\DefinitionFixtures.cs を作る
-    - 手順 98　tests\SourceTutor.Tests\JavaScriptTestData.cs を作る
-    - 手順 99　tests\SourceTutor.Tests\DefinitionTests.cs を作る
-    - 手順 100　tests\SourceTutor.Tests\ExplainerDetailTests.cs を作る
-    - 手順 101　tests\SourceTutor.Tests\ExporterTests.cs を作る
-    - 手順 102　tests\SourceTutor.Tests\GenerationTests.cs を作る
-    - 手順 103　tests\SourceTutor.Tests\JavaScriptAnalysisTests.cs を作る
-    - 手順 104　tests\SourceTutor.Tests\JavaScriptParserTests.cs を作る
-    - 手順 105　tests\SourceTutor.Tests\JsDefinitionTests.cs を作る
-    - 手順 106　tests\SourceTutor.Tests\ParserFileTests.cs を作る
-    - 手順 107　tests\SourceTutor.Tests\RepositoryTests.cs を作る
-    - 手順 108　tests\SourceTutor.Tests\SelfScanTests.cs を作る
-    - 手順 109　tests\SourceTutor.Tests\SourceScannerTests.cs を作る
-    - 手順 110　tests\SourceTutor.Tests\TutorialBuilderTests.cs を作る
+    - 手順 97　この章で作るファイル（28 件）
+    - 手順 98　tests\SourceTutor.Tests\TestData.cs を作る
+    - 手順 99　tests\SourceTutor.Tests\AnalysisTests.cs を作る
+    - 手順 100　tests\SourceTutor.Tests\AspNetTestData.cs を作る
+    - 手順 101　tests\SourceTutor.Tests\AspNetAnalysisTests.cs を作る
+    - 手順 102　tests\SourceTutor.Tests\AspNetDefinitionTests.cs を作る
+    - 手順 103　tests\SourceTutor.Tests\AspNetTutorialTests.cs を作る
+    - 手順 104　tests\SourceTutor.Tests\DatabaseFixture.cs を作る
+    - 手順 105　tests\SourceTutor.Tests\BulkRegistrationTests.cs を作る
+    - 手順 106　tests\SourceTutor.Tests\ChapterAssignmentTests.cs を作る
+    - 手順 107　tests\SourceTutor.Tests\ClassifierTests.cs を作る
+    - 手順 108　tests\SourceTutor.Tests\CodeMaskerTests.cs を作る
+    - 手順 109　tests\SourceTutor.Tests\CSharpParserTests.cs を作る
+    - 手順 110　tests\SourceTutor.Tests\DefinitionFixtures.cs を作る
+    - 手順 111　tests\SourceTutor.Tests\JavaScriptTestData.cs を作る
+    - 手順 112　tests\SourceTutor.Tests\DefinitionTests.cs を作る
+    - 手順 113　tests\SourceTutor.Tests\ExplainerDetailTests.cs を作る
+    - 手順 114　tests\SourceTutor.Tests\ExporterTests.cs を作る
+    - 手順 115　tests\SourceTutor.Tests\GenerationTests.cs を作る
+    - 手順 116　tests\SourceTutor.Tests\JavaScriptAnalysisTests.cs を作る
+    - 手順 117　tests\SourceTutor.Tests\JavaScriptParserTests.cs を作る
+    - 手順 118　tests\SourceTutor.Tests\JsDefinitionTests.cs を作る
+    - 手順 119　tests\SourceTutor.Tests\MaintenanceTests.cs を作る
+    - 手順 120　tests\SourceTutor.Tests\ParserFileTests.cs を作る
+    - 手順 121　tests\SourceTutor.Tests\RazorParserTests.cs を作る
+    - 手順 122　tests\SourceTutor.Tests\RepositoryTests.cs を作る
+    - 手順 123　tests\SourceTutor.Tests\SelfScanTests.cs を作る
+    - 手順 124　tests\SourceTutor.Tests\SourceScannerTests.cs を作る
+    - 手順 125　tests\SourceTutor.Tests\TutorialBuilderTests.cs を作る
 - **第 15 章　補助スクリプトを用意する**
-    - 手順 111　この章で作るファイル（4 件）
-    - 手順 112　build\capture-screens.ps1 を作る
-    - 手順 113　build\create-shortcut.ps1 を作る
-    - 手順 114　build\run-app.ps1 を作る
-    - 手順 115　build\setup-database.ps1 を作る
+    - 手順 126　この章で作るファイル（4 件）
+    - 手順 127　build\capture-screens.ps1 を作る
+    - 手順 128　build\create-shortcut.ps1 を作る
+    - 手順 129　build\run-app.ps1 を作る
+    - 手順 130　build\setup-database.ps1 を作る
 - **第 16 章　ビルドで自動生成されるファイル（作らなくてよいもの）**
-    - 手順 116　何が自動で作られるのかを知る 〔自動生成〕
+    - 手順 131　何が自動で作られるのかを知る 〔自動生成〕
 - **第 17 章　ビルドする**
-    - 手順 117　ソリューション全体をビルドする
-    - 手順 118　ビルドエラーが出たときの読み方
+    - 手順 132　ソリューション全体をビルドする
+    - 手順 133　ビルドエラーが出たときの読み方
 - **第 18 章　実行して動きを確かめる**
-    - 手順 119　接続文字列を確認する
-    - 手順 120　実行する（F5）
-    - 手順 121　画面ごとの動作確認（2 画面）
-    - 手順 122　実行できないときの確認
+    - 手順 134　接続文字列を確認する
+    - 手順 135　実行する（F5）
+    - 手順 136　画面ごとの動作確認（3 画面）
+    - 手順 137　実行できないときの確認
 - **第 19 章　単体テストを動かす**
-    - 手順 123　テストをまとめて実行する
+    - 手順 138　テストをまとめて実行する
 - **第 20 章　用語集**
-    - 手順 124　このソースで使っている C# のキーワード・API（77 語）
-    - 手順 125　VS操作（5 語）
-    - 手順 126　言語文法（25 語）
-    - 手順 127　.NET（10 語）
-    - 手順 128　SQL（5 語）
-    - 手順 129　設計（3 語）
+    - 手順 139　このソースで使っている C# のキーワード・API（77 語）
+    - 手順 140　VS操作（5 語）
+    - 手順 141　言語文法（25 語）
+    - 手順 142　.NET（10 語）
+    - 手順 143　SQL（5 語）
+    - 手順 144　設計（3 語）
 
 ---
 
@@ -172,19 +187,19 @@
 
 ■ 規模
 ・プロジェクト: 3 個
-・自分で書くファイル: 85 個（26,593 行）
+・自分で書くファイル: 100 個（31,426 行）
 ・自動生成されるファイル: 4 個（手で作らない）
-・画面（フォーム）: 2 個
+・画面（フォーム）: 3 個
 ・データベースのテーブル: 16 個
-・宣言する型（クラスなど）: 150 個
+・宣言する型（クラスなど）: 171 個
 
 ■ プロジェクトの構成
-● SourceTutor.Core　（クラス ライブラリ / net10.0）
-　ファイル 42 個 / NuGet 1 件
 ● SourceTutor.App　（Windows フォーム アプリ / net10.0-windows）
-　ファイル 15 個 / 参照 1 件
+　ファイル 16 個 / 参照 1 件
+● SourceTutor.Core　（クラス ライブラリ / net10.0）
+　ファイル 49 個 / NuGet 1 件
 ● SourceTutor.Tests　（xUnit テスト プロジェクト / net10.0）
-　ファイル 22 個 / NuGet 3 件 / 参照 1 件
+　ファイル 29 個 / NuGet 3 件 / 参照 1 件
 
 ■ 作る順番の考え方
 下の層（他から使われるもの）から上の層（使う側）へ向かって作ります。
@@ -193,13 +208,13 @@
 　 1. 設定ファイル　（1 ファイル）
 　 2. データベース　（2 ファイル）
 　 3. データの形（モデル）　（6 ファイル）
-　 4. データベース接続　（2 ファイル）
+　 4. データベース接続　（3 ファイル）
 　 5. データの出し入れ　（4 ファイル）
-　 6. 処理の流れ　（29 ファイル）
+　 6. 処理の流れ　（35 ファイル）
 　 7. 画面の部品・土台　（10 ファイル）
-　 8. 画面（フォーム）　（2 ファイル）
+　 8. 画面（フォーム）　（3 ファイル）
 　 9. 起動処理　（1 ファイル）
-　10. 単体テスト　（21 ファイル）
+　10. 単体テスト　（28 ファイル）
 　11. 補助スクリプト　（4 ファイル）
 　12. ドキュメント　（3 ファイル）
 
@@ -208,7 +223,7 @@
 
 **ねらい**　どの順番で進めるかを確認する。上から順に進めれば、作った時点で必ず動く状態になる。
 
-全部で 20 章 / 129 手順です。
+全部で 20 章 / 144 手順です。
 
 第 1 章　この手順書で作るもの　（手順 1 〜 3 / 3 手順）
 第 2 章　開発環境を用意する　（手順 4 〜 6 / 3 手順）
@@ -217,19 +232,19 @@
 第 5 章　データベースを作る　（手順 23 〜 25 / 3 手順）
 第 6 章　設定ファイルを作る　（手順 26 〜 27 / 2 手順）
 第 7 章　データの形（モデル）を作る　（手順 28 〜 34 / 7 手順）
-第 8 章　データベースに接続する部分を作る　（手順 35 〜 37 / 3 手順）
-第 9 章　データの出し入れ（リポジトリ）を作る　（手順 38 〜 42 / 5 手順）
-第 10 章　処理の流れ（サービス）を作る　（手順 43 〜 72 / 30 手順）
-第 11 章　画面の土台と部品を作る　（手順 73 〜 83 / 11 手順）
-第 12 章　画面（フォーム）を作る　（手順 84 〜 86 / 3 手順）
-第 13 章　起動処理を作る　（手順 87 〜 88 / 2 手順）
-第 14 章　単体テストを書く　（手順 89 〜 110 / 22 手順）
-第 15 章　補助スクリプトを用意する　（手順 111 〜 115 / 5 手順）
-第 16 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 116 〜 116 / 1 手順）
-第 17 章　ビルドする　（手順 117 〜 118 / 2 手順）
-第 18 章　実行して動きを確かめる　（手順 119 〜 122 / 4 手順）
-第 19 章　単体テストを動かす　（手順 123 〜 123 / 1 手順）
-第 20 章　用語集　（手順 124 〜 129 / 6 手順）
+第 8 章　データベースに接続する部分を作る　（手順 35 〜 38 / 4 手順）
+第 9 章　データの出し入れ（リポジトリ）を作る　（手順 39 〜 43 / 5 手順）
+第 10 章　処理の流れ（サービス）を作る　（手順 44 〜 79 / 36 手順）
+第 11 章　画面の土台と部品を作る　（手順 80 〜 90 / 11 手順）
+第 12 章　画面（フォーム）を作る　（手順 91 〜 94 / 4 手順）
+第 13 章　起動処理を作る　（手順 95 〜 96 / 2 手順）
+第 14 章　単体テストを書く　（手順 97 〜 125 / 29 手順）
+第 15 章　補助スクリプトを用意する　（手順 126 〜 130 / 5 手順）
+第 16 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 131 〜 131 / 1 手順）
+第 17 章　ビルドする　（手順 132 〜 133 / 2 手順）
+第 18 章　実行して動きを確かめる　（手順 134 〜 137 / 4 手順）
+第 19 章　単体テストを動かす　（手順 138 〜 138 / 1 手順）
+第 20 章　用語集　（手順 139 〜 144 / 6 手順）
 
 ※ 章はこの順に進める前提で書いています。飛ばすと、参照先が無くてビルドできない状態になります。
 
@@ -292,12 +307,12 @@ Visual Studio が自動で作るファイル（.sln、.csproj、*.Designer.cs、
 
 ### 手順 5　.NET SDK が入っているか確認する
 
-**ねらい**　このソースは net10.0 向け。対応する SDK が必要。
+**ねらい**　このソースは net10.0-windows 向け。対応する SDK が必要。
 
 **Visual Studio での操作**
 
 1. Visual Studio のインストーラーで [.NET デスクトップ開発] を入れると、対応する .NET SDK も一緒に入る。
-2. この手順書のソースは net10.0 向けなので、.NET 10 の SDK が必要。
+2. この手順書のソースは net10.0-windows 向けなので、.NET 10 の SDK が必要。
 3. スタートメニューから [ターミナル]（または コマンド プロンプト）を開き、dotnet --list-sdks と入力して Enter。
 4. 一覧に 10. で始まる行があれば準備完了。無ければ https://dotnet.microsoft.com/ja-jp/download から .NET 10 SDK を入れる。
 
@@ -341,7 +356,7 @@ Visual Studio が自動で作るファイル（.sln、.csproj、*.Designer.cs、
 
 ソリューション（.sln）は「どのプロジェクトを含むか」を書いた目次のファイルです。
 プログラム本体は入っていません。Visual Studio はこのファイルを開いて作業します。
-このソリューションには 3 個のプロジェクトが入ります（SourceTutor.Core、SourceTutor.App、SourceTutor.Tests）。
+このソリューションには 3 個のプロジェクトが入ります（SourceTutor.App、SourceTutor.Core、SourceTutor.Tests）。
 
 **Visual Studio での操作**
 
@@ -363,12 +378,12 @@ Visual Studio が自動で作るファイル（.sln、.csproj、*.Designer.cs、
 
 ### 手順 8　プロジェクト SourceTutor.Core を作る（クラス ライブラリ）
 
-**ねらい**　画面から呼び出される処理をまとめたライブラリ（プロジェクト設定・データの形（モデル）・データベース接続・データの出し入れ）。単体では動かず、ほかのプロジェクトから参照して使う。
+**ねらい**　画面から呼び出される処理をまとめたライブラリ（処理の流れ・データベース接続・データの形（モデル）・データの出し入れ）。単体では動かず、ほかのプロジェクトから参照して使う。
 
 **対象ファイル**　`src\SourceTutor.Core\SourceTutor.Core.csproj`
 
 ■ このプロジェクトの役割
-画面から呼び出される処理をまとめたライブラリ（プロジェクト設定・データの形（モデル）・データベース接続・データの出し入れ）。単体では動かず、ほかのプロジェクトから参照して使う。
+画面から呼び出される処理をまとめたライブラリ（処理の流れ・データベース接続・データの形（モデル）・データの出し入れ）。単体では動かず、ほかのプロジェクトから参照して使う。
 
 ■ 選ぶテンプレート
 クラス ライブラリ　（C#）
@@ -686,6 +701,10 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
     <RootNamespace>SourceTutor.App</RootNamespace>
     <AssemblyName>SourceTutor.App</AssemblyName>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <!-- 実行ファイル自体のアイコン。エクスプローラー・タスクバー・ショートカットはここを見る。
+         16〜256px の 7 サイズを入れた .ico なので、小さく表示してもぼやけない -->
+    <ApplicationIcon>AppIcon.ico</ApplicationIcon>
     <ApplicationDefaultFont>Yu Gothic UI, 9pt</ApplicationDefaultFont>
     <SatelliteResourceLanguages>ja;en</SatelliteResourceLanguages>
   </PropertyGroup>
@@ -720,6 +739,7 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
 ・RootNamespace = SourceTutor.App　… 新しいファイルを追加したときに既定で付く名前空間です。
 ・AssemblyName = SourceTutor.App　… 出力される .dll / .exe のファイル名です。
 ・ApplicationHighDpiMode = PerMonitorV2　… 高解像度ディスプレイでの表示方法。PerMonitorV2 にすると画面ごとの拡大率に追従します。
+・ApplicationIcon = AppIcon.ico　… プロジェクトの設定値です。
 ・ApplicationDefaultFont = Yu Gothic UI, 9pt　… 画面全体の既定フォントです。
 ・SatelliteResourceLanguages = ja;en　… 取り込む多言語リソースを絞る指定です（出力を小さくできます）。
 
@@ -916,9 +936,9 @@ Visual Studio でソリューションを作り、プロジェクトを追加し
 
 作るフォルダーと、そこに入るものの役割は次のとおりです。
 
-・src\SourceTutor.App　… プロジェクト設定／設定ファイル／画面の部品・土台／起動処理（4 ファイル）
+・src\SourceTutor.App　… 設定ファイル／起動処理／プロジェクト設定／画面の部品・土台（4 ファイル）
 ・src\SourceTutor.App\Controls　… 画面の部品・土台（1 ファイル）
-・src\SourceTutor.App\Forms　… 画面（フォーム）（2 ファイル）
+・src\SourceTutor.App\Forms　… 画面（フォーム）（3 ファイル）
 ・src\SourceTutor.App\Views　… 画面の部品・土台（8 ファイル）
 
 **Visual Studio での操作**
@@ -947,14 +967,14 @@ Visual Studio でソリューションを作り、プロジェクトを追加し
 作るフォルダーと、そこに入るものの役割は次のとおりです。
 
 ・src\SourceTutor.Core　… プロジェクト設定（1 ファイル）
-・src\SourceTutor.Core\Analysis　… 処理の流れ（11 ファイル）
+・src\SourceTutor.Core\Analysis　… 処理の流れ（13 ファイル）
 ・src\SourceTutor.Core\Data　… データベース接続（2 ファイル）
-・src\SourceTutor.Core\Definitions　… 処理の流れ（3 ファイル）
+・src\SourceTutor.Core\Definitions　… 処理の流れ（4 ファイル）
 ・src\SourceTutor.Core\Export　… 処理の流れ（3 ファイル）
-・src\SourceTutor.Core\Generation　… 処理の流れ（7 ファイル）
+・src\SourceTutor.Core\Generation　… 処理の流れ（10 ファイル）
 ・src\SourceTutor.Core\Models　… データの形（モデル）（6 ファイル）
 ・src\SourceTutor.Core\Repositories　… データの出し入れ（4 ファイル）
-・src\SourceTutor.Core\Services　… 処理の流れ（5 ファイル）
+・src\SourceTutor.Core\Services　… 処理の流れ／データベース接続（6 ファイル）
 
 **Visual Studio での操作**
 
@@ -991,7 +1011,7 @@ Visual Studio でソリューションを作り、プロジェクトを追加し
 
 作るフォルダーと、そこに入るものの役割は次のとおりです。
 
-・tests\SourceTutor.Tests　… プロジェクト設定／単体テスト（22 ファイル）
+・tests\SourceTutor.Tests　… 単体テスト／プロジェクト設定（29 ファイル）
 
 **Visual Studio での操作**
 
@@ -1860,7 +1880,15 @@ USING (VALUES
     (N'extension', N'.resx',          N'Resx',     N'リソース ファイル',         N'[C#] > [全般] > [リソース ファイル]',             100, N'フォームに付随する .resx は自動生成されるので手で追加しない。'),
     (N'extension', N'.css',           N'Css',      N'スタイルシート',            N'[Web] > [スタイル シート]',                       100, N''),
     (N'extension', N'.js',            N'JavaScript', N'JavaScript ファイル',     N'[Web] > [JavaScript ファイル]',                   100, N''),
-    (N'extension', N'.html',          N'Html',     N'HTML ページ',               N'[Web] > [HTML ページ]',                           100, N'')
+    (N'extension', N'.html',          N'Html',     N'HTML ページ',               N'[Web] > [HTML ページ]',                           100, N''),
+    /* ASP.NET Core（Razor Pages / MVC）*/
+    (N'role',      N'RazorPage',      N'Razor',    N'Razor ページ - 空',         N'[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]', 20, N'追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。'),
+    (N'role',      N'RazorPageModel', N'CSharp',   N'Razor ページ - 空',         N'[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]', 20, N'.cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。'),
+    (N'role',      N'RazorLayout',    N'Razor',    N'Razor レイアウト',          N'[C#] > [ASP.NET Core] > [Web] > [Razor レイアウト]', 20, N'_ViewStart は [Razor ビューの開始]、_ViewImports は [Razor ビューのインポート] を選ぶ。'),
+    (N'role',      N'MvcController',  N'CSharp',   N'MVC コントローラー - 空',   N'[追加] > [コントローラー] > [MVC コントローラー - 空]', 20, N'API だけを返す場合は [API コントローラー - 空] を選ぶ。'),
+    (N'role',      N'StaticWebAsset', N'Html',     N'（ファイルの種類に合わせる）', N'[Web] > [スタイル シート] / [JavaScript ファイル] など', 30, N'wwwroot に置いたファイルは、ビルドせずそのまま配られる。'),
+    (N'extension', N'.cshtml',        N'Razor',    N'Razor ビュー - 空',         N'[C#] > [ASP.NET Core] > [Web] > [Razor ビュー - 空]', 100, N''),
+    (N'extension', N'.razor',         N'Razor',    N'Razor コンポーネント',      N'[C#] > [ASP.NET Core] > [Web] > [Razor コンポーネント]', 100, N'')
 ) AS s (match_kind, match_value, language, template_name, dialog_path, priority, remarks)
 ON t.match_kind = s.match_kind AND t.match_value = s.match_value
 WHEN NOT MATCHED THEN
@@ -2031,7 +2059,39 @@ USING (VALUES
     (N'単一ファイルコンポーネント', N'たんいつふぁいるこんぽーねんと', N'React/Vue',
      N'Vue の .vue ファイル。template（見た目）・script（処理）・style（スタイル）を 1 つのファイルにまとめて書く。', N'<template>'),
     (N'CORS', N'こるず', N'ブラウザー',
-     N'別のポート・別のドメインへの通信をブラウザーが制限する仕組み。画面（5173）から API（3000）を呼ぶときに引っかかる。サーバー側で許可するか、開発サーバーの proxy を使う。', N'cors')
+     N'別のポート・別のドメインへの通信をブラウザーが制限する仕組み。画面（5173）から API（3000）を呼ぶときに引っかかる。サーバー側で許可するか、開発サーバーの proxy を使う。', N'cors'),
+
+    /* ASP.NET Core（C# で作る Web アプリ）の用語。Web アプリのときだけ用語集に載る */
+    (N'ASP.NET Core', N'えーえすぴーどっとねっとこあ', N'ASP.NET',
+     N'C# で Web アプリ・Web API を作るための仕組み。作ったアプリ自体が小さな Web サーバー（Kestrel）として動く。', NULL),
+    (N'Razor', N'れいざー', N'ASP.NET',
+     N'HTML の中に @ で C# を書ける書き方。拡張子は .cshtml で、ビルド時に C# のクラスへ変換される。', N'@page'),
+    (N'Razor Pages', N'れいざーぺーじず', N'ASP.NET',
+     N'1 ページを .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組で作る方式。URL は Pages フォルダーからの相対パスで決まる。', N'@page'),
+    (N'PageModel', N'ぺーじもでる', N'ASP.NET',
+     N'.cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。', N'PageModel'),
+    (N'ハンドラー', N'はんどらー', N'ASP.NET',
+     N'OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。', N'OnPost'),
+    (N'モデル バインド', N'もでるばいんど', N'ASP.NET',
+     N'送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。', N'BindProperty'),
+    (N'タグヘルパー', N'たぐへるぱー', N'ASP.NET',
+     N'HTML のタグに asp- で始まる属性を付けると、リンク先や入力欄を ASP.NET が組み立ててくれる仕組み。', N'asp-'),
+    (N'レイアウト', N'れいあうと', N'ASP.NET',
+     N'全ページ共通の枠（_Layout.cshtml）。各ページの中身は @RenderBody() の位置に差し込まれる。', N'RenderBody'),
+    (N'ミドルウェア', N'みどるうぇあ', N'ASP.NET',
+     N'要求（リクエスト）が順番に通る処理の列。Program.cs に app.UseXxx() を並べた順で実行される。', N'app.Use'),
+    (N'依存関係の注入（DI）', N'でぃーあい', N'ASP.NET',
+     N'使う部品を自分で new せず、登録済みのものを受け取る仕組み。Program.cs の builder.Services.AddXxx() で登録する。', N'builder.Services'),
+    (N'wwwroot', N'だぶりゅーだぶりゅーだぶりゅーるーと', N'ASP.NET',
+     N'そのままブラウザーへ配られるファイルを置くフォルダー。CSS・JavaScript・画像を入れる。', N'wwwroot'),
+    (N'appsettings.json', N'あっぷせってぃんぐずじぇいそん', N'ASP.NET',
+     N'接続文字列などの設定を書くファイル。開発中は appsettings.Development.json の値が優先される。', N'appsettings'),
+    (N'launchSettings.json', N'ろんちせってぃんぐずじぇいそん', N'ASP.NET',
+     N'F5 で実行したときの待ち受け URL・環境変数・ブラウザーを開くかどうかを書いたファイル。開発機だけの設定で、発行物には含まれない。', N'launchSettings'),
+    (N'Kestrel', N'けすとれる', N'ASP.NET',
+     N'ASP.NET Core に内蔵された Web サーバー。dotnet run や F5 で起動すると、これが待ち受ける。', NULL),
+    (N'偽造防止トークン', N'ぎぞうぼうしとーくん', N'ASP.NET',
+     N'他のサイトから勝手にフォームを送られないようにする仕組み（antiforgery）。タグヘルパーで作ったフォームには自動で入る。', N'Antiforgery')
 ) AS s (term, reading, category, description, detect_token)
 ON t.term = s.term
 WHEN NOT MATCHED THEN
@@ -2166,6 +2226,43 @@ WHEN NOT MATCHED THEN
     VALUES (s.source_key, s.tech, s.title, s.url, s.source_kind, s.remarks);
 GO
 
+/* ---------------------------------------------------------------------------
+   ASP.NET Core（Web アプリ）の取得元
+   ---------------------------------------------------------------------------
+   C# の言語仕様と同じ Microsoft の一次情報だが、置き場所が別のリポジトリになる。
+   ・Razor の書き方とタグヘルパー … dotnet/AspNetCore.Docs（learn.microsoft.com の元原稿）
+   ・版とサポート期限             … dotnet/core の releases-index.json
+     （ASP.NET Core の版番号は .NET 本体と同じ番号で進むので、ここ 1 か所で分かる）
+   --------------------------------------------------------------------------- */
+MERGE dbo.m_definition_source AS t
+USING (VALUES
+    (N'aspnet-razor', N'AspNet',
+     N'Razor の書き方（ディレクティブ）',
+     N'https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/mvc/views/razor.md',
+     N'Keywords',
+     N'ASP.NET Core 公式ドキュメント（dotnet/AspNetCore.Docs）の原典。@page / @model など、.cshtml の先頭に書く指示。'),
+    (N'aspnet-taghelpers', N'AspNet',
+     N'組み込みタグヘルパー',
+     N'https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/includes/built-in-TH.md',
+     N'ApiReference',
+     N'ASP.NET Core 公式ドキュメント。一覧ページ（built-in Tag Helpers）が読み込んでいる実体の一覧。'),
+    (N'aspnet-middleware', N'AspNet',
+     N'組み込みミドルウェア（要求の通り道）',
+     N'https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/fundamentals/middleware/index.md',
+     N'ApiReference',
+     N'ASP.NET Core 公式ドキュメントの「Built-in middleware」表。Program.cs に並べる順番の指針も載っている。'),
+    (N'aspnet-releases', N'AspNet',
+     N'ASP.NET Core の版とサポート期限',
+     N'https://raw.githubusercontent.com/dotnet/core/main/release-notes/releases-index.json',
+     N'VersionHistory',
+     N'.NET の公式リポジトリ（dotnet/core）。LTS / STS の区別とサポート終了日の一次情報。')
+) AS s (source_key, tech, title, url, source_kind, remarks)
+ON t.source_key = s.source_key
+WHEN NOT MATCHED THEN
+    INSERT (source_key, tech, title, url, source_kind, remarks)
+    VALUES (s.source_key, s.tech, s.title, s.url, s.source_kind, s.remarks);
+GO
+
 /* 言語定義の取得に関する設定 */
 MERGE dbo.m_setting AS t
 USING (VALUES
@@ -2185,7 +2282,7 @@ GO
 
 ■ このスクリプトがすること
 ・初期データを入れる（MERGE を使っているので、何度実行しても同じ結果になります）
-・GO が 11 個あります。GO は「ここまでを 1 まとめとして送る」という区切りで、SQL の命令ではありません。
+・GO が 12 個あります。GO は「ここまでを 1 まとめとして送る」という区切りで、SQL の命令ではありません。
 
 **確認**
 
@@ -2249,6 +2346,7 @@ GO
 接続文字列などの「環境によって変わる値」を、コードから切り離して置くためのファイルです。
 値を変えるだけで接続先を差し替えられるので、コードを直してビルドし直す必要がありません。
 プロジェクトのプロパティで「出力ディレクトリにコピー」を設定しないと、実行時に見つからない点に注意してください。
+ASP.NET Core では、実行時にこのファイルが自動で読み込まれます（開発中は appsettings.Development.json の値が優先されます）。
 
 ■ 書き方の注意
 ・末尾のカンマは書けません（書くと読み込み時にエラーになります）。
@@ -2273,7 +2371,7 @@ GO
 ・src\SourceTutor.Core\Models\BulkModels.cs
 　　クラス BulkCandidate、クラス BulkProgress、クラス BulkRegistrationResult — 一括登録の候補になったフォルダー 1 件。
 ・src\SourceTutor.Core\Models\Enums.cs
-　　列挙型 LanguageKind、列挙型 StackKind、列挙型 WebFramework ほか 5 件 — ファイルの記述言語。
+　　列挙型 LanguageKind、列挙型 AspNetStyle、列挙型 StackKind ほか 6 件 — ファイルの記述言語。
 ・src\SourceTutor.Core\Models\LanguageModels.cs
 　　クラス DefinitionSource、列挙型 DefinitionSourceKind、列挙型 DefinitionTech ほか 8 件 — 言語定義の取得元 1 件（Microsoft 公式ドキュメント）。
 ・src\SourceTutor.Core\Models\SourceModels.cs
@@ -2292,7 +2390,7 @@ GO
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは BulkRegistrationService.cs、BulkRegisterForm.cs、BulkRegistrationTests.cs から使われます。
+逆に、このファイルは BulkRegisterForm.cs、BulkRegistrationService.cs、BulkRegistrationTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -2493,19 +2591,19 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ### 手順 30　src\SourceTutor.Core\Models\Enums.cs を作る
 
-**ねらい**　列挙型 LanguageKind、列挙型 StackKind、列挙型 WebFramework ほか 5 件 — ファイルの記述言語。
+**ねらい**　列挙型 LanguageKind、列挙型 AspNetStyle、列挙型 StackKind ほか 6 件 — ファイルの記述言語。
 
 **対象ファイル**　`src\SourceTutor.Core\Models\Enums.cs`
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは SourceModels.cs、ScanModels.cs、TutorialModels.cs、ProjectRepository.cs、TutorialRepository.cs、CSharpParser.cs ほか 28 件 から使われます。
+逆に、このファイルは AnalysisView.cs、SourceBrowserView.cs、CSharpParser.cs、DependencyAnalyzer.cs、FileClassifier.cs、JavaScriptParser.cs ほか 36 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Models
 ファイル名: Enums.cs
-行数: 209 行
+行数: 254 行
 
 **Visual Studio での操作**
 
@@ -2546,6 +2644,29 @@ public enum LanguageKind
     Tsx,
     /// <summary>Vue の単一ファイルコンポーネント（.vue）。</summary>
     Vue,
+    /// <summary>Razor（.cshtml / .razor）。HTML の中に C# を書く書き方。</summary>
+    Razor,
+}
+
+/// <summary>
+/// ASP.NET Core の作り方（画面の組み立て方）。
+/// 同じ .NET でも、WinForms とは「プロジェクトの作り方・実行のしかた・画面の作り方」が変わるので、
+/// ここで見分けて手順書の章を切り替える。
+/// </summary>
+public enum AspNetStyle
+{
+    /// <summary>ASP.NET Core ではない。</summary>
+    None = 0,
+    /// <summary>Razor Pages（Pages フォルダーに .cshtml と .cshtml.cs を置く）。</summary>
+    RazorPages = 1,
+    /// <summary>MVC（Controllers と Views に分ける）。</summary>
+    Mvc = 2,
+    /// <summary>Blazor（.razor のコンポーネント）。</summary>
+    Blazor = 3,
+    /// <summary>画面を持たない Web API（コントローラー、または最小 API）。</summary>
+    WebApi = 4,
+    /// <summary>Program.cs に直接ルートを書く最小 API。</summary>
+    MinimalApi = 5,
 }
 
 /// <summary>
@@ -2629,6 +2750,19 @@ public enum FileRole
     JsModule,
     /// <summary>Express などのサーバー側ルート</summary>
     ServerRoute,
+
+    /* ここから下は ASP.NET Core 用（既存の値は変えない） */
+
+    /// <summary>画面の見た目（.cshtml / .razor）</summary>
+    RazorPage,
+    /// <summary>画面の処理（*.cshtml.cs の PageModel）</summary>
+    RazorPageModel,
+    /// <summary>_Layout / _ViewStart / _ViewImports / Shared 配下など、画面の土台</summary>
+    RazorLayout,
+    /// <summary>MVC のコントローラー</summary>
+    MvcController,
+    /// <summary>wwwroot 配下の、そのままブラウザーへ配られるファイル</summary>
+    StaticWebAsset,
 }
 
 /// <summary>
@@ -2690,6 +2824,15 @@ public enum CodeElementKind
     Import,
     /// <summary>export しているもの</summary>
     Export,
+
+    /* ASP.NET Core（Razor）用 */
+
+    /// <summary>@page / @model / @inject など、Razor の先頭に書く指示</summary>
+    RazorDirective,
+    /// <summary>@section Scripts { … } のように、レイアウトへ差し込むかたまり</summary>
+    RazorSection,
+    /// <summary>Razor ページの処理（OnGet / OnPost などのハンドラー）</summary>
+    RazorHandler,
 }
 
 /// <summary>ファイル間・プロジェクト間の依存の種類。</summary>
@@ -2732,7 +2875,7 @@ public enum StepKind
 **コードの解説**
 
 ■ このファイルの役割
-src\SourceTutor.Core\Models\Enums.cs は「データの形（モデル）」にあたるソースコードです。 関連する型を 8 件（LanguageKind、StackKind、WebFramework、FileRole、CodeLayer、CodeElementKind、DependencyKind、StepKind）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+src\SourceTutor.Core\Models\Enums.cs は「データの形（モデル）」にあたるソースコードです。 関連する型を 9 件（LanguageKind、AspNetStyle、StackKind、WebFramework、FileRole、CodeLayer、CodeElementKind、DependencyKind、StepKind）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
 
 ■ 名前空間
 namespace SourceTutor.Core.Models … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
@@ -2741,71 +2884,80 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ● 列挙型 LanguageKind
 　目的: ファイルの記述言語。
 　修飾子: public　… どこからでも使える
-　場所: 4 行目 〜 28 行目
-　選択肢（19 件）: Unknown、CSharp、Sql、Json、Xml、MsBuild、Solution、Resx、Markdown、Text、PowerShell、Batch、Html、Css、JavaScript、TypeScript、Jsx、Tsx、Vue
+　場所: 4 行目 〜 30 行目
+　選択肢（20 件）: Unknown、CSharp、Sql、Json、Xml、MsBuild、Solution、Resx、Markdown、Text、PowerShell、Batch、Html、Css、JavaScript、TypeScript、Jsx、Tsx、Vue、Razor
+　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
+
+● 列挙型 AspNetStyle
+　目的: ASP.NET Core の作り方（画面の組み立て方）。 同じ .NET でも、WinForms とは「プロジェクトの作り方・実行のしかた・画面の作り方」が変わるので、 ここで見分けて手順書の章を切り替える。
+　修飾子: public　… どこからでも使える
+　場所: 37 行目 〜 51 行目
+　選択肢（6 件）: None、RazorPages、Mvc、Blazor、WebApi、MinimalApi
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 StackKind
 　目的: ソースツリー全体の技術スタック。 手順書の書き方（Visual Studio の操作か、ターミナルの npm コマンドか）がここで変わる。
 　修飾子: public　… どこからでも使える
-　場所: 34 行目 〜 42 行目
+　場所: 57 行目 〜 65 行目
 　選択肢（3 件）: DotNet、JavaScript、Mixed
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 WebFramework
 　目的: JavaScript 側で使っているフレームワーク。
 　修飾子: public　… どこからでも使える
-　場所: 45 行目 〜 52 行目
+　場所: 68 行目 〜 75 行目
 　選択肢（4 件）: None、React、Vue、Vanilla
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 FileRole
 　目的: ファイルが担う役割。手順書の書き方（どのテンプレートで追加するか、手で書くのか）を決める。
 　修飾子: public　… どこからでも使える
-　場所: 57 行目 〜 111 行目
-　選択肢（25 件）: Unknown、Solution、ProjectFile、EntryPoint、Source、WinFormsForm、UserControl、Designer、Resource、BuildGenerated、Config、SqlScript、Test、Script、Document、Asset、PackageManifest、LockFile、BuildConfig、WebPage、Component、WebView、StyleSheet、JsModule、ServerRoute
+　場所: 80 行目 〜 147 行目
+　選択肢（30 件）: Unknown、Solution、ProjectFile、EntryPoint、Source、WinFormsForm、UserControl、Designer、Resource、BuildGenerated、Config、SqlScript、Test、Script、Document、Asset、PackageManifest、LockFile、BuildConfig、WebPage、Component、WebView、StyleSheet、JsModule、ServerRoute、RazorPage、RazorPageModel、RazorLayout、MvcController、StaticWebAsset
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 CodeLayer
 　目的: 教える順番を決めるための層。値が小さいほど先に作る。
 　修飾子: public　… どこからでも使える
-　場所: 116 行目 〜 135 行目
+　場所: 152 行目 〜 171 行目
 　選択肢（16 件）: Solution、ProjectFile、Configuration、Database、Model、Utility、Other、DataAccess、Repository、Service、UiSupport、UiForm、EntryPoint、Test、Script、Document
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 CodeElementKind
 　目的: ソースコードから取り出した構造の種類。
 　修飾子: public　… どこからでも使える
-　場所: 138 行目 〜 172 行目
-　選択肢（22 件）: Namespace、Class、Record、Struct、Interface、Enum、Delegate、Constructor、Method、Property、Field、Event、EnumMember、SqlTable、SqlColumn、Function、Variable、UiComponent、Hook、VueBlock、Import、Export
+　場所: 174 行目 〜 217 行目
+　選択肢（25 件）: Namespace、Class、Record、Struct、Interface、Enum、Delegate、Constructor、Method、Property、Field、Event、EnumMember、SqlTable、SqlColumn、Function、Variable、UiComponent、Hook、VueBlock、Import、Export、RazorDirective、RazorSection、RazorHandler
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 DependencyKind
 　目的: ファイル間・プロジェクト間の依存の種類。
 　修飾子: public　… どこからでも使える
-　場所: 175 行目 〜 187 行目
+　場所: 220 行目 〜 232 行目
 　選択肢（5 件）: TypeReference、ProjectReference、PackageReference、CompileInclude、SqlReference
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● 列挙型 StepKind
 　目的: 手順 1 件の種類。閲覧画面の色分けと出力の書式に使う。
 　修飾子: public　… どこからでも使える
-　場所: 190 行目 〜 208 行目
+　場所: 235 行目 〜 253 行目
 　選択肢（16 件）: Overview、Environment、CreateSolution、CreateProject、ConfigureProject、AddPackage、AddProjectReference、CreateFolder、Database、AddFile、IdeGenerated、Build、Run、Verify、Troubleshoot、Glossary
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ■ 行ごとの読み進め方
-・4 〜 28 行目: 列挙型 LanguageKind … ファイルの記述言語。
-・34 〜 42 行目: 列挙型 StackKind … ソースツリー全体の技術スタック。 手順書の書き方（Visual Studio の操作か、ターミナルの npm コマンドか）がここで変わる。
-・45 〜 52 行目: 列挙型 WebFramework … JavaScript 側で使っているフレームワーク。
-・57 〜 111 行目: 列挙型 FileRole … ファイルが担う役割。手順書の書き方（どのテンプレートで追加するか、手で書くのか）を決める。
-・116 〜 135 行目: 列挙型 CodeLayer … 教える順番を決めるための層。値が小さいほど先に作る。
-・138 〜 172 行目: 列挙型 CodeElementKind … ソースコードから取り出した構造の種類。
-・175 〜 187 行目: 列挙型 DependencyKind … ファイル間・プロジェクト間の依存の種類。
-・190 〜 208 行目: 列挙型 StepKind … 手順 1 件の種類。閲覧画面の色分けと出力の書式に使う。
+・4 〜 30 行目: 列挙型 LanguageKind … ファイルの記述言語。
+・37 〜 51 行目: 列挙型 AspNetStyle … ASP.NET Core の作り方（画面の組み立て方）。 同じ .NET でも、WinForms とは「プロジェクトの作り方・実行のしかた・画面の作り方」が変わるので、 ここで見分けて手順書の章を切り替える。
+・57 〜 65 行目: 列挙型 StackKind … ソースツリー全体の技術スタック。 手順書の書き方（Visual Studio の操作か、ターミナルの npm コマンドか）がここで変わる。
+・68 〜 75 行目: 列挙型 WebFramework … JavaScript 側で使っているフレームワーク。
+・80 〜 147 行目: 列挙型 FileRole … ファイルが担う役割。手順書の書き方（どのテンプレートで追加するか、手で書くのか）を決める。
+・152 〜 171 行目: 列挙型 CodeLayer … 教える順番を決めるための層。値が小さいほど先に作る。
+・174 〜 217 行目: 列挙型 CodeElementKind … ソースコードから取り出した構造の種類。
+・220 〜 232 行目: 列挙型 DependencyKind … ファイル間・プロジェクト間の依存の種類。
+・235 〜 253 行目: 列挙型 StepKind … 手順 1 件の種類。閲覧画面の色分けと出力の書式に使う。
 
 ■ このファイルに出てくる C# の書き方
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
 ・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
 ・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
 ・列挙型　… 決まった選択肢に名前を付けた型。enum で宣言する。数値の代わりに意味のある名前で書けるので読み間違いが減る。
@@ -2813,7 +2965,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 **確認**
 
 - [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: LanguageKind、StackKind、WebFramework、FileRole、CodeLayer、CodeElementKind、DependencyKind、StepKind。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] 宣言されている型: LanguageKind、AspNetStyle、StackKind、WebFramework、FileRole、CodeLayer、CodeElementKind、DependencyKind、StepKind。ファイル名と主な型の名前が一致していることを確認する。
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 **つまずきやすい点**
@@ -2829,13 +2981,13 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは LanguageDefinitionRepository.cs、JsDocsParser.cs、MicrosoftDocsParser.cs、TutorialBuilder.cs、TutorialService.cs、LanguageDefinitionService.cs ほか 3 件 から使われます。
+逆に、このファイルは DefinitionView.cs、AspNetDocsParser.cs、JsDocsParser.cs、MicrosoftDocsParser.cs、TutorialBuilder.cs、LanguageDefinitionRepository.cs ほか 7 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Models
 ファイル名: LanguageModels.cs
-行数: 253 行
+行数: 262 行
 
 **Visual Studio での操作**
 
@@ -2901,6 +3053,8 @@ public enum DefinitionTech
     Node = 2,
     React = 3,
     Vue = 4,
+    /// <summary>ASP.NET Core（Razor の書き方・タグヘルパー・ミドルウェア・版とサポート期限）。</summary>
+    AspNet = 5,
 }
 
 /// <summary>技術区分の表示名。</summary>
@@ -2913,6 +3067,7 @@ public static class DefinitionTechNames
         DefinitionTech.Node => "Node.js",
         DefinitionTech.React => "React",
         DefinitionTech.Vue => "Vue",
+        DefinitionTech.AspNet => "ASP.NET Core",
         _ => tech.ToString(),
     };
 
@@ -2954,6 +3109,8 @@ public sealed class LanguageKeyword
         KeywordCategory.Hook => "フック",
         KeywordCategory.Component => "組み込みコンポーネント",
         KeywordCategory.Directive => "ディレクティブ",
+        KeywordCategory.TagHelper => "タグヘルパー",
+        KeywordCategory.Middleware => "ミドルウェア",
         _ => Category.ToString(),
     };
 
@@ -2976,8 +3133,12 @@ public enum KeywordCategory
     Hook = 5,
     /// <summary>組み込みコンポーネント（&lt;Suspense&gt;、&lt;Teleport&gt; …）。</summary>
     Component = 6,
-    /// <summary>Vue のディレクティブ（v-if、v-for …）。</summary>
+    /// <summary>Vue のディレクティブ（v-if、v-for …）。Razor の @page なども含む。</summary>
     Directive = 7,
+    /// <summary>ASP.NET Core のタグヘルパー（asp-for、&lt;partial&gt; …）。</summary>
+    TagHelper = 8,
+    /// <summary>ASP.NET Core の組み込みミドルウェア（UseStaticFiles …）。</summary>
+    Middleware = 9,
 }
 
 /// <summary>言語バージョンで追加された機能 1 件。</summary>
@@ -3140,117 +3301,117 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ● 列挙型 DefinitionTech
 　目的: どの技術の定義か。 C# は Microsoft の 1 か所で済むが、JavaScript は言語仕様（TC39）・説明（MDN）・ 実行環境（Node.js）・フレームワーク（React / Vue）で一次情報の場所が違うので、 取得元と定義の両方にこの区分を持たせる。
 　修飾子: public　… どこからでも使える
-　場所: 46 行目 〜 53 行目
-　選択肢（5 件）: CSharp、JavaScript、Node、React、Vue
+　場所: 46 行目 〜 55 行目
+　選択肢（6 件）: CSharp、JavaScript、Node、React、Vue、AspNet
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● クラス DefinitionTechNames
 　目的: 技術区分の表示名。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 56 行目 〜 71 行目
+　場所: 58 行目 〜 74 行目
 　メンバー: メソッド 2 件
-　　- メソッド Describe（58 行目）… 説明用の文字列を返す処理
-　　- メソッド Parse（69 行目）… 文字列から戻す（データベースの値の読み取り用）。
+　　- メソッド Describe（60 行目）… 説明用の文字列を返す処理
+　　- メソッド Parse（72 行目）… 文字列から戻す（データベースの値の読み取り用）。
 
 ● クラス LanguageKeyword
 　目的: キーワード・演算子 1 件。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 74 行目 〜 112 行目
+　場所: 77 行目 〜 117 行目
 　メンバー: メソッド 1 件、プロパティ 11 件
-　　- プロパティ LanguageKeywordId（76 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keyword（77 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Category（80 行目）… Reserved（予約語）/ Contextual（文脈キーワード）/ Operator（演算子）ほか。
-　　- プロパティ Tech（83 行目）… どの技術の語か。同じ語でも C# と JavaScript で別物として扱う。
-　　- プロパティ Detail（86 行目）… 演算子の分類など、補足。
-　　- プロパティ DocUrl（88 行目）… この型が持つ値の出し入れ口
-　　- プロパティ SourceKey（90 行目）… この型が持つ値の出し入れ口
-　　- プロパティ UpdatedAt（91 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Key（94 行目）… 差分を取るときのキー。技術をまたいで同じ語があるので、技術も含める。
-　　- プロパティ switch（96 行目）… この型が持つ値の出し入れ口
-　　- プロパティ TechLabel（109 行目）… この型が持つ値の出し入れ口
-　　- メソッド ToString（111 行目）… 別の形へ変換する処理
+　　- プロパティ LanguageKeywordId（79 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keyword（80 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Category（83 行目）… Reserved（予約語）/ Contextual（文脈キーワード）/ Operator（演算子）ほか。
+　　- プロパティ Tech（86 行目）… どの技術の語か。同じ語でも C# と JavaScript で別物として扱う。
+　　- プロパティ Detail（89 行目）… 演算子の分類など、補足。
+　　- プロパティ DocUrl（91 行目）… この型が持つ値の出し入れ口
+　　- プロパティ SourceKey（93 行目）… この型が持つ値の出し入れ口
+　　- プロパティ UpdatedAt（94 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Key（97 行目）… 差分を取るときのキー。技術をまたいで同じ語があるので、技術も含める。
+　　- プロパティ switch（99 行目）… この型が持つ値の出し入れ口
+　　- プロパティ TechLabel（114 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（116 行目）… 別の形へ変換する処理
 
 ● 列挙型 KeywordCategory
 　目的: キーワードの種別。
 　修飾子: public　… どこからでも使える
-　場所: 115 行目 〜 130 行目
-　選択肢（8 件）: Reserved、Contextual、Operator、Module、Api、Hook、Component、Directive
+　場所: 120 行目 〜 139 行目
+　選択肢（10 件）: Reserved、Contextual、Operator、Module、Api、Hook、Component、Directive、TagHelper、Middleware
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● クラス LanguageFeature
 　目的: 言語バージョンで追加された機能 1 件。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 133 行目 〜 166 行目
+　場所: 142 行目 〜 175 行目
 　メンバー: メソッド 1 件、プロパティ 13 件
-　　- プロパティ LanguageFeatureId（135 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Version（138 行目）… 15.0 / 14.0 / 7.3 など。
-　　- プロパティ VersionLabel（141 行目）… 見出しそのまま（.NET 版・Visual Studio 版を含む）。
-　　- プロパティ FeatureName（143 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Description（144 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DocUrl（145 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keywords（148 行目）… 機能名と説明に出てきた C# のキーワード（, 区切り）。一覧の絞り込みに使う。
-　　- プロパティ SourceKey（150 行目）… この型が持つ値の出し入れ口
-　　- プロパティ UpdatedAt（151 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Tech（154 行目）… どの技術の機能か（C# / JavaScript / Node.js …）。
-　　- プロパティ TechLabel（156 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Key（158 行目）… この型が持つ値の出し入れ口
-　　- プロパティ KeywordList（160 行目）… この型が持つ値の出し入れ口
-　　- メソッド ToString（165 行目）… 別の形へ変換する処理
+　　- プロパティ LanguageFeatureId（144 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Version（147 行目）… 15.0 / 14.0 / 7.3 など。
+　　- プロパティ VersionLabel（150 行目）… 見出しそのまま（.NET 版・Visual Studio 版を含む）。
+　　- プロパティ FeatureName（152 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Description（153 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DocUrl（154 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keywords（157 行目）… 機能名と説明に出てきた C# のキーワード（, 区切り）。一覧の絞り込みに使う。
+　　- プロパティ SourceKey（159 行目）… この型が持つ値の出し入れ口
+　　- プロパティ UpdatedAt（160 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tech（163 行目）… どの技術の機能か（C# / JavaScript / Node.js …）。
+　　- プロパティ TechLabel（165 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Key（167 行目）… この型が持つ値の出し入れ口
+　　- プロパティ KeywordList（169 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（174 行目）… 別の形へ変換する処理
 
 ● クラス DefinitionFetchResult
 　目的: 1 件の取得結果。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 169 行目 〜 189 行目
+　場所: 178 行目 〜 198 行目
 　メンバー: プロパティ 11 件
-　　- プロパティ Source（171 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Succeeded（172 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Error（173 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ContentHash（174 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DocumentUpdatedOn（175 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ByteCount（176 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Unchanged（179 行目）… 前回取得した内容と同じだったか。
-　　- プロパティ Keywords（181 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Features（182 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ItemCount（184 行目）… この型が持つ値の出し入れ口
-　　- プロパティ StatusText（186 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Source（180 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Succeeded（181 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Error（182 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ContentHash（183 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DocumentUpdatedOn（184 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ByteCount（185 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Unchanged（188 行目）… 前回取得した内容と同じだったか。
+　　- プロパティ Keywords（190 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Features（191 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ItemCount（193 行目）… この型が持つ値の出し入れ口
+　　- プロパティ StatusText（195 行目）… この型が持つ値の出し入れ口
 
 ● クラス DefinitionChange
 　目的: 差分 1 件。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 192 行目 〜 213 行目
+　場所: 201 行目 〜 222 行目
 　メンバー: メソッド 1 件、プロパティ 7 件
-　　- プロパティ Kind（194 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ItemType（197 行目）… キーワード / 演算子 / 機能。
-　　- プロパティ Name（199 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Before（200 行目）… この型が持つ値の出し入れ口
-　　- プロパティ After（201 行目）… この型が持つ値の出し入れ口
-　　- プロパティ SourceKey（202 行目）… この型が持つ値の出し入れ口
-　　- プロパティ switch（204 行目）… この型が持つ値の出し入れ口
-　　- メソッド ToString（212 行目）… 別の形へ変換する処理
+　　- プロパティ Kind（203 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ItemType（206 行目）… キーワード / 演算子 / 機能。
+　　- プロパティ Name（208 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Before（209 行目）… この型が持つ値の出し入れ口
+　　- プロパティ After（210 行目）… この型が持つ値の出し入れ口
+　　- プロパティ SourceKey（211 行目）… この型が持つ値の出し入れ口
+　　- プロパティ switch（213 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（221 行目）… 別の形へ変換する処理
 
 ● 列挙型 DefinitionChangeKind
 　修飾子: public　… どこからでも使える
-　場所: 215 行目 〜 220 行目
+　場所: 224 行目 〜 229 行目
 　選択肢（3 件）: Added、Changed、Removed
 　enum は「決まった選択肢に名前を付けた型」です。数値の代わりに名前で書けるので、取り違えを防げます。
 
 ● クラス DefinitionUpdatePlan
 　目的: 「取得して差分を出した」状態。ここから適用すると DB が更新される。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 223 行目 〜 252 行目
+　場所: 232 行目 〜 261 行目
 　メンバー: プロパティ 12 件
-　　- プロパティ CreatedAt（225 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Results（226 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Changes（227 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keywords（230 行目）… 取り込み後のキーワード全件（適用時にそのまま保存する）。
-　　- プロパティ Features（233 行目）… 取り込み後の機能全件。
-　　- プロパティ UnknownToParser（239 行目）… 公式には載っているが、このアプリの解析器が知らないキーワード。 C# の仕様が更新されたときに、追従が必要な箇所を示す。
-　　- プロパティ AddedCount（241 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ChangedCount（242 行目）… この型が持つ値の出し入れ口
-　　- プロパティ RemovedCount（243 行目）… この型が持つ値の出し入れ口
-　　- プロパティ HasChanges（245 行目）… その状態に当てはまるかどうかを true / false で表す値
-　　- プロパティ AnySucceeded（248 行目）… 1 件でも取得できたか。すべて失敗なら適用しない。
-　　- プロパティ Summary（250 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CreatedAt（234 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Results（235 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Changes（236 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keywords（239 行目）… 取り込み後のキーワード全件（適用時にそのまま保存する）。
+　　- プロパティ Features（242 行目）… 取り込み後の機能全件。
+　　- プロパティ UnknownToParser（248 行目）… 公式には載っているが、このアプリの解析器が知らないキーワード。 C# の仕様が更新されたときに、追従が必要な箇所を示す。
+　　- プロパティ AddedCount（250 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ChangedCount（251 行目）… この型が持つ値の出し入れ口
+　　- プロパティ RemovedCount（252 行目）… この型が持つ値の出し入れ口
+　　- プロパティ HasChanges（254 行目）… その状態に当てはまるかどうかを true / false で表す値
+　　- プロパティ AnySucceeded（257 行目）… 1 件でも取得できたか。すべて失敗なら適用しない。
+　　- プロパティ Summary（259 行目）… この型が持つ値の出し入れ口
 
 ■ 行ごとの読み進め方
 ・4 〜 28 行目: クラス DefinitionSource … 言語定義の取得元 1 件（Microsoft 公式ドキュメント）。
@@ -3267,74 +3428,74 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ・25 行目: プロパティ DocumentUpdatedOn … 公式ドキュメント側の更新日（Markdown の ms.date）。
 ・27 行目: メソッド ToString … 別の形へ変換する処理
 ・31 〜 38 行目: 列挙型 DefinitionSourceKind … 取得元の種別。
-・46 〜 53 行目: 列挙型 DefinitionTech … どの技術の定義か。 C# は Microsoft の 1 か所で済むが、JavaScript は言語仕様（TC39）・説明（MDN）・ 実行環境（Node.js）・フレームワーク（React / Vue）で一次情報の場所が違うので、 取得元と定義の両方にこの区分を持たせる。
-・56 〜 71 行目: クラス DefinitionTechNames … 技術区分の表示名。
-・58 〜 66 行目: メソッド Describe … 説明用の文字列を返す処理
-・69 〜 70 行目: メソッド Parse … 文字列から戻す（データベースの値の読み取り用）。
-・74 〜 112 行目: クラス LanguageKeyword … キーワード・演算子 1 件。
-・76 行目: プロパティ LanguageKeywordId … この型が持つ値の出し入れ口
-・77 行目: プロパティ Keyword … この型が持つ値の出し入れ口
-・80 行目: プロパティ Category … Reserved（予約語）/ Contextual（文脈キーワード）/ Operator（演算子）ほか。
-・83 行目: プロパティ Tech … どの技術の語か。同じ語でも C# と JavaScript で別物として扱う。
-・86 行目: プロパティ Detail … 演算子の分類など、補足。
-・88 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
-・90 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
-・91 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
-・94 行目: プロパティ Key … 差分を取るときのキー。技術をまたいで同じ語があるので、技術も含める。
-・96 〜 107 行目: プロパティ switch … この型が持つ値の出し入れ口
-・109 行目: プロパティ TechLabel … この型が持つ値の出し入れ口
-・111 行目: メソッド ToString … 別の形へ変換する処理
-・115 〜 130 行目: 列挙型 KeywordCategory … キーワードの種別。
-・133 〜 166 行目: クラス LanguageFeature … 言語バージョンで追加された機能 1 件。
-・135 行目: プロパティ LanguageFeatureId … この型が持つ値の出し入れ口
-・138 行目: プロパティ Version … 15.0 / 14.0 / 7.3 など。
-・141 行目: プロパティ VersionLabel … 見出しそのまま（.NET 版・Visual Studio 版を含む）。
-・143 行目: プロパティ FeatureName … この型が持つ値の出し入れ口
-・144 行目: プロパティ Description … この型が持つ値の出し入れ口
-・145 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
-・148 行目: プロパティ Keywords … 機能名と説明に出てきた C# のキーワード（, 区切り）。一覧の絞り込みに使う。
-・150 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
-・151 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
-・154 行目: プロパティ Tech … どの技術の機能か（C# / JavaScript / Node.js …）。
-・156 行目: プロパティ TechLabel … この型が持つ値の出し入れ口
-・158 行目: プロパティ Key … この型が持つ値の出し入れ口
-・160 〜 163 行目: プロパティ KeywordList … この型が持つ値の出し入れ口
-・165 行目: メソッド ToString … 別の形へ変換する処理
-・169 〜 189 行目: クラス DefinitionFetchResult … 1 件の取得結果。
-・171 行目: プロパティ Source … この型が持つ値の出し入れ口
-・172 行目: プロパティ Succeeded … この型が持つ値の出し入れ口
-・173 行目: プロパティ Error … この型が持つ値の出し入れ口
-・174 行目: プロパティ ContentHash … この型が持つ値の出し入れ口
-・175 行目: プロパティ DocumentUpdatedOn … この型が持つ値の出し入れ口
-・176 行目: プロパティ ByteCount … この型が持つ値の出し入れ口
-・179 行目: プロパティ Unchanged … 前回取得した内容と同じだったか。
-・181 行目: プロパティ Keywords … この型が持つ値の出し入れ口
-・182 行目: プロパティ Features … この型が持つ値の出し入れ口
-・184 行目: プロパティ ItemCount … この型が持つ値の出し入れ口
-・186 〜 188 行目: プロパティ StatusText … この型が持つ値の出し入れ口
-・192 〜 213 行目: クラス DefinitionChange … 差分 1 件。
-・194 行目: プロパティ Kind … この型が持つ値の出し入れ口
-・197 行目: プロパティ ItemType … キーワード / 演算子 / 機能。
-・199 行目: プロパティ Name … この型が持つ値の出し入れ口
-・200 行目: プロパティ Before … この型が持つ値の出し入れ口
-・201 行目: プロパティ After … この型が持つ値の出し入れ口
-・202 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
-・204 〜 210 行目: プロパティ switch … この型が持つ値の出し入れ口
-・212 行目: メソッド ToString … 別の形へ変換する処理
-・215 〜 220 行目: 列挙型 DefinitionChangeKind … 列挙型
-・223 〜 252 行目: クラス DefinitionUpdatePlan … 「取得して差分を出した」状態。ここから適用すると DB が更新される。
-・225 行目: プロパティ CreatedAt … この型が持つ値の出し入れ口
-・226 行目: プロパティ Results … この型が持つ値の出し入れ口
-・227 行目: プロパティ Changes … この型が持つ値の出し入れ口
-・230 行目: プロパティ Keywords … 取り込み後のキーワード全件（適用時にそのまま保存する）。
-・233 行目: プロパティ Features … 取り込み後の機能全件。
-・239 行目: プロパティ UnknownToParser … 公式には載っているが、このアプリの解析器が知らないキーワード。 C# の仕様が更新されたときに、追従が必要な箇所を示す。
-・241 行目: プロパティ AddedCount … この型が持つ値の出し入れ口
-・242 行目: プロパティ ChangedCount … この型が持つ値の出し入れ口
-・243 行目: プロパティ RemovedCount … この型が持つ値の出し入れ口
-・245 行目: プロパティ HasChanges … その状態に当てはまるかどうかを true / false で表す値
-・248 行目: プロパティ AnySucceeded … 1 件でも取得できたか。すべて失敗なら適用しない。
-・250 〜 251 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・46 〜 55 行目: 列挙型 DefinitionTech … どの技術の定義か。 C# は Microsoft の 1 か所で済むが、JavaScript は言語仕様（TC39）・説明（MDN）・ 実行環境（Node.js）・フレームワーク（React / Vue）で一次情報の場所が違うので、 取得元と定義の両方にこの区分を持たせる。
+・58 〜 74 行目: クラス DefinitionTechNames … 技術区分の表示名。
+・60 〜 69 行目: メソッド Describe … 説明用の文字列を返す処理
+・72 〜 73 行目: メソッド Parse … 文字列から戻す（データベースの値の読み取り用）。
+・77 〜 117 行目: クラス LanguageKeyword … キーワード・演算子 1 件。
+・79 行目: プロパティ LanguageKeywordId … この型が持つ値の出し入れ口
+・80 行目: プロパティ Keyword … この型が持つ値の出し入れ口
+・83 行目: プロパティ Category … Reserved（予約語）/ Contextual（文脈キーワード）/ Operator（演算子）ほか。
+・86 行目: プロパティ Tech … どの技術の語か。同じ語でも C# と JavaScript で別物として扱う。
+・89 行目: プロパティ Detail … 演算子の分類など、補足。
+・91 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
+・93 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
+・94 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
+・97 行目: プロパティ Key … 差分を取るときのキー。技術をまたいで同じ語があるので、技術も含める。
+・99 〜 112 行目: プロパティ switch … この型が持つ値の出し入れ口
+・114 行目: プロパティ TechLabel … この型が持つ値の出し入れ口
+・116 行目: メソッド ToString … 別の形へ変換する処理
+・120 〜 139 行目: 列挙型 KeywordCategory … キーワードの種別。
+・142 〜 175 行目: クラス LanguageFeature … 言語バージョンで追加された機能 1 件。
+・144 行目: プロパティ LanguageFeatureId … この型が持つ値の出し入れ口
+・147 行目: プロパティ Version … 15.0 / 14.0 / 7.3 など。
+・150 行目: プロパティ VersionLabel … 見出しそのまま（.NET 版・Visual Studio 版を含む）。
+・152 行目: プロパティ FeatureName … この型が持つ値の出し入れ口
+・153 行目: プロパティ Description … この型が持つ値の出し入れ口
+・154 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
+・157 行目: プロパティ Keywords … 機能名と説明に出てきた C# のキーワード（, 区切り）。一覧の絞り込みに使う。
+・159 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
+・160 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
+・163 行目: プロパティ Tech … どの技術の機能か（C# / JavaScript / Node.js …）。
+・165 行目: プロパティ TechLabel … この型が持つ値の出し入れ口
+・167 行目: プロパティ Key … この型が持つ値の出し入れ口
+・169 〜 172 行目: プロパティ KeywordList … この型が持つ値の出し入れ口
+・174 行目: メソッド ToString … 別の形へ変換する処理
+・178 〜 198 行目: クラス DefinitionFetchResult … 1 件の取得結果。
+・180 行目: プロパティ Source … この型が持つ値の出し入れ口
+・181 行目: プロパティ Succeeded … この型が持つ値の出し入れ口
+・182 行目: プロパティ Error … この型が持つ値の出し入れ口
+・183 行目: プロパティ ContentHash … この型が持つ値の出し入れ口
+・184 行目: プロパティ DocumentUpdatedOn … この型が持つ値の出し入れ口
+・185 行目: プロパティ ByteCount … この型が持つ値の出し入れ口
+・188 行目: プロパティ Unchanged … 前回取得した内容と同じだったか。
+・190 行目: プロパティ Keywords … この型が持つ値の出し入れ口
+・191 行目: プロパティ Features … この型が持つ値の出し入れ口
+・193 行目: プロパティ ItemCount … この型が持つ値の出し入れ口
+・195 〜 197 行目: プロパティ StatusText … この型が持つ値の出し入れ口
+・201 〜 222 行目: クラス DefinitionChange … 差分 1 件。
+・203 行目: プロパティ Kind … この型が持つ値の出し入れ口
+・206 行目: プロパティ ItemType … キーワード / 演算子 / 機能。
+・208 行目: プロパティ Name … この型が持つ値の出し入れ口
+・209 行目: プロパティ Before … この型が持つ値の出し入れ口
+・210 行目: プロパティ After … この型が持つ値の出し入れ口
+・211 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
+・213 〜 219 行目: プロパティ switch … この型が持つ値の出し入れ口
+・221 行目: メソッド ToString … 別の形へ変換する処理
+・224 〜 229 行目: 列挙型 DefinitionChangeKind … 列挙型
+・232 〜 261 行目: クラス DefinitionUpdatePlan … 「取得して差分を出した」状態。ここから適用すると DB が更新される。
+・234 行目: プロパティ CreatedAt … この型が持つ値の出し入れ口
+・235 行目: プロパティ Results … この型が持つ値の出し入れ口
+・236 行目: プロパティ Changes … この型が持つ値の出し入れ口
+・239 行目: プロパティ Keywords … 取り込み後のキーワード全件（適用時にそのまま保存する）。
+・242 行目: プロパティ Features … 取り込み後の機能全件。
+・248 行目: プロパティ UnknownToParser … 公式には載っているが、このアプリの解析器が知らないキーワード。 C# の仕様が更新されたときに、追従が必要な箇所を示す。
+・250 行目: プロパティ AddedCount … この型が持つ値の出し入れ口
+・251 行目: プロパティ ChangedCount … この型が持つ値の出し入れ口
+・252 行目: プロパティ RemovedCount … この型が持つ値の出し入れ口
+・254 行目: プロパティ HasChanges … その状態に当てはまるかどうかを true / false で表す値
+・257 行目: プロパティ AnySucceeded … 1 件でも取得できたか。すべて失敗なら適用しない。
+・259 〜 260 行目: プロパティ Summary … この型が持つ値の出し入れ口
 
 ■ このファイルに出てくる C# の書き方
 ・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
@@ -3368,13 +3529,13 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った Enums.cs を使います。
-逆に、このファイルは ScanModels.cs、TutorialModels.cs、ProjectRepository.cs、MasterRepository.cs、TutorialRepository.cs、CSharpParser.cs ほか 27 件 から使われます。
+逆に、このファイルは AnalysisView.cs、RegisterView.cs、SourceBrowserView.cs、ViewBase.cs、CSharpParser.cs、DependencyAnalyzer.cs ほか 34 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Models
 ファイル名: SourceModels.cs
-行数: 305 行
+行数: 324 行
 
 **Visual Studio での操作**
 
@@ -3591,6 +3752,13 @@ public sealed class ProjectDescriptor
     public string? Nullable { get; set; }
     public string? LangVersion { get; set; }
     public string? Sdk { get; set; }
+
+    /// <summary>Sdk="Microsoft.NET.Sdk.Web"（ASP.NET Core のプロジェクト）か。</summary>
+    public bool IsWebProject =>
+        Sdk is not null && Sdk.EndsWith(".Web", StringComparison.OrdinalIgnoreCase);
+
+    /// <summary>ASP.NET Core のときの作り方（Razor Pages / MVC / Blazor / Web API）。</summary>
+    public AspNetStyle AspNet { get; set; } = AspNetStyle.None;
     /// <summary>その他の PropertyGroup の値（そのまま表に出す）。</summary>
     public Dictionary<string, string> Properties { get; } = new(StringComparer.OrdinalIgnoreCase);
     public List<PackageReferenceInfo> Packages { get; } = new();
@@ -3622,6 +3790,18 @@ public sealed class ProjectDescriptor
             if (IsTestProject)
             {
                 return "xUnit テスト プロジェクト";
+            }
+
+            if (IsWebProject)
+            {
+                return AspNet switch
+                {
+                    AspNetStyle.RazorPages => "ASP.NET Core Web アプリ (Razor Pages)",
+                    AspNetStyle.Mvc => "ASP.NET Core Web アプリ (Model-View-Controller)",
+                    AspNetStyle.Blazor => "Blazor Web App",
+                    AspNetStyle.WebApi => "ASP.NET Core Web API",
+                    _ => "ASP.NET Core 空",
+                };
             }
 
             if (UseWindowsForms)
@@ -3804,8 +3984,8 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ● クラス ProjectDescriptor
 　目的: .csproj（または package.json）を読んで得た 1 プロジェクトの設定。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 154 行目 〜 254 行目
-　メンバー: メソッド 1 件、プロパティ 27 件
+　場所: 154 行目 〜 273 行目
+　メンバー: メソッド 1 件、プロパティ 29 件
 　　- プロパティ ProjectFilePath（157 行目）… .csproj / package.json の相対パス。
 　　- プロパティ Stack（160 行目）… .NET のプロジェクトか、JavaScript のプロジェクトか。
 　　- プロパティ Framework（165 行目）… 使っている画面フレームワーク。
@@ -3828,61 +4008,63 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 　　- プロパティ Nullable（201 行目）… この型が持つ値の出し入れ口
 　　- プロパティ LangVersion（202 行目）… この型が持つ値の出し入れ口
 　　- プロパティ Sdk（203 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Properties（205 行目）… その他の PropertyGroup の値（そのまま表に出す）。
-　　- プロパティ Packages（206 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectReferences（208 行目）… 参照している他プロジェクト（.csproj の相対パス）。
-　　- プロパティ CompileIncludes（210 行目）… Compile Include で取り込んでいる外部ソース。
-　　- プロパティ TemplateName（213 行目）… Visual Studio の「新しいプロジェクトの作成」で選ぶテンプレート名。
-　　- メソッド ToString（253 行目）… 別の形へ変換する処理
+　　- プロパティ IsWebProject（206 行目）… Sdk="Microsoft.NET.Sdk.Web"（ASP.NET Core のプロジェクト）か。
+　　- プロパティ AspNet（210 行目）… ASP.NET Core のときの作り方（Razor Pages / MVC / Blazor / Web API）。
+　　- プロパティ Properties（212 行目）… その他の PropertyGroup の値（そのまま表に出す）。
+　　- プロパティ Packages（213 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectReferences（215 行目）… 参照している他プロジェクト（.csproj の相対パス）。
+　　- プロパティ CompileIncludes（217 行目）… Compile Include で取り込んでいる外部ソース。
+　　- プロパティ TemplateName（220 行目）… Visual Studio の「新しいプロジェクトの作成」で選ぶテンプレート名。
+　　- メソッド ToString（272 行目）… 別の形へ変換する処理
 
 ● クラス SolutionDescriptor
 　目的: .sln を読んで得た情報。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 257 行目 〜 263 行目
+　場所: 276 行目 〜 282 行目
 　メンバー: プロパティ 3 件
-　　- プロパティ SolutionFilePath（259 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Name（260 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectPaths（262 行目）… .sln に並んでいるプロジェクトの相対パス。
+　　- プロパティ SolutionFilePath（278 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Name（279 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectPaths（281 行目）… .sln に並んでいるプロジェクトの相対パス。
 
 ● クラス GlossaryEntry
 　目的: 用語集の 1 件。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 266 行目 〜 277 行目
+　場所: 285 行目 〜 296 行目
 　メンバー: メソッド 1 件、プロパティ 6 件
-　　- プロパティ GlossaryId（268 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Term（269 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Reading（270 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Category（271 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Description（272 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DetectToken（274 行目）… ソース内にこの文字列があれば採用する。
-　　- メソッド ToString（276 行目）… 別の形へ変換する処理
+　　- プロパティ GlossaryId（287 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Term（288 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Reading（289 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Category（290 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Description（291 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DetectToken（293 行目）… ソース内にこの文字列があれば採用する。
+　　- メソッド ToString（295 行目）… 別の形へ変換する処理
 
 ● クラス ItemTemplateRule
 　目的: 項目テンプレートのマスタ 1 件。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 280 行目 〜 291 行目
+　場所: 299 行目 〜 310 行目
 　メンバー: プロパティ 8 件
-　　- プロパティ ItemTemplateId（282 行目）… この型が持つ値の出し入れ口
-　　- プロパティ MatchKind（284 行目）… extension / filename / role
-　　- プロパティ MatchValue（285 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Language（286 行目）… この型が持つ値の出し入れ口
-　　- プロパティ TemplateName（287 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DialogPath（288 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Priority（289 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Remarks（290 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ItemTemplateId（301 行目）… この型が持つ値の出し入れ口
+　　- プロパティ MatchKind（303 行目）… extension / filename / role
+　　- プロパティ MatchValue（304 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Language（305 行目）… この型が持つ値の出し入れ口
+　　- プロパティ TemplateName（306 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DialogPath（307 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Priority（308 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Remarks（309 行目）… この型が持つ値の出し入れ口
 
 ● クラス ScanLogEntry
 　目的: スキャン時のログ 1 行。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 294 行目 〜 304 行目
+　場所: 313 行目 〜 323 行目
 　メンバー: メソッド 1 件、プロパティ 6 件
-　　- プロパティ ScanLogId（296 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectId（297 行目）… この型が持つ値の出し入れ口
-　　- プロパティ LoggedAt（298 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Level（299 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Category（300 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Message（301 行目）… この型が持つ値の出し入れ口
-　　- メソッド ToString（303 行目）… 別の形へ変換する処理
+　　- プロパティ ScanLogId（315 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectId（316 行目）… この型が持つ値の出し入れ口
+　　- プロパティ LoggedAt（317 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Level（318 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Category（319 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Message（320 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（322 行目）… 別の形へ変換する処理
 
 ■ 行ごとの読み進め方
 ・4 〜 19 行目: クラス SourceProject … 取り込んだ 1 つのソースツリー（= 登録プロジェクト）。
@@ -3958,7 +4140,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ・146 行目: プロパティ Version … この型が持つ値の出し入れ口
 ・148 行目: プロパティ Purpose … この部品が何のために必要か（解説文）。
 ・150 行目: メソッド ToString … 別の形へ変換する処理
-・154 〜 254 行目: クラス ProjectDescriptor … .csproj（または package.json）を読んで得た 1 プロジェクトの設定。
+・154 〜 273 行目: クラス ProjectDescriptor … .csproj（または package.json）を読んで得た 1 プロジェクトの設定。
 ・157 行目: プロパティ ProjectFilePath … .csproj / package.json の相対パス。
 ・160 行目: プロパティ Stack … .NET のプロジェクトか、JavaScript のプロジェクトか。
 ・165 行目: プロパティ Framework … 使っている画面フレームワーク。
@@ -3981,41 +4163,43 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ・201 行目: プロパティ Nullable … この型が持つ値の出し入れ口
 ・202 行目: プロパティ LangVersion … この型が持つ値の出し入れ口
 ・203 行目: プロパティ Sdk … この型が持つ値の出し入れ口
-・205 行目: プロパティ Properties … その他の PropertyGroup の値（そのまま表に出す）。
-・206 行目: プロパティ Packages … この型が持つ値の出し入れ口
-・208 行目: プロパティ ProjectReferences … 参照している他プロジェクト（.csproj の相対パス）。
-・210 行目: プロパティ CompileIncludes … Compile Include で取り込んでいる外部ソース。
-・213 〜 251 行目: プロパティ TemplateName … Visual Studio の「新しいプロジェクトの作成」で選ぶテンプレート名。
-・253 行目: メソッド ToString … 別の形へ変換する処理
-・257 〜 263 行目: クラス SolutionDescriptor … .sln を読んで得た情報。
-・259 行目: プロパティ SolutionFilePath … この型が持つ値の出し入れ口
-・260 行目: プロパティ Name … この型が持つ値の出し入れ口
-・262 行目: プロパティ ProjectPaths … .sln に並んでいるプロジェクトの相対パス。
-・266 〜 277 行目: クラス GlossaryEntry … 用語集の 1 件。
-・268 行目: プロパティ GlossaryId … この型が持つ値の出し入れ口
-・269 行目: プロパティ Term … この型が持つ値の出し入れ口
-・270 行目: プロパティ Reading … この型が持つ値の出し入れ口
-・271 行目: プロパティ Category … この型が持つ値の出し入れ口
-・272 行目: プロパティ Description … この型が持つ値の出し入れ口
-・274 行目: プロパティ DetectToken … ソース内にこの文字列があれば採用する。
-・276 行目: メソッド ToString … 別の形へ変換する処理
-・280 〜 291 行目: クラス ItemTemplateRule … 項目テンプレートのマスタ 1 件。
-・282 行目: プロパティ ItemTemplateId … この型が持つ値の出し入れ口
-・284 行目: プロパティ MatchKind … extension / filename / role
-・285 行目: プロパティ MatchValue … この型が持つ値の出し入れ口
-・286 行目: プロパティ Language … この型が持つ値の出し入れ口
-・287 行目: プロパティ TemplateName … この型が持つ値の出し入れ口
-・288 行目: プロパティ DialogPath … この型が持つ値の出し入れ口
-・289 行目: プロパティ Priority … この型が持つ値の出し入れ口
-・290 行目: プロパティ Remarks … この型が持つ値の出し入れ口
-・294 〜 304 行目: クラス ScanLogEntry … スキャン時のログ 1 行。
-・296 行目: プロパティ ScanLogId … この型が持つ値の出し入れ口
-・297 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
-・298 行目: プロパティ LoggedAt … この型が持つ値の出し入れ口
-・299 行目: プロパティ Level … この型が持つ値の出し入れ口
-・300 行目: プロパティ Category … この型が持つ値の出し入れ口
-・301 行目: プロパティ Message … この型が持つ値の出し入れ口
-・303 行目: メソッド ToString … 別の形へ変換する処理
+・206 〜 207 行目: プロパティ IsWebProject … Sdk="Microsoft.NET.Sdk.Web"（ASP.NET Core のプロジェクト）か。
+・210 行目: プロパティ AspNet … ASP.NET Core のときの作り方（Razor Pages / MVC / Blazor / Web API）。
+・212 行目: プロパティ Properties … その他の PropertyGroup の値（そのまま表に出す）。
+・213 行目: プロパティ Packages … この型が持つ値の出し入れ口
+・215 行目: プロパティ ProjectReferences … 参照している他プロジェクト（.csproj の相対パス）。
+・217 行目: プロパティ CompileIncludes … Compile Include で取り込んでいる外部ソース。
+・220 〜 270 行目: プロパティ TemplateName … Visual Studio の「新しいプロジェクトの作成」で選ぶテンプレート名。
+・272 行目: メソッド ToString … 別の形へ変換する処理
+・276 〜 282 行目: クラス SolutionDescriptor … .sln を読んで得た情報。
+・278 行目: プロパティ SolutionFilePath … この型が持つ値の出し入れ口
+・279 行目: プロパティ Name … この型が持つ値の出し入れ口
+・281 行目: プロパティ ProjectPaths … .sln に並んでいるプロジェクトの相対パス。
+・285 〜 296 行目: クラス GlossaryEntry … 用語集の 1 件。
+・287 行目: プロパティ GlossaryId … この型が持つ値の出し入れ口
+・288 行目: プロパティ Term … この型が持つ値の出し入れ口
+・289 行目: プロパティ Reading … この型が持つ値の出し入れ口
+・290 行目: プロパティ Category … この型が持つ値の出し入れ口
+・291 行目: プロパティ Description … この型が持つ値の出し入れ口
+・293 行目: プロパティ DetectToken … ソース内にこの文字列があれば採用する。
+・295 行目: メソッド ToString … 別の形へ変換する処理
+・299 〜 310 行目: クラス ItemTemplateRule … 項目テンプレートのマスタ 1 件。
+・301 行目: プロパティ ItemTemplateId … この型が持つ値の出し入れ口
+・303 行目: プロパティ MatchKind … extension / filename / role
+・304 行目: プロパティ MatchValue … この型が持つ値の出し入れ口
+・305 行目: プロパティ Language … この型が持つ値の出し入れ口
+・306 行目: プロパティ TemplateName … この型が持つ値の出し入れ口
+・307 行目: プロパティ DialogPath … この型が持つ値の出し入れ口
+・308 行目: プロパティ Priority … この型が持つ値の出し入れ口
+・309 行目: プロパティ Remarks … この型が持つ値の出し入れ口
+・313 〜 323 行目: クラス ScanLogEntry … スキャン時のログ 1 行。
+・315 行目: プロパティ ScanLogId … この型が持つ値の出し入れ口
+・316 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
+・317 行目: プロパティ LoggedAt … この型が持つ値の出し入れ口
+・318 行目: プロパティ Level … この型が持つ値の出し入れ口
+・319 行目: プロパティ Category … この型が持つ値の出し入れ口
+・320 行目: プロパティ Message … この型が持つ値の出し入れ口
+・322 行目: メソッド ToString … 別の形へ変換する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -4053,14 +4237,14 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SourceModels.cs、Enums.cs を使います。
-まだ作っていない CSharpParser.cs、JavaScriptParser.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
-逆に、このファイルは ProjectRepository.cs、DependencyAnalyzer.cs、SolutionAnalyzer.cs、SourceScanner.cs、CodeExplainer.cs、CodeExplainer.JavaScript.cs ほか 13 件 から使われます。
+まだ作っていない CSharpParser.cs、JavaScriptParser.cs、RazorParser.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
+逆に、このファイルは AnalysisView.cs、RegisterView.cs、DependencyAnalyzer.cs、SolutionAnalyzer.cs、SourceScanner.cs、CodeExplainer.AspNet.cs ほか 17 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Models
 ファイル名: ScanModels.cs
-行数: 106 行
+行数: 122 行
 
 **Visual Studio での操作**
 
@@ -4154,6 +4338,22 @@ public sealed class AnalysisResult
     public Dictionary<string, JsSyntaxSummary> JsSyntax { get; } =
         new(StringComparer.OrdinalIgnoreCase);
 
+    /// <summary>
+    /// .cshtml / .razor の解析結果（相対パス → 構文サマリー）。
+    /// C# 側と同じく、DB には保存せず手順書生成のときだけ使う。
+    /// </summary>
+    public Dictionary<string, RazorSyntaxSummary> RazorSyntax { get; } =
+        new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>ASP.NET Core の作り方（Razor Pages / MVC / Blazor / Web API）。</summary>
+    public AspNetStyle AspNet { get; set; } = AspNetStyle.None;
+
+    /// <summary>ASP.NET Core のソースを含むか。</summary>
+    public bool IsAspNet => AspNet != AspNetStyle.None;
+
+    /// <summary>ASP.NET Core のプロジェクト（Sdk="Microsoft.NET.Sdk.Web"）だけを取り出す。</summary>
+    public IEnumerable<ProjectDescriptor> WebProjects => Projects.Where(p => p.IsWebProject);
+
     /// <summary>推定したソリューション種別。</summary>
     public string DetectedKind { get; set; } = "不明";
 
@@ -4225,8 +4425,8 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ● クラス AnalysisResult
 　目的: ソースツリー全体の解析結果。手順書生成はこれだけを入力にする。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 53 行目 〜 105 行目
-　メンバー: メソッド 2 件、プロパティ 18 件
+　場所: 53 行目 〜 121 行目
+　メンバー: メソッド 2 件、プロパティ 22 件
 　　- プロパティ RootPath（55 行目）… この型が持つ値の出し入れ口
 　　- プロパティ ProjectName（56 行目）… この型が持つ値の出し入れ口
 　　- プロパティ Files（57 行目）… この型が持つ値の出し入れ口
@@ -4238,15 +4438,19 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 　　- プロパティ Logs（65 行目）… この型が持つ値の出し入れ口
 　　- プロパティ CSharpSyntax（71 行目）… .cs ファイルの解析結果（相対パス → 構文サマリー）。 DB には保存せず、手順書生成のときだけ使う。
 　　- プロパティ JsSyntax（78 行目）… .js / .jsx / .ts / .tsx / .vue の解析結果（相対パス → 構文サマリー）。 C# 側と同じく、DB には保存せず手順書生成のときだけ使う。
-　　- プロパティ DetectedKind（82 行目）… 推定したソリューション種別。
-　　- プロパティ Stack（85 行目）… .NET か JavaScript か（手順書の書き方がここで変わる）。
-　　- プロパティ Framework（88 行目）… JavaScript 側で使っている画面フレームワーク。
-　　- プロパティ JsProjects（91 行目）… JavaScript のプロジェクト（package.json）だけを取り出す。
-　　- プロパティ DotNetProjects（94 行目）… .NET のプロジェクト（.csproj）だけを取り出す。
-　　- プロパティ TeachOrderedFiles（96 行目）… この型が持つ値の出し入れ口
-　　- プロパティ IdeGeneratedFiles（98 行目）… この型が持つ値の出し入れ口
-　　- メソッド FindByPath（100 行目）… 条件に合うものを探す処理
-　　- メソッド Log（103 行目）… この型が提供する処理
+　　- プロパティ RazorSyntax（85 行目）… .cshtml / .razor の解析結果（相対パス → 構文サマリー）。 C# 側と同じく、DB には保存せず手順書生成のときだけ使う。
+　　- プロパティ AspNet（89 行目）… ASP.NET Core の作り方（Razor Pages / MVC / Blazor / Web API）。
+　　- プロパティ IsAspNet（92 行目）… ASP.NET Core のソースを含むか。
+　　- プロパティ WebProjects（95 行目）… ASP.NET Core のプロジェクト（Sdk="Microsoft.NET.Sdk.Web"）だけを取り出す。
+　　- プロパティ DetectedKind（98 行目）… 推定したソリューション種別。
+　　- プロパティ Stack（101 行目）… .NET か JavaScript か（手順書の書き方がここで変わる）。
+　　- プロパティ Framework（104 行目）… JavaScript 側で使っている画面フレームワーク。
+　　- プロパティ JsProjects（107 行目）… JavaScript のプロジェクト（package.json）だけを取り出す。
+　　- プロパティ DotNetProjects（110 行目）… .NET のプロジェクト（.csproj）だけを取り出す。
+　　- プロパティ TeachOrderedFiles（112 行目）… この型が持つ値の出し入れ口
+　　- プロパティ IdeGeneratedFiles（114 行目）… この型が持つ値の出し入れ口
+　　- メソッド FindByPath（116 行目）… 条件に合うものを探す処理
+　　- メソッド Log（119 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
@@ -4268,7 +4472,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ・45 行目: プロパティ TotalLines … この型が持つ値の出し入れ口
 ・46 行目: プロパティ TotalBytes … この型が持つ値の出し入れ口
 ・48 〜 49 行目: メソッド Log … この型が提供する処理
-・53 〜 105 行目: クラス AnalysisResult … ソースツリー全体の解析結果。手順書生成はこれだけを入力にする。
+・53 〜 121 行目: クラス AnalysisResult … ソースツリー全体の解析結果。手順書生成はこれだけを入力にする。
 ・55 行目: プロパティ RootPath … この型が持つ値の出し入れ口
 ・56 行目: プロパティ ProjectName … この型が持つ値の出し入れ口
 ・57 行目: プロパティ Files … この型が持つ値の出し入れ口
@@ -4280,15 +4484,19 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ・65 行目: プロパティ Logs … この型が持つ値の出し入れ口
 ・71 行目: プロパティ CSharpSyntax … .cs ファイルの解析結果（相対パス → 構文サマリー）。 DB には保存せず、手順書生成のときだけ使う。
 ・78 行目: プロパティ JsSyntax … .js / .jsx / .ts / .tsx / .vue の解析結果（相対パス → 構文サマリー）。 C# 側と同じく、DB には保存せず手順書生成のときだけ使う。
-・82 行目: プロパティ DetectedKind … 推定したソリューション種別。
-・85 行目: プロパティ Stack … .NET か JavaScript か（手順書の書き方がここで変わる）。
-・88 行目: プロパティ Framework … JavaScript 側で使っている画面フレームワーク。
-・91 行目: プロパティ JsProjects … JavaScript のプロジェクト（package.json）だけを取り出す。
-・94 行目: プロパティ DotNetProjects … .NET のプロジェクト（.csproj）だけを取り出す。
-・96 行目: プロパティ TeachOrderedFiles … この型が持つ値の出し入れ口
-・98 行目: プロパティ IdeGeneratedFiles … この型が持つ値の出し入れ口
-・100 〜 101 行目: メソッド FindByPath … 条件に合うものを探す処理
-・103 〜 104 行目: メソッド Log … この型が提供する処理
+・85 行目: プロパティ RazorSyntax … .cshtml / .razor の解析結果（相対パス → 構文サマリー）。 C# 側と同じく、DB には保存せず手順書生成のときだけ使う。
+・89 行目: プロパティ AspNet … ASP.NET Core の作り方（Razor Pages / MVC / Blazor / Web API）。
+・92 行目: プロパティ IsAspNet … ASP.NET Core のソースを含むか。
+・95 行目: プロパティ WebProjects … ASP.NET Core のプロジェクト（Sdk="Microsoft.NET.Sdk.Web"）だけを取り出す。
+・98 行目: プロパティ DetectedKind … 推定したソリューション種別。
+・101 行目: プロパティ Stack … .NET か JavaScript か（手順書の書き方がここで変わる）。
+・104 行目: プロパティ Framework … JavaScript 側で使っている画面フレームワーク。
+・107 行目: プロパティ JsProjects … JavaScript のプロジェクト（package.json）だけを取り出す。
+・110 行目: プロパティ DotNetProjects … .NET のプロジェクト（.csproj）だけを取り出す。
+・112 行目: プロパティ TeachOrderedFiles … この型が持つ値の出し入れ口
+・114 行目: プロパティ IdeGeneratedFiles … この型が持つ値の出し入れ口
+・116 〜 117 行目: メソッド FindByPath … 条件に合うものを探す処理
+・119 〜 120 行目: メソッド Log … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -4307,7 +4515,8 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 ■ このファイルが使っている、自分で作った型
 ・CSharpSyntaxSummary（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・JsSyntaxSummary（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
-・StackKind（src\SourceTutor.Core\Models\Enums.cs）
+・RazorSyntaxSummary（src\SourceTutor.Core\Analysis\RazorParser.cs）
+・AspNetStyle（src\SourceTutor.Core\Models\Enums.cs）
 ・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
 
@@ -4315,7 +4524,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 - [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
 - [ ] 宣言されている型: ScanOptions、ScanResult、AnalysisResult。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: CSharpSyntaxSummary、JsSyntaxSummary
+- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: CSharpSyntaxSummary、JsSyntaxSummary、RazorSyntaxSummary
 
 **つまずきやすい点**
 
@@ -4330,7 +4539,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SourceModels.cs、Enums.cs を使います。
-逆に、このファイルは TutorialRepository.cs、HtmlExporter.cs、MarkdownExporter.cs、TextExporter.cs、CodeExplainer.cs、TutorialBuilder.cs ほか 11 件 から使われます。
+逆に、このファイルは ExportView.cs、GenerateView.cs、ReaderView.cs、HtmlExporter.cs、MarkdownExporter.cs、TextExporter.cs ほか 13 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -4630,7 +4839,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ## 第 8 章　データベースに接続する部分を作る
 
-### 手順 35　この章で作るファイル（2 件）
+### 手順 35　この章で作るファイル（3 件）
 
 **ねらい**　SQL を実行する共通の入口を作る。画面から SQL を直接書かないようにするための土台。
 
@@ -4638,6 +4847,8 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 　　クラス AppConfig — 接続文字列の読み込み。 探索順は 環境変数 SOURCETUTOR_CONNECTION → 実行フォルダーの appsettings.json → 既定値。 「設定はコードに埋めない」ための入口をここ 1 か所にまとめている。
 ・src\SourceTutor.Core\Data\SqlDatabase.cs
 　　クラス SqlDatabase — SQL Server への薄いアクセス層。 SQL は呼び出し側に書き、値は必ず名前付きパラメーターで渡す（SQL インジェクション対策）。 ADO.NET の定型処理（接続を開く・コマンドを作る・閉じる）をここに閉じ込める。
+・src\SourceTutor.Core\Services\MaintenanceService.cs
+　　クラス DatabaseContents、クラス ResetResult、クラス MaintenanceService — いま入っているデータの件数（消す前の確認に使う）。
 
 
 ### 手順 36　src\SourceTutor.Core\Data\AppConfig.cs を作る
@@ -4648,7 +4859,7 @@ namespace SourceTutor.Core.Models … このファイルの型は、すべてこ
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは AppServices.cs、Program.cs、BulkRegistrationTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
+逆に、このファイルは Program.cs、AppServices.cs、BulkRegistrationTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -4811,7 +5022,7 @@ namespace SourceTutor.Core.Data … このファイルの型は、すべてこ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは ProjectRepository.cs、LanguageDefinitionRepository.cs、MasterRepository.cs、TutorialRepository.cs、AppServices.cs、DatabaseFixture.cs ほか 2 件 から使われます。
+逆に、このファイルは LanguageDefinitionRepository.cs、MasterRepository.cs、ProjectRepository.cs、TutorialRepository.cs、AppServices.cs、MaintenanceService.cs ほか 3 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -5142,9 +5353,318 @@ namespace SourceTutor.Core.Data … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
+### 手順 38　src\SourceTutor.Core\Services\MaintenanceService.cs を作る
+
+**ねらい**　クラス DatabaseContents、クラス ResetResult、クラス MaintenanceService — いま入っているデータの件数（消す前の確認に使う）。
+
+**対象ファイル**　`src\SourceTutor.Core\Services\MaintenanceService.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SqlDatabase.cs を使います。
+逆に、このファイルは ResetDatabaseForm.cs、RegisterView.cs、AppServices.cs、MaintenanceTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Services
+ファイル名: MaintenanceService.cs
+行数: 169 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Services フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に MaintenanceService.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Data;
+
+namespace SourceTutor.Core.Services;
+
+/// <summary>いま入っているデータの件数（消す前の確認に使う）。</summary>
+public sealed class DatabaseContents
+{
+    public int Projects { get; init; }
+    public int Files { get; init; }
+    public int Elements { get; init; }
+    public int Tutorials { get; init; }
+    public int Steps { get; init; }
+    public int ScanLogs { get; init; }
+    public int Keywords { get; init; }
+    public int Features { get; init; }
+    public int DefinitionLogs { get; init; }
+
+    /// <summary>登録したソースと手順書（① と ④ で増えるもの）。</summary>
+    public int RegisteredTotal => Projects + Files + Elements + Tutorials + Steps + ScanLogs;
+
+    /// <summary>⑦ で公式から取り込んだ定義。</summary>
+    public int DefinitionTotal => Keywords + Features + DefinitionLogs;
+
+    public bool IsEmpty => RegisteredTotal == 0 && DefinitionTotal == 0;
+}
+
+/// <summary>消した件数の内訳。</summary>
+public sealed class ResetResult
+{
+    public int Projects { get; init; }
+    public int Tutorials { get; init; }
+    public int Keywords { get; init; }
+    public int Features { get; init; }
+    public bool DefinitionsCleared { get; init; }
+
+    public override string ToString() =>
+        DefinitionsCleared
+            ? $"登録 {Projects} 件 / 手順書 {Tutorials} 冊 / 定義 語 {Keywords} 件・機能 {Features} 件を削除"
+            : $"登録 {Projects} 件 / 手順書 {Tutorials} 冊を削除";
+}
+
+/// <summary>
+/// データベースの中身を片付ける。
+///
+/// 「登録したソース・生成した手順書」を全部消して、
+/// setup-database.ps1 を実行した直後（マスタだけが入っている状態）へ戻すために使う。
+/// マスタ（設定・項目テンプレート・用語・定義の取得元）は消さない。
+/// 消した内容は元に戻せないので、呼ぶ側で必ず確認を取ること。
+/// </summary>
+public sealed class MaintenanceService
+{
+    private readonly SqlDatabase _database;
+
+    public MaintenanceService(SqlDatabase database)
+    {
+        _database = database;
+    }
+
+    /// <summary>いま入っている件数を数える。</summary>
+    public DatabaseContents GetContents()
+    {
+        const string sql = """
+            SET NOCOUNT ON;
+            SELECT
+                (SELECT COUNT(*) FROM dbo.t_project)               AS projects,
+                (SELECT COUNT(*) FROM dbo.t_source_file)           AS files,
+                (SELECT COUNT(*) FROM dbo.t_code_element)          AS elements,
+                (SELECT COUNT(*) FROM dbo.t_tutorial)              AS tutorials,
+                (SELECT COUNT(*) FROM dbo.t_tutorial_step)         AS steps,
+                (SELECT COUNT(*) FROM dbo.t_scan_log)              AS scan_logs,
+                (SELECT COUNT(*) FROM dbo.m_language_keyword)      AS keywords,
+                (SELECT COUNT(*) FROM dbo.m_language_feature)      AS features,
+                (SELECT COUNT(*) FROM dbo.t_definition_update_log) AS definition_logs;
+            """;
+
+        return _database.QuerySingle(sql, reader => new DatabaseContents
+        {
+            Projects = SqlDatabase.GetInt32(reader, "projects"),
+            Files = SqlDatabase.GetInt32(reader, "files"),
+            Elements = SqlDatabase.GetInt32(reader, "elements"),
+            Tutorials = SqlDatabase.GetInt32(reader, "tutorials"),
+            Steps = SqlDatabase.GetInt32(reader, "steps"),
+            ScanLogs = SqlDatabase.GetInt32(reader, "scan_logs"),
+            Keywords = SqlDatabase.GetInt32(reader, "keywords"),
+            Features = SqlDatabase.GetInt32(reader, "features"),
+            DefinitionLogs = SqlDatabase.GetInt32(reader, "definition_logs"),
+        }) ?? new DatabaseContents();
+    }
+
+    /// <summary>
+    /// 登録したソースと手順書をすべて削除して、初期状態に戻す。
+    /// </summary>
+    /// <param name="includeDefinitions">
+    /// true なら、⑦ で公式から取り込んだ定義（キーワード・機能・取得履歴・取得状態）も消す。
+    /// false なら定義はそのまま残す（また公式から取り直す手間を省くため、既定は false）。
+    /// </param>
+    public ResetResult ResetAll(bool includeDefinitions = false)
+    {
+        var before = GetContents();
+
+        return _database.RunInTransaction((connection, transaction) =>
+        {
+            // 子テーブルは ON DELETE CASCADE で消えるが、
+            // 依存の向きが分かるように、親から順に明示して消す
+            var statements = new List<string>
+            {
+                "DELETE FROM dbo.t_tutorial;",
+                "DELETE FROM dbo.t_project;",
+                "DELETE FROM dbo.t_scan_log;",
+            };
+
+            if (includeDefinitions)
+            {
+                statements.Add("DELETE FROM dbo.t_definition_update_log;");
+                statements.Add("DELETE FROM dbo.m_language_keyword;");
+                statements.Add("DELETE FROM dbo.m_language_feature;");
+
+                // 取得元マスタは消さず、「いつ・どう取れたか」の記録だけ消す
+                statements.Add("""
+                    UPDATE dbo.m_definition_source
+                    SET last_fetched_at = NULL, last_status = NULL,
+                        last_content_hash = NULL, document_updated_on = NULL;
+                    """);
+            }
+
+            foreach (var statement in statements)
+            {
+                SqlDatabase.Execute(connection, transaction, "SET NOCOUNT ON; " + statement);
+            }
+
+            // 採番を 1 からに戻す（空の表へ RESEED, 0 を指定すると次が 1 になる）
+            foreach (var table in ResetIdentityTables(includeDefinitions))
+            {
+                SqlDatabase.Execute(connection, transaction,
+                    $"SET NOCOUNT ON; DBCC CHECKIDENT ('dbo.{table}', RESEED, 0) WITH NO_INFOMSGS;");
+            }
+
+            return new ResetResult
+            {
+                Projects = before.Projects,
+                Tutorials = before.Tutorials,
+                Keywords = includeDefinitions ? before.Keywords : 0,
+                Features = includeDefinitions ? before.Features : 0,
+                DefinitionsCleared = includeDefinitions,
+            };
+        });
+    }
+
+    private static IEnumerable<string> ResetIdentityTables(bool includeDefinitions)
+    {
+        yield return "t_project";
+        yield return "t_source_file";
+        yield return "t_code_element";
+        yield return "t_file_dependency";
+        yield return "t_project_package";
+        yield return "t_tutorial";
+        yield return "t_tutorial_step";
+        yield return "t_tutorial_term";
+        yield return "t_scan_log";
+
+        if (includeDefinitions)
+        {
+            yield return "m_language_keyword";
+            yield return "m_language_feature";
+            yield return "t_definition_update_log";
+        }
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Services\MaintenanceService.cs は「データベース接続」にあたるソースコードです。 関連する型を 3 件（DatabaseContents、ResetResult、MaintenanceService）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Data;　… このソリューションの中の Data 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Services … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス DatabaseContents
+　目的: いま入っているデータの件数（消す前の確認に使う）。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 6 行目 〜 25 行目
+　メンバー: プロパティ 12 件
+　　- プロパティ Projects（8 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Files（9 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Elements（10 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tutorials（11 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Steps（12 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ScanLogs（13 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keywords（14 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Features（15 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DefinitionLogs（16 行目）… この型が持つ値の出し入れ口
+　　- プロパティ RegisteredTotal（19 行目）… 登録したソースと手順書（① と ④ で増えるもの）。
+　　- プロパティ DefinitionTotal（22 行目）… ⑦ で公式から取り込んだ定義。
+　　- プロパティ IsEmpty（24 行目）… その状態に当てはまるかどうかを true / false で表す値
+
+● クラス ResetResult
+　目的: 消した件数の内訳。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 28 行目 〜 40 行目
+　メンバー: メソッド 1 件、プロパティ 5 件
+　　- プロパティ Projects（30 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tutorials（31 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keywords（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Features（33 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DefinitionsCleared（34 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（36 行目）… 別の形へ変換する処理
+
+● クラス MaintenanceService
+　目的: データベースの中身を片付ける。 「登録したソース・生成した手順書」を全部消して、 setup-database.ps1 を実行した直後（マスタだけが入っている状態）へ戻すために使う。 マスタ（設定・項目テンプレート・用語・定義の取得元）は消さない。 消した内容は元に戻せないので、呼ぶ側で必ず確認を取ること。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 50 行目 〜 168 行目
+　メンバー: コンストラクター 1 件、メソッド 3 件、フィールド 1 件
+　　- フィールド _database（52 行目）… この型が内部で持つ値
+　　- コンストラクター MaintenanceService（54 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド GetContents（60 行目）… いま入っている件数を数える。
+　　- メソッド ResetAll（97 行目）… 登録したソースと手順書をすべて削除して、初期状態に戻す。 true なら、⑦ で公式から取り込んだ定義（キーワード・機能・取得履歴・取得状態）も消す。 false なら定義はそのまま残す（また公式から取り直す手間を省くため、既定は false）。
+　　- メソッド ResetIdentityTables（149 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・6 〜 25 行目: クラス DatabaseContents … いま入っているデータの件数（消す前の確認に使う）。
+・8 行目: プロパティ Projects … この型が持つ値の出し入れ口
+・9 行目: プロパティ Files … この型が持つ値の出し入れ口
+・10 行目: プロパティ Elements … この型が持つ値の出し入れ口
+・11 行目: プロパティ Tutorials … この型が持つ値の出し入れ口
+・12 行目: プロパティ Steps … この型が持つ値の出し入れ口
+・13 行目: プロパティ ScanLogs … この型が持つ値の出し入れ口
+・14 行目: プロパティ Keywords … この型が持つ値の出し入れ口
+・15 行目: プロパティ Features … この型が持つ値の出し入れ口
+・16 行目: プロパティ DefinitionLogs … この型が持つ値の出し入れ口
+・19 行目: プロパティ RegisteredTotal … 登録したソースと手順書（① と ④ で増えるもの）。
+・22 行目: プロパティ DefinitionTotal … ⑦ で公式から取り込んだ定義。
+・24 行目: プロパティ IsEmpty … その状態に当てはまるかどうかを true / false で表す値
+・28 〜 40 行目: クラス ResetResult … 消した件数の内訳。
+・30 行目: プロパティ Projects … この型が持つ値の出し入れ口
+・31 行目: プロパティ Tutorials … この型が持つ値の出し入れ口
+・32 行目: プロパティ Keywords … この型が持つ値の出し入れ口
+・33 行目: プロパティ Features … この型が持つ値の出し入れ口
+・34 行目: プロパティ DefinitionsCleared … この型が持つ値の出し入れ口
+・36 〜 39 行目: メソッド ToString … 別の形へ変換する処理
+・50 〜 168 行目: クラス MaintenanceService … データベースの中身を片付ける。 「登録したソース・生成した手順書」を全部消して、 setup-database.ps1 を実行した直後（マスタだけが入っている状態）へ戻すために使う。 マスタ（設定・項目テンプレート・用語・定義の取得元）は消さない。 消した内容は元に戻せないので、呼ぶ側で必ず確認を取ること。
+・52 行目: フィールド _database … この型が内部で持つ値
+・54 〜 57 行目: コンストラクター MaintenanceService … この型を new したときに 1 回だけ動く初期化処理
+・60 〜 88 行目: メソッド GetContents … いま入っている件数を数える。
+・97 〜 147 行目: メソッド ResetAll … 登録したソースと手順書をすべて削除して、初期状態に戻す。 true なら、⑦ で公式から取り込んだ定義（キーワード・機能・取得履歴・取得状態）も消す。 false なら定義はそのまま残す（また公式から取り直す手間を省くため、既定は false）。
+・149 〜 167 行目: メソッド ResetIdentityTables … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・SqlDatabase（src\SourceTutor.Core\Data\SqlDatabase.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: DatabaseContents、ResetResult、MaintenanceService。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
 ## 第 9 章　データの出し入れ（リポジトリ）を作る
 
-### 手順 38　この章で作るファイル（4 件）
+### 手順 39　この章で作るファイル（4 件）
 
 **ねらい**　テーブルごとの読み書きを 1 か所にまとめる。
 
@@ -5158,7 +5678,7 @@ namespace SourceTutor.Core.Data … このファイルの型は、すべてこ�
 　　クラス TutorialRepository — 生成した手順書の保存と読み出し。
 
 
-### 手順 39　src\SourceTutor.Core\Repositories\ProjectRepository.cs を作る
+### 手順 40　src\SourceTutor.Core\Repositories\ProjectRepository.cs を作る
 
 **ねらい**　クラス ProjectRepository — 取り込んだソースツリー（プロジェクト・ファイル・構造・依存）の読み書き。 保存は 1 トランザクションで行い、途中で失敗したら何も残さない。
 
@@ -5166,7 +5686,7 @@ namespace SourceTutor.Core.Data … このファイルの型は、すべてこ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SqlDatabase.cs、ScanModels.cs、SourceModels.cs、Enums.cs を使います。
-逆に、このファイルは LanguageDefinitionRepository.cs、TutorialRepository.cs、RegistrationService.cs、BulkRegistrationService.cs、TutorialService.cs、AppServices.cs ほか 3 件 から使われます。
+逆に、このファイルは LanguageDefinitionRepository.cs、TutorialRepository.cs、AppServices.cs、BulkRegistrationService.cs、RegistrationService.cs、TutorialService.cs ほか 4 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -5710,7 +6230,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 40　src\SourceTutor.Core\Repositories\LanguageDefinitionRepository.cs を作る
+### 手順 41　src\SourceTutor.Core\Repositories\LanguageDefinitionRepository.cs を作る
 
 **ねらい**　クラス LanguageDefinitionRepository — C# 言語定義（取得元・キーワード・機能・更新履歴）の読み書き。
 
@@ -5718,7 +6238,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SqlDatabase.cs、LanguageModels.cs、ProjectRepository.cs を使います。
-逆に、このファイルは TutorialService.cs、LanguageDefinitionService.cs、AppServices.cs、DefinitionTests.cs から使われます。
+逆に、このファイルは AppServices.cs、LanguageDefinitionService.cs、TutorialService.cs、DefinitionTests.cs、MaintenanceTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -6036,7 +6556,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 41　src\SourceTutor.Core\Repositories\MasterRepository.cs を作る
+### 手順 42　src\SourceTutor.Core\Repositories\MasterRepository.cs を作る
 
 **ねらい**　クラス MasterRepository — マスタ（用語集・項目テンプレート・設定）の読み書き。
 
@@ -6044,7 +6564,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SqlDatabase.cs、SourceModels.cs を使います。
-逆に、このファイルは RegistrationService.cs、TutorialService.cs、LanguageDefinitionService.cs、AppServices.cs、BulkRegistrationTests.cs、DefinitionTests.cs ほか 1 件 から使われます。
+逆に、このファイルは AppServices.cs、LanguageDefinitionService.cs、RegistrationService.cs、TutorialService.cs、BulkRegistrationTests.cs、DefinitionTests.cs ほか 2 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -6236,7 +6756,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 42　src\SourceTutor.Core\Repositories\TutorialRepository.cs を作る
+### 手順 43　src\SourceTutor.Core\Repositories\TutorialRepository.cs を作る
 
 **ねらい**　クラス TutorialRepository — 生成した手順書の保存と読み出し。
 
@@ -6244,7 +6764,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SqlDatabase.cs、TutorialModels.cs、SourceModels.cs、ProjectRepository.cs、Enums.cs を使います。
-逆に、このファイルは TutorialService.cs、AppServices.cs、DefinitionTests.cs、RepositoryTests.cs から使われます。
+逆に、このファイルは AppServices.cs、TutorialService.cs、DefinitionTests.cs、RepositoryTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -6579,7 +7099,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 
 ## 第 10 章　処理の流れ（サービス）を作る
 
-### 手順 43　この章で作るファイル（29 件）
+### 手順 44　この章で作るファイル（35 件）
 
 **ねらい**　複数の部品を呼び分けて、業務としての 1 つの処理を組み立てる。
 
@@ -6591,10 +7111,14 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 　　クラス JsCodeMasker — JavaScript / TypeScript のコメントと文字列を空白に置き換える。 文字数と改行位置は変えないので、行番号がずれない（C# 用の  と同じ考え方）。 JavaScript には C# に無いものが 3 つある。 ・テンプレートリテラル（`...${式}...`）… 中の ${ } は式なので、そこだけは残す ・正規表現リテラル（/ab+c/i）… 中の " や { を数えないように落とす ・JSX（&lt;div&gt;テキスト&lt;/div&gt;）… タグの中身は式ではないが、括弧の対応は壊さないのでそのまま残す
 ・src\SourceTutor.Core\Analysis\JavaScriptParser.cs
 　　クラス JsImportInfo、クラス JsRouteInfo、クラス JsSyntaxSummary ほか 1 件 — import / require 1 件。
+・src\SourceTutor.Core\Analysis\RazorParser.cs
+　　クラス RazorDirectiveInfo、クラス RazorSyntaxSummary、クラス RazorParser — Razor の先頭に書く指示 1 件（@page / @model / @inject …）。
 ・src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs
 　　クラス DependencyAnalyzer — 「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。
 ・src\SourceTutor.Core\Analysis\FileClassifier.cs
 　　クラス FileClassifier — ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。
+・src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs
+　　クラス LaunchProfileInfo、クラス LaunchSettingsParser — Properties\launchSettings.json の 1 プロファイル。
 ・src\SourceTutor.Core\Analysis\PackageJsonParser.cs
 　　クラス PackageJsonParser — package.json を読んで、1 つの npm プロジェクトの設定にする。 .NET 側の （.csproj）と同じ位置づけで、 「どのテンプレートで作るか」「何を npm install するか」「どのコマンドで動かすか」を取り出す。
 ・src\SourceTutor.Core\Analysis\ProjectFileParser.cs
@@ -6605,10 +7129,12 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 　　クラス SolutionAnalyzer — 読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。
 ・src\SourceTutor.Core\Analysis\SourceScanner.cs
 　　クラス SourceScanner — 指定フォルダの配下をたどってソースファイルを読み込む。 bin / obj / .git などは既定で飛ばす。読み込んだ内容はそのまま保持して、後の解析と手順書生成に使う。
-・src\SourceTutor.Core\Definitions\DefinitionDownloader.cs
-　　インターフェイス IDefinitionDownloader、クラス HttpDefinitionDownloader — 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
 ・src\SourceTutor.Core\Definitions\JsDocsParser.cs
 　　クラス JsDocsParser — JavaScript 側の公式ドキュメント（原典）を解析する。 C# は Microsoft の 1 か所で済むが、JavaScript は一次情報の持ち主が分かれている。 ・言語仕様　　… TC39（tc39/proposals）… どの版で何が入ったか ・言語の説明　… MDN（mdn/content）… 予約語・演算子 ・実行環境　　… Node.js（nodejs/node、nodejs/Release）… 組み込みモジュールと版 ・フレームワーク… React（reactjs/react.dev）、Vue（vuejs/docs）… API の一覧 いずれも「ブラウザーで見る HTML」ではなく、その元になっている Markdown / JSON を読む。
+・src\SourceTutor.Core\Definitions\AspNetDocsParser.cs
+　　クラス AspNetDocsParser — ASP.NET Core 側の公式ドキュメント（原典）を解析する。 C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体） ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表 ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。
+・src\SourceTutor.Core\Definitions\DefinitionDownloader.cs
+　　インターフェイス IDefinitionDownloader、クラス HttpDefinitionDownloader — 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
 ・src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs
 　　クラス MicrosoftDocsParser — Microsoft 公式ドキュメント（dotnet/docs・dotnet/csharplang の Markdown 原典）から、 C# の言語定義を取り出す。 learn.microsoft.com の HTML ではなく、その元になっている Markdown を読む。 HTML はテンプレートが変わると壊れやすいが、Markdown は記事の構造そのものなので安定している。
 ・src\SourceTutor.Core\Export\HtmlExporter.cs
@@ -6617,6 +7143,14 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 　　クラス MarkdownExporter — 手順書を Markdown に書き出す。GitHub や VS Code でそのまま読める形にする。
 ・src\SourceTutor.Core\Export\TextExporter.cs
 　　クラス TextExporter — 手順書をプレーンテキストに書き出す。印刷やメール添付など、装飾が不要なとき用。
+・src\SourceTutor.Core\Generation\VisualStudioGuide.cs
+　　クラス VisualStudioGuide — Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
+・src\SourceTutor.Core\Generation\AspNetGuide.cs
+　　クラス AspNetGuide — ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。 WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる
+・src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs
+　　クラス TutorialBuilder — 手順書のうち、ASP.NET Core（Web アプリ）に関する章。 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ） ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot のファイルはビルドせずそのまま配られる ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。
+・src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs
+　　クラス CodeExplainer — 解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。
 ・src\SourceTutor.Core\Generation\CodeExplainer.cs
 　　クラス CodeExplainer — 解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる。
 ・src\SourceTutor.Core\Generation\CodeExplainer.JavaScript.cs
@@ -6625,8 +7159,6 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 　　クラス ItemTemplateResolver — 「このファイルは Visual Studio のどの項目テンプレートで追加するか」を決める。 判定表はデータベース（m_item_template）に持ち、合致するものが無いときだけ既定値を使う。
 ・src\SourceTutor.Core\Generation\NodeGuide.cs
 　　クラス NodeGuide — JavaScript（Node.js / npm / Visual Studio Code）の操作を、初心者がそのまま追える文章にする。 C# 側の  と同じ役割で、 「どこを開いて、何と入力して、何を押すか」まで書く。 ブラウザーアプリは Visual Studio のような「画面のデザイナー」を使わず、 ターミナルのコマンドとテキストエディターで作るので、操作の書き方もそれに合わせる。
-・src\SourceTutor.Core\Generation\VisualStudioGuide.cs
-　　クラス VisualStudioGuide — Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
 ・src\SourceTutor.Core\Generation\TutorialBuilder.cs
 　　クラス TutorialBuilder — 解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順に並ぶので、 手順どおりに進めれば「まだ無い型を使う」状態になりにくい。
 ・src\SourceTutor.Core\Generation\TutorialBuilder.JavaScript.cs
@@ -6643,7 +7175,7 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 　　クラス AppServices — アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。
 
 
-### 手順 44　src\SourceTutor.Core\Analysis\CodeMasker.cs を作る
+### 手順 45　src\SourceTutor.Core\Analysis\CodeMasker.cs を作る
 
 **ねらい**　クラス CodeMasker — コメントと文字列リテラルを空白に置き換えたテキストを作る。 文字数と改行位置は元のまま保つので、行番号や列位置がずれない。 「文字列の中の { をブロックの開始と誤認する」といった事故を防ぐための下準備。
 
@@ -6651,13 +7183,13 @@ namespace SourceTutor.Core.Repositories … このファイルの型は、すべ
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは CSharpParser.cs、SqlScriptParser.cs、SourceScanner.cs、TestData.cs、CodeMaskerTests.cs から使われます。
+逆に、このファイルは CSharpParser.cs、SourceScanner.cs、SqlScriptParser.cs、ChapterAssignmentTests.cs、CodeMaskerTests.cs、TestData.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Analysis
 ファイル名: CodeMasker.cs
-行数: 310 行
+行数: 551 行
 
 **Visual Studio での操作**
 
@@ -6744,6 +7276,17 @@ public static class CodeMasker
                     i += 2;
                 }
 
+                continue;
+            }
+
+            // 補間文字列 $"..." / $@"..." / @$"..." / $$"""..."""。
+            // 穴 {…} の中に "" や "s" のような別の文字列があるので、ふつうの文字列として読むと
+            // 穴の中の " を閉じと取り違え、そこから後ろの文字列と波かっこの対応が全部ずれる
+            if (IsInterpolatedStart(source, i))
+            {
+                var end = SkipInterpolated(source, i);
+                AppendMasked(buffer, source, i, end);
+                i = end;
                 continue;
             }
 
@@ -6858,6 +7401,236 @@ public static class CodeMasker
         }
 
         return buffer.ToString();
+    }
+
+    /// <summary>位置 i から補間文字列（$ を 1 個以上、@ は前後どちらでも可、続いて "）が始まるか。</summary>
+    private static bool IsInterpolatedStart(string s, int i)
+    {
+        var j = i;
+        if (j < s.Length && s[j] == '@')
+        {
+            j++;
+        }
+
+        if (j >= s.Length || s[j] != '$')
+        {
+            return false;
+        }
+
+        while (j < s.Length && s[j] == '$')
+        {
+            j++;
+        }
+
+        if (j < s.Length && s[j] == '@' && s[i] != '@')
+        {
+            j++;
+        }
+
+        return j < s.Length && s[j] == '"';
+    }
+
+    /// <summary>補間文字列を読み飛ばし、閉じた直後の位置を返す。穴の中の文字列・入れ子の補間文字列も読む。</summary>
+    private static int SkipInterpolated(string s, int i)
+    {
+        var verbatim = false;
+        var dollars = 0;
+        while (i < s.Length && s[i] is '$' or '@')
+        {
+            if (s[i] == '@')
+            {
+                verbatim = true;
+            }
+            else
+            {
+                dollars++;
+            }
+
+            i++;
+        }
+
+        var quotes = 0;
+        while (i + quotes < s.Length && s[i + quotes] == '"')
+        {
+            quotes++;
+        }
+
+        // 生の補間文字列 $"""…"""（$ の数だけ { が並ぶと穴になる）
+        if (quotes >= 3)
+        {
+            i += quotes;
+            while (i < s.Length)
+            {
+                if (s[i] == '"')
+                {
+                    var run = 0;
+                    while (i + run < s.Length && s[i + run] == '"')
+                    {
+                        run++;
+                    }
+
+                    i += run;
+                    if (run >= quotes)
+                    {
+                        return i;
+                    }
+
+                    continue;
+                }
+
+                if (s[i] == '{')
+                {
+                    var run = 0;
+                    while (i + run < s.Length && s[i + run] == '{')
+                    {
+                        run++;
+                    }
+
+                    i += run;
+                    if (run >= dollars)
+                    {
+                        i = SkipHole(s, i, dollars);
+                    }
+
+                    continue;
+                }
+
+                i++;
+            }
+
+            return i;
+        }
+
+        i++; // 開きの "
+        while (i < s.Length)
+        {
+            var c = s[i];
+            if (c == '"')
+            {
+                if (verbatim && i + 1 < s.Length && s[i + 1] == '"')
+                {
+                    i += 2;
+                    continue;
+                }
+
+                return i + 1;
+            }
+
+            if (!verbatim && c == '\\' && i + 1 < s.Length)
+            {
+                i += 2;
+                continue;
+            }
+
+            if (!verbatim && c is '\n' or '\r')
+            {
+                // 閉じていない文字列。行末で打ち切る
+                return i;
+            }
+
+            if (c == '{')
+            {
+                if (i + 1 < s.Length && s[i + 1] == '{')
+                {
+                    i += 2; // {{ は波かっこそのもの
+                    continue;
+                }
+
+                i = SkipHole(s, i + 1, 1);
+                continue;
+            }
+
+            i++;
+        }
+
+        return i;
+    }
+
+    /// <summary>補間の穴 {…} の中身を読み飛ばし、閉じの } の直後を返す（i は開きの直後）。</summary>
+    private static int SkipHole(string s, int i, int closeCount)
+    {
+        var depth = 0;
+        while (i < s.Length)
+        {
+            var c = s[i];
+            if (IsInterpolatedStart(s, i))
+            {
+                i = SkipInterpolated(s, i);
+                continue;
+            }
+
+            if (c == '@' && i + 1 < s.Length && s[i + 1] == '"')
+            {
+                i += 2;
+                while (i < s.Length)
+                {
+                    if (s[i] == '"')
+                    {
+                        if (i + 1 < s.Length && s[i + 1] == '"')
+                        {
+                            i += 2;
+                            continue;
+                        }
+
+                        i++;
+                        break;
+                    }
+
+                    i++;
+                }
+
+                continue;
+            }
+
+            if (c is '"' or '\'')
+            {
+                i++;
+                while (i < s.Length && s[i] != c && s[i] is not ('\n' or '\r'))
+                {
+                    i += s[i] == '\\' ? 2 : 1;
+                }
+
+                if (i < s.Length && s[i] == c)
+                {
+                    i++;
+                }
+
+                continue;
+            }
+
+            if (c == '{')
+            {
+                depth++;
+            }
+            else if (c == '}')
+            {
+                if (depth == 0)
+                {
+                    var run = 0;
+                    while (run < closeCount && i + run < s.Length && s[i + run] == '}')
+                    {
+                        run++;
+                    }
+
+                    return i + Math.Max(run, 1);
+                }
+
+                depth--;
+            }
+
+            i++;
+        }
+
+        return i;
+    }
+
+    /// <summary>[start, end) を空白に置き換えて書き足す（改行は残す）。</summary>
+    private static void AppendMasked(StringBuilder buffer, string source, int start, int end)
+    {
+        for (var k = start; k < end && k < source.Length; k++)
+        {
+            buffer.Append(source[k] is '\n' or '\r' ? source[k] : ' ');
+        }
     }
 
     /// <summary>SQL 用のマスク処理（-- コメント、/* */ コメント、'文字列'）。</summary>
@@ -6998,20 +7771,28 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ● クラス CodeMasker
 　目的: コメントと文字列リテラルを空白に置き換えたテキストを作る。 文字数と改行位置は元のまま保つので、行番号や列位置がずれない。 「文字列の中の { をブロックの開始と誤認する」といった事故を防ぐための下準備。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 10 行目 〜 309 行目
-　メンバー: メソッド 4 件
+　場所: 10 行目 〜 550 行目
+　メンバー: メソッド 8 件
 　　- メソッド MaskCSharp（13 行目）… C# 用のマスク処理。
-　　- メソッド MaskSql（191 行目）… SQL 用のマスク処理（-- コメント、/* */ コメント、'文字列'）。
-　　- メソッド SplitTopLevel（269 行目）… &lt;&gt; () [] の入れ子を数えながら、一番外側の区切り文字だけで分割する。
-　　- メソッド SplitLines（307 行目）… 行に分解する（改行コードは CRLF / LF / CR のいずれでも良い）。
+　　- メソッド IsInterpolatedStart（202 行目）… 位置 i から補間文字列（$ を 1 個以上、@ は前後どちらでも可、続いて "）が始まるか。
+　　- メソッド SkipInterpolated（229 行目）… 補間文字列を読み飛ばし、閉じた直後の位置を返す。穴の中の文字列・入れ子の補間文字列も読む。
+　　- メソッド SkipHole（345 行目）… 補間の穴 {…} の中身を読み飛ばし、閉じの } の直後を返す（i は開きの直後）。
+　　- メソッド AppendMasked（423 行目）… [start, end) を空白に置き換えて書き足す（改行は残す）。
+　　- メソッド MaskSql（432 行目）… SQL 用のマスク処理（-- コメント、/* */ コメント、'文字列'）。
+　　- メソッド SplitTopLevel（510 行目）… &lt;&gt; () [] の入れ子を数えながら、一番外側の区切り文字だけで分割する。
+　　- メソッド SplitLines（548 行目）… 行に分解する（改行コードは CRLF / LF / CR のいずれでも良い）。
 
 ■ 行ごとの読み進め方
 ・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
-・10 〜 309 行目: クラス CodeMasker … コメントと文字列リテラルを空白に置き換えたテキストを作る。 文字数と改行位置は元のまま保つので、行番号や列位置がずれない。 「文字列の中の { をブロックの開始と誤認する」といった事故を防ぐための下準備。
-・13 〜 188 行目: メソッド MaskCSharp … C# 用のマスク処理。
-・191 〜 266 行目: メソッド MaskSql … SQL 用のマスク処理（-- コメント、/* */ コメント、'文字列'）。
-・269 〜 304 行目: メソッド SplitTopLevel … &lt;&gt; () [] の入れ子を数えながら、一番外側の区切り文字だけで分割する。
-・307 〜 308 行目: メソッド SplitLines … 行に分解する（改行コードは CRLF / LF / CR のいずれでも良い）。
+・10 〜 550 行目: クラス CodeMasker … コメントと文字列リテラルを空白に置き換えたテキストを作る。 文字数と改行位置は元のまま保つので、行番号や列位置がずれない。 「文字列の中の { をブロックの開始と誤認する」といった事故を防ぐための下準備。
+・13 〜 199 行目: メソッド MaskCSharp … C# 用のマスク処理。
+・202 〜 226 行目: メソッド IsInterpolatedStart … 位置 i から補間文字列（$ を 1 個以上、@ は前後どちらでも可、続いて "）が始まるか。
+・229 〜 342 行目: メソッド SkipInterpolated … 補間文字列を読み飛ばし、閉じた直後の位置を返す。穴の中の文字列・入れ子の補間文字列も読む。
+・345 〜 420 行目: メソッド SkipHole … 補間の穴 {…} の中身を読み飛ばし、閉じの } の直後を返す（i は開きの直後）。
+・423 〜 429 行目: メソッド AppendMasked … [start, end) を空白に置き換えて書き足す（改行は残す）。
+・432 〜 507 行目: メソッド MaskSql … SQL 用のマスク処理（-- コメント、/* */ コメント、'文字列'）。
+・510 〜 545 行目: メソッド SplitTopLevel … &lt;&gt; () [] の入れ子を数えながら、一番外側の区切り文字だけで分割する。
+・548 〜 549 行目: メソッド SplitLines … 行に分解する（改行コードは CRLF / LF / CR のいずれでも良い）。
 
 ■ このファイルに出てくる C# の書き方
 ・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
@@ -7033,10 +7814,11 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 **つまずきやすい点**
 
+- 551 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 45　src\SourceTutor.Core\Analysis\CSharpParser.cs を作る
+### 手順 46　src\SourceTutor.Core\Analysis\CSharpParser.cs を作る
 
 **ねらい**　クラス CSharpSyntaxSummary、クラス CSharpParser、列挙型 ScopeKind ほか 1 件 — 1 つの .cs ファイルを読んで分かったこと。
 
@@ -7044,7 +7826,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SourceModels.cs、CodeMasker.cs、Enums.cs を使います。
-逆に、このファイルは ScanModels.cs、DependencyAnalyzer.cs、FileClassifier.cs、SolutionAnalyzer.cs、CodeExplainer.cs、LanguageDefinitionService.cs ほか 4 件 から使われます。
+逆に、このファイルは DefinitionView.cs、DependencyAnalyzer.cs、FileClassifier.cs、SolutionAnalyzer.cs、CodeExplainer.cs、ScanModels.cs ほか 5 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -8054,7 +8836,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 46　src\SourceTutor.Core\Analysis\JsCodeMasker.cs を作る
+### 手順 47　src\SourceTutor.Core\Analysis\JsCodeMasker.cs を作る
 
 **ねらい**　クラス JsCodeMasker — JavaScript / TypeScript のコメントと文字列を空白に置き換える。 文字数と改行位置は変えないので、行番号がずれない（C# 用の  と同じ考え方）。 JavaScript には C# に無いものが 3 つある。 ・テンプレートリテラル（`...${式}...`）… 中の ${ } は式なので、そこだけは残す ・正規表現リテラル（/ab+c/i）… 中の " や { を数えないように落とす ・JSX（&lt;div&gt;テキスト&lt;/div&gt;）… タグの中身は式ではないが、括弧の対応は壊さないのでそのまま残す
 
@@ -8405,7 +9187,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 47　src\SourceTutor.Core\Analysis\JavaScriptParser.cs を作る
+### 手順 48　src\SourceTutor.Core\Analysis\JavaScriptParser.cs を作る
 
 **ねらい**　クラス JsImportInfo、クラス JsRouteInfo、クラス JsSyntaxSummary ほか 1 件 — import / require 1 件。
 
@@ -8413,7 +9195,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SourceModels.cs、Enums.cs、JsCodeMasker.cs を使います。
-逆に、このファイルは ScanModels.cs、DependencyAnalyzer.cs、FileClassifier.cs、SolutionAnalyzer.cs、CodeExplainer.JavaScript.cs、TutorialBuilder.cs ほか 4 件 から使われます。
+逆に、このファイルは DefinitionView.cs、DependencyAnalyzer.cs、FileClassifier.cs、SolutionAnalyzer.cs、CodeExplainer.JavaScript.cs、TutorialBuilder.cs ほか 4 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -9631,21 +10413,586 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 48　src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs を作る
+### 手順 49　src\SourceTutor.Core\Analysis\RazorParser.cs を作る
+
+**ねらい**　クラス RazorDirectiveInfo、クラス RazorSyntaxSummary、クラス RazorParser — Razor の先頭に書く指示 1 件（@page / @model / @inject …）。
+
+**対象ファイル**　`src\SourceTutor.Core\Analysis\RazorParser.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SourceModels.cs、Enums.cs を使います。
+逆に、このファイルは DefinitionView.cs、DependencyAnalyzer.cs、SolutionAnalyzer.cs、CodeExplainer.AspNet.cs、ScanModels.cs、LanguageDefinitionService.cs ほか 2 件 から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Analysis
+ファイル名: RazorParser.cs
+行数: 396 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Analysis フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に RazorParser.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Text.RegularExpressions;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Analysis;
+
+/// <summary>Razor の先頭に書く指示 1 件（@page / @model / @inject …）。</summary>
+public sealed class RazorDirectiveInfo
+{
+    public string Name { get; init; } = string.Empty;
+    /// <summary>@ の後ろに続く部分（@model Foo なら "Foo"）。</summary>
+    public string Value { get; init; } = string.Empty;
+    public int Line { get; init; }
+
+    public override string ToString() => Value.Length == 0 ? "@" + Name : $"@{Name} {Value}";
+}
+
+/// <summary>1 つの .cshtml / .razor を読んで分かったこと。</summary>
+public sealed class RazorSyntaxSummary
+{
+    public List<RazorDirectiveInfo> Directives { get; } = new();
+
+    public List<CodeElementNode> Elements { get; } = new();
+
+    /// <summary>@page が付いているか（＝ URL から直接開けるページか）。</summary>
+    public bool IsPage { get; set; }
+
+    /// <summary>@page "/xxx" で上書きした URL（既定のままなら null）。</summary>
+    public string? PageRoute { get; set; }
+
+    /// <summary>@model で指定した型（この画面が受け取るデータの形）。</summary>
+    public string? ModelType { get; set; }
+
+    /// <summary>@inherits で指定した基底型。</summary>
+    public string? BaseType { get; set; }
+
+    /// <summary>@layout（Blazor）で指定したレイアウト。</summary>
+    public string? LayoutName { get; set; }
+
+    /// <summary>@namespace で指定した名前空間。</summary>
+    public string? Namespace { get; set; }
+
+    /// <summary>@using で読み込んでいる名前空間。</summary>
+    public List<string> Usings { get; } = new();
+
+    /// <summary>@inject で受け取っているサービス（"IFoo Foo" の形）。</summary>
+    public List<string> Injects { get; } = new();
+
+    /// <summary>@section で定義しているセクション名。</summary>
+    public List<string> Sections { get; } = new();
+
+    /// <summary>使っているタグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）。</summary>
+    public SortedSet<string> TagHelpers { get; } = new(StringComparer.Ordinal);
+
+    /// <summary>@{ … } や @code { … } で C# を書いているか。</summary>
+    public bool HasCodeBlock { get; set; }
+
+    /// <summary>コメントと文字列を空白にしたテキスト。</summary>
+    public string MaskedText { get; set; } = string.Empty;
+
+    /// <summary>@inject の型名だけ（依存関係の判定に使う）。</summary>
+    public IEnumerable<string> InjectedTypes =>
+        Injects.Select(i => i.Split(' ', StringSplitOptions.RemoveEmptyEntries).FirstOrDefault() ?? string.Empty)
+            .Where(t => t.Length > 0);
+}
+
+/// <summary>
+/// .cshtml / .razor（Razor）を軽く解析する。
+///
+/// Razor は「HTML の中に、@ で始まる C# の指示が混ざったもの」なので、
+/// C# / JavaScript と同じ方針で「コメントと文字列を消してから、行単位で拾う」。
+/// 取り出すのは次の 4 つで、手順書の解説と依存関係に使う。
+///   ・ディレクティブ（@page / @model / @inject / @using …）＝ そのページの性格
+///   ・セクション（@section Scripts { … }）＝ レイアウトのどこへ差し込むか
+///   ・タグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）＝ 使っている ASP.NET の機能
+///   ・埋め込みの C#（@{ … } / @code { … }）の有無
+/// </summary>
+public static class RazorParser
+{
+    /// <summary>このアプリが意味を説明できる Razor のディレクティブ（⑦ で公式と突き合わせる）。</summary>
+    public static IReadOnlySet<string> ReviewedDirectives => Directives;
+
+    /// <summary>
+    /// 公式の一覧に載っている書き方が、このアプリの解析器で扱えるか。
+    /// 公式は「@bind:culture」「@on{EVENT}:preventDefault」のように
+    /// 修飾子つき・イベント名が可変の形で載るので、頭の部分に直してから突き合わせる。
+    /// </summary>
+    public static bool IsKnownDirective(string name)
+    {
+        var text = name.TrimStart('@').Trim();
+        var colon = text.IndexOf(':');
+        if (colon > 0)
+        {
+            text = text[..colon];
+        }
+
+        var brace = text.IndexOf('{');
+        if (brace > 0)
+        {
+            text = text[..brace];
+        }
+
+        return Directives.Contains(text)
+               || (text.StartsWith("on", StringComparison.Ordinal) && Directives.Contains("on"));
+    }
+
+    private static readonly HashSet<string> Directives = new(StringComparer.Ordinal)
+    {
+        // ページ・ビューの性格を決めるもの
+        "page", "model", "namespace", "inherits", "implements", "layout", "using", "inject",
+        "addTagHelper", "removeTagHelper", "tagHelperPrefix", "attribute", "section",
+        // コードを書くもの
+        "functions", "code", "typeparam", "preservewhitespace", "rendermode",
+        // Blazor のディレクティブ属性（@on… は @onclick / @oninput のようにイベント名が続く）
+        "attributes", "bind", "formname", "key", "ref", "on", "onclick", "oninput", "onchange",
+    };
+
+    /// <summary>asp- で始まるタグヘルパー属性。</summary>
+    private static readonly Regex TagHelperAttributeRegex =
+        new(@"\s(asp-[a-zA-Z0-9\-]+)", RegexOptions.Compiled);
+
+    /// <summary>&lt;partial …&gt; のような、タグそのものがタグヘルパーのもの。</summary>
+    private static readonly string[] TagHelperTags =
+        ["partial", "environment", "cache", "distributed-cache", "component", "persist-component-state"];
+
+    private static readonly Regex DirectiveRegex =
+        new(@"^\s*@(?<name>[a-zA-Z]+)(?<rest>.*)$", RegexOptions.Compiled);
+
+    private static readonly Regex SectionRegex =
+        new(@"^\s*@section\s+(?<name>[A-Za-z_][A-Za-z0-9_]*)", RegexOptions.Compiled);
+
+    public static RazorSyntaxSummary Parse(string content)
+    {
+        var summary = new RazorSyntaxSummary();
+        if (string.IsNullOrEmpty(content))
+        {
+            return summary;
+        }
+
+        summary.MaskedText = Mask(content);
+        var lines = summary.MaskedText.Replace("\r\n", "\n").Split('\n');
+        var rawLines = content.Replace("\r\n", "\n").Split('\n');
+
+        for (var i = 0; i < lines.Length; i++)
+        {
+            var line = lines[i];
+            var raw = i < rawLines.Length ? rawLines[i] : line;
+            var lineNumber = i + 1;
+
+            var section = SectionRegex.Match(line);
+            if (section.Success)
+            {
+                var name = section.Groups["name"].Value;
+                summary.Sections.Add(name);
+                summary.Elements.Add(new CodeElementNode
+                {
+                    Kind = CodeElementKind.RazorSection,
+                    Name = name,
+                    Signature = raw.Trim(),
+                    StartLine = lineNumber,
+                    EndLine = FindBlockEnd(lines, i),
+                });
+                continue;
+            }
+
+            var directive = DirectiveRegex.Match(line);
+            if (!directive.Success)
+            {
+                CollectTagHelpers(summary, line);
+                continue;
+            }
+
+            var directiveName = directive.Groups["name"].Value;
+            if (!Directives.Contains(directiveName))
+            {
+                // @Model.Xxx や @foreach のような「式・制御構文」はディレクティブではない
+                CollectTagHelpers(summary, line);
+                continue;
+            }
+
+            var value = directive.Groups["rest"].Value.Trim();
+            summary.Directives.Add(new RazorDirectiveInfo
+            {
+                Name = directiveName,
+                Value = value,
+                Line = lineNumber,
+            });
+            summary.Elements.Add(new CodeElementNode
+            {
+                Kind = CodeElementKind.RazorDirective,
+                Name = "@" + directiveName,
+                Signature = raw.Trim(),
+                StartLine = lineNumber,
+                EndLine = lineNumber,
+            });
+
+            switch (directiveName)
+            {
+                case "page":
+                    summary.IsPage = true;
+                    summary.PageRoute = ExtractQuoted(raw);
+                    break;
+                case "model":
+                    summary.ModelType = value.Trim();
+                    break;
+                case "inherits":
+                    summary.BaseType = value.Trim();
+                    break;
+                case "layout":
+                    summary.LayoutName = value.Trim();
+                    break;
+                case "using":
+                    summary.Usings.Add(value.Trim());
+                    break;
+                case "inject":
+                    summary.Injects.Add(value.Trim());
+                    break;
+                case "namespace":
+                    summary.Namespace = value.Trim();
+                    break;
+                case "functions":
+                case "code":
+                    summary.HasCodeBlock = true;
+                    break;
+            }
+
+            CollectTagHelpers(summary, line);
+        }
+
+        summary.HasCodeBlock |= summary.MaskedText.Contains("@{", StringComparison.Ordinal);
+        return summary;
+    }
+
+    /// <summary>この拡張子は Razor か。</summary>
+    public static bool IsRazor(LanguageKind language) => language == LanguageKind.Razor;
+
+    /// <summary>_Layout.cshtml / _ViewStart.cshtml のような「土台」のファイル名か。</summary>
+    public static bool IsLayoutFileName(string fileName) =>
+        fileName.StartsWith("_", StringComparison.Ordinal);
+
+    /// <summary>
+    /// コメントと文字列を空白にして、@ の判定が中身に引っ張られないようにする。
+    /// 行番号は保ちたいので、改行だけは残す。
+    /// </summary>
+    internal static string Mask(string content)
+    {
+        var buffer = content.ToCharArray();
+        var inHtmlComment = false;
+        var inRazorComment = false;
+        var quote = '\0';
+
+        for (var i = 0; i < buffer.Length; i++)
+        {
+            var c = buffer[i];
+            var next = i + 1 < buffer.Length ? buffer[i + 1] : '\0';
+
+            if (inHtmlComment)
+            {
+                if (c == '-' && next == '-' && i + 2 < buffer.Length && buffer[i + 2] == '>')
+                {
+                    Blank(buffer, i, 3);
+                    i += 2;
+                    inHtmlComment = false;
+                    continue;
+                }
+
+                Blank(buffer, i, 1);
+                continue;
+            }
+
+            if (inRazorComment)
+            {
+                if (c == '*' && next == '@')
+                {
+                    Blank(buffer, i, 2);
+                    i++;
+                    inRazorComment = false;
+                    continue;
+                }
+
+                Blank(buffer, i, 1);
+                continue;
+            }
+
+            if (quote != '\0')
+            {
+                if (c == '\\')
+                {
+                    Blank(buffer, i, 2);
+                    i++;
+                    continue;
+                }
+
+                if (c == quote)
+                {
+                    quote = '\0';
+                    continue;
+                }
+
+                Blank(buffer, i, 1);
+                continue;
+            }
+
+            if (c == '@' && next == '*')
+            {
+                Blank(buffer, i, 2);
+                i++;
+                inRazorComment = true;
+                continue;
+            }
+
+            if (c == '<' && next == '!' && i + 3 < buffer.Length && buffer[i + 2] == '-' && buffer[i + 3] == '-')
+            {
+                Blank(buffer, i, 4);
+                i += 3;
+                inHtmlComment = true;
+                continue;
+            }
+
+            if (c is '"' or '\'')
+            {
+                quote = c;
+            }
+        }
+
+        return new string(buffer);
+    }
+
+    private static void Blank(char[] buffer, int start, int length)
+    {
+        for (var i = start; i < start + length && i < buffer.Length; i++)
+        {
+            if (buffer[i] != '\n' && buffer[i] != '\r')
+            {
+                buffer[i] = ' ';
+            }
+        }
+    }
+
+    private static void CollectTagHelpers(RazorSyntaxSummary summary, string line)
+    {
+        foreach (Match match in TagHelperAttributeRegex.Matches(line))
+        {
+            summary.TagHelpers.Add(match.Groups[1].Value);
+        }
+
+        foreach (var tag in TagHelperTags)
+        {
+            if (line.Contains("<" + tag, StringComparison.OrdinalIgnoreCase))
+            {
+                summary.TagHelpers.Add("<" + tag + ">");
+            }
+        }
+    }
+
+    /// <summary>@page "/path" の " " の中身（無ければ null）。マスク前の行から取る。</summary>
+    private static string? ExtractQuoted(string line)
+    {
+        var start = line.IndexOf('"');
+        if (start < 0)
+        {
+            return null;
+        }
+
+        var end = line.IndexOf('"', start + 1);
+        return end <= start ? null : line[(start + 1)..end];
+    }
+
+    /// <summary>{ } のかたまりが閉じる行を探す（見つからなければ開始行を返す）。</summary>
+    private static int FindBlockEnd(string[] lines, int startIndex)
+    {
+        var depth = 0;
+        var started = false;
+        for (var i = startIndex; i < lines.Length; i++)
+        {
+            foreach (var c in lines[i])
+            {
+                if (c == '{')
+                {
+                    depth++;
+                    started = true;
+                }
+                else if (c == '}')
+                {
+                    depth--;
+                    if (started && depth <= 0)
+                    {
+                        return i + 1;
+                    }
+                }
+            }
+        }
+
+        return startIndex + 1;
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Analysis\RazorParser.cs は「処理の流れ」にあたるソースコードです。 関連する型を 3 件（RazorDirectiveInfo、RazorSyntaxSummary、RazorParser）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text.RegularExpressions;　… 正規表現（文字列のパターン検索）
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Analysis … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス RazorDirectiveInfo
+　目的: Razor の先頭に書く指示 1 件（@page / @model / @inject …）。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 7 行目 〜 15 行目
+　メンバー: メソッド 1 件、プロパティ 3 件
+　　- プロパティ Name（9 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Value（11 行目）… @ の後ろに続く部分（@model Foo なら "Foo"）。
+　　- プロパティ Line（12 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（14 行目）… 別の形へ変換する処理
+
+● クラス RazorSyntaxSummary
+　目的: 1 つの .cshtml / .razor を読んで分かったこと。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 18 行目 〜 64 行目
+　メンバー: プロパティ 15 件
+　　- プロパティ Directives（20 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Elements（22 行目）… この型が持つ値の出し入れ口
+　　- プロパティ IsPage（25 行目）… @page が付いているか（＝ URL から直接開けるページか）。
+　　- プロパティ PageRoute（28 行目）… @page "/xxx" で上書きした URL（既定のままなら null）。
+　　- プロパティ ModelType（31 行目）… @model で指定した型（この画面が受け取るデータの形）。
+　　- プロパティ BaseType（34 行目）… @inherits で指定した基底型。
+　　- プロパティ LayoutName（37 行目）… @layout（Blazor）で指定したレイアウト。
+　　- プロパティ Namespace（40 行目）… @namespace で指定した名前空間。
+　　- プロパティ Usings（43 行目）… @using で読み込んでいる名前空間。
+　　- プロパティ Injects（46 行目）… @inject で受け取っているサービス（"IFoo Foo" の形）。
+　　- プロパティ Sections（49 行目）… @section で定義しているセクション名。
+　　- プロパティ TagHelpers（52 行目）… 使っているタグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）。
+　　- プロパティ HasCodeBlock（55 行目）… @{ … } や @code { … } で C# を書いているか。
+　　- プロパティ MaskedText（58 行目）… コメントと文字列を空白にしたテキスト。
+　　- プロパティ InjectedTypes（61 行目）… @inject の型名だけ（依存関係の判定に使う）。
+
+● クラス RazorParser
+　目的: .cshtml / .razor（Razor）を軽く解析する。 Razor は「HTML の中に、@ で始まる C# の指示が混ざったもの」なので、 C# / JavaScript と同じ方針で「コメントと文字列を消してから、行単位で拾う」。 取り出すのは次の 4 つで、手順書の解説と依存関係に使う。 ・ディレクティブ（@page / @model / @inject / @using …）＝ そのページの性格 ・セクション（@section Scripts { … }）＝ レイアウトのどこへ差し込むか ・タグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）＝ 使っている ASP.NET の機能 ・埋め込みの C#（@{ … } / @code { … }）の有無
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 77 行目 〜 395 行目
+　メンバー: メソッド 9 件、プロパティ 1 件、フィールド 5 件
+　　- プロパティ ReviewedDirectives（80 行目）… このアプリが意味を説明できる Razor のディレクティブ（⑦ で公式と突き合わせる）。
+　　- メソッド IsKnownDirective（87 行目）… 公式の一覧に載っている書き方が、このアプリの解析器で扱えるか。 公式は「@bind:culture」「@on{EVENT}:preventDefault」のように 修飾子つき・イベント名が可変の形で載るので、頭の部分に直してから突き合わせる。
+　　- フィールド Directives（106 行目）… この型が内部で持つ値
+　　- フィールド TagHelperAttributeRegex（118 行目）… asp- で始まるタグヘルパー属性。
+　　- フィールド TagHelperTags（122 行目）… &lt;partial …&gt; のような、タグそのものがタグヘルパーのもの。
+　　- フィールド DirectiveRegex（125 行目）… この型が内部で持つ値
+　　- フィールド SectionRegex（128 行目）… この型が内部で持つ値
+　　- メソッド Parse（131 行目）… 文字列を解析して構造にする処理
+　　- メソッド IsRazor（234 行目）… この拡張子は Razor か。
+　　- メソッド IsLayoutFileName（237 行目）… _Layout.cshtml / _ViewStart.cshtml のような「土台」のファイル名か。
+　　- メソッド Mask（244 行目）… コメントと文字列を空白にして、@ の判定が中身に引っ張られないようにする。 行番号は保ちたいので、改行だけは残す。
+　　- メソッド Blank（328 行目）… この型が提供する処理
+　　- メソッド CollectTagHelpers（339 行目）… この型が提供する処理
+　　- メソッド ExtractQuoted（356 行目）… @page "/path" の " " の中身（無ければ null）。マスク前の行から取る。
+　　- メソッド FindBlockEnd（369 行目）… { } のかたまりが閉じる行を探す（見つからなければ開始行を返す）。
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・7 〜 15 行目: クラス RazorDirectiveInfo … Razor の先頭に書く指示 1 件（@page / @model / @inject …）。
+・9 行目: プロパティ Name … この型が持つ値の出し入れ口
+・11 行目: プロパティ Value … @ の後ろに続く部分（@model Foo なら "Foo"）。
+・12 行目: プロパティ Line … この型が持つ値の出し入れ口
+・14 行目: メソッド ToString … 別の形へ変換する処理
+・18 〜 64 行目: クラス RazorSyntaxSummary … 1 つの .cshtml / .razor を読んで分かったこと。
+・20 行目: プロパティ Directives … この型が持つ値の出し入れ口
+・22 行目: プロパティ Elements … この型が持つ値の出し入れ口
+・25 行目: プロパティ IsPage … @page が付いているか（＝ URL から直接開けるページか）。
+・28 行目: プロパティ PageRoute … @page "/xxx" で上書きした URL（既定のままなら null）。
+・31 行目: プロパティ ModelType … @model で指定した型（この画面が受け取るデータの形）。
+・34 行目: プロパティ BaseType … @inherits で指定した基底型。
+・37 行目: プロパティ LayoutName … @layout（Blazor）で指定したレイアウト。
+・40 行目: プロパティ Namespace … @namespace で指定した名前空間。
+・43 行目: プロパティ Usings … @using で読み込んでいる名前空間。
+・46 行目: プロパティ Injects … @inject で受け取っているサービス（"IFoo Foo" の形）。
+・49 行目: プロパティ Sections … @section で定義しているセクション名。
+・52 行目: プロパティ TagHelpers … 使っているタグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）。
+・55 行目: プロパティ HasCodeBlock … @{ … } や @code { … } で C# を書いているか。
+・58 行目: プロパティ MaskedText … コメントと文字列を空白にしたテキスト。
+・61 〜 63 行目: プロパティ InjectedTypes … @inject の型名だけ（依存関係の判定に使う）。
+・77 〜 395 行目: クラス RazorParser … .cshtml / .razor（Razor）を軽く解析する。 Razor は「HTML の中に、@ で始まる C# の指示が混ざったもの」なので、 C# / JavaScript と同じ方針で「コメントと文字列を消してから、行単位で拾う」。 取り出すのは次の 4 つで、手順書の解説と依存関係に使う。 ・ディレクティブ（@page / @model / @inject / @using …）＝ そのページの性格 ・セクション（@section Scripts { … }）＝ レイアウトのどこへ差し込むか ・タグヘルパー（asp-for などの属性、&lt;partial&gt; などのタグ）＝ 使っている ASP.NET の機能 ・埋め込みの C#（@{ … } / @code { … }）の有無
+・80 行目: プロパティ ReviewedDirectives … このアプリが意味を説明できる Razor のディレクティブ（⑦ で公式と突き合わせる）。
+・87 〜 104 行目: メソッド IsKnownDirective … 公式の一覧に載っている書き方が、このアプリの解析器で扱えるか。 公式は「@bind:culture」「@on{EVENT}:preventDefault」のように 修飾子つき・イベント名が可変の形で載るので、頭の部分に直してから突き合わせる。
+・106 〜 115 行目: フィールド Directives … この型が内部で持つ値
+・118 〜 119 行目: フィールド TagHelperAttributeRegex … asp- で始まるタグヘルパー属性。
+・122 〜 123 行目: フィールド TagHelperTags … &lt;partial …&gt; のような、タグそのものがタグヘルパーのもの。
+・125 〜 126 行目: フィールド DirectiveRegex … この型が内部で持つ値
+・128 〜 129 行目: フィールド SectionRegex … この型が内部で持つ値
+・131 〜 231 行目: メソッド Parse … 文字列を解析して構造にする処理
+・234 行目: メソッド IsRazor … この拡張子は Razor か。
+・237 〜 238 行目: メソッド IsLayoutFileName … _Layout.cshtml / _ViewStart.cshtml のような「土台」のファイル名か。
+・244 〜 326 行目: メソッド Mask … コメントと文字列を空白にして、@ の判定が中身に引っ張られないようにする。 行番号は保ちたいので、改行だけは残す。
+・328 〜 337 行目: メソッド Blank … この型が提供する処理
+・339 〜 353 行目: メソッド CollectTagHelpers … この型が提供する処理
+・356 〜 366 行目: メソッド ExtractQuoted … @page "/path" の " " の中身（無ければ null）。マスク前の行から取る。
+・369 〜 394 行目: メソッド FindBlockEnd … { } のかたまりが閉じる行を探す（見つからなければ開始行を返す）。
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・CodeElementKind（src\SourceTutor.Core\Models\Enums.cs）
+・CodeElementNode（src\SourceTutor.Core\Models\SourceModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: RazorDirectiveInfo、RazorSyntaxSummary、RazorParser。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 50　src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs を作る
 
 **ねらい**　クラス DependencyAnalyzer — 「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。
 
 **対象ファイル**　`src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った SourceModels.cs、Enums.cs、ScanModels.cs、CSharpParser.cs、JavaScriptParser.cs を使います。
+このファイルは、すでに作った SourceModels.cs、Enums.cs、ScanModels.cs、CSharpParser.cs、JavaScriptParser.cs、RazorParser.cs を使います。
 逆に、このファイルは SolutionAnalyzer.cs、CodeExplainer.JavaScript.cs、TutorialBuilder.cs、AnalysisTests.cs、JavaScriptAnalysisTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Analysis
 ファイル名: DependencyAnalyzer.cs
-行数: 377 行
+行数: 450 行
 
 **Visual Studio での操作**
 
@@ -9784,6 +11131,79 @@ public static class DependencyAnalyzer
                 });
             }
         }
+    }
+
+    /// <summary>
+    /// Razor（.cshtml / .razor）から依存関係を作る。
+    /// 画面が受け取る型（@model）、差し込んでもらうサービス（@inject）、
+    /// そして「同じ名前の .cshtml.cs（処理を書く相方）」を結び付ける。
+    /// </summary>
+    public static void AddRazorReferences(AnalysisResult analysis,
+        IReadOnlyDictionary<string, RazorSyntaxSummary> syntaxByPath)
+    {
+        if (syntaxByPath.Count == 0)
+        {
+            return;
+        }
+
+        var index = BuildTypeIndex(analysis.Files);
+        var byPath = analysis.Files.ToDictionary(f => f.RelativePath, StringComparer.OrdinalIgnoreCase);
+
+        foreach (var file in analysis.Files)
+        {
+            if (!syntaxByPath.TryGetValue(file.RelativePath, out var syntax))
+            {
+                continue;
+            }
+
+            var added = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            // 相方の .cshtml.cs（PageModel）
+            if (byPath.TryGetValue(file.RelativePath + ".cs", out var pageModel) && added.Add(pageModel.RelativePath))
+            {
+                analysis.Dependencies.Add(new FileDependency
+                {
+                    Kind = DependencyKind.TypeReference,
+                    FromPath = file.RelativePath,
+                    ToPath = pageModel.RelativePath,
+                    Detail = "この画面の処理（PageModel）",
+                });
+            }
+
+            var names = new List<string>();
+            if (!string.IsNullOrWhiteSpace(syntax.ModelType))
+            {
+                names.Add(StripNamespace(syntax.ModelType!));
+            }
+
+            names.AddRange(syntax.InjectedTypes.Select(StripNamespace));
+
+            foreach (var name in names.Where(n => n.Length > 0))
+            {
+                if (!index.TryGetValue(CSharpParser.StripGenerics(name), out var target)
+                    || ReferenceEquals(target, file)
+                    || !added.Add(target.RelativePath))
+                {
+                    continue;
+                }
+
+                analysis.Dependencies.Add(new FileDependency
+                {
+                    Kind = DependencyKind.TypeReference,
+                    FromPath = file.RelativePath,
+                    ToPath = target.RelativePath,
+                    Detail = name,
+                });
+            }
+        }
+    }
+
+    /// <summary>"ExpenseAccounting.Web.Pages.IndexModel" → "IndexModel"。</summary>
+    private static string StripNamespace(string typeName)
+    {
+        var text = typeName.Trim();
+        var index = text.LastIndexOf('.');
+        return index < 0 ? text : text[(index + 1)..];
     }
 
     private static string DescribeImport(JsImportInfo import)
@@ -10053,32 +11473,36 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ● クラス DependencyAnalyzer
 　目的: 「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 10 行目 〜 376 行目
-　メンバー: メソッド 10 件
+　場所: 10 行目 〜 449 行目
+　メンバー: メソッド 12 件
 　　- メソッド BuildTypeIndex（13 行目）… 型名からファイルを引ける表を作る。partial は最初に見つかった手書き側を採用する。
 　　- メソッド AddTypeReferences（29 行目）… コード内の型参照から依存関係を作る。
 　　- メソッド AddImportReferences（72 行目）… JavaScript の import / require から依存関係を作る。 相対パス（'./lib/format.js'）は実ファイルに結び付け、 パッケージ名（'react'）はパッケージ参照として残す。
-　　- メソッド DescribeImport（128 行目）… 説明用の文字列を返す処理
-　　- メソッド ResolveImport（144 行目）… './x' 形式の読み込み先を実ファイルに結び付ける。 拡張子の省略（'./x' → x.js / x.jsx / x.ts / x.tsx / x/index.js）にも対応する。
-　　- メソッド NormalizePath（187 行目）… 「a\b\..\c」のような相対表記を畳む。
-　　- メソッド AddProjectReferences（214 行目）… .csproj の参照関係を依存として足す。
-　　- メソッド AssignTeachOrder（264 行目）… 教える順番を決めて TeachOrder に入れる。 1) 層（ソリューション → 設定 → モデル → … → 画面 → 起動 → テスト） 2) 同じ層の中は依存の少ない順（トポロジカルソート） 3) それでも同じならパス順
-　　- メソッド TopologicalSort（304 行目）… 依存先が先に来るように並べ替える。循環していた分は cycleKeys に入れて、元の順序のまま後ろに置く。
-　　- メソッド ResolveRelative（353 行目）… 「A から見た相対パス B」を、ルートからの相対パスに直す。
+　　- メソッド AddRazorReferences（133 行目）… Razor（.cshtml / .razor）から依存関係を作る。 画面が受け取る型（@model）、差し込んでもらうサービス（@inject）、 そして「同じ名前の .cshtml.cs（処理を書く相方）」を結び付ける。
+　　- メソッド StripNamespace（194 行目）… "ExpenseAccounting.Web.Pages.IndexModel" → "IndexModel"。
+　　- メソッド DescribeImport（201 行目）… 説明用の文字列を返す処理
+　　- メソッド ResolveImport（217 行目）… './x' 形式の読み込み先を実ファイルに結び付ける。 拡張子の省略（'./x' → x.js / x.jsx / x.ts / x.tsx / x/index.js）にも対応する。
+　　- メソッド NormalizePath（260 行目）… 「a\b\..\c」のような相対表記を畳む。
+　　- メソッド AddProjectReferences（287 行目）… .csproj の参照関係を依存として足す。
+　　- メソッド AssignTeachOrder（337 行目）… 教える順番を決めて TeachOrder に入れる。 1) 層（ソリューション → 設定 → モデル → … → 画面 → 起動 → テスト） 2) 同じ層の中は依存の少ない順（トポロジカルソート） 3) それでも同じならパス順
+　　- メソッド TopologicalSort（377 行目）… 依存先が先に来るように並べ替える。循環していた分は cycleKeys に入れて、元の順序のまま後ろに置く。
+　　- メソッド ResolveRelative（426 行目）… 「A から見た相対パス B」を、ルートからの相対パスに直す。
 
 ■ 行ごとの読み進め方
 ・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
-・10 〜 376 行目: クラス DependencyAnalyzer … 「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。
+・10 〜 449 行目: クラス DependencyAnalyzer … 「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。
 ・13 〜 26 行目: メソッド BuildTypeIndex … 型名からファイルを引ける表を作る。partial は最初に見つかった手書き側を採用する。
 ・29 〜 65 行目: メソッド AddTypeReferences … コード内の型参照から依存関係を作る。
 ・72 〜 126 行目: メソッド AddImportReferences … JavaScript の import / require から依存関係を作る。 相対パス（'./lib/format.js'）は実ファイルに結び付け、 パッケージ名（'react'）はパッケージ参照として残す。
-・128 〜 138 行目: メソッド DescribeImport … 説明用の文字列を返す処理
-・144 〜 184 行目: メソッド ResolveImport … './x' 形式の読み込み先を実ファイルに結び付ける。 拡張子の省略（'./x' → x.js / x.jsx / x.ts / x.tsx / x/index.js）にも対応する。
-・187 〜 211 行目: メソッド NormalizePath … 「a\b\..\c」のような相対表記を畳む。
-・214 〜 256 行目: メソッド AddProjectReferences … .csproj の参照関係を依存として足す。
-・264 〜 299 行目: メソッド AssignTeachOrder … 教える順番を決めて TeachOrder に入れる。 1) 層（ソリューション → 設定 → モデル → … → 画面 → 起動 → テスト） 2) 同じ層の中は依存の少ない順（トポロジカルソート） 3) それでも同じならパス順
-・304 〜 350 行目: メソッド TopologicalSort … 依存先が先に来るように並べ替える。循環していた分は cycleKeys に入れて、元の順序のまま後ろに置く。
-・353 〜 375 行目: メソッド ResolveRelative … 「A から見た相対パス B」を、ルートからの相対パスに直す。
+・133 〜 191 行目: メソッド AddRazorReferences … Razor（.cshtml / .razor）から依存関係を作る。 画面が受け取る型（@model）、差し込んでもらうサービス（@inject）、 そして「同じ名前の .cshtml.cs（処理を書く相方）」を結び付ける。
+・194 〜 199 行目: メソッド StripNamespace … "ExpenseAccounting.Web.Pages.IndexModel" → "IndexModel"。
+・201 〜 211 行目: メソッド DescribeImport … 説明用の文字列を返す処理
+・217 〜 257 行目: メソッド ResolveImport … './x' 形式の読み込み先を実ファイルに結び付ける。 拡張子の省略（'./x' → x.js / x.jsx / x.ts / x.tsx / x/index.js）にも対応する。
+・260 〜 284 行目: メソッド NormalizePath … 「a\b\..\c」のような相対表記を畳む。
+・287 〜 329 行目: メソッド AddProjectReferences … .csproj の参照関係を依存として足す。
+・337 〜 372 行目: メソッド AssignTeachOrder … 教える順番を決めて TeachOrder に入れる。 1) 層（ソリューション → 設定 → モデル → … → 画面 → 起動 → テスト） 2) 同じ層の中は依存の少ない順（トポロジカルソート） 3) それでも同じならパス順
+・377 〜 423 行目: メソッド TopologicalSort … 依存先が先に来るように並べ替える。循環していた分は cycleKeys に入れて、元の順序のまま後ろに置く。
+・426 〜 448 行目: メソッド ResolveRelative … 「A から見た相対パス B」を、ルートからの相対パスに直す。
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -10099,6 +11523,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ■ このファイルが使っている、自分で作った型
 ・CSharpSyntaxSummary（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・JsSyntaxSummary（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
+・RazorSyntaxSummary（src\SourceTutor.Core\Analysis\RazorParser.cs）
 ・FileRole（src\SourceTutor.Core\Models\Enums.cs）
 ・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
 ・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
@@ -10112,24 +11537,25 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 **つまずきやすい点**
 
+- 450 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 49　src\SourceTutor.Core\Analysis\FileClassifier.cs を作る
+### 手順 51　src\SourceTutor.Core\Analysis\FileClassifier.cs を作る
 
 **ねらい**　クラス FileClassifier — ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。
 
 **対象ファイル**　`src\SourceTutor.Core\Analysis\FileClassifier.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った Enums.cs、CSharpParser.cs、JavaScriptParser.cs を使います。
-逆に、このファイルは SolutionAnalyzer.cs、SourceScanner.cs、CodeExplainer.cs、TutorialBuilder.cs、TutorialBuilder.JavaScript.cs、AnalysisView.cs ほか 7 件 から使われます。
+このファイルは、すでに作った Enums.cs、CSharpParser.cs、JavaScriptParser.cs、SourceModels.cs を使います。
+逆に、このファイルは AnalysisView.cs、RegisterView.cs、SourceBrowserView.cs、SolutionAnalyzer.cs、SourceScanner.cs、CodeExplainer.cs ほか 10 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Analysis
 ファイル名: FileClassifier.cs
-行数: 634 行
+行数: 893 行
 
 **Visual Studio での操作**
 
@@ -10167,6 +11593,14 @@ public static class FileClassifier
 
     private static readonly string[] BuildDirectories = ["obj", "bin", "TestResults", ".vs"];
 
+    /// <summary>ツールが入れるフォルダー（中身は手で書かない）。</summary>
+    private static readonly (string Path, string Reason)[] ToolManagedPaths =
+    [
+        ("wwwroot\\lib",
+            "ライブラリ マネージャー（LibMan）や ASP.NET Core のテンプレートが入れる外部ライブラリ（Bootstrap・jQuery など）。"
+            + "libman.json に書いた内容から復元されるので、手で書き換えない。"),
+    ];
+
     /// <summary>npm / バンドラーが作るフォルダー。中身は手で作らない。</summary>
     private static readonly (string Name, string Reason)[] NodeGeneratedDirectories =
     [
@@ -10198,7 +11632,8 @@ public static class FileClassifier
         ".txt" => LanguageKind.Text,
         ".ps1" => LanguageKind.PowerShell,
         ".bat" or ".cmd" => LanguageKind.Batch,
-        ".html" or ".cshtml" or ".razor" => LanguageKind.Html,
+        ".html" => LanguageKind.Html,
+        ".cshtml" or ".razor" => LanguageKind.Razor,
         ".css" or ".scss" or ".sass" or ".less" => LanguageKind.Css,
         ".js" or ".mjs" or ".cjs" => LanguageKind.JavaScript,
         ".ts" or ".mts" or ".cts" => LanguageKind.TypeScript,
@@ -10219,6 +11654,7 @@ public static class FileClassifier
         LanguageKind.PowerShell => "powershell",
         LanguageKind.Batch => "bat",
         LanguageKind.Html => "html",
+        LanguageKind.Razor => "cshtml",
         LanguageKind.Css => "css",
         LanguageKind.JavaScript => "javascript",
         LanguageKind.TypeScript => "typescript",
@@ -10244,6 +11680,7 @@ public static class FileClassifier
         LanguageKind.PowerShell => "PowerShell",
         LanguageKind.Batch => "バッチ",
         LanguageKind.Html => "HTML",
+        LanguageKind.Razor => "Razor（HTML + C#）",
         LanguageKind.Css => "CSS",
         LanguageKind.JavaScript => "JavaScript",
         LanguageKind.TypeScript => "TypeScript",
@@ -10283,6 +11720,23 @@ public static class FileClassifier
             if (string.Equals(fileName, name, StringComparison.OrdinalIgnoreCase))
             {
                 reason = fileReason;
+                return true;
+            }
+        }
+
+        if (IsDataProtectionKey(relativePath))
+        {
+            reason = "ASP.NET Core のデータ保護（Cookie などの暗号化）が、実行時に自動で作る鍵ファイル。"
+                     + "環境ごとに異なる内容になるので、手で作らずソース管理にも入れない。";
+            return true;
+        }
+
+        foreach (var (path, pathReason) in ToolManagedPaths)
+        {
+            if (relativePath.Contains("\\" + path + "\\", StringComparison.OrdinalIgnoreCase)
+                || relativePath.StartsWith(path + "\\", StringComparison.OrdinalIgnoreCase))
+            {
+                reason = pathReason;
                 return true;
             }
         }
@@ -10331,6 +11785,33 @@ public static class FileClassifier
         var fileName = Path.GetFileName(relativePath);
         var extension = Path.GetExtension(relativePath).ToLowerInvariant();
         var isJsTree = stack is StackKind.JavaScript or StackKind.Mixed;
+
+        // ASP.NET Core（Razor・wwwroot・コントローラー）は JavaScript 判定より先に決める。
+        // wwwroot\js\site.js を「JavaScript モジュール」と見てしまうと、npm の章が付いてしまうため。
+        if (isIdeGenerated && (IsWebRootPath(relativePath) || IsDataProtectionKey(relativePath)))
+        {
+            return FileRole.BuildGenerated;
+        }
+
+        if (IsWebRootPath(relativePath) && stack != StackKind.JavaScript)
+        {
+            return FileRole.StaticWebAsset;
+        }
+
+        if (language == LanguageKind.Razor)
+        {
+            return IsRazorSupportFile(relativePath, fileName) ? FileRole.RazorLayout : FileRole.RazorPage;
+        }
+
+        if (IsPageModelFileName(fileName))
+        {
+            return FileRole.RazorPageModel;
+        }
+
+        if (language == LanguageKind.CSharp && LooksLikeController(relativePath, fileName, syntax))
+        {
+            return FileRole.MvcController;
+        }
 
         // JavaScript 系は独自の判定（package.json・設定・画面部品・サーバールート）
         if (JavaScriptParser.IsJavaScriptFamily(language)
@@ -10422,6 +11903,55 @@ public static class FileClassifier
         }
 
         return FileRole.Source;
+    }
+
+    /// <summary>
+    /// ASP.NET Core のデータ保護が実行時に作る鍵（keys\key-&lt;GUID&gt;.xml）か。
+    /// 中身は環境ごとに違う暗号鍵で、手順として書き写すものではない。
+    /// </summary>
+    internal static bool IsDataProtectionKey(string relativePath)
+    {
+        var fileName = Path.GetFileName(relativePath);
+        return fileName.StartsWith("key-", StringComparison.OrdinalIgnoreCase)
+               && fileName.EndsWith(".xml", StringComparison.OrdinalIgnoreCase)
+               && (relativePath.Contains("\\keys\\", StringComparison.OrdinalIgnoreCase)
+                   || relativePath.StartsWith("keys\\", StringComparison.OrdinalIgnoreCase));
+    }
+
+    /// <summary>wwwroot（ASP.NET Core がそのままブラウザーへ配るフォルダー）の中か。</summary>
+    internal static bool IsWebRootPath(string relativePath) =>
+        relativePath.StartsWith("wwwroot\\", StringComparison.OrdinalIgnoreCase)
+        || relativePath.Contains("\\wwwroot\\", StringComparison.OrdinalIgnoreCase);
+
+    /// <summary>Foo.cshtml.cs / Foo.razor.cs（画面の処理を書く相方）か。</summary>
+    internal static bool IsPageModelFileName(string fileName) =>
+        fileName.EndsWith(".cshtml.cs", StringComparison.OrdinalIgnoreCase)
+        || fileName.EndsWith(".razor.cs", StringComparison.OrdinalIgnoreCase);
+
+    /// <summary>
+    /// _Layout.cshtml / _ViewImports.cshtml / Shared 配下など、直接開かない「土台」の Razor ファイルか。
+    /// Razor では「_ で始まるファイルは、それ自体を URL で開かない」という約束になっている。
+    /// </summary>
+    internal static bool IsRazorSupportFile(string relativePath, string fileName) =>
+        fileName.StartsWith("_", StringComparison.Ordinal)
+        || relativePath.Contains("\\Shared\\", StringComparison.OrdinalIgnoreCase)
+        || relativePath.StartsWith("Shared\\", StringComparison.OrdinalIgnoreCase);
+
+    /// <summary>MVC / Web API のコントローラーか。</summary>
+    internal static bool LooksLikeController(string relativePath, string fileName, CSharpSyntaxSummary? syntax)
+    {
+        var baseTypes = syntax?.TypeDeclarations
+            .SelectMany(t => t.BaseTypeList)
+            .Select(CSharpParser.StripGenerics)
+            .ToList() ?? new List<string>();
+        if (baseTypes.Any(b => b is "Controller" or "ControllerBase"))
+        {
+            return true;
+        }
+
+        return fileName.EndsWith("Controller.cs", StringComparison.OrdinalIgnoreCase)
+               && (relativePath.Contains("\\Controllers\\", StringComparison.OrdinalIgnoreCase)
+                   || relativePath.StartsWith("Controllers\\", StringComparison.OrdinalIgnoreCase));
     }
 
     /// <summary>npm が管理する依存の記録ファイルか。</summary>
@@ -10557,6 +12087,19 @@ public static class FileClassifier
                && syntax.Imports.Any(i => i.PackageName is "node:test" or "vitest" or "jest" or "@jest/globals");
     }
 
+    /// <summary>ASP.NET Core の画面側で使う土台のクラスか（継承元で見る）。</summary>
+    private static bool LooksLikeWebSupport(CSharpSyntaxSummary syntax)
+    {
+        var baseTypes = syntax.TypeDeclarations
+            .SelectMany(t => t.BaseTypeList)
+            .Select(CSharpParser.StripGenerics)
+            .ToList();
+
+        return baseTypes.Any(b => b is "PageModel" or "Controller" or "ControllerBase" or "TagHelper"
+            or "ViewComponent" or "IPageFilter" or "IAsyncPageFilter" or "IActionFilter" or "Hub"
+            or "ComponentBase");
+    }
+
     private static bool LooksLikeTest(string relativePath, CSharpSyntaxSummary syntax)
     {
         if (relativePath.Contains("\\tests\\", StringComparison.OrdinalIgnoreCase)
@@ -10577,7 +12120,7 @@ public static class FileClassifier
 
     /// <summary>教える順番を決める層を判定する。</summary>
     public static CodeLayer DetectLayer(string relativePath, FileRole role, CSharpSyntaxSummary? syntax,
-        JsSyntaxSummary? jsSyntax = null)
+        JsSyntaxSummary? jsSyntax = null, bool isAspNet = false)
     {
         switch (role)
         {
@@ -10612,7 +12155,13 @@ public static class FileClassifier
             case FileRole.EntryPoint:
                 return CodeLayer.EntryPoint;
             case FileRole.WinFormsForm:
+            case FileRole.RazorPage:
+            case FileRole.RazorPageModel:
+            case FileRole.MvcController:
                 return CodeLayer.UiForm;
+            case FileRole.RazorLayout:
+            case FileRole.StaticWebAsset:
+                return CodeLayer.UiSupport;
             case FileRole.UserControl:
             case FileRole.Designer:
             case FileRole.Resource:
@@ -10621,8 +12170,27 @@ public static class FileClassifier
                 return CodeLayer.UiSupport;
         }
 
+        // ASP.NET Core の画面まわりの土台（PageModel の基底クラス、ページフィルター、タグヘルパーなど）は、
+        // 置き場所が Infrastructure でも「データベース接続」ではなく「画面の土台」として教える。
+        if (syntax is not null && LooksLikeWebSupport(syntax))
+        {
+            return CodeLayer.UiSupport;
+        }
+
         // 先頭にも \ を付けて「Models\Foo.cs」のような相対パスでも判定できるようにする
         var haystack = "\\" + relativePath.ToLowerInvariant();
+
+        // ASP.NET Core の Infrastructure フォルダーは、画面を支える共通クラスの置き場であることが多い。
+        // データベース接続の章に入れると内容と合わないので、名前に DB らしさが無ければ画面の土台にする
+        if (isAspNet && haystack.Contains("\\infrastructure\\", StringComparison.Ordinal))
+        {
+            var names = string.Join(' ', syntax?.DeclaredTypeNames ?? new List<string>()).ToLowerInvariant();
+            if (!names.Contains("repository") && !names.Contains("dbcontext")
+                && !names.Contains("database") && !names.Contains("sql"))
+            {
+                return CodeLayer.UiSupport;
+            }
+        }
         var typeNames = syntax?.DeclaredTypeNames ?? jsSyntax?.DeclaredNames ?? new List<string>();
         var allNames = string.Join(' ', typeNames).ToLowerInvariant();
 
@@ -10667,8 +12235,13 @@ public static class FileClassifier
             return CodeLayer.Repository;
         }
 
+        // 型名は「Database で始まる／終わる」「DbContext で終わる」ときだけ DB 接続とみなす。
+        // AlterDatabaseStmt（構文木のノード）のように途中に Database を含むだけの名前は別物
         if (Contains(haystack, "\\data\\", "\\infrastructure\\", "\\persistence\\")
-            || allNames.Contains("database") || allNames.Contains("dbcontext"))
+            || (jsSyntax is not null && allNames.Contains("database"))
+            || typeNames.Any(n => n.StartsWith("Database", StringComparison.Ordinal)
+                                  || n.EndsWith("Database", StringComparison.Ordinal)
+                                  || n.EndsWith("DbContext", StringComparison.Ordinal)))
         {
             return CodeLayer.DataAccess;
         }
@@ -10707,15 +12280,122 @@ public static class FileClassifier
             return CodeLayer.Model;
         }
 
+        // 定数だけを持つ static クラス（画面に出す文章など）とインターフェース（処理の約束）はデータの形ではないので対象外
         if (syntax is not null && syntax.TypeDeclarations.Any()
-            && syntax.TypeDeclarations.All(t => t.Children.All(c =>
+            && syntax.TypeDeclarations.All(t => !IsStatic(t) && t.Kind != CodeElementKind.Interface && t.Children.All(c =>
                 c.Kind is CodeElementKind.Property or CodeElementKind.Field or CodeElementKind.EnumMember)))
         {
             return CodeLayer.Model;
         }
 
+        if (syntax is not null && syntax.TypeDeclarations.Any())
+        {
+            var byType = DetectLayerFromMainType(relativePath, syntax);
+            if (byType is not null)
+            {
+                return byType.Value;
+            }
+        }
+
         return CodeLayer.Other;
     }
+
+    /* フォルダー名が層を表していないソース（1 つのクラス ライブラリに全部入っているエンジン類）向けに、
+       「そのファイルの主役の型」を見て層を決める。語尾は PascalCase の語で比べる（DateFmt → Fmt） */
+
+    private static readonly string[] RepositoryWords = ["Store", "Storage", "Repository", "Repo"];
+
+    private static readonly string[] ModelWords =
+        ["Value", "Values", "Type", "Types", "Info", "Dto", "Entity", "Entities", "Options", "Settings", "Result",
+         "Results", "Kind", "Model", "Models", "Config", "Configuration", "Contracts"];
+
+    private static readonly string[] UiWords = ["Ui", "UI", "Dialog", "Dialogs"];
+
+    private static readonly string[] UtilityWords =
+        ["Fmt", "Format", "Formats", "Json", "Util", "Utils", "Utility", "Utilities", "Helper", "Helpers",
+         "Extensions", "Converter", "Converters", "Math"];
+
+    private static readonly string[] ServiceWords =
+        ["Lexer", "Parser", "Tokenizer", "Scanner", "Executor", "Interpreter", "Evaluator", "Compiler", "Planner",
+         "Optimizer", "Formatter", "Checker", "Validator", "Analyzer", "Generator", "Builder", "Renderer", "Engine",
+         "Server", "Session", "Processor", "Handler", "Manager", "Runner", "Calculator", "Simulator", "Exporter",
+         "Importer", "Loader", "Writer", "Reader", "Context", "Dispatcher", "Scheduler", "Worker", "Client",
+         "Fetcher", "Downloader", "Collector", "Installer", "Printer", "Sender", "Notifier", "Normalizer",
+         "Transformer", "Mapper", "Resolver"];
+
+    /// <summary>メソッドがこれ以上あるファイルは、名前で分からなくても「処理の流れ」とみなす。</summary>
+    private const int ServiceMethodThreshold = 8;
+
+    private static CodeLayer? DetectLayerFromMainType(string relativePath, CSharpSyntaxSummary syntax)
+    {
+        var types = syntax.TypeDeclarations.ToList();
+        var fileBase = Path.GetFileNameWithoutExtension(relativePath);
+        var firstSegment = fileBase.Split('.')[0]; // Executor.Query.cs → Executor（partial の分割ファイル）
+        var main = types.FirstOrDefault(t => t.Name == firstSegment)
+                   ?? types.OrderByDescending(t => t.Children.Count).First();
+        var mainName = CSharpParser.StripGenerics(main.Name);
+
+        // 例外クラスが主役のファイル（エラーの型と、それを作る関数）は、あちこちから使う共通の道具
+        if (main.BaseTypeList.Select(CSharpParser.StripGenerics)
+            .Any(b => b.EndsWith("Exception", StringComparison.Ordinal)))
+        {
+            return CodeLayer.Utility;
+        }
+
+        bool NameEndsWith(string[] words) =>
+            words.Any(w => mainName.EndsWith(w, StringComparison.Ordinal)
+                           || firstSegment.EndsWith(w, StringComparison.Ordinal));
+
+        // 名前の語尾は役割をはっきり表すので、中身の形（メソッドの数）より先に見る
+        if (NameEndsWith(RepositoryWords))
+        {
+            return CodeLayer.Repository;
+        }
+
+        if (NameEndsWith(UiWords))
+        {
+            return CodeLayer.UiSupport;
+        }
+
+        if (NameEndsWith(ServiceWords))
+        {
+            return CodeLayer.Service;
+        }
+
+        // 型の過半数が record / struct（Vec3・Tri のような値の型）ならデータの形
+        if (types.Count >= 2
+            && types.Count(t => t.Kind is CodeElementKind.Record or CodeElementKind.Struct) * 2 > types.Count)
+        {
+            return CodeLayer.Model;
+        }
+
+        if (NameEndsWith(ModelWords))
+        {
+            return CodeLayer.Model;
+        }
+
+        if (IsStatic(main) && NameEndsWith(UtilityWords))
+        {
+            return CodeLayer.Utility;
+        }
+
+        // 型が複数あって、処理（メソッド）が型の数より少ない＝データの入れ物が中心
+        var methodCount = types.Sum(t => t.Children.Count(c => c.Kind == CodeElementKind.Method));
+        if (types.Count >= 2 && methodCount <= types.Count)
+        {
+            return CodeLayer.Model;
+        }
+
+        if (methodCount >= ServiceMethodThreshold)
+        {
+            return CodeLayer.Service;
+        }
+
+        return null;
+    }
+
+    private static bool IsStatic(CodeElementNode type) =>
+        (type.Modifiers ?? string.Empty).Split(' ').Contains("static");
 
     /// <summary>層の日本語名。</summary>
     public static string DescribeLayer(CodeLayer layer) => layer switch
@@ -10765,6 +12445,11 @@ public static class FileClassifier
         FileRole.StyleSheet => "スタイルシート",
         FileRole.JsModule => "JavaScript モジュール",
         FileRole.ServerRoute => "サーバーのルート（API）",
+        FileRole.RazorPage => "画面（Razor ページ）",
+        FileRole.RazorPageModel => "画面の処理（PageModel）",
+        FileRole.RazorLayout => "画面の土台（レイアウト・共通設定）",
+        FileRole.MvcController => "コントローラー",
+        FileRole.StaticWebAsset => "静的ファイル（wwwroot）",
         _ => "不明",
     };
 
@@ -10794,58 +12479,89 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ● クラス FileClassifier
 　目的: ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 9 行目 〜 633 行目
-　メンバー: メソッド 20 件、フィールド 1 件
+　場所: 9 行目 〜 892 行目
+　メンバー: メソッド 29 件、フィールド 7 件
 　　- メソッド readonly（12 行目）… ビルドやデザイナーが自動生成するファイル名の目印。
 　　- フィールド BuildDirectories（23 行目）… この型が内部で持つ値
-　　- メソッド readonly（26 行目）… npm / バンドラーが作るフォルダー。中身は手で作らない。
-　　- メソッド readonly（36 行目）… npm が管理するファイル。手で書き換えない。
-　　- メソッド DetectLanguage（43 行目）… 判定する処理
-　　- メソッド ToFenceLanguage（67 行目）… markdown のコードフェンスに書く言語名。
-　　- メソッド DescribeLanguage（88 行目）… 言語の日本語名（画面と手順書の表示用）。
-　　- メソッド IsIdeGenerated（112 行目）… IDE / ビルドが自動生成するファイルかどうか。
-　　- メソッド DetectRole（183 行目）… 役割を判定する。C# の場合は解析結果（継承元や Main の有無）も見る。
-　　- メソッド IsLockFile（283 行目）… npm が管理する依存の記録ファイルか。
-　　- メソッド IsNodeConfigFile（289 行目）… vite.config.js / tsconfig.json など、npm プロジェクトの設定ファイルか。
-　　- メソッド LooksLikeWebRoot（304 行目）… ブラウザーが最初に読む index.html かどうか。
-　　- メソッド DetectJsRole（309 行目）… JavaScript / TypeScript / Vue のファイルの役割。
-　　- メソッド IsViewPath（383 行目）… views / pages 配下、または App.jsx のような「画面そのもの」か。
-　　- メソッド LooksLikeJsTest（392 行目）… この型が提供する処理
-　　- メソッド LooksLikeTest（415 行目）… この型が提供する処理
-　　- メソッド DetectLayer（434 行目）… 教える順番を決める層を判定する。
-　　- メソッド DescribeLayer（576 行目）… 層の日本語名。
-　　- メソッド DescribeRole（597 行目）… 役割の日本語名。
-　　- メソッド Contains（626 行目）… この型が提供する処理
-　　- メソッド ContainsAny（630 行目）… パスと型名のどちらかに現れたら true。
+　　- メソッド readonly（26 行目）… ツールが入れるフォルダー（中身は手で書かない）。
+　　- メソッド readonly（34 行目）… npm / バンドラーが作るフォルダー。中身は手で作らない。
+　　- メソッド readonly（44 行目）… npm が管理するファイル。手で書き換えない。
+　　- メソッド DetectLanguage（51 行目）… 判定する処理
+　　- メソッド ToFenceLanguage（76 行目）… markdown のコードフェンスに書く言語名。
+　　- メソッド DescribeLanguage（98 行目）… 言語の日本語名（画面と手順書の表示用）。
+　　- メソッド IsIdeGenerated（123 行目）… IDE / ビルドが自動生成するファイルかどうか。
+　　- メソッド DetectRole（211 行目）… 役割を判定する。C# の場合は解析結果（継承元や Main の有無）も見る。
+　　- メソッド IsDataProtectionKey（341 行目）… ASP.NET Core のデータ保護が実行時に作る鍵（keys\key-&lt;GUID&gt;.xml）か。 中身は環境ごとに違う暗号鍵で、手順として書き写すものではない。
+　　- メソッド IsWebRootPath（351 行目）… wwwroot（ASP.NET Core がそのままブラウザーへ配るフォルダー）の中か。
+　　- メソッド IsPageModelFileName（356 行目）… Foo.cshtml.cs / Foo.razor.cs（画面の処理を書く相方）か。
+　　- メソッド IsRazorSupportFile（364 行目）… _Layout.cshtml / _ViewImports.cshtml / Shared 配下など、直接開かない「土台」の Razor ファイルか。 Razor では「_ で始まるファイルは、それ自体を URL で開かない」という約束になっている。
+　　- メソッド LooksLikeController（370 行目）… MVC / Web API のコントローラーか。
+　　- メソッド IsLockFile（387 行目）… npm が管理する依存の記録ファイルか。
+　　- メソッド IsNodeConfigFile（393 行目）… vite.config.js / tsconfig.json など、npm プロジェクトの設定ファイルか。
+　　- メソッド LooksLikeWebRoot（408 行目）… ブラウザーが最初に読む index.html かどうか。
+　　- メソッド DetectJsRole（413 行目）… JavaScript / TypeScript / Vue のファイルの役割。
+　　- メソッド IsViewPath（487 行目）… views / pages 配下、または App.jsx のような「画面そのもの」か。
+　　- メソッド LooksLikeJsTest（496 行目）… この型が提供する処理
+　　- メソッド LooksLikeWebSupport（520 行目）… ASP.NET Core の画面側で使う土台のクラスか（継承元で見る）。
+　　- メソッド LooksLikeTest（532 行目）… この型が提供する処理
+　　- メソッド DetectLayer（551 行目）… 教える順番を決める層を判定する。
+　　- フィールド RepositoryWords（735 行目）… この型が内部で持つ値
+　　- フィールド ModelWords（737 行目）… この型が内部で持つ値
+　　- フィールド UiWords（741 行目）… この型が内部で持つ値
+　　- フィールド UtilityWords（743 行目）… この型が内部で持つ値
+　　- フィールド ServiceWords（747 行目）… この型が内部で持つ値
+　　- フィールド ServiceMethodThreshold（756 行目）… メソッドがこれ以上あるファイルは、名前で分からなくても「処理の流れ」とみなす。
+　　- メソッド DetectLayerFromMainType（758 行目）… 判定する処理
+　　- メソッド IsStatic（826 行目）… 条件に当てはまるかを true / false で返す処理
+　　- メソッド DescribeLayer（830 行目）… 層の日本語名。
+　　- メソッド DescribeRole（851 行目）… 役割の日本語名。
+　　- メソッド Contains（885 行目）… この型が提供する処理
+　　- メソッド ContainsAny（889 行目）… パスと型名のどちらかに現れたら true。
 
 ■ 行ごとの読み進め方
 ・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
-・9 〜 633 行目: クラス FileClassifier … ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。
+・9 〜 892 行目: クラス FileClassifier … ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。
 ・12 〜 21 行目: メソッド readonly … ビルドやデザイナーが自動生成するファイル名の目印。
 ・23 行目: フィールド BuildDirectories … この型が内部で持つ値
-・26 〜 33 行目: メソッド readonly … npm / バンドラーが作るフォルダー。中身は手で作らない。
-・36 〜 41 行目: メソッド readonly … npm が管理するファイル。手で書き換えない。
-・43 〜 64 行目: メソッド DetectLanguage … 判定する処理
-・67 〜 85 行目: メソッド ToFenceLanguage … markdown のコードフェンスに書く言語名。
-・88 〜 109 行目: メソッド DescribeLanguage … 言語の日本語名（画面と手順書の表示用）。
-・112 〜 180 行目: メソッド IsIdeGenerated … IDE / ビルドが自動生成するファイルかどうか。
-・183 〜 280 行目: メソッド DetectRole … 役割を判定する。C# の場合は解析結果（継承元や Main の有無）も見る。
-・283 〜 286 行目: メソッド IsLockFile … npm が管理する依存の記録ファイルか。
-・289 〜 301 行目: メソッド IsNodeConfigFile … vite.config.js / tsconfig.json など、npm プロジェクトの設定ファイルか。
-・304 〜 306 行目: メソッド LooksLikeWebRoot … ブラウザーが最初に読む index.html かどうか。
-・309 〜 380 行目: メソッド DetectJsRole … JavaScript / TypeScript / Vue のファイルの役割。
-・383 〜 390 行目: メソッド IsViewPath … views / pages 配下、または App.jsx のような「画面そのもの」か。
-・392 〜 413 行目: メソッド LooksLikeJsTest … この型が提供する処理
-・415 〜 431 行目: メソッド LooksLikeTest … この型が提供する処理
-・434 〜 573 行目: メソッド DetectLayer … 教える順番を決める層を判定する。
-・576 〜 594 行目: メソッド DescribeLayer … 層の日本語名。
-・597 〜 624 行目: メソッド DescribeRole … 役割の日本語名。
-・626 〜 627 行目: メソッド Contains … この型が提供する処理
-・630 〜 632 行目: メソッド ContainsAny … パスと型名のどちらかに現れたら true。
+・26 〜 31 行目: メソッド readonly … ツールが入れるフォルダー（中身は手で書かない）。
+・34 〜 41 行目: メソッド readonly … npm / バンドラーが作るフォルダー。中身は手で作らない。
+・44 〜 49 行目: メソッド readonly … npm が管理するファイル。手で書き換えない。
+・51 〜 73 行目: メソッド DetectLanguage … 判定する処理
+・76 〜 95 行目: メソッド ToFenceLanguage … markdown のコードフェンスに書く言語名。
+・98 〜 120 行目: メソッド DescribeLanguage … 言語の日本語名（画面と手順書の表示用）。
+・123 〜 208 行目: メソッド IsIdeGenerated … IDE / ビルドが自動生成するファイルかどうか。
+・211 〜 335 行目: メソッド DetectRole … 役割を判定する。C# の場合は解析結果（継承元や Main の有無）も見る。
+・341 〜 348 行目: メソッド IsDataProtectionKey … ASP.NET Core のデータ保護が実行時に作る鍵（keys\key-&lt;GUID&gt;.xml）か。 中身は環境ごとに違う暗号鍵で、手順として書き写すものではない。
+・351 〜 353 行目: メソッド IsWebRootPath … wwwroot（ASP.NET Core がそのままブラウザーへ配るフォルダー）の中か。
+・356 〜 358 行目: メソッド IsPageModelFileName … Foo.cshtml.cs / Foo.razor.cs（画面の処理を書く相方）か。
+・364 〜 367 行目: メソッド IsRazorSupportFile … _Layout.cshtml / _ViewImports.cshtml / Shared 配下など、直接開かない「土台」の Razor ファイルか。 Razor では「_ で始まるファイルは、それ自体を URL で開かない」という約束になっている。
+・370 〜 384 行目: メソッド LooksLikeController … MVC / Web API のコントローラーか。
+・387 〜 390 行目: メソッド IsLockFile … npm が管理する依存の記録ファイルか。
+・393 〜 405 行目: メソッド IsNodeConfigFile … vite.config.js / tsconfig.json など、npm プロジェクトの設定ファイルか。
+・408 〜 410 行目: メソッド LooksLikeWebRoot … ブラウザーが最初に読む index.html かどうか。
+・413 〜 484 行目: メソッド DetectJsRole … JavaScript / TypeScript / Vue のファイルの役割。
+・487 〜 494 行目: メソッド IsViewPath … views / pages 配下、または App.jsx のような「画面そのもの」か。
+・496 〜 517 行目: メソッド LooksLikeJsTest … この型が提供する処理
+・520 〜 530 行目: メソッド LooksLikeWebSupport … ASP.NET Core の画面側で使う土台のクラスか（継承元で見る）。
+・532 〜 548 行目: メソッド LooksLikeTest … この型が提供する処理
+・551 〜 730 行目: メソッド DetectLayer … 教える順番を決める層を判定する。
+・735 行目: フィールド RepositoryWords … この型が内部で持つ値
+・737 〜 739 行目: フィールド ModelWords … この型が内部で持つ値
+・741 行目: フィールド UiWords … この型が内部で持つ値
+・743 〜 745 行目: フィールド UtilityWords … この型が内部で持つ値
+・747 〜 753 行目: フィールド ServiceWords … この型が内部で持つ値
+・756 行目: フィールド ServiceMethodThreshold … メソッドがこれ以上あるファイルは、名前で分からなくても「処理の流れ」とみなす。
+・758 〜 824 行目: メソッド DetectLayerFromMainType … 判定する処理
+・826 〜 827 行目: メソッド IsStatic … 条件に当てはまるかを true / false で返す処理
+・830 〜 848 行目: メソッド DescribeLayer … 層の日本語名。
+・851 〜 883 行目: メソッド DescribeRole … 役割の日本語名。
+・885 〜 886 行目: メソッド Contains … この型が提供する処理
+・889 〜 891 行目: メソッド ContainsAny … パスと型名のどちらかに現れたら true。
 
 ■ このファイルに出てくる C# の書き方
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
 ・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
 ・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
 ・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
@@ -10863,6 +12579,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ・CSharpSyntaxSummary（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・JsSyntaxSummary（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
 ・LanguageKind（src\SourceTutor.Core\Models\Enums.cs）
+・CodeElementNode（src\SourceTutor.Core\Models\SourceModels.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
 
 **確認**
@@ -10873,11 +12590,210 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 **つまずきやすい点**
 
-- 634 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 893 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 50　src\SourceTutor.Core\Analysis\PackageJsonParser.cs を作る
+### 手順 52　src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs を作る
+
+**ねらい**　クラス LaunchProfileInfo、クラス LaunchSettingsParser — Properties\launchSettings.json の 1 プロファイル。
+
+**対象ファイル**　`src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは AspNetGuide.cs、CodeExplainer.AspNet.cs、CodeExplainer.cs、TutorialBuilder.AspNet.cs、RazorParserTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Analysis
+ファイル名: LaunchSettingsParser.cs
+行数: 93 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Analysis フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に LaunchSettingsParser.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Text.Json;
+
+namespace SourceTutor.Core.Analysis;
+
+/// <summary>Properties\launchSettings.json の 1 プロファイル。</summary>
+public sealed class LaunchProfileInfo
+{
+    public string Name { get; init; } = string.Empty;
+    /// <summary>http://localhost:5190 のような待ち受け先（複数あれば ; で区切られている）。</summary>
+    public string? ApplicationUrl { get; init; }
+    public bool LaunchBrowser { get; init; }
+    /// <summary>ASPNETCORE_ENVIRONMENT の値（Development など）。</summary>
+    public string? Environment { get; init; }
+    /// <summary>"Project"（自分で起動）か "IISExpress" か。</summary>
+    public string? CommandName { get; init; }
+
+    /// <summary>いちばん先に書かれている URL（ブラウザーで開く先）。</summary>
+    public string? FirstUrl => ApplicationUrl?.Split(';', StringSplitOptions.RemoveEmptyEntries).FirstOrDefault();
+
+    public override string ToString() => $"{Name} → {ApplicationUrl}";
+}
+
+/// <summary>
+/// ASP.NET Core の launchSettings.json を読む。
+/// 「F5 を押すとどの URL でブラウザーが開くか」を手順書に書くために使う。
+/// このファイルは Visual Studio がプロジェクト作成時に作り、
+/// ［デバッグ］のプロパティ画面で編集されるので、手順書では「自動生成される」側として扱う。
+/// </summary>
+public static class LaunchSettingsParser
+{
+    public static List<LaunchProfileInfo> Parse(string? content)
+    {
+        var profiles = new List<LaunchProfileInfo>();
+        if (string.IsNullOrWhiteSpace(content))
+        {
+            return profiles;
+        }
+
+        try
+        {
+            using var document = JsonDocument.Parse(content);
+            if (!document.RootElement.TryGetProperty("profiles", out var root)
+                || root.ValueKind != JsonValueKind.Object)
+            {
+                return profiles;
+            }
+
+            foreach (var profile in root.EnumerateObject())
+            {
+                if (profile.Value.ValueKind != JsonValueKind.Object)
+                {
+                    continue;
+                }
+
+                string? environment = null;
+                if (profile.Value.TryGetProperty("environmentVariables", out var variables)
+                    && variables.ValueKind == JsonValueKind.Object
+                    && variables.TryGetProperty("ASPNETCORE_ENVIRONMENT", out var env)
+                    && env.ValueKind == JsonValueKind.String)
+                {
+                    environment = env.GetString();
+                }
+
+                profiles.Add(new LaunchProfileInfo
+                {
+                    Name = profile.Name,
+                    ApplicationUrl = GetString(profile.Value, "applicationUrl"),
+                    LaunchBrowser = profile.Value.TryGetProperty("launchBrowser", out var launch)
+                                    && launch.ValueKind == JsonValueKind.True,
+                    Environment = environment,
+                    CommandName = GetString(profile.Value, "commandName"),
+                });
+            }
+        }
+        catch (JsonException)
+        {
+            // 壊れていても登録は続ける。URL が分からないときは手順書側で一般的な書き方にする
+        }
+
+        return profiles;
+    }
+
+    private static string? GetString(JsonElement element, string name) =>
+        element.TryGetProperty(name, out var value) && value.ValueKind == JsonValueKind.String
+            ? value.GetString()
+            : null;
+
+    /// <summary>launchSettings.json のファイルか。</summary>
+    public static bool IsLaunchSettings(string relativePath) =>
+        relativePath.EndsWith("Properties\\launchSettings.json", StringComparison.OrdinalIgnoreCase)
+        || string.Equals(relativePath, "launchSettings.json", StringComparison.OrdinalIgnoreCase);
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs は「処理の流れ」にあたるソースコードです。 関連する型を 2 件（LaunchProfileInfo、LaunchSettingsParser）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text.Json;　… JSON の読み書き
+
+■ 名前空間
+namespace SourceTutor.Core.Analysis … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス LaunchProfileInfo
+　目的: Properties\launchSettings.json の 1 プロファイル。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 6 行目 〜 21 行目
+　メンバー: メソッド 1 件、プロパティ 6 件
+　　- プロパティ Name（8 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ApplicationUrl（10 行目）… http://localhost:5190 のような待ち受け先（複数あれば ; で区切られている）。
+　　- プロパティ LaunchBrowser（11 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Environment（13 行目）… ASPNETCORE_ENVIRONMENT の値（Development など）。
+　　- プロパティ CommandName（15 行目）… "Project"（自分で起動）か "IISExpress" か。
+　　- プロパティ FirstUrl（18 行目）… いちばん先に書かれている URL（ブラウザーで開く先）。
+　　- メソッド ToString（20 行目）… 別の形へ変換する処理
+
+● クラス LaunchSettingsParser
+　目的: ASP.NET Core の launchSettings.json を読む。 「F5 を押すとどの URL でブラウザーが開くか」を手順書に書くために使う。 このファイルは Visual Studio がプロジェクト作成時に作り、 ［デバッグ］のプロパティ画面で編集されるので、手順書では「自動生成される」側として扱う。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 29 行目 〜 92 行目
+　メンバー: メソッド 3 件
+　　- メソッド Parse（31 行目）… 文字列を解析して構造にする処理
+　　- メソッド GetString（83 行目）… 値を取り出す処理
+　　- メソッド IsLaunchSettings（89 行目）… launchSettings.json のファイルか。
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・6 〜 21 行目: クラス LaunchProfileInfo … Properties\launchSettings.json の 1 プロファイル。
+・8 行目: プロパティ Name … この型が持つ値の出し入れ口
+・10 行目: プロパティ ApplicationUrl … http://localhost:5190 のような待ち受け先（複数あれば ; で区切られている）。
+・11 行目: プロパティ LaunchBrowser … この型が持つ値の出し入れ口
+・13 行目: プロパティ Environment … ASPNETCORE_ENVIRONMENT の値（Development など）。
+・15 行目: プロパティ CommandName … "Project"（自分で起動）か "IISExpress" か。
+・18 行目: プロパティ FirstUrl … いちばん先に書かれている URL（ブラウザーで開く先）。
+・20 行目: メソッド ToString … 別の形へ変換する処理
+・29 〜 92 行目: クラス LaunchSettingsParser … ASP.NET Core の launchSettings.json を読む。 「F5 を押すとどの URL でブラウザーが開くか」を手順書に書くために使う。 このファイルは Visual Studio がプロジェクト作成時に作り、 ［デバッグ］のプロパティ画面で編集されるので、手順書では「自動生成される」側として扱う。
+・31 〜 81 行目: メソッド Parse … 文字列を解析して構造にする処理
+・83 〜 86 行目: メソッド GetString … 値を取り出す処理
+・89 〜 91 行目: メソッド IsLaunchSettings … launchSettings.json のファイルか。
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・DOM　… ブラウザーが読み込んだ HTML を、操作できる形（木構造）にしたもの。React や Vue は、この書き換えを肩代わりしてくれる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・using 宣言　… using var x = ...; と書くと、スコープを抜けるときに自動で Dispose される。接続やファイルの閉じ忘れを防ぐ。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+・例外処理　… try / catch / finally。異常が起きたときに catch で受け止め、finally で必ず後片付けをする。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: LaunchProfileInfo、LaunchSettingsParser。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 53　src\SourceTutor.Core\Analysis\PackageJsonParser.cs を作る
 
 **ねらい**　クラス PackageJsonParser — package.json を読んで、1 つの npm プロジェクトの設定にする。 .NET 側の （.csproj）と同じ位置づけで、 「どのテンプレートで作るか」「何を npm install するか」「どのコマンドで動かすか」を取り出す。
 
@@ -11234,7 +13150,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 51　src\SourceTutor.Core\Analysis\ProjectFileParser.cs を作る
+### 手順 54　src\SourceTutor.Core\Analysis\ProjectFileParser.cs を作る
 
 **ねらい**　クラス ProjectFileParser — .csproj と .sln を読んで、プロジェクトの設定（対象フレームワーク・NuGet・参照）を取り出す。 手順書の「プロジェクトを作る」「パッケージを入れる」章はここで得た情報から書く。
 
@@ -11248,7 +13164,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Analysis
 ファイル名: ProjectFileParser.cs
-行数: 233 行
+行数: 253 行
 
 **Visual Studio での操作**
 
@@ -11298,6 +13214,21 @@ public static class ProjectFileParser
         ["ClosedXML"] = "Excel ファイル（.xlsx）を読み書きするライブラリ。",
         ["EPPlus"] = "Excel ファイルを読み書きするライブラリ。",
         ["System.Drawing.Common"] = "画像や図形の描画を扱う部品。",
+
+        // ASP.NET Core（Web アプリ）でよく使うもの
+        ["Microsoft.AspNetCore.Authentication.OpenIdConnect"] =
+            "Microsoft Entra ID などの外部サービスでサインインさせるための部品（OpenID Connect）。",
+        ["Microsoft.AspNetCore.Authentication.JwtBearer"] = "API の呼び出しをトークン（JWT）で認証するための部品。",
+        ["Microsoft.AspNetCore.Identity.EntityFrameworkCore"] = "ユーザー登録・ログイン・パスワード管理の仕組みをデータベース付きで用意する部品。",
+        ["Microsoft.AspNetCore.Mvc.NewtonsoftJson"] = "MVC / Web API の JSON 処理を Newtonsoft.Json に差し替える部品。",
+        ["Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation"] = "実行中に .cshtml を書き換えても、再ビルドなしで反映できるようにする部品。",
+        ["Microsoft.EntityFrameworkCore.Design"] = "dotnet ef コマンド（マイグレーション作成など）が使う部品。開発時のみ必要。",
+        ["Microsoft.EntityFrameworkCore.Tools"] = "Visual Studio のパッケージ マネージャー コンソールから EF Core の操作をするための部品。",
+        ["Swashbuckle.AspNetCore"] = "Web API の仕様書（Swagger / OpenAPI）と試せる画面を自動で用意する部品。",
+        ["Microsoft.AspNetCore.OpenApi"] = "最小 API の仕様（OpenAPI）を出力するための標準部品。",
+        ["Microsoft.AspNetCore.SignalR.Client"] = "サーバーから画面へリアルタイムに通知を送る仕組み（SignalR）のクライアント。",
+        ["Microsoft.AspNetCore.Components.WebAssembly"] = "Blazor をブラウザー内（WebAssembly）で動かすための部品。",
+        ["Microsoft.AspNetCore.DataProtection"] = "Cookie などを暗号化するときの鍵を扱う部品。",
     };
 
     public static ProjectDescriptor ParseProject(string relativePath, string content)
@@ -11476,6 +13407,11 @@ public static class ProjectFileParser
             return ".NET の共通基盤ライブラリ（Microsoft.Extensions 系）の一部。";
         }
 
+        if (packageId.StartsWith("Microsoft.AspNetCore.", StringComparison.OrdinalIgnoreCase))
+        {
+            return "ASP.NET Core の追加部品。標準に入っていない機能を足すときに参照する。";
+        }
+
         return "このプロジェクトが参照している外部ライブラリ。NuGet から取得する。";
     }
 
@@ -11514,26 +13450,26 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ● クラス ProjectFileParser
 　目的: .csproj と .sln を読んで、プロジェクトの設定（対象フレームワーク・NuGet・参照）を取り出す。 手順書の「プロジェクトを作る」「パッケージを入れる」章はここで得た情報から書く。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 11 行目 〜 232 行目
+　場所: 11 行目 〜 252 行目
 　メンバー: メソッド 6 件、フィールド 1 件
 　　- フィールド KnownPackagePurposes（14 行目）… よく使う NuGet パッケージの用途。手順書に「なぜ入れるか」を書くために持っておく。
-　　- メソッド ParseProject（39 行目）… 文字列を解析して構造にする処理
-　　- メソッド ParseWithRegex（145 行目）… 文字列を解析して構造にする処理
-　　- メソッド ParseSolution（180 行目）… 文字列を解析して構造にする処理
-　　- メソッド DescribePackage（203 行目）… NuGet パッケージの用途説明。分からないものは定型文を返す。
-　　- メソッド NormalizePath（219 行目）… 区切りを \ にそろえる。先頭の .\ だけを外し、..\ は上の階層を指すので残す。
-　　- メソッド IsTrue（230 行目）… 条件に当てはまるかを true / false で返す処理
+　　- メソッド ParseProject（54 行目）… 文字列を解析して構造にする処理
+　　- メソッド ParseWithRegex（160 行目）… 文字列を解析して構造にする処理
+　　- メソッド ParseSolution（195 行目）… 文字列を解析して構造にする処理
+　　- メソッド DescribePackage（218 行目）… NuGet パッケージの用途説明。分からないものは定型文を返す。
+　　- メソッド NormalizePath（239 行目）… 区切りを \ にそろえる。先頭の .\ だけを外し、..\ は上の階層を指すので残す。
+　　- メソッド IsTrue（250 行目）… 条件に当てはまるかを true / false で返す処理
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・11 〜 232 行目: クラス ProjectFileParser … .csproj と .sln を読んで、プロジェクトの設定（対象フレームワーク・NuGet・参照）を取り出す。 手順書の「プロジェクトを作る」「パッケージを入れる」章はここで得た情報から書く。
-・14 〜 37 行目: フィールド KnownPackagePurposes … よく使う NuGet パッケージの用途。手順書に「なぜ入れるか」を書くために持っておく。
-・39 〜 143 行目: メソッド ParseProject … 文字列を解析して構造にする処理
-・145 〜 178 行目: メソッド ParseWithRegex … 文字列を解析して構造にする処理
-・180 〜 200 行目: メソッド ParseSolution … 文字列を解析して構造にする処理
-・203 〜 216 行目: メソッド DescribePackage … NuGet パッケージの用途説明。分からないものは定型文を返す。
-・219 〜 228 行目: メソッド NormalizePath … 区切りを \ にそろえる。先頭の .\ だけを外し、..\ は上の階層を指すので残す。
-・230 〜 231 行目: メソッド IsTrue … 条件に当てはまるかを true / false で返す処理
+・11 〜 252 行目: クラス ProjectFileParser … .csproj と .sln を読んで、プロジェクトの設定（対象フレームワーク・NuGet・参照）を取り出す。 手順書の「プロジェクトを作る」「パッケージを入れる」章はここで得た情報から書く。
+・14 〜 52 行目: フィールド KnownPackagePurposes … よく使う NuGet パッケージの用途。手順書に「なぜ入れるか」を書くために持っておく。
+・54 〜 158 行目: メソッド ParseProject … 文字列を解析して構造にする処理
+・160 〜 193 行目: メソッド ParseWithRegex … 文字列を解析して構造にする処理
+・195 〜 215 行目: メソッド ParseSolution … 文字列を解析して構造にする処理
+・218 〜 236 行目: メソッド DescribePackage … NuGet パッケージの用途説明。分からないものは定型文を返す。
+・239 〜 248 行目: メソッド NormalizePath … 区切りを \ にそろえる。先頭の .\ だけを外し、..\ は上の階層を指すので残す。
+・250 〜 251 行目: メソッド IsTrue … 条件に当てはまるかを true / false で返す処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -11567,7 +13503,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 52　src\SourceTutor.Core\Analysis\SqlScriptParser.cs を作る
+### 手順 55　src\SourceTutor.Core\Analysis\SqlScriptParser.cs を作る
 
 **ねらい**　クラス SqlScriptParser、クラス SqlScriptSummary、クラス SqlTableInfo — .sql から「作られる入れ物」を取り出す。手順書のデータベース章で使う。
 
@@ -11575,7 +13511,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った CodeMasker.cs、SourceModels.cs、Enums.cs を使います。
-逆に、このファイルは SolutionAnalyzer.cs、CodeExplainer.cs、TutorialBuilder.cs、ParserFileTests.cs から使われます。
+逆に、このファイルは SolutionAnalyzer.cs、CodeExplainer.cs、TutorialBuilder.AspNet.cs、TutorialBuilder.cs、ParserFileTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -11909,21 +13845,21 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 53　src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs を作る
+### 手順 56　src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs を作る
 
 **ねらい**　クラス SolutionAnalyzer — 読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。
 
 **対象ファイル**　`src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った SourceModels.cs、ScanModels.cs、FileClassifier.cs、Enums.cs、ProjectFileParser.cs、PackageJsonParser.cs、DependencyAnalyzer.cs、CSharpParser.cs、SqlScriptParser.cs、JavaScriptParser.cs を使います。
-逆に、このファイルは CodeExplainer.cs、RegistrationService.cs、TutorialService.cs、TestData.cs、AnalysisTests.cs、JavaScriptTestData.cs ほか 2 件 から使われます。
+このファイルは、すでに作った SourceModels.cs、ScanModels.cs、Enums.cs、FileClassifier.cs、ProjectFileParser.cs、PackageJsonParser.cs、DependencyAnalyzer.cs、CSharpParser.cs、SqlScriptParser.cs、JavaScriptParser.cs、RazorParser.cs を使います。
+逆に、このファイルは CodeExplainer.cs、RegistrationService.cs、TutorialService.cs、AnalysisTests.cs、AspNetAnalysisTests.cs、ChapterAssignmentTests.cs ほか 4 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Analysis
 ファイル名: SolutionAnalyzer.cs
-行数: 513 行
+行数: 738 行
 
 **Visual Studio での操作**
 
@@ -11977,6 +13913,12 @@ public sealed class SolutionAnalyzer
         // 2) 役割・層を決める（C# / JavaScript は解析結果を見る）
         // 先に「JavaScript のツリーかどうか」を決めておく。.css や package-lock.json の扱いが変わる
         analysis.Stack = DetectStackFromFiles(analysis);
+
+        // 層の判定で「ASP.NET Core かどうか」を見たいが、.csproj の解析はこの後なので、
+        // ここでは Razor ファイルの有無で先に判断する
+        var hasAspNetFiles = analysis.Files.Any(f => f.Language == LanguageKind.Razor)
+                             || analysis.Files.Any(f => FileClassifier.IsWebRootPath(f.RelativePath));
+
         foreach (var file in analysis.Files)
         {
             analysis.CSharpSyntax.TryGetValue(file.RelativePath, out var syntax);
@@ -11985,8 +13927,9 @@ public sealed class SolutionAnalyzer
             file.IdeReason = reason;
             file.Role = FileClassifier.DetectRole(file.RelativePath, file.Language, syntax, file.IsIdeGenerated,
                 jsSyntax, analysis.Stack);
-            file.Layer = FileClassifier.DetectLayer(file.RelativePath, file.Role, syntax, jsSyntax);
-            file.Summary ??= BuildSummary(file, syntax, jsSyntax);
+            analysis.RazorSyntax.TryGetValue(file.RelativePath, out var razorSyntax);
+            file.Layer = FileClassifier.DetectLayer(file.RelativePath, file.Role, syntax, jsSyntax, hasAspNetFiles);
+            file.Summary ??= BuildSummary(file, syntax, jsSyntax, razorSyntax);
         }
 
         // 3) .sln / .csproj / package.json
@@ -12007,11 +13950,14 @@ public sealed class SolutionAnalyzer
         }
 
         DetectStack(analysis);
+        DetectAspNet(analysis);
         AssignOwningProjects(analysis);
+        MoveLeftoversIntoUiLayer(analysis);
 
         // 4) 依存関係と教える順番
         DependencyAnalyzer.AddTypeReferences(analysis, analysis.CSharpSyntax);
         DependencyAnalyzer.AddImportReferences(analysis, analysis.JsSyntax);
+        DependencyAnalyzer.AddRazorReferences(analysis, analysis.RazorSyntax);
         DependencyAnalyzer.AddProjectReferences(analysis);
         DependencyAnalyzer.AssignTeachOrder(analysis);
 
@@ -12068,6 +14014,14 @@ public sealed class SolutionAnalyzer
             {
                 var syntax = JavaScriptParser.Parse(file.Content, file.Language);
                 analysis.JsSyntax[file.RelativePath] = syntax;
+                file.Elements.AddRange(syntax.Elements);
+                break;
+            }
+
+            case LanguageKind.Razor:
+            {
+                var syntax = RazorParser.Parse(file.Content);
+                analysis.RazorSyntax[file.RelativePath] = syntax;
                 file.Elements.AddRange(syntax.Elements);
                 break;
             }
@@ -12143,6 +14097,138 @@ public sealed class SolutionAnalyzer
         }
     }
 
+    /// <summary>
+    /// ASP.NET Core の作り方を決める。
+    /// 同じ「Web アプリ」でも、Razor Pages・MVC・Blazor・Web API で
+    /// 作るフォルダーもファイルも実行の確かめ方も違うので、ここで見分けて手順書に渡す。
+    /// </summary>
+    internal static void DetectAspNet(AnalysisResult analysis)
+    {
+        var webProjects = analysis.Projects.Where(p => p.IsWebProject).ToList();
+        var hasRazorFiles = analysis.Files.Any(f => f.Language == LanguageKind.Razor);
+        if (webProjects.Count == 0 && !hasRazorFiles)
+        {
+            analysis.AspNet = AspNetStyle.None;
+            return;
+        }
+
+        foreach (var project in webProjects)
+        {
+            project.AspNet = DetectAspNetStyle(analysis, project);
+        }
+
+        analysis.AspNet = webProjects.Count > 0
+            ? webProjects.Select(p => p.AspNet).FirstOrDefault(s => s != AspNetStyle.None)
+            : DetectAspNetStyle(analysis, null);
+
+        if (analysis.AspNet == AspNetStyle.None)
+        {
+            analysis.AspNet = hasRazorFiles ? AspNetStyle.RazorPages : AspNetStyle.MinimalApi;
+        }
+    }
+
+    /// <summary>1 つの Web プロジェクト（null ならツリー全体）の作り方を見分ける。</summary>
+    private static AspNetStyle DetectAspNetStyle(AnalysisResult analysis, ProjectDescriptor? project)
+    {
+        var prefix = project is null
+            ? string.Empty
+            : Path.GetDirectoryName(project.ProjectFilePath) ?? string.Empty;
+
+        bool InProject(SourceFileRecord file) =>
+            prefix.Length == 0
+            || file.RelativePath.StartsWith(prefix + "\\", StringComparison.OrdinalIgnoreCase);
+
+        var files = analysis.Files.Where(InProject).ToList();
+
+        // .razor があれば Blazor。.cshtml の Pages フォルダーなら Razor Pages。
+        if (files.Any(f => f.Extension.Equals(".razor", StringComparison.OrdinalIgnoreCase)))
+        {
+            return AspNetStyle.Blazor;
+        }
+
+        var razorPages = files.Where(f => f.Extension.Equals(".cshtml", StringComparison.OrdinalIgnoreCase)).ToList();
+        var hasControllers = files.Any(f => f.Role == FileRole.MvcController);
+
+        if (razorPages.Count > 0)
+        {
+            // Views フォルダー + コントローラー なら MVC、Pages フォルダーなら Razor Pages
+            var underViews = razorPages.Count(f =>
+                f.RelativePath.Contains("\\Views\\", StringComparison.OrdinalIgnoreCase));
+            var underPages = razorPages.Count(f =>
+                f.RelativePath.Contains("\\Pages\\", StringComparison.OrdinalIgnoreCase));
+
+            if (hasControllers && underViews >= underPages)
+            {
+                return AspNetStyle.Mvc;
+            }
+
+            return AspNetStyle.RazorPages;
+        }
+
+        if (hasControllers)
+        {
+            return AspNetStyle.WebApi;
+        }
+
+        return project is null ? AspNetStyle.None : AspNetStyle.MinimalApi;
+    }
+
+    /// <summary>
+    /// 画面のプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。
+    /// Windows フォームはプロジェクト内の残り全部、ASP.NET Core（Razor Pages / MVC）は Pages 配下の残りが対象。
+    /// 画面の近くに置かれた補助クラス（画面に出す文章・自動操作の台本・行の表示属性など）は画面と一緒に作る方が分かりやすい。
+    /// </summary>
+    internal static void MoveLeftoversIntoUiLayer(AnalysisResult analysis)
+    {
+        // partial で分けたファイル（MainForm.Actions.cs など）は、本体（MainForm.cs）と同じ章で教える。
+        // 分割ファイル側には「: Form」が書かれていないので、単独で見ると画面だと分からない
+        foreach (var file in analysis.Files.Where(f => f.Role == FileRole.Source))
+        {
+            var baseName = Path.GetFileNameWithoutExtension(file.FileName);
+            var dot = baseName.IndexOf('.');
+            if (dot <= 0)
+            {
+                continue;
+            }
+
+            var typeName = baseName[..dot];
+            var primary = analysis.Files.FirstOrDefault(f =>
+                !ReferenceEquals(f, file)
+                && string.Equals(f.FileName, typeName + ".cs", StringComparison.OrdinalIgnoreCase)
+                && string.Equals(f.OwningProject, file.OwningProject, StringComparison.OrdinalIgnoreCase)
+                && analysis.CSharpSyntax.TryGetValue(f.RelativePath, out var s)
+                && s.DeclaredTypeNames.Contains(typeName));
+            if (primary is not null && primary.Role is not (FileRole.Test or FileRole.BuildGenerated))
+            {
+                file.Layer = primary.Layer;
+            }
+        }
+
+        HashSet<string> ProjectsHaving(Func<FileRole, bool> predicate) => analysis.Files
+            .Where(f => f.OwningProject is not null && predicate(f.Role))
+            .Select(f => f.OwningProject!)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        var formProjects = ProjectsHaving(r => r is FileRole.WinFormsForm or FileRole.UserControl);
+        var webProjects = ProjectsHaving(r => r is FileRole.RazorPage or FileRole.RazorPageModel or FileRole.MvcController);
+
+        foreach (var file in analysis.Files)
+        {
+            if (file.Layer != CodeLayer.Other || file.Role != FileRole.Source || file.OwningProject is null)
+            {
+                continue;
+            }
+
+            // Web 版は Pages 配下だけ（プロジェクト直下などの残りは画面と関係ないことがある）
+            var isUnderPages = ("\\" + file.RelativePath).Contains("\\Pages\\", StringComparison.OrdinalIgnoreCase);
+            if (formProjects.Contains(file.OwningProject)
+                || (webProjects.Contains(file.OwningProject) && isUnderPages))
+            {
+                file.Layer = CodeLayer.UiSupport;
+            }
+        }
+    }
+
     /// <summary>各ファイルが、どの .csproj のフォルダー配下にあるかを求める。</summary>
     internal static void AssignOwningProjects(AnalysisResult analysis)
     {
@@ -12198,6 +14284,11 @@ public sealed class SolutionAnalyzer
         }
 
         var kinds = new List<string>();
+        if (analysis.IsAspNet)
+        {
+            kinds.Add(DescribeAspNetStyle(analysis.AspNet));
+        }
+
         if (analysis.Projects.Any(p => p.UseWindowsForms))
         {
             kinds.Add("Windows フォーム アプリ");
@@ -12209,13 +14300,14 @@ public sealed class SolutionAnalyzer
         }
 
         if (analysis.Projects.Any(p => string.Equals(p.OutputType, "Exe", StringComparison.OrdinalIgnoreCase)
-                                       && !p.UseWindowsForms && !p.UseWpf))
+                                       && !p.UseWindowsForms && !p.UseWpf && !p.IsWebProject))
         {
             kinds.Add("コンソール アプリ");
         }
 
-        if (analysis.Projects.Any(p => p.OutputType is null
-                                       || string.Equals(p.OutputType, "Library", StringComparison.OrdinalIgnoreCase)))
+        if (analysis.Projects.Any(p => !p.IsWebProject
+                                       && (p.OutputType is null
+                                           || string.Equals(p.OutputType, "Library", StringComparison.OrdinalIgnoreCase))))
         {
             kinds.Add("クラス ライブラリ");
         }
@@ -12232,6 +14324,17 @@ public sealed class SolutionAnalyzer
 
         return kinds.Count == 0 ? "不明" : string.Join(" + ", kinds.Distinct());
     }
+
+    /// <summary>ASP.NET Core の作り方の日本語名。</summary>
+    public static string DescribeAspNetStyle(AspNetStyle style) => style switch
+    {
+        AspNetStyle.RazorPages => "ASP.NET Core Web アプリ（Razor Pages）",
+        AspNetStyle.Mvc => "ASP.NET Core Web アプリ（MVC）",
+        AspNetStyle.Blazor => "Blazor アプリ",
+        AspNetStyle.WebApi => "ASP.NET Core Web API",
+        AspNetStyle.MinimalApi => "ASP.NET Core（最小 API）",
+        _ => "ASP.NET Core",
+    };
 
     /// <summary>JavaScript 側の種別（React SPA、Node.js サーバー、…）。</summary>
     private static string DescribeJsKind(AnalysisResult analysis)
@@ -12298,19 +14401,22 @@ public sealed class SolutionAnalyzer
         }
 
         var codeText = string.Join("\n", analysis.Files
-            .Where(f => f.Language is LanguageKind.CSharp || JavaScriptParser.IsJavaScriptFamily(f.Language))
+            .Where(f => f.Language is LanguageKind.CSharp or LanguageKind.Razor
+                || JavaScriptParser.IsJavaScriptFamily(f.Language))
             .Select(f => analysis.CSharpSyntax.TryGetValue(f.RelativePath, out var s)
                 ? s.MaskedText
                 : analysis.JsSyntax.TryGetValue(f.RelativePath, out var js)
                     ? js.MaskedText
-                    : f.Content));
+                    : analysis.RazorSyntax.TryGetValue(f.RelativePath, out var razor)
+                        ? razor.MaskedText
+                        : f.Content));
         var sqlText = string.Join("\n", analysis.Files
             .Where(f => f.Language == LanguageKind.Sql)
             .Select(f => f.Content));
 
         foreach (var term in _glossary)
         {
-            if (!IsTermForStack(term, analysis.Stack))
+            if (!IsTermForStack(term, analysis.Stack, analysis.IsAspNet))
             {
                 continue;
             }
@@ -12339,17 +14445,24 @@ public sealed class SolutionAnalyzer
     /// その用語を、このソースツリーの用語集に載せるか。
     /// Visual Studio の用語を JavaScript の手順書に出しても意味が無いので、分野で振り分ける。
     /// </summary>
-    private static bool IsTermForStack(GlossaryEntry term, StackKind stack) => term.Category switch
+    private static bool IsTermForStack(GlossaryEntry term, StackKind stack, bool isAspNet = false) => term.Category switch
     {
         "JS操作" or "React/Vue" or "ブラウザー" => stack is StackKind.JavaScript or StackKind.Mixed,
         "VS操作" => stack is StackKind.DotNet or StackKind.Mixed,
+        // ASP.NET の用語は、Web アプリのときだけ載せる（WinForms の手順書に出しても意味が無い）
+        "ASP.NET" => isAspNet,
         _ => true,
     };
 
     /// <summary>ファイル一覧に出す 1 行の要約。</summary>
     internal static string BuildSummary(SourceFileRecord file, CSharpSyntaxSummary? syntax,
-        JsSyntaxSummary? jsSyntax = null)
+        JsSyntaxSummary? jsSyntax = null, RazorSyntaxSummary? razorSyntax = null)
     {
+        if (razorSyntax is not null)
+        {
+            return BuildRazorSummary(file, razorSyntax);
+        }
+
         if (jsSyntax is not null)
         {
             return BuildJsSummary(file, jsSyntax);
@@ -12378,6 +14491,54 @@ public sealed class SolutionAnalyzer
         }
 
         return FileClassifier.DescribeRole(file.Role);
+    }
+
+    /// <summary>Razor のファイル 1 行の要約。</summary>
+    private static string BuildRazorSummary(SourceFileRecord file, RazorSyntaxSummary syntax)
+    {
+        var parts = new List<string>();
+
+        if (file.Role == FileRole.RazorLayout)
+        {
+            parts.Add(file.FileName switch
+            {
+                "_Layout.cshtml" => "全ページ共通の枠（ヘッダー・メニュー・読み込む CSS / JS）",
+                "_ViewImports.cshtml" => "全ページ共通の @using とタグヘルパーの登録",
+                "_ViewStart.cshtml" => "全ページに適用するレイアウトの指定",
+                "_Imports.razor" => "全コンポーネント共通の @using",
+                _ => "画面の土台（直接 URL では開かない）",
+            });
+        }
+        else if (syntax.IsPage)
+        {
+            parts.Add(syntax.PageRoute is null ? "Razor ページ（URL はファイルの場所で決まる）" : $"Razor ページ（@page \"{syntax.PageRoute}\"）");
+        }
+        else
+        {
+            parts.Add("Razor の部品（部分ビュー・コンポーネント）");
+        }
+
+        if (!string.IsNullOrWhiteSpace(syntax.ModelType))
+        {
+            parts.Add($"モデル {syntax.ModelType}");
+        }
+
+        if (syntax.Injects.Count > 0)
+        {
+            parts.Add($"@inject {syntax.Injects.Count} 件");
+        }
+
+        if (syntax.Sections.Count > 0)
+        {
+            parts.Add($"セクション {string.Join("、", syntax.Sections)}");
+        }
+
+        if (syntax.TagHelpers.Count > 0)
+        {
+            parts.Add($"タグヘルパー {syntax.TagHelpers.Count} 種");
+        }
+
+        return string.Join(" — ", parts);
     }
 
     /// <summary>JavaScript のファイル 1 行の要約。</summary>
@@ -12467,49 +14628,61 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ● クラス SolutionAnalyzer
 　目的: 読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 9 行目 〜 512 行目
-　メンバー: コンストラクター 1 件、メソッド 14 件、フィールド 1 件
+　場所: 9 行目 〜 737 行目
+　メンバー: コンストラクター 1 件、メソッド 19 件、フィールド 1 件
 　　- フィールド _glossary（12 行目）… 用語の検出に使う辞書（DB の m_glossary から渡す）。
 　　- コンストラクター SolutionAnalyzer（14 行目）… この型を new したときに 1 回だけ動く初期化処理
 　　- メソッド Analyze（19 行目）… 解析する処理
-　　- メソッド ParseSingleFile（100 行目）… 文字列を解析して構造にする処理
-　　- メソッド DetectStackFromFiles（139 行目）… ファイルの顔ぶれだけで、先に大まかなスタックを決める（役割判定で使う）。
-　　- メソッド HasJavaScriptSide（155 行目）… 「JavaScript で作られた部分がある」と言えるか。 補助スクリプトが 1 本あるだけで Node.js の章を丸ごと足すと、かえって分かりにくくなるので、 package.json があるか、JavaScript のファイルがある程度の数あるときだけ JavaScript 側として扱う。
-　　- メソッド DetectStack（179 行目）… ソースツリー全体が .NET なのか JavaScript なのかを決める。 両方あるとき（C# のサーバー + React の画面など）は Mixed にして、手順書で両方を扱う。
-　　- メソッド AssignOwningProjects（208 行目）… 各ファイルが、どの .csproj のフォルダー配下にあるかを求める。
-　　- メソッド NameOfPackage（236 行目）… package.json のプロジェクト名（無ければフォルダー名）。
-　　- メソッド DetectKind（249 行目）… 判定する処理
-　　- メソッド DescribeJsKind（298 行目）… JavaScript 側の種別（React SPA、Node.js サーバー、…）。
-　　- メソッド DetectTerms（354 行目）… 判定する処理
-　　- メソッド IsTermForStack（403 行目）… その用語を、このソースツリーの用語集に載せるか。 Visual Studio の用語を JavaScript の手順書に出しても意味が無いので、分野で振り分ける。
-　　- メソッド BuildSummary（411 行目）… ファイル一覧に出す 1 行の要約。
-　　- メソッド BuildJsSummary（445 行目）… JavaScript のファイル 1 行の要約。
-　　- メソッド DescribeKind（486 行目）… 説明用の文字列を返す処理
+　　- メソッド ParseSingleFile（110 行目）… 文字列を解析して構造にする処理
+　　- メソッド DetectStackFromFiles（157 行目）… ファイルの顔ぶれだけで、先に大まかなスタックを決める（役割判定で使う）。
+　　- メソッド HasJavaScriptSide（173 行目）… 「JavaScript で作られた部分がある」と言えるか。 補助スクリプトが 1 本あるだけで Node.js の章を丸ごと足すと、かえって分かりにくくなるので、 package.json があるか、JavaScript のファイルがある程度の数あるときだけ JavaScript 側として扱う。
+　　- メソッド DetectStack（197 行目）… ソースツリー全体が .NET なのか JavaScript なのかを決める。 両方あるとき（C# のサーバー + React の画面など）は Mixed にして、手順書で両方を扱う。
+　　- メソッド DetectAspNet（230 行目）… ASP.NET Core の作り方を決める。 同じ「Web アプリ」でも、Razor Pages・MVC・Blazor・Web API で 作るフォルダーもファイルも実行の確かめ方も違うので、ここで見分けて手順書に渡す。
+　　- メソッド DetectAspNetStyle（256 行目）… 1 つの Web プロジェクト（null ならツリー全体）の作り方を見分ける。
+　　- メソッド MoveLeftoversIntoUiLayer（306 行目）… 画面のプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。 Windows フォームはプロジェクト内の残り全部、ASP.NET Core（Razor Pages / MVC）は Pages 配下の残りが対象。 画面の近くに置かれた補助クラス（画面に出す文章・自動操作の台本・行の表示属性など）は画面と一緒に作る方が分かりやすい。
+　　- メソッド AssignOwningProjects（358 行目）… 各ファイルが、どの .csproj のフォルダー配下にあるかを求める。
+　　- メソッド NameOfPackage（386 行目）… package.json のプロジェクト名（無ければフォルダー名）。
+　　- メソッド DetectKind（399 行目）… 判定する処理
+　　- メソッド DescribeAspNetStyle（454 行目）… ASP.NET Core の作り方の日本語名。
+　　- メソッド DescribeJsKind（465 行目）… JavaScript 側の種別（React SPA、Node.js サーバー、…）。
+　　- メソッド DetectTerms（521 行目）… 判定する処理
+　　- メソッド IsTermForStack（573 行目）… その用語を、このソースツリーの用語集に載せるか。 Visual Studio の用語を JavaScript の手順書に出しても意味が無いので、分野で振り分ける。
+　　- メソッド BuildSummary（583 行目）… ファイル一覧に出す 1 行の要約。
+　　- メソッド BuildRazorSummary（622 行目）… Razor のファイル 1 行の要約。
+　　- メソッド BuildJsSummary（670 行目）… JavaScript のファイル 1 行の要約。
+　　- メソッド DescribeKind（711 行目）… 説明用の文字列を返す処理
 
 ■ 行ごとの読み進め方
 ・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
-・9 〜 512 行目: クラス SolutionAnalyzer … 読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。
+・9 〜 737 行目: クラス SolutionAnalyzer … 読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。
 ・12 行目: フィールド _glossary … 用語の検出に使う辞書（DB の m_glossary から渡す）。
 ・14 〜 17 行目: コンストラクター SolutionAnalyzer … この型を new したときに 1 回だけ動く初期化処理
-・19 〜 98 行目: メソッド Analyze … 解析する処理
-・100 〜 136 行目: メソッド ParseSingleFile … 文字列を解析して構造にする処理
-・139 〜 148 行目: メソッド DetectStackFromFiles … ファイルの顔ぶれだけで、先に大まかなスタックを決める（役割判定で使う）。
-・155 〜 173 行目: メソッド HasJavaScriptSide … 「JavaScript で作られた部分がある」と言えるか。 補助スクリプトが 1 本あるだけで Node.js の章を丸ごと足すと、かえって分かりにくくなるので、 package.json があるか、JavaScript のファイルがある程度の数あるときだけ JavaScript 側として扱う。
-・179 〜 205 行目: メソッド DetectStack … ソースツリー全体が .NET なのか JavaScript なのかを決める。 両方あるとき（C# のサーバー + React の画面など）は Mixed にして、手順書で両方を扱う。
-・208 〜 233 行目: メソッド AssignOwningProjects … 各ファイルが、どの .csproj のフォルダー配下にあるかを求める。
-・236 〜 247 行目: メソッド NameOfPackage … package.json のプロジェクト名（無ければフォルダー名）。
-・249 〜 295 行目: メソッド DetectKind … 判定する処理
-・298 〜 352 行目: メソッド DescribeJsKind … JavaScript 側の種別（React SPA、Node.js サーバー、…）。
-・354 〜 397 行目: メソッド DetectTerms … 判定する処理
-・403 〜 408 行目: メソッド IsTermForStack … その用語を、このソースツリーの用語集に載せるか。 Visual Studio の用語を JavaScript の手順書に出しても意味が無いので、分野で振り分ける。
-・411 〜 442 行目: メソッド BuildSummary … ファイル一覧に出す 1 行の要約。
-・445 〜 484 行目: メソッド BuildJsSummary … JavaScript のファイル 1 行の要約。
-・486 〜 511 行目: メソッド DescribeKind … 説明用の文字列を返す処理
+・19 〜 108 行目: メソッド Analyze … 解析する処理
+・110 〜 154 行目: メソッド ParseSingleFile … 文字列を解析して構造にする処理
+・157 〜 166 行目: メソッド DetectStackFromFiles … ファイルの顔ぶれだけで、先に大まかなスタックを決める（役割判定で使う）。
+・173 〜 191 行目: メソッド HasJavaScriptSide … 「JavaScript で作られた部分がある」と言えるか。 補助スクリプトが 1 本あるだけで Node.js の章を丸ごと足すと、かえって分かりにくくなるので、 package.json があるか、JavaScript のファイルがある程度の数あるときだけ JavaScript 側として扱う。
+・197 〜 223 行目: メソッド DetectStack … ソースツリー全体が .NET なのか JavaScript なのかを決める。 両方あるとき（C# のサーバー + React の画面など）は Mixed にして、手順書で両方を扱う。
+・230 〜 253 行目: メソッド DetectAspNet … ASP.NET Core の作り方を決める。 同じ「Web アプリ」でも、Razor Pages・MVC・Blazor・Web API で 作るフォルダーもファイルも実行の確かめ方も違うので、ここで見分けて手順書に渡す。
+・256 〜 299 行目: メソッド DetectAspNetStyle … 1 つの Web プロジェクト（null ならツリー全体）の作り方を見分ける。
+・306 〜 355 行目: メソッド MoveLeftoversIntoUiLayer … 画面のプロジェクトで最後まで層が決まらなかったソースは、画面の土台として教える。 Windows フォームはプロジェクト内の残り全部、ASP.NET Core（Razor Pages / MVC）は Pages 配下の残りが対象。 画面の近くに置かれた補助クラス（画面に出す文章・自動操作の台本・行の表示属性など）は画面と一緒に作る方が分かりやすい。
+・358 〜 383 行目: メソッド AssignOwningProjects … 各ファイルが、どの .csproj のフォルダー配下にあるかを求める。
+・386 〜 397 行目: メソッド NameOfPackage … package.json のプロジェクト名（無ければフォルダー名）。
+・399 〜 451 行目: メソッド DetectKind … 判定する処理
+・454 〜 462 行目: メソッド DescribeAspNetStyle … ASP.NET Core の作り方の日本語名。
+・465 〜 519 行目: メソッド DescribeJsKind … JavaScript 側の種別（React SPA、Node.js サーバー、…）。
+・521 〜 567 行目: メソッド DetectTerms … 判定する処理
+・573 〜 580 行目: メソッド IsTermForStack … その用語を、このソースツリーの用語集に載せるか。 Visual Studio の用語を JavaScript の手順書に出しても意味が無いので、分野で振り分ける。
+・583 〜 619 行目: メソッド BuildSummary … ファイル一覧に出す 1 行の要約。
+・622 〜 667 行目: メソッド BuildRazorSummary … Razor のファイル 1 行の要約。
+・670 〜 709 行目: メソッド BuildJsSummary … JavaScript のファイル 1 行の要約。
+・711 〜 736 行目: メソッド DescribeKind … 説明用の文字列を返す処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・デリゲート　… メソッドそのものを変数のように渡す型。Action は戻り値なし、Func<T> は戻り値あり。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
 ・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
 ・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
 ・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
@@ -12529,8 +14702,9 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 ・JavaScriptParser（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
 ・PackageJsonParser（src\SourceTutor.Core\Analysis\PackageJsonParser.cs）
 ・ProjectFileParser（src\SourceTutor.Core\Analysis\ProjectFileParser.cs）
+・RazorParser（src\SourceTutor.Core\Analysis\RazorParser.cs）
 ・SqlScriptParser（src\SourceTutor.Core\Analysis\SqlScriptParser.cs）
-・FileRole（src\SourceTutor.Core\Models\Enums.cs）
+・LanguageKind（src\SourceTutor.Core\Models\Enums.cs）
 ・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
 ・GlossaryEntry（src\SourceTutor.Core\Models\SourceModels.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
@@ -12543,11 +14717,11 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 **つまずきやすい点**
 
-- 513 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 738 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 54　src\SourceTutor.Core\Analysis\SourceScanner.cs を作る
+### 手順 57　src\SourceTutor.Core\Analysis\SourceScanner.cs を作る
 
 **ねらい**　クラス SourceScanner — 指定フォルダの配下をたどってソースファイルを読み込む。 bin / obj / .git などは既定で飛ばす。読み込んだ内容はそのまま保持して、後の解析と手順書生成に使う。
 
@@ -12555,7 +14729,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った ScanModels.cs、SourceModels.cs、FileClassifier.cs、CodeMasker.cs を使います。
-逆に、このファイルは RegistrationService.cs、TestData.cs、SourceScannerTests.cs から使われます。
+逆に、このファイルは RegistrationService.cs、ChapterAssignmentTests.cs、SourceScannerTests.cs、TestData.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -12813,152 +14987,7 @@ namespace SourceTutor.Core.Analysis … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 55　src\SourceTutor.Core\Definitions\DefinitionDownloader.cs を作る
-
-**ねらい**　インターフェイス IDefinitionDownloader、クラス HttpDefinitionDownloader — 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
-
-**対象ファイル**　`src\SourceTutor.Core\Definitions\DefinitionDownloader.cs`
-
-■ なぜ、この順番で作るのか
-このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは LanguageDefinitionService.cs、DefinitionTests.cs から使われます。
-
-■ 追加のしかた
-テンプレート: クラス　（[C#] > [コード] > [クラス]）
-置き場所: src\SourceTutor.Core\Definitions
-ファイル名: DefinitionDownloader.cs
-行数: 42 行
-
-**Visual Studio での操作**
-
-1. [ソリューション エクスプローラー] で SourceTutor.Core の Definitions フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
-2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
-3. [名前] に DefinitionDownloader.cs と入力して [追加] を押す。
-4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
-5. Ctrl+S で保存する。
-    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
-
-**入力するコード**
-
-```csharp
-using System.Net.Http;
-using System.Security.Cryptography;
-using System.Text;
-
-namespace SourceTutor.Core.Definitions;
-
-/// <summary>公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。</summary>
-public interface IDefinitionDownloader
-{
-    Task<string> DownloadAsync(string url, CancellationToken cancellationToken = default);
-}
-
-/// <summary>HTTPS で Microsoft 公式のドキュメントを取得する。</summary>
-public sealed class HttpDefinitionDownloader : IDefinitionDownloader, IDisposable
-{
-    private readonly HttpClient _client;
-
-    public HttpDefinitionDownloader(int timeoutSeconds = 60, string? userAgent = null)
-    {
-        _client = new HttpClient
-        {
-            Timeout = TimeSpan.FromSeconds(Math.Clamp(timeoutSeconds, 5, 600)),
-        };
-
-        // 相手に何が取りに来ているか分かるように名乗る（GitHub は User-Agent 無しを弾くことがある）
-        _client.DefaultRequestHeaders.UserAgent.ParseAdd(userAgent ?? "SourceTutor/1.0 (+definition-updater)");
-    }
-
-    public async Task<string> DownloadAsync(string url, CancellationToken cancellationToken = default)
-    {
-        using var response = await _client.GetAsync(url, cancellationToken);
-        response.EnsureSuccessStatusCode();
-        return await response.Content.ReadAsStringAsync(cancellationToken);
-    }
-
-    public void Dispose() => _client.Dispose();
-
-    /// <summary>取得した本文のハッシュ。前回と同じなら中身は変わっていない。</summary>
-    public static string ComputeHash(string content) =>
-        Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(content ?? string.Empty))).ToLowerInvariant();
-}
-```
-
-**コードの解説**
-
-■ このファイルの役割
-src\SourceTutor.Core\Definitions\DefinitionDownloader.cs は「処理の流れ」にあたるソースコードです。 関連する型を 2 件（IDefinitionDownloader、HttpDefinitionDownloader）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
-
-■ 先頭の using（使う道具の宣言）
-ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
-・using System.Net.Http;　… このソリューションの中の Http 関連の型
-・using System.Security.Cryptography;　… ハッシュ計算や暗号化
-・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
-
-■ 名前空間
-namespace SourceTutor.Core.Definitions … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
-
-■ 宣言している型
-● インターフェイス IDefinitionDownloader
-　目的: 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
-　修飾子: public　… どこからでも使える
-　場所: 8 行目 〜 11 行目
-　メンバー: メソッド 1 件
-　　- メソッド DownloadAsync（10 行目）… この型が提供する処理
-
-● クラス HttpDefinitionDownloader
-　目的: HTTPS で Microsoft 公式のドキュメントを取得する。
-　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　継承・実装: IDefinitionDownloader, IDisposable　… IDefinitionDownloader で決められたメンバーを必ず持つ／IDisposable を実装しているので、使い終わりに Dispose で後片付けが必要
-　場所: 14 行目 〜 41 行目
-　メンバー: コンストラクター 1 件、メソッド 3 件、フィールド 1 件
-　　- フィールド _client（16 行目）… この型が内部で持つ値
-　　- コンストラクター HttpDefinitionDownloader（18 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- メソッド DownloadAsync（29 行目）… この型が提供する処理
-　　- メソッド Dispose（36 行目）… 使い終わった資源（接続・ファイルなど）の後片付け
-　　- メソッド ComputeHash（39 行目）… 取得した本文のハッシュ。前回と同じなら中身は変わっていない。
-
-■ 行ごとの読み進め方
-・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・8 〜 11 行目: インターフェイス IDefinitionDownloader … 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
-・10 行目: メソッド DownloadAsync … この型が提供する処理
-・14 〜 41 行目: クラス HttpDefinitionDownloader … HTTPS で Microsoft 公式のドキュメントを取得する。
-・16 行目: フィールド _client … この型が内部で持つ値
-・18 〜 27 行目: コンストラクター HttpDefinitionDownloader … この型を new したときに 1 回だけ動く初期化処理
-・29 〜 34 行目: メソッド DownloadAsync … この型が提供する処理
-・36 行目: メソッド Dispose … 使い終わった資源（接続・ファイルなど）の後片付け
-・39 〜 40 行目: メソッド ComputeHash … 取得した本文のハッシュ。前回と同じなら中身は変わっていない。
-
-■ このファイルに出てくる C# の書き方
-・IDisposable　… 後片付けが必要な型が実装するインターフェイス。Dispose() で解放する。using と組み合わせて使う。
-・Task　… 「あとで終わる処理」を表す型。Task<T> は結果が T 型になる。await すると終わるまで待つ。
-・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
-・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
-・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
-・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
-・using 宣言　… using var x = ...; と書くと、スコープを抜けるときに自動で Dispose される。接続やファイルの閉じ忘れを防ぐ。
-・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
-・インターフェイス　… 「このメソッドを必ず持つ」という約束だけを決めた型。中身は書かない。実装クラスを差し替えられるようにするために使う。
-・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
-・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
-・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
-・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
-・非同期処理　… async / await を使って「待っている間に画面を固まらせない」書き方。await を書く場所で処理を中断・再開できる。
-・非同期処理（async / await）　… 時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
-・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
-
-**確認**
-
-- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: IDefinitionDownloader、HttpDefinitionDownloader。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
-
-**つまずきやすい点**
-
-- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
-
-
-### 手順 56　src\SourceTutor.Core\Definitions\JsDocsParser.cs を作る
+### 手順 58　src\SourceTutor.Core\Definitions\JsDocsParser.cs を作る
 
 **ねらい**　クラス JsDocsParser — JavaScript 側の公式ドキュメント（原典）を解析する。 C# は Microsoft の 1 か所で済むが、JavaScript は一次情報の持ち主が分かれている。 ・言語仕様　　… TC39（tc39/proposals）… どの版で何が入ったか ・言語の説明　… MDN（mdn/content）… 予約語・演算子 ・実行環境　　… Node.js（nodejs/node、nodejs/Release）… 組み込みモジュールと版 ・フレームワーク… React（reactjs/react.dev）、Vue（vuejs/docs）… API の一覧 いずれも「ブラウザーで見る HTML」ではなく、その元になっている Markdown / JSON を読む。
 
@@ -12966,7 +14995,7 @@ namespace SourceTutor.Core.Definitions … このファイルの型は、すべ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った LanguageModels.cs を使います。
-逆に、このファイルは LanguageDefinitionService.cs、JsDefinitionTests.cs から使われます。
+逆に、このファイルは AspNetDocsParser.cs、LanguageDefinitionService.cs、JsDefinitionTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -13880,7 +15909,671 @@ namespace SourceTutor.Core.Definitions … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 57　src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs を作る
+### 手順 59　src\SourceTutor.Core\Definitions\AspNetDocsParser.cs を作る
+
+**ねらい**　クラス AspNetDocsParser — ASP.NET Core 側の公式ドキュメント（原典）を解析する。 C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体） ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表 ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。
+
+**対象ファイル**　`src\SourceTutor.Core\Definitions\AspNetDocsParser.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った LanguageModels.cs、JsDocsParser.cs を使います。
+逆に、このファイルは TutorialBuilder.cs、LanguageDefinitionService.cs、AspNetDefinitionTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Definitions
+ファイル名: AspNetDocsParser.cs
+行数: 397 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Definitions フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetDocsParser.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Definitions;
+
+/// <summary>
+/// ASP.NET Core 側の公式ドキュメント（原典）を解析する。
+///
+/// C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。
+///   ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md
+///   ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体）
+///   ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表
+///   ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json
+/// いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。
+/// </summary>
+public static class AspNetDocsParser
+{
+    private const string RazorDocUrl = "https://learn.microsoft.com/ja-jp/aspnet/core/mvc/views/razor";
+    private const string TagHelperDocUrl = "https://learn.microsoft.com/ja-jp/aspnet/core/mvc/views/tag-helpers/built-in/";
+    private const string MiddlewareDocUrl = "https://learn.microsoft.com/ja-jp/aspnet/core/fundamentals/middleware/";
+    private const string ReleasesDocUrl = "https://dotnet.microsoft.com/ja-jp/platform/support/policy/dotnet-core";
+
+    /* ==================================================================
+       Razor の書き方（ディレクティブ・ディレクティブ属性）
+       ================================================================== */
+
+    /// <summary>
+    /// razor.md から「## Directives」「## Directive attributes」の節を読み、
+    /// 「### `@page`」のような見出しを 1 件ずつ取り出す。
+    /// 見出しの直後にある最初の本文を説明として使う。
+    /// </summary>
+    public static List<LanguageKeyword> ParseRazorDirectives(string content, string sourceKey)
+    {
+        var results = new List<LanguageKeyword>();
+        if (string.IsNullOrWhiteSpace(content))
+        {
+            return results;
+        }
+
+        var lines = content.Replace("\r\n", "\n").Split('\n');
+        var inDirectiveSection = false;
+        string? currentName = null;
+        var descriptionLines = new List<string>();
+        var isAttribute = false;
+        var isBlazorOnly = false;
+
+        void Flush()
+        {
+            if (currentName is null)
+            {
+                return;
+            }
+
+            var detail = JsDocsParser.CleanInline(string.Join(" ", descriptionLines)).Trim();
+            var kind = isAttribute ? "ディレクティブ属性" : "ディレクティブ";
+            if (isBlazorOnly)
+            {
+                kind += "（Blazor のコンポーネント専用）";
+            }
+
+            results.Add(new LanguageKeyword
+            {
+                Keyword = currentName,
+                Category = KeywordCategory.Directive,
+                Tech = DefinitionTech.AspNet,
+                Detail = Compose(kind, detail),
+                DocUrl = RazorDocUrl + "#" + Slug(currentName),
+                SourceKey = sourceKey,
+            });
+
+            currentName = null;
+            isBlazorOnly = false;
+            descriptionLines.Clear();
+        }
+
+        foreach (var raw in lines)
+        {
+            var line = raw.TrimEnd();
+
+            if (line.StartsWith("## ", StringComparison.Ordinal))
+            {
+                Flush();
+                var heading = line[3..].Trim();
+                isAttribute = heading.Equals("Directive attributes", StringComparison.OrdinalIgnoreCase);
+                inDirectiveSection = heading.Equals("Directives", StringComparison.OrdinalIgnoreCase) || isAttribute;
+                continue;
+            }
+
+            if (!inDirectiveSection)
+            {
+                continue;
+            }
+
+            if (line.StartsWith("### ", StringComparison.Ordinal))
+            {
+                Flush();
+                var name = ExtractDirectiveName(line[4..].Trim());
+                currentName = name;
+                continue;
+            }
+
+            if (currentName is null || line.Length == 0)
+            {
+                continue;
+            }
+
+            var text = line.Trim();
+
+            // 「*This scenario only applies to …*」は説明ではなく「どこで使えるか」の但し書き。
+            // Razor components（.razor）とだけ書かれていれば Blazor 専用として区分に回し、
+            // いずれにしても説明文には入れない
+            if (text.Contains("only applies to", StringComparison.OrdinalIgnoreCase))
+            {
+                isBlazorOnly = text.Contains("Razor components", StringComparison.OrdinalIgnoreCase)
+                               && !text.Contains(".cshtml", StringComparison.OrdinalIgnoreCase);
+                continue;
+            }
+
+            // コード例・注記ブロックは説明に混ぜない
+            if (text.StartsWith("```", StringComparison.Ordinal)
+                || text.StartsWith(":::", StringComparison.Ordinal)
+                || text.StartsWith("> ", StringComparison.Ordinal)
+                || text.StartsWith("[!", StringComparison.Ordinal)
+                || text.StartsWith("@", StringComparison.Ordinal)
+                || text.EndsWith("{", StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            // 説明は先頭の 1 文だけにする（続きは公式ページで読んでもらう）
+            if (descriptionLines.Count == 0)
+            {
+                descriptionLines.Add(text);
+            }
+        }
+
+        Flush();
+        return Deduplicate(results);
+    }
+
+    /// <summary>「`@page`」「`@on{EVENT}`」のような見出しから名前だけを取り出す。</summary>
+    private static string? ExtractDirectiveName(string heading)
+    {
+        var text = JsDocsParser.CleanInline(heading).Trim();
+        if (!text.StartsWith('@'))
+        {
+            return null;
+        }
+
+        // 「@bind:culture」「@on{EVENT}:preventDefault」もそのまま 1 件として扱う
+        var name = text.Split(' ', ',')[0].Trim();
+        return name.Length <= 1 ? null : name;
+    }
+
+    /* ==================================================================
+       組み込みタグヘルパー
+       ================================================================== */
+
+    /// <summary>
+    /// built-in-TH.md から「**[Anchor](xref:…)**」の行を読み、タグヘルパーの一覧を作る。
+    /// </summary>
+    public static List<LanguageKeyword> ParseTagHelpers(string content, string sourceKey)
+    {
+        var results = new List<LanguageKeyword>();
+        if (string.IsNullOrWhiteSpace(content))
+        {
+            return results;
+        }
+
+        foreach (var raw in content.Replace("\r\n", "\n").Split('\n'))
+        {
+            var line = raw.Trim();
+            var match = Regex.Match(line, @"^\*\*\[(?<name>[^\]]+)\]\((?<link>[^)]*)\)\*\*$");
+            if (!match.Success)
+            {
+                continue;
+            }
+
+            var name = match.Groups["name"].Value.Trim();
+            if (name.Length == 0)
+            {
+                continue;
+            }
+
+            results.Add(new LanguageKeyword
+            {
+                Keyword = name,
+                Category = KeywordCategory.TagHelper,
+                Tech = DefinitionTech.AspNet,
+                Detail = Compose("タグヘルパー", $"HTML の {DescribeTargetTag(name)} を ASP.NET Core が組み立てる"),
+                DocUrl = TagHelperDocUrl,
+                SourceKey = sourceKey,
+            });
+        }
+
+        return Deduplicate(results);
+    }
+
+    /// <summary>タグヘルパー名から、対応する HTML のタグ名を決める（判定と表示に使う）。</summary>
+    public static string TargetTagOf(string tagHelperName) => tagHelperName.ToLowerInvariant() switch
+    {
+        "anchor" => "a",
+        "image" => "img",
+        "form action" => "button",
+        "text area" or "textarea" => "textarea",
+        "validation message" => "span",
+        "validation summary" => "div",
+        "partial" => "partial",
+        "distributed cache" => "distributed-cache",
+        "persist component state" => "persist-component-state",
+        var other => other.Replace(' ', '-'),
+    };
+
+    private static string DescribeTargetTag(string name) => $"<{TargetTagOf(name)}>";
+
+    /* ==================================================================
+       組み込みミドルウェア
+       ================================================================== */
+
+    /// <summary>
+    /// middleware/index.md の「## Built-in middleware」節にある表を読む。
+    /// 表は「Middleware | Description | UI stack | Order」の 4 列。
+    /// </summary>
+    public static List<LanguageKeyword> ParseMiddleware(string content, string sourceKey)
+    {
+        var results = new List<LanguageKeyword>();
+        if (string.IsNullOrWhiteSpace(content))
+        {
+            return results;
+        }
+
+        var inSection = false;
+        foreach (var raw in content.Replace("\r\n", "\n").Split('\n'))
+        {
+            var line = raw.Trim();
+
+            if (line.StartsWith("## ", StringComparison.Ordinal))
+            {
+                inSection = line[3..].Trim().Equals("Built-in middleware", StringComparison.OrdinalIgnoreCase);
+                continue;
+            }
+
+            if (!inSection || !line.Contains('|'))
+            {
+                continue;
+            }
+
+            var cells = line.Trim('|').Split('|').Select(c => c.Trim()).ToArray();
+            if (cells.Length < 2 || cells[0].StartsWith("---", StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            // リンクの文字に句点が入っている行（「Endpoint Routing.」）があるので落とす
+            var name = JsDocsParser.CleanInline(cells[0]).TrimEnd('.', '。', ' ');
+            if (name.Length == 0
+                || name.Equals("Middleware", StringComparison.OrdinalIgnoreCase)
+                || name.Contains('<'))
+            {
+                continue;
+            }
+
+            var description = JsDocsParser.CleanInline(cells[1]);
+            var order = cells.Length >= 4 ? JsDocsParser.CleanInline(cells[3]) : string.Empty;
+
+            results.Add(new LanguageKeyword
+            {
+                Keyword = name,
+                Category = KeywordCategory.Middleware,
+                Tech = DefinitionTech.AspNet,
+                Detail = Compose("ミドルウェア", order.Length == 0
+                    ? description
+                    : $"{description}（置く位置: {order}）"),
+                DocUrl = MiddlewareDocUrl,
+                SourceKey = sourceKey,
+            });
+        }
+
+        return Deduplicate(results);
+    }
+
+    /* ==================================================================
+       版とサポート期限（dotnet/core の releases-index.json）
+       ================================================================== */
+
+    /// <summary>
+    /// releases-index.json から、.NET（＝ ASP.NET Core）の版ごとの
+    /// 「いまどの段階か・最新の修正版・サポート終了日」を取り出す。
+    /// ASP.NET Core の版は .NET の版と同じ番号で進むので、この 1 か所で分かる。
+    /// </summary>
+    public static List<LanguageFeature> ParseReleases(string content, string sourceKey)
+    {
+        var results = new List<LanguageFeature>();
+        if (string.IsNullOrWhiteSpace(content))
+        {
+            return results;
+        }
+
+        try
+        {
+            using var document = JsonDocument.Parse(content);
+            if (!document.RootElement.TryGetProperty("releases-index", out var releases)
+                || releases.ValueKind != JsonValueKind.Array)
+            {
+                return results;
+            }
+
+            foreach (var release in releases.EnumerateArray())
+            {
+                var version = GetString(release, "channel-version");
+                if (version is null)
+                {
+                    continue;
+                }
+
+                var phase = GetString(release, "support-phase");
+                var latest = GetString(release, "latest-release");
+                var latestDate = GetString(release, "latest-release-date");
+                var eol = GetString(release, "eol-date");
+                var releaseType = GetString(release, "release-type");
+
+                var description = new List<string> { $"状態: {TranslatePhase(phase)}" };
+                if (releaseType is not null)
+                {
+                    description.Add($"種別: {TranslateReleaseType(releaseType)}");
+                }
+
+                if (latest is not null)
+                {
+                    description.Add(latestDate is null ? $"最新: {latest}" : $"最新: {latest}（{latestDate}）");
+                }
+
+                description.Add(eol is null ? "サポート終了日: 未定" : $"サポート終了日: {eol}");
+
+                results.Add(new LanguageFeature
+                {
+                    Version = version,
+                    VersionLabel = $"ASP.NET Core {version}",
+                    FeatureName = $"ASP.NET Core {version}",
+                    Description = string.Join(" / ", description),
+                    DocUrl = ReleasesDocUrl,
+                    Tech = DefinitionTech.AspNet,
+                    SourceKey = sourceKey,
+                });
+            }
+        }
+        catch (JsonException)
+        {
+            // 壊れた JSON は「解析 0 件」として扱い、いまの定義は書き換えない
+            return new List<LanguageFeature>();
+        }
+
+        return results;
+    }
+
+    private static string? GetString(JsonElement element, string name) =>
+        element.TryGetProperty(name, out var value) && value.ValueKind == JsonValueKind.String
+            ? value.GetString()
+            : null;
+
+    private static string TranslatePhase(string? phase) => phase switch
+    {
+        "active" => "サポート中",
+        "maintenance" => "保守期間（重要な修正のみ）",
+        "eol" => "サポート終了",
+        "preview" => "プレビュー",
+        "go-live" => "Go Live（製品利用可のプレビュー）",
+        null => "不明",
+        _ => phase,
+    };
+
+    private static string TranslateReleaseType(string releaseType) => releaseType switch
+    {
+        "lts" => "LTS（長期サポート）",
+        "sts" => "STS（標準期間サポート）",
+        _ => releaseType,
+    };
+
+    private static string Compose(string category, string detail) =>
+        Truncate(detail.Length == 0 ? category : $"{category}: {detail}", 200);
+
+    private static string Truncate(string text, int max) => text.Length <= max ? text : text[..max];
+
+    /// <summary>見出しからアンカー（#page など）を作る。</summary>
+    private static string Slug(string name) =>
+        new string(name.Where(c => char.IsLetterOrDigit(c) || c == '-').ToArray()).ToLowerInvariant();
+
+    private static List<LanguageKeyword> Deduplicate(IEnumerable<LanguageKeyword> keywords) =>
+        keywords
+            .GroupBy(k => k.Key, StringComparer.Ordinal)
+            .Select(g => g.First())
+            .OrderBy(k => k.Category)
+            .ThenBy(k => k.Keyword, StringComparer.Ordinal)
+            .ToList();
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Definitions\AspNetDocsParser.cs は「処理の流れ」にあたるソースコードです。 クラス AspNetDocsParser を 1 つ宣言しています。 役割は「ASP.NET Core 側の公式ドキュメント（原典）を解析する。 C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体） ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表 ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text.Json;　… JSON の読み書き
+・using System.Text.RegularExpressions;　… 正規表現（文字列のパターン検索）
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Definitions … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetDocsParser
+　目的: ASP.NET Core 側の公式ドキュメント（原典）を解析する。 C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体） ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表 ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 17 行目 〜 396 行目
+　メンバー: メソッド 14 件、フィールド 4 件
+　　- フィールド RazorDocUrl（19 行目）… この型が内部で持つ値
+　　- フィールド TagHelperDocUrl（20 行目）… この型が内部で持つ値
+　　- フィールド MiddlewareDocUrl（21 行目）… この型が内部で持つ値
+　　- フィールド ReleasesDocUrl（22 行目）… この型が内部で持つ値
+　　- メソッド ParseRazorDirectives（33 行目）… razor.md から「## Directives」「## Directive attributes」の節を読み、 「### `@page`」のような見出しを 1 件ずつ取り出す。 見出しの直後にある最初の本文を説明として使う。
+　　- メソッド ExtractDirectiveName（143 行目）… 「`@page`」「`@on{EVENT}`」のような見出しから名前だけを取り出す。
+　　- メソッド ParseTagHelpers（163 行目）… built-in-TH.md から「**[Anchor](xref:…)**」の行を読み、タグヘルパーの一覧を作る。
+　　- メソッド TargetTagOf（201 行目）… タグヘルパー名から、対応する HTML のタグ名を決める（判定と表示に使う）。
+　　- メソッド DescribeTargetTag（215 行目）… 説明用の文字列を返す処理
+　　- メソッド ParseMiddleware（225 行目）… middleware/index.md の「## Built-in middleware」節にある表を読む。 表は「Middleware | Description | UI stack | Order」の 4 列。
+　　- メソッド ParseReleases（292 行目）… releases-index.json から、.NET（＝ ASP.NET Core）の版ごとの 「いまどの段階か・最新の修正版・サポート終了日」を取り出す。 ASP.NET Core の版は .NET の版と同じ番号で進むので、この 1 か所で分かる。
+　　- メソッド GetString（357 行目）… 値を取り出す処理
+　　- メソッド TranslatePhase（362 行目）… この型が提供する処理
+　　- メソッド TranslateReleaseType（373 行目）… この型が提供する処理
+　　- メソッド Compose（380 行目）… この型が提供する処理
+　　- メソッド Truncate（383 行目）… この型が提供する処理
+　　- メソッド Slug（386 行目）… 見出しからアンカー（#page など）を作る。
+　　- メソッド Deduplicate（389 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・17 〜 396 行目: クラス AspNetDocsParser … ASP.NET Core 側の公式ドキュメント（原典）を解析する。 C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetCore.Docs の mvc/views/razor.md ・組み込みタグヘルパー　　　　　　　… 同 includes/built-in-TH.md（一覧ページが include している実体） ・組み込みミドルウェア　　　　　　　… 同 fundamentals/middleware/index.md の「Built-in middleware」表 ・版とサポート期限　　　　　　　　　… dotnet/core の release-notes/releases-index.json いずれも learn.microsoft.com の HTML ではなく、その元になっている Markdown / JSON を読む。
+・19 行目: フィールド RazorDocUrl … この型が内部で持つ値
+・20 行目: フィールド TagHelperDocUrl … この型が内部で持つ値
+・21 行目: フィールド MiddlewareDocUrl … この型が内部で持つ値
+・22 行目: フィールド ReleasesDocUrl … この型が内部で持つ値
+・33 〜 140 行目: メソッド ParseRazorDirectives … razor.md から「## Directives」「## Directive attributes」の節を読み、 「### `@page`」のような見出しを 1 件ずつ取り出す。 見出しの直後にある最初の本文を説明として使う。
+・143 〜 154 行目: メソッド ExtractDirectiveName … 「`@page`」「`@on{EVENT}`」のような見出しから名前だけを取り出す。
+・163 〜 198 行目: メソッド ParseTagHelpers … built-in-TH.md から「**[Anchor](xref:…)**」の行を読み、タグヘルパーの一覧を作る。
+・201 〜 213 行目: メソッド TargetTagOf … タグヘルパー名から、対応する HTML のタグ名を決める（判定と表示に使う）。
+・215 行目: メソッド DescribeTargetTag … 説明用の文字列を返す処理
+・225 〜 281 行目: メソッド ParseMiddleware … middleware/index.md の「## Built-in middleware」節にある表を読む。 表は「Middleware | Description | UI stack | Order」の 4 列。
+・292 〜 355 行目: メソッド ParseReleases … releases-index.json から、.NET（＝ ASP.NET Core）の版ごとの 「いまどの段階か・最新の修正版・サポート終了日」を取り出す。 ASP.NET Core の版は .NET の版と同じ番号で進むので、この 1 か所で分かる。
+・357 〜 360 行目: メソッド GetString … 値を取り出す処理
+・362 〜 371 行目: メソッド TranslatePhase … この型が提供する処理
+・373 〜 378 行目: メソッド TranslateReleaseType … この型が提供する処理
+・380 〜 381 行目: メソッド Compose … この型が提供する処理
+・383 行目: メソッド Truncate … この型が提供する処理
+・386 〜 387 行目: メソッド Slug … 見出しからアンカー（#page など）を作る。
+・389 〜 395 行目: メソッド Deduplicate … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・DOM　… ブラウザーが読み込んだ HTML を、操作できる形（木構造）にしたもの。React や Vue は、この書き換えを肩代わりしてくれる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・using 宣言　… using var x = ...; と書くと、スコープを抜けるときに自動で Dispose される。接続やファイルの閉じ忘れを防ぐ。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+・例外処理　… try / catch / finally。異常が起きたときに catch で受け止め、finally で必ず後片付けをする。
+
+■ このファイルが使っている、自分で作った型
+・JsDocsParser（src\SourceTutor.Core\Definitions\JsDocsParser.cs）
+・LanguageKeyword（src\SourceTutor.Core\Models\LanguageModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetDocsParser。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 60　src\SourceTutor.Core\Definitions\DefinitionDownloader.cs を作る
+
+**ねらい**　インターフェイス IDefinitionDownloader、クラス HttpDefinitionDownloader — 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
+
+**対象ファイル**　`src\SourceTutor.Core\Definitions\DefinitionDownloader.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは LanguageDefinitionService.cs、DefinitionTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Definitions
+ファイル名: DefinitionDownloader.cs
+行数: 42 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Definitions フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に DefinitionDownloader.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Net.Http;
+using System.Security.Cryptography;
+using System.Text;
+
+namespace SourceTutor.Core.Definitions;
+
+/// <summary>公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。</summary>
+public interface IDefinitionDownloader
+{
+    Task<string> DownloadAsync(string url, CancellationToken cancellationToken = default);
+}
+
+/// <summary>HTTPS で Microsoft 公式のドキュメントを取得する。</summary>
+public sealed class HttpDefinitionDownloader : IDefinitionDownloader, IDisposable
+{
+    private readonly HttpClient _client;
+
+    public HttpDefinitionDownloader(int timeoutSeconds = 60, string? userAgent = null)
+    {
+        _client = new HttpClient
+        {
+            Timeout = TimeSpan.FromSeconds(Math.Clamp(timeoutSeconds, 5, 600)),
+        };
+
+        // 相手に何が取りに来ているか分かるように名乗る（GitHub は User-Agent 無しを弾くことがある）
+        _client.DefaultRequestHeaders.UserAgent.ParseAdd(userAgent ?? "SourceTutor/1.0 (+definition-updater)");
+    }
+
+    public async Task<string> DownloadAsync(string url, CancellationToken cancellationToken = default)
+    {
+        using var response = await _client.GetAsync(url, cancellationToken);
+        response.EnsureSuccessStatusCode();
+        return await response.Content.ReadAsStringAsync(cancellationToken);
+    }
+
+    public void Dispose() => _client.Dispose();
+
+    /// <summary>取得した本文のハッシュ。前回と同じなら中身は変わっていない。</summary>
+    public static string ComputeHash(string content) =>
+        Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(content ?? string.Empty))).ToLowerInvariant();
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Definitions\DefinitionDownloader.cs は「処理の流れ」にあたるソースコードです。 関連する型を 2 件（IDefinitionDownloader、HttpDefinitionDownloader）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Net.Http;　… このソリューションの中の Http 関連の型
+・using System.Security.Cryptography;　… ハッシュ計算や暗号化
+・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
+
+■ 名前空間
+namespace SourceTutor.Core.Definitions … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● インターフェイス IDefinitionDownloader
+　目的: 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
+　修飾子: public　… どこからでも使える
+　場所: 8 行目 〜 11 行目
+　メンバー: メソッド 1 件
+　　- メソッド DownloadAsync（10 行目）… この型が提供する処理
+
+● クラス HttpDefinitionDownloader
+　目的: HTTPS で Microsoft 公式のドキュメントを取得する。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: IDefinitionDownloader, IDisposable　… IDefinitionDownloader で決められたメンバーを必ず持つ／IDisposable を実装しているので、使い終わりに Dispose で後片付けが必要
+　場所: 14 行目 〜 41 行目
+　メンバー: コンストラクター 1 件、メソッド 3 件、フィールド 1 件
+　　- フィールド _client（16 行目）… この型が内部で持つ値
+　　- コンストラクター HttpDefinitionDownloader（18 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド DownloadAsync（29 行目）… この型が提供する処理
+　　- メソッド Dispose（36 行目）… 使い終わった資源（接続・ファイルなど）の後片付け
+　　- メソッド ComputeHash（39 行目）… 取得した本文のハッシュ。前回と同じなら中身は変わっていない。
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・8 〜 11 行目: インターフェイス IDefinitionDownloader … 公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。
+・10 行目: メソッド DownloadAsync … この型が提供する処理
+・14 〜 41 行目: クラス HttpDefinitionDownloader … HTTPS で Microsoft 公式のドキュメントを取得する。
+・16 行目: フィールド _client … この型が内部で持つ値
+・18 〜 27 行目: コンストラクター HttpDefinitionDownloader … この型を new したときに 1 回だけ動く初期化処理
+・29 〜 34 行目: メソッド DownloadAsync … この型が提供する処理
+・36 行目: メソッド Dispose … 使い終わった資源（接続・ファイルなど）の後片付け
+・39 〜 40 行目: メソッド ComputeHash … 取得した本文のハッシュ。前回と同じなら中身は変わっていない。
+
+■ このファイルに出てくる C# の書き方
+・IDisposable　… 後片付けが必要な型が実装するインターフェイス。Dispose() で解放する。using と組み合わせて使う。
+・Task　… 「あとで終わる処理」を表す型。Task<T> は結果が T 型になる。await すると終わるまで待つ。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・using 宣言　… using var x = ...; と書くと、スコープを抜けるときに自動で Dispose される。接続やファイルの閉じ忘れを防ぐ。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・インターフェイス　… 「このメソッドを必ず持つ」という約束だけを決めた型。中身は書かない。実装クラスを差し替えられるようにするために使う。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・非同期処理　… async / await を使って「待っている間に画面を固まらせない」書き方。await を書く場所で処理を中断・再開できる。
+・非同期処理（async / await）　… 時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: IDefinitionDownloader、HttpDefinitionDownloader。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 61　src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs を作る
 
 **ねらい**　クラス MicrosoftDocsParser — Microsoft 公式ドキュメント（dotnet/docs・dotnet/csharplang の Markdown 原典）から、 C# の言語定義を取り出す。 learn.microsoft.com の HTML ではなく、その元になっている Markdown を読む。 HTML はテンプレートが変わると壊れやすいが、Markdown は記事の構造そのものなので安定している。
 
@@ -14326,7 +17019,7 @@ namespace SourceTutor.Core.Definitions … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 58　src\SourceTutor.Core\Export\HtmlExporter.cs を作る
+### 手順 62　src\SourceTutor.Core\Export\HtmlExporter.cs を作る
 
 **ねらい**　クラス HtmlExporter — 手順書を 1 枚の HTML に書き出す。 外部ファイルを読み込まないので、そのままブラウザーで開ける（社内共有もしやすい）。 左に目次、右に本文を出し、キーワード絞り込みと進捗チェックを付ける。
 
@@ -14762,7 +17455,7 @@ namespace SourceTutor.Core.Export … このファイルの型は、すべてこ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 59　src\SourceTutor.Core\Export\MarkdownExporter.cs を作る
+### 手順 63　src\SourceTutor.Core\Export\MarkdownExporter.cs を作る
 
 **ねらい**　クラス MarkdownExporter — 手順書を Markdown に書き出す。GitHub や VS Code でそのまま読める形にする。
 
@@ -15015,7 +17708,7 @@ namespace SourceTutor.Core.Export … このファイルの型は、すべてこ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 60　src\SourceTutor.Core\Export\TextExporter.cs を作る
+### 手順 64　src\SourceTutor.Core\Export\TextExporter.cs を作る
 
 **ねらい**　クラス TextExporter — 手順書をプレーンテキストに書き出す。印刷やメール添付など、装飾が不要なとき用。
 
@@ -15245,21 +17938,1675 @@ namespace SourceTutor.Core.Export … このファイルの型は、すべてこ
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 61　src\SourceTutor.Core\Generation\CodeExplainer.cs を作る
+### 手順 65　src\SourceTutor.Core\Generation\VisualStudioGuide.cs を作る
+
+**ねらい**　クラス VisualStudioGuide — Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
+
+**対象ファイル**　`src\SourceTutor.Core\Generation\VisualStudioGuide.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SourceModels.cs、Enums.cs を使います。
+まだ作っていない AspNetGuide.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
+逆に、このファイルは MainForm.cs、AspNetGuide.cs、TutorialBuilder.AspNet.cs、TutorialBuilder.cs、TutorialBuilder.JavaScript.cs、ExplainerDetailTests.cs ほか 1 件 から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Generation
+ファイル名: VisualStudioGuide.cs
+行数: 380 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Generation フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に VisualStudioGuide.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Generation;
+
+/// <summary>
+/// Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。
+/// 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。
+/// 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
+/// </summary>
+public static class VisualStudioGuide
+{
+    public const string ProductName = "Visual Studio Community 2022";
+
+    /// <summary>開発環境の用意。</summary>
+    public static List<string> InstallVisualStudio(bool needsSqlServer, bool needsWindowsForms,
+        bool needsAspNet = false)
+    {
+        var steps = new List<string>
+        {
+            "ブラウザーで https://visualstudio.microsoft.com/ja/vs/community/ を開き、[Community 2022 のダウンロード] を押す。",
+            "ダウンロードした VisualStudioSetup.exe を実行する。ユーザーアカウント制御の確認が出たら [はい] を押す。",
+            "[ワークロード] タブが表示されたら、次のワークロードにチェックを入れる。",
+        };
+
+        if (needsAspNet)
+        {
+            steps.Add($"　・{AspNetGuide.WorkloadName}　（Web アプリのテンプレートと Razor エディターが入る。今回いちばん重要）");
+        }
+
+        steps.Add(needsWindowsForms
+            ? "　・.NET デスクトップ開発　（Windows フォームの画面デザイナーが入る。今回いちばん重要）"
+            : "　・.NET デスクトップ開発");
+        steps.Add(needsSqlServer
+            ? "　・データの保存と処理　（SQL Server 関連のツールが入る）"
+            : "　（そのほかのワークロードは今回は不要）");
+        steps.Add("右下の [インストール] を押す。回線によって 20〜60 分ほどかかる。");
+        steps.Add("完了したらいったん Windows を再起動する。");
+        steps.Add("スタートメニューから Visual Studio 2022 を起動し、Microsoft アカウントでサインインする（無償の Community 版はサインインが必要）。");
+        return steps;
+    }
+
+    public static List<string> InstallDotNetSdk(string? targetFramework)
+    {
+        var version = ExtractDotNetVersion(targetFramework);
+        return
+        [
+            $"Visual Studio のインストーラーで [.NET デスクトップ開発] を入れると、対応する .NET SDK も一緒に入る。",
+            $"この手順書のソースは {targetFramework ?? "net8.0"} 向けなので、.NET {version} の SDK が必要。",
+            "スタートメニューから [ターミナル]（または コマンド プロンプト）を開き、dotnet --list-sdks と入力して Enter。",
+            $"一覧に {version}. で始まる行があれば準備完了。無ければ https://dotnet.microsoft.com/ja-jp/download から .NET {version} SDK を入れる。",
+        ];
+    }
+
+    public static List<string> InstallSqlServer() =>
+    [
+        "ブラウザーで https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads を開き、[Express] の [今すぐダウンロード] を押す。",
+        "ダウンロードした SQL2022-SSEI-Expr.exe を実行し、インストールの種類で [基本] を選ぶ。",
+        "ライセンス条項に同意して進めると、既定のインスタンス名 SQLEXPRESS でインストールされる。",
+        "完了画面に出る「インスタンス名」と「接続文字列」をメモしておく（後で接続文字列に使う）。",
+        "続けて [SSMS のインストール] を押し、SQL Server Management Studio（SSMS）も入れる。データベースの中身を目で確認するために使う。",
+        "スタートメニューから SSMS を起動し、サーバー名に .\\SQLEXPRESS、認証に [Windows 認証] を選んで [接続] を押す。左側にツリーが出れば成功。",
+    ];
+
+    /// <summary>ソリューションを新規作成する。</summary>
+    public static List<string> CreateSolution(string solutionName, string? location) =>
+    [
+        $"{ProductName} を起動する。",
+        "スタート画面の右側で [新しいプロジェクトの作成] を押す。",
+        "検索ボックスに「ソリューション」と入力し、一覧から [空のソリューション] を選んで [次へ] を押す。",
+        $"[ソリューション名] に {solutionName} と入力する。",
+        location is null
+            ? "[場所] は分かりやすいフォルダー（例: C:\\work）にする。深い階層や日本語を含むパスは避けると安全。"
+            : $"[場所] に {location} を指定する。",
+        "[作成] を押す。右側の [ソリューション エクスプローラー] に、プロジェクトがまだ 1 つも無いソリューションが表示される。",
+    ];
+
+    /// <summary>プロジェクトを追加する。</summary>
+    public static List<string> CreateProject(ProjectDescriptor project, string solutionName)
+    {
+        var steps = new List<string>
+        {
+            "[ソリューション エクスプローラー] でソリューション名を右クリックし、[追加] > [新しいプロジェクト] を選ぶ。",
+            $"検索ボックスに「{project.TemplateName}」と入力し、言語が [C#] になっている項目を選んで [次へ] を押す。",
+            $"[プロジェクト名] に {project.Name} と入力する。",
+            "[場所] は既定（ソリューションのフォルダー）のままにする。",
+        };
+
+        if (project.TargetFramework is not null)
+        {
+            steps.Add($"[フレームワーク] で {project.TargetFramework} を選ぶ。一覧に無い場合は、その .NET SDK が入っていない。");
+        }
+
+        if (project.IsTestProject)
+        {
+            steps.Add("[テスト フレームワーク] は xUnit のままにする。");
+        }
+
+        steps.Add("[作成] を押す。");
+
+        if (project.IsWebProject)
+        {
+            steps.AddRange(AspNetGuide.CreateWebProject(project));
+        }
+
+        if (project.UseWindowsForms)
+        {
+            steps.Add("作成直後は Form1.cs が開いた状態になる。この手順書では自分で画面を追加するので、Form1.cs / Form1.Designer.cs / Form1.resx は右クリック > [削除] で消しておく。");
+        }
+
+        if (project.IsTestProject)
+        {
+            steps.Add("作成直後にできる UnitTest1.cs は使わないので、右クリック > [削除] で消しておく。");
+        }
+
+        steps.Add($"[ソリューション エクスプローラー] に {solutionName} の下に {project.Name} が並んだことを確認する。");
+        return steps;
+    }
+
+    /// <summary>NuGet パッケージを入れる。</summary>
+    public static List<string> AddPackage(string projectName, PackageReferenceInfo package) =>
+    [
+        $"[ソリューション エクスプローラー] で {projectName} を右クリックし、[NuGet パッケージの管理] を選ぶ。",
+        "[参照] タブを開き、検索ボックスに " + package.PackageId + " と入力する。",
+        $"作成者が Microsoft などの正しいパッケージを選び、右側の [バージョン] で {package.Version ?? "最新の安定版"} を選ぶ。",
+        "[インストール] を押す。ライセンスの同意画面が出たら [同意する] を押す。",
+        "[出力] ウィンドウに「正常にインストールされました」と出れば完了。",
+        $"（コマンドで入れる場合）ターミナルでプロジェクトのフォルダーへ移動し、dotnet add package {package.PackageId}"
+            + (package.Version is null ? string.Empty : $" --version {package.Version}") + " を実行する。",
+    ];
+
+    /// <summary>プロジェクト参照を追加する。</summary>
+    public static List<string> AddProjectReference(string fromProject, string toProject) =>
+    [
+        $"[ソリューション エクスプローラー] で {fromProject} の下にある [依存関係] を右クリックし、[プロジェクト参照の追加] を選ぶ。",
+        $"[プロジェクト] の一覧で {toProject} にチェックを入れて [OK] を押す。",
+        $"これで {fromProject} から {toProject} の public な型が使えるようになる。",
+        "※ 逆向きにも参照を付けると「循環参照」でビルドできなくなるので、向きを間違えないこと。",
+    ];
+
+    /// <summary>フォルダーを作る。</summary>
+    public static List<string> CreateFolder(string projectName, string folderPath)
+    {
+        var segments = folderPath.Split('\\', StringSplitOptions.RemoveEmptyEntries);
+        var steps = new List<string>();
+        if (segments.Length <= 1)
+        {
+            steps.Add($"[ソリューション エクスプローラー] で {projectName} を右クリックし、[追加] > [新しいフォルダー] を選ぶ。");
+            steps.Add($"名前を {folderPath} に変えて Enter を押す。");
+            return steps;
+        }
+
+        steps.Add($"[ソリューション エクスプローラー] で {projectName} を右クリックし、[追加] > [新しいフォルダー] を選んで {segments[0]} を作る。");
+        for (var i = 1; i < segments.Length; i++)
+        {
+            steps.Add($"作った {segments[i - 1]} フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで {segments[i]} を作る。");
+        }
+
+        return steps;
+    }
+
+    /// <summary>ファイルを追加する。</summary>
+    /// <param name="designerFilesExpected">
+    /// 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、
+    /// フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
+    /// </param>
+    public static List<string> AddFile(SourceFileRecord file, ItemTemplateRule template, string projectName,
+        bool designerFilesExpected = true)
+    {
+        var folder = file.DirectoryPath;
+        var projectRelativeFolder = StripProjectPrefix(folder, projectName);
+        var target = string.IsNullOrEmpty(projectRelativeFolder)
+            ? $"{projectName}（プロジェクト名）"
+            : $"{projectName} の {projectRelativeFolder} フォルダー";
+
+        var steps = new List<string>
+        {
+            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。",
+            $"左の一覧から {template.DialogPath} を選ぶ。",
+            $"[名前] に {file.FileName} と入力して [追加] を押す。",
+        };
+
+        if (file.Role is FileRole.WinFormsForm or FileRole.UserControl)
+        {
+            steps.Add("追加すると、同じ名前の .Designer.cs と .resx も一緒に作られる。これは Visual Studio が自動で作るファイルなので、自分で追加しなくてよい。");
+            steps.Add("デザイナー画面（灰色の四角）が開くので、いったん閉じる。ソリューション エクスプローラーで " + file.FileName + " を右クリックし、[コードの表示]（F7）でコードを開く。");
+            if (!designerFilesExpected)
+            {
+                steps.Add("※ このプロジェクトは画面をデザイナーではなくコードだけで組んでいる（元のソースに .Designer.cs が無い）。"
+                          + $"そのため、一緒に作られた {Path.GetFileNameWithoutExtension(file.FileName)}.Designer.cs と "
+                          + $"{Path.GetFileNameWithoutExtension(file.FileName)}.resx は右クリック > [削除] で消し、"
+                          + "[C#] > [コード] > [クラス] で追加したのと同じ状態にしてよい。");
+            }
+        }
+
+        if (file.Language == LanguageKind.CSharp)
+        {
+            steps.Add("自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。");
+        }
+        else
+        {
+            steps.Add("開いたファイルの中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付ける。");
+        }
+
+        steps.Add("Ctrl+S で保存する。");
+        return steps;
+    }
+
+    /// <summary>ビルドする。</summary>
+    public static List<string> Build() =>
+    [
+        "メニューの [ビルド] > [ソリューションのビルド] を選ぶ（Ctrl+Shift+B）。",
+        "下部の [出力] ウィンドウに「ビルド: 成功 n、失敗 0」と出れば成功。",
+        "失敗した場合は [表示] > [エラー一覧] を開き、いちばん上のエラーをダブルクリックすると該当行へ飛べる。",
+        "エラーは上から 1 件ずつ直す。1 つの打ち間違いが複数のエラーになって見えることが多い。",
+    ];
+
+    /// <summary>実行する。</summary>
+    public static List<string> Run(string startupProjectName) =>
+    [
+        $"[ソリューション エクスプローラー] で {startupProjectName} を右クリックし、[スタートアップ プロジェクトに設定] を選ぶ（プロジェクトが太字になる）。",
+        "F5 を押す（デバッグ付き実行）。ビルドが走ってからアプリが起動する。",
+        "画面が出たら、想定どおりに表示されているかを確認する。",
+        "止めるときはアプリを閉じるか、Visual Studio の赤い ■ [デバッグの停止]（Shift+F5）を押す。",
+        "※ 例外で止まったときは、Visual Studio が該当行を黄色で示す。[ローカル] ウィンドウで変数の中身を確認できる。",
+    ];
+
+    /// <summary>テストを動かす。</summary>
+    public static List<string> RunTests(string testProjectName) =>
+    [
+        "メニューの [テスト] > [テスト エクスプローラー] を開く。",
+        $"{testProjectName} のテストが一覧に出るまで待つ（初回はビルドが走る）。",
+        "上部の [すべて実行]（Ctrl+R, A）を押す。",
+        "緑のチェックが付けば成功、赤い × は失敗。失敗したテストを選ぶと、下に「期待した値」と「実際の値」が出る。",
+        "（コマンドで動かす場合）ターミナルでソリューションのフォルダーへ移動し、dotnet test を実行する。",
+    ];
+
+    /// <summary>SQL スクリプトを実行する。</summary>
+    public static List<string> RunSqlScript(string fileName, string? databaseName) =>
+    [
+        "SSMS（SQL Server Management Studio）を起動し、サーバー名 .\\SQLEXPRESS に Windows 認証で接続する。",
+        $"メニューの [ファイル] > [開く] > [ファイル] から {fileName} を選ぶ。",
+        databaseName is null
+            ? "ツールバーのデータベース選択で master を選ぶ（スクリプトの中で USE 文が切り替える）。"
+            : $"ツールバーのデータベース選択で {databaseName} を選ぶ。スクリプトが CREATE DATABASE から始まる場合は master のままでよい。",
+        "F5（[実行]）を押す。下部の [メッセージ] に「コマンドは正常に完了しました」と出れば成功。",
+        $"（コマンドで実行する場合）ターミナルで sqlcmd -S .\\SQLEXPRESS -E -f 65001 -i {fileName} を実行する。"
+            + " -f 65001 は「ファイルが BOM 無し UTF-8 である」ことを伝える指定で、これが無いと日本語のコメントが化けて構文エラーになる。",
+    ];
+
+    /// <summary>接続文字列の確認。</summary>
+    public static List<string> CheckConnectionString(string? database) =>
+    [
+        "appsettings.json の接続文字列を確認する。",
+        $"Server=.\\SQLEXPRESS は「このパソコンの SQLEXPRESS という名前付きインスタンス」を指す。JSON では \\ を 2 つ重ねて \\\\ と書く。",
+        database is null
+            ? "Database= には接続先のデータベース名を書く。"
+            : $"Database={database} が、前の章で作ったデータベース名と一致しているかを確認する。",
+        "Trusted_Connection=True は「今 Windows にログインしているユーザーで接続する」という指定（パスワード不要）。",
+        "TrustServerCertificate=True / Encrypt=False は、ローカルの開発機で証明書の警告を避けるための指定。",
+    ];
+
+    /// <summary>ビルドエラーの読み方（よくあるもの）。</summary>
+    public static List<(string Message, string Cause, string Fix)> CommonBuildErrors() =>
+    [
+        ("CS0246: 型または名前空間の名前 'Xxx' が見つかりませんでした",
+            "その型をまだ作っていない、using が足りない、またはプロジェクト参照が無い。",
+            "手順の順番どおりに作れているかを確認する。別プロジェクトの型なら [依存関係] > [プロジェクト参照の追加] を確認する。"),
+        ("CS0103: 現在のコンテキストに 'xxx' という名前は存在しません",
+            "変数名・メソッド名の打ち間違い、または宣言した場所の外から使っている。",
+            "赤波線にマウスを当てると候補が出る。Ctrl+. でクイック アクションから修正できる。"),
+        ("CS1002: ; が必要です",
+            "行末のセミコロンが抜けている。",
+            "エラー行のすぐ上の行末を確認する。"),
+        ("CS0116: 名前空間はフィールドやメソッドなどのメンバーを直接含むことはできません",
+            "class の外にメソッドを書いてしまっている（閉じ括弧の数が合っていない）。",
+            "[編集] > [詳細] > [ドキュメントのフォーマット]（Ctrl+K, Ctrl+D）でインデントを整えると、括弧のずれを見つけやすい。"),
+        ("CS0234: 型または名前空間の名前 'Xxx' が名前空間 'Yyy' に存在しません",
+            "NuGet パッケージが入っていない。",
+            "[NuGet パッケージの管理] で該当パッケージが [インストール済み] にあるかを確認する。"),
+        ("CS8618: null 非許容のフィールドには、コンストラクターの終了時に null 以外の値が入っていなければなりません",
+            "Nullable を enable にしているため、初期値の無い参照型が警告される。",
+            "= string.Empty のように初期値を入れる、または型に ? を付ける。"),
+        ("MSB3027 / MSB3021: ファイルをコピーできませんでした",
+            "前回起動したアプリがまだ終了していない。",
+            "実行中のアプリを閉じてからビルドし直す。タスク マネージャーで残っていないかも確認する。"),
+    ];
+
+    /// <summary>実行時によくあるつまずき。</summary>
+    public static List<(string Symptom, string Cause, string Fix)> CommonRuntimeIssues(bool usesSqlServer)
+    {
+        var list = new List<(string, string, string)>
+        {
+            ("起動直後に何も起きずに終わる",
+                "スタートアップ プロジェクトがライブラリになっている。",
+                "実行したいプロジェクトを右クリックし [スタートアップ プロジェクトに設定] を選ぶ。"),
+            ("画面が真っ白／部品が出ない",
+                "デザイナーで部品を置いていない、またはコードで Controls.Add していない。",
+                "該当フォームのコードで部品の追加処理が実行されているかを確認する。"),
+            ("日本語が「?」や文字化けで表示される",
+                "ファイルの文字コードが合っていない。",
+                "[ファイル] > [名前を付けて保存] > [エンコード付きで保存] で「UTF-8（シグネチャ付き）」を選ぶ。"),
+        };
+
+        if (usesSqlServer)
+        {
+            list.Add(("SqlException: サーバーが見つかりませんでした（error: 26 / 40）",
+                "インスタンス名の間違い、または SQL Server サービスが停止している。",
+                "サービス（services.msc）で SQL Server (SQLEXPRESS) が [実行中] かを確認する。接続文字列の Server=.\\SQLEXPRESS を見直す。"));
+            list.Add(("SqlException: データベース \"xxx\" を開けません",
+                "データベースをまだ作っていない、または名前が違う。",
+                "SSMS でデータベースの一覧を確認し、前の章のスクリプトを実行し直す。"));
+            list.Add(("SqlException: ログインに失敗しました",
+                "Windows 認証のユーザーに権限が無い。",
+                "SSMS で [セキュリティ] > [ログイン] に自分の Windows ユーザーがあるか、db_owner になっているかを確認する。"));
+        }
+
+        return list;
+    }
+
+    /// <summary>覚えておくと早いショートカット。</summary>
+    public static List<(string Key, string Meaning)> Shortcuts() =>
+    [
+        ("Ctrl+S", "保存"),
+        ("Ctrl+Shift+B", "ソリューションのビルド"),
+        ("F5", "デバッグ付き実行"),
+        ("Ctrl+F5", "デバッグなし実行（速い）"),
+        ("Shift+F5", "デバッグの停止"),
+        ("F9", "ブレークポイントの設定／解除"),
+        ("F10 / F11", "1 行ずつ実行（F11 はメソッドの中に入る）"),
+        ("Ctrl+Shift+A", "新しい項目の追加"),
+        ("F7 / Shift+F7", "コードの表示 / デザイナーの表示"),
+        ("F12", "定義へ移動"),
+        ("Ctrl+.", "クイック アクション（using の追加、名前の修正など）"),
+        ("Ctrl+K, Ctrl+D", "ドキュメントのフォーマット（インデントを整える）"),
+        ("Ctrl+R, A", "すべてのテストを実行"),
+        ("Ctrl+,", "すべてを検索（ファイル・型・メンバー）"),
+    ];
+
+    internal static string StripProjectPrefix(string folder, string projectName)
+    {
+        if (string.IsNullOrEmpty(folder))
+        {
+            return string.Empty;
+        }
+
+        var segments = folder.Split('\\', StringSplitOptions.RemoveEmptyEntries).ToList();
+        var index = segments.FindIndex(s => string.Equals(s, projectName, StringComparison.OrdinalIgnoreCase));
+        if (index >= 0)
+        {
+            segments = segments.Skip(index + 1).ToList();
+        }
+
+        return string.Join('\\', segments);
+    }
+
+    internal static string ExtractDotNetVersion(string? targetFramework)
+    {
+        if (string.IsNullOrWhiteSpace(targetFramework))
+        {
+            return "8";
+        }
+
+        var text = targetFramework.Split(';')[0].Trim();
+        if (text.StartsWith("net", StringComparison.OrdinalIgnoreCase))
+        {
+            var rest = text[3..];
+            var version = new string(rest.TakeWhile(c => char.IsDigit(c) || c == '.').ToArray()).TrimEnd('.');
+            if (version.Length > 0)
+            {
+                // net10.0 は「.NET 10」と呼ぶので、末尾の .0 は落とす
+                var parts = version.Split('.');
+                return parts.Length > 1 && parts[1] == "0" ? parts[0] : version;
+            }
+        }
+
+        return text;
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Generation\VisualStudioGuide.cs は「処理の流れ」にあたるソースコードです。 クラス VisualStudioGuide を 1 つ宣言しています。 役割は「Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Generation … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス VisualStudioGuide
+　目的: Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 11 行目 〜 379 行目
+　メンバー: メソッド 19 件、フィールド 1 件
+　　- フィールド ProductName（13 行目）… この型が内部で持つ値
+　　- メソッド InstallVisualStudio（16 行目）… 開発環境の用意。
+　　- メソッド InstallDotNetSdk（43 行目）… この型が提供する処理
+　　- メソッド InstallSqlServer（55 行目）… この型が提供する処理
+　　- メソッド CreateSolution（66 行目）… ソリューションを新規作成する。
+　　- メソッド CreateProject（79 行目）… プロジェクトを追加する。
+　　- メソッド AddPackage（121 行目）… NuGet パッケージを入れる。
+　　- メソッド AddProjectReference（133 行目）… プロジェクト参照を追加する。
+　　- メソッド CreateFolder（142 行目）… フォルダーを作る。
+　　- メソッド AddFile（167 行目）… ファイルを追加する。 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、 フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
+　　- メソッド Build（210 行目）… ビルドする。
+　　- メソッド Run（219 行目）… 実行する。
+　　- メソッド RunTests（229 行目）… テストを動かす。
+　　- メソッド RunSqlScript（239 行目）… SQL スクリプトを実行する。
+　　- メソッド CheckConnectionString（252 行目）… 接続文字列の確認。
+　　- メソッド CommonBuildErrors（264 行目）… ビルドエラーの読み方（よくあるもの）。
+　　- メソッド CommonRuntimeIssues（290 行目）… 実行時によくあるつまずき。
+　　- メソッド Shortcuts（322 行目）… 覚えておくと早いショートカット。
+　　- メソッド StripProjectPrefix（340 行目）… この型が提供する処理
+　　- メソッド ExtractDotNetVersion（357 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・11 〜 379 行目: クラス VisualStudioGuide … Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
+・13 行目: フィールド ProductName … この型が内部で持つ値
+・16 〜 41 行目: メソッド InstallVisualStudio … 開発環境の用意。
+・43 〜 53 行目: メソッド InstallDotNetSdk … この型が提供する処理
+・55 〜 63 行目: メソッド InstallSqlServer … この型が提供する処理
+・66 〜 76 行目: メソッド CreateSolution … ソリューションを新規作成する。
+・79 〜 118 行目: メソッド CreateProject … プロジェクトを追加する。
+・121 〜 130 行目: メソッド AddPackage … NuGet パッケージを入れる。
+・133 〜 139 行目: メソッド AddProjectReference … プロジェクト参照を追加する。
+・142 〜 160 行目: メソッド CreateFolder … フォルダーを作る。
+・167 〜 207 行目: メソッド AddFile … ファイルを追加する。 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、 フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
+・210 〜 216 行目: メソッド Build … ビルドする。
+・219 〜 226 行目: メソッド Run … 実行する。
+・229 〜 236 行目: メソッド RunTests … テストを動かす。
+・239 〜 249 行目: メソッド RunSqlScript … SQL スクリプトを実行する。
+・252 〜 261 行目: メソッド CheckConnectionString … 接続文字列の確認。
+・264 〜 287 行目: メソッド CommonBuildErrors … ビルドエラーの読み方（よくあるもの）。
+・290 〜 319 行目: メソッド CommonRuntimeIssues … 実行時によくあるつまずき。
+・322 〜 338 行目: メソッド Shortcuts … 覚えておくと早いショートカット。
+・340 〜 355 行目: メソッド StripProjectPrefix … この型が提供する処理
+・357 〜 378 行目: メソッド ExtractDotNetVersion … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・AspNetGuide（src\SourceTutor.Core\Generation\AspNetGuide.cs）
+・FileRole（src\SourceTutor.Core\Models\Enums.cs）
+・ProjectDescriptor（src\SourceTutor.Core\Models\SourceModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: VisualStudioGuide。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: AspNetGuide
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 66　src\SourceTutor.Core\Generation\AspNetGuide.cs を作る
+
+**ねらい**　クラス AspNetGuide — ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。 WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる
+
+**対象ファイル**　`src\SourceTutor.Core\Generation\AspNetGuide.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SourceModels.cs、Enums.cs、VisualStudioGuide.cs、LaunchSettingsParser.cs を使います。
+逆に、このファイルは CodeExplainer.AspNet.cs、TutorialBuilder.AspNet.cs、VisualStudioGuide.cs、AspNetTutorialTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Generation
+ファイル名: AspNetGuide.cs
+行数: 237 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Generation フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetGuide.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Generation;
+
+/// <summary>
+/// ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。
+///
+/// WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。
+///   ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ
+///   ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる
+///   ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる）
+///   ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる
+/// </summary>
+public static class AspNetGuide
+{
+    /// <summary>Visual Studio で Web アプリを作るときに必要なワークロード。</summary>
+    public const string WorkloadName = "ASP.NET と Web 開発";
+
+    /// <summary>プロジェクト作成のダイアログで選ぶ内容。</summary>
+    public static List<string> CreateWebProject(ProjectDescriptor project)
+    {
+        var steps = new List<string>
+        {
+            $"追加の設定画面では、[認証の種類] を {DescribeAuthentication(project)} にする。",
+            "[HTTPS 用の構成] にチェックを入れる（開発用の証明書が自動で作られる）。",
+            "[Docker を有効にする] はチェックを外す。",
+        };
+
+        if (project.AspNet == AspNetStyle.RazorPages)
+        {
+            steps.Add("このテンプレートを選ぶと、Pages フォルダーと Index / Privacy / Error の 3 ページ、"
+                      + "共通の枠になる Shared\\_Layout.cshtml、wwwroot（静的ファイル）が一緒に作られる。");
+        }
+        else if (project.AspNet == AspNetStyle.Mvc)
+        {
+            steps.Add("このテンプレートを選ぶと、Controllers / Views / Models の 3 フォルダーと、"
+                      + "共通の枠になる Views\\Shared\\_Layout.cshtml、wwwroot が一緒に作られる。");
+        }
+
+        steps.Add("作成直後にできるサンプルのページ（Index / Privacy / Error など）は、"
+                  + "この手順書で同じ名前のページを作る場合はそのまま使い、作らない場合は削除してよい。");
+        steps.Add("F5 を押すと、この時点でもテンプレートの画面がブラウザーに表示される（まず動く状態から始める）。");
+        return steps;
+    }
+
+    private static string DescribeAuthentication(ProjectDescriptor project) =>
+        project.Packages.Any(p => p.PackageId.Contains("OpenIdConnect", StringComparison.OrdinalIgnoreCase))
+            ? "[なし] にする（このアプリはサインインを自分で組み立てるので、テンプレートの認証は使わない）"
+            : "[なし]";
+
+    /// <summary>Razor ページ（.cshtml と .cshtml.cs の 2 枚 1 組）を追加する。</summary>
+    public static List<string> AddRazorPage(SourceFileRecord file, string projectName, bool hasPageModel)
+    {
+        var folder = VisualStudioGuide.StripProjectPrefix(file.DirectoryPath, projectName);
+        var target = string.IsNullOrEmpty(folder) ? $"{projectName}（プロジェクト名）" : $"{projectName} の {folder} フォルダー";
+        var pageName = Path.GetFileNameWithoutExtension(file.FileName);
+
+        var steps = new List<string>
+        {
+            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。",
+            "左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。",
+            $"[名前] に {pageName} と入力して [追加] を押す。",
+        };
+
+        if (hasPageModel)
+        {
+            steps.Add($"{file.FileName} と {file.FileName}.cs の 2 つが同時に作られる。"
+                      + "前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。");
+            steps.Add($"まず {file.FileName} を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。");
+            steps.Add($"続けて、次の手順で {file.FileName}.cs を書く。");
+        }
+        else
+        {
+            steps.Add("一緒に作られた .cshtml.cs は、このページでは使わないので削除してよい"
+                      + "（処理を書かない、表示だけのページ）。");
+            steps.Add("開いた .cshtml の中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付ける。");
+        }
+
+        steps.Add("Ctrl+S で保存する。");
+        return steps;
+    }
+
+    /// <summary>ページの処理（PageModel）を書く。</summary>
+    public static List<string> AddPageModel(SourceFileRecord file, string pageFileName) =>
+    [
+        $"前の手順で {pageFileName} と一緒に作られた {file.FileName} を、[ソリューション エクスプローラー] で開く"
+            + $"（{pageFileName} の左の ▶ をクリックすると下に出てくる）。",
+        "自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。",
+        "Ctrl+S で保存する。",
+    ];
+
+    /// <summary>レイアウト・共通設定（_Layout.cshtml など）を追加する。</summary>
+    public static List<string> AddRazorSupportFile(SourceFileRecord file, string projectName)
+    {
+        var folder = VisualStudioGuide.StripProjectPrefix(file.DirectoryPath, projectName);
+        var target = string.IsNullOrEmpty(folder) ? $"{projectName}（プロジェクト名）" : $"{projectName} の {folder} フォルダー";
+        var dialog = file.FileName switch
+        {
+            "_Layout.cshtml" => "[C#] > [ASP.NET Core] > [Web] > [Razor レイアウト]",
+            "_ViewStart.cshtml" => "[C#] > [ASP.NET Core] > [Web] > [Razor ビューの開始]",
+            "_ViewImports.cshtml" => "[C#] > [ASP.NET Core] > [Web] > [Razor ビューのインポート]",
+            _ => "[C#] > [ASP.NET Core] > [Web] > [Razor ビュー - 空]",
+        };
+
+        return
+        [
+            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。",
+            $"左の一覧から {dialog} を選ぶ。",
+            $"[名前] に {file.FileName} と入力して [追加] を押す（テンプレートが作成済みなら、そのファイルを開く）。",
+            "中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付けて Ctrl+S で保存する。",
+        ];
+    }
+
+    /// <summary>コントローラーを追加する。</summary>
+    public static List<string> AddController(SourceFileRecord file, string projectName)
+    {
+        var folder = VisualStudioGuide.StripProjectPrefix(file.DirectoryPath, projectName);
+        var target = string.IsNullOrEmpty(folder) ? $"{projectName}（プロジェクト名）" : $"{projectName} の {folder} フォルダー";
+        return
+        [
+            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [コントローラー] を選ぶ。",
+            "[MVC コントローラー - 空]（API だけなら [API コントローラー - 空]）を選んで [追加] を押す。",
+            $"[名前] に {Path.GetFileNameWithoutExtension(file.FileName)} と入力して [追加] を押す。",
+            "自動で入っているひな形をすべて選択（Ctrl+A）して削除し、下のコードを貼り付けて Ctrl+S で保存する。",
+        ];
+    }
+
+    /// <summary>wwwroot に静的ファイルを置く。</summary>
+    public static List<string> AddStaticFile(SourceFileRecord file, string projectName)
+    {
+        var folder = VisualStudioGuide.StripProjectPrefix(file.DirectoryPath, projectName);
+        var target = string.IsNullOrEmpty(folder) ? $"{projectName} の wwwroot" : $"{projectName} の {folder} フォルダー";
+        return
+        [
+            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [新しい項目] を選ぶ。",
+            $"ファイルの種類に合うテンプレート（スタイルシート／JavaScript ファイル／テキスト ファイル）を選び、[名前] に {file.FileName} と入力して [追加] を押す。",
+            "中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付けて Ctrl+S で保存する。",
+            "※ wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる（URL は wwwroot を基準にした相対パス）。",
+        ];
+    }
+
+    /// <summary>実行して、ブラウザーで確かめる。</summary>
+    public static List<string> Run(string projectName, LaunchProfileInfo? profile)
+    {
+        var url = profile?.FirstUrl;
+        var steps = new List<string>
+        {
+            $"[ソリューション エクスプローラー] で {projectName} を右クリックし、[スタートアップ プロジェクトに設定] を選ぶ。",
+            "ツールバーの緑の ▶ の横で、実行プロファイルが "
+                + (profile is null ? "プロジェクト名（IIS Express ではない方）" : profile.Name) + " になっていることを確認する。",
+            "F5 を押す（デバッグ付き実行）。ビルドが終わると、既定のブラウザーが自動で開く。",
+            url is null
+                ? "ブラウザーのアドレス欄に http://localhost:ポート番号 が入り、トップページが表示される。"
+                : $"ブラウザーのアドレス欄が {url} になり、トップページが表示される。",
+            "止めるときは Visual Studio の赤い ■ [デバッグの停止]（Shift+F5）を押す。ブラウザーを閉じただけでは、アプリは動いたままになる。",
+            $"（コマンドで動かす場合）ターミナルでプロジェクトのフォルダーへ移動し、dotnet run を実行する。"
+                + (url is null ? string.Empty : $" 表示された URL（{url}）をブラウザーで開く。"),
+        };
+
+        return steps;
+    }
+
+    /// <summary>初回だけ必要になる HTTPS の開発用証明書。</summary>
+    public static List<string> TrustDevelopmentCertificate() =>
+    [
+        "初めて HTTPS の ASP.NET Core アプリを実行すると、「開発証明書を信頼しますか」と聞かれる。[はい] を選ぶ。",
+        "聞かれずにブラウザー側で警告が出る場合は、ターミナルで dotnet dev-certs https --trust を実行してから、ブラウザーを開き直す。",
+    ];
+
+    /// <summary>Web アプリで実行時によくあるつまずき。</summary>
+    public static List<(string Symptom, string Cause, string Fix)> CommonWebIssues(AspNetStyle style)
+    {
+        var list = new List<(string, string, string)>
+        {
+            ("ブラウザーに 404（ページが見つかりません）と出る",
+                style == AspNetStyle.RazorPages
+                    ? "URL とファイルの場所が合っていない。Razor Pages の URL は Pages フォルダーからの相対パスで決まる（Pages\\Expense\\List.cshtml → /Expense/List）。"
+                    : "ルーティングの指定と、コントローラー・アクションの名前が合っていない。",
+                style == AspNetStyle.RazorPages
+                    ? ".cshtml の 1 行目に @page があるかを確認する。@page が無いページは URL から開けない。"
+                    : "[app.MapControllerRoute] のパターンと、コントローラー名・メソッド名を突き合わせる。"),
+            ("画面は出るが、見た目が崩れている（CSS が効かない）",
+                "wwwroot のファイルが配られていない。",
+                "Program.cs に app.UseStaticFiles();（.NET 8 以降のテンプレートでは app.MapStaticAssets();）があるかを確認する。"
+                + "ブラウザーの F12 > [ネットワーク] で、css の行が 404 になっていないかを見る。"),
+            ("InvalidOperationException: Unable to resolve service for type '…'",
+                "コンストラクターで受け取っているサービスを、Program.cs で登録していない。",
+                "Program.cs の builder.Services.AddScoped<…>() / AddSingleton<…>() に、その型を足す。"),
+            ("ポートが使用中で起動できない（address already in use）",
+                "前に起動したアプリがまだ終了していない。",
+                "Shift+F5 で停止する。残っている場合はタスク マネージャーで dotnet.exe / プロジェクト名.exe を終了する。"),
+            ("フォームを送信すると 400（Bad Request）になる",
+                "フォームに偽造防止トークン（antiforgery）が入っていない。",
+                "<form method=\"post\"> をタグヘルパー付きで書く（asp-page / asp-action を使う）とトークンが自動で入る。"
+                + "手書きの HTML なら @Html.AntiForgeryToken() を入れる。"),
+            ("例外の内容が画面に出ない（「エラーが発生しました」だけ）",
+                "開発用のエラーページが出るのは ASPNETCORE_ENVIRONMENT が Development のときだけ。",
+                "[プロジェクトのプロパティ] > [デバッグ] > [デバッグ プロファイル UI を開く] で ASPNETCORE_ENVIRONMENT=Development を確認する。"),
+            ("ブラウザーが「この接続ではプライバシーが保護されません」と出す",
+                "開発用の HTTPS 証明書が信頼されていない。",
+                "ターミナルで dotnet dev-certs https --trust を実行し、確認ダイアログで [はい] を押す。"),
+        };
+
+        if (style is AspNetStyle.RazorPages or AspNetStyle.Mvc)
+        {
+            list.Add(("画面に値が出ない（空欄になる）",
+                "PageModel（またはコントローラー）で値を入れたプロパティが、public になっていない。",
+                "Razor から参照できるのは public なメンバーだけ。[BindProperty] を付け忘れていないかも確認する。"));
+        }
+
+        return list;
+    }
+
+    /// <summary>Web アプリで自動生成されるもの（obj / bin 以外）。</summary>
+    public static List<(string Name, string Reason)> GeneratedFiles() =>
+    [
+        ("Properties\\launchSettings.json",
+            "プロジェクト作成時に作られる「F5 を押したときの動かし方」。待ち受ける URL、ブラウザーを開くか、環境変数（ASPNETCORE_ENVIRONMENT）が入る。"
+            + "自分の開発機の設定なので、ソース管理に入れても本番には配られない。"),
+        ("obj\\Debug\\<TFM>\\Razor",
+            ".cshtml をビルドしたときに生成される C# のコード。Razor は最終的に C# のクラスになる。手で触らない。"),
+        ("wwwroot\\lib",
+            "ライブラリ マネージャー（LibMan）やテンプレートが入れる Bootstrap・jQuery などの外部ライブラリ。libman.json から復元できる。"),
+        ("appsettings.Development.json",
+            "開発用の設定。appsettings.json の内容を上書きする。テンプレートが一緒に作る。"),
+    ];
+
+    /// <summary>Razor の書き方のうち、初心者がつまずきやすいもの。</summary>
+    public static List<string> RazorPitfalls() =>
+    [
+        "@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。",
+        "HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。",
+        "画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。",
+    ];
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Generation\AspNetGuide.cs は「処理の流れ」にあたるソースコードです。 クラス AspNetGuide を 1 つ宣言しています。 役割は「ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。 WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Generation … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetGuide
+　目的: ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。 WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 15 行目 〜 236 行目
+　メンバー: メソッド 12 件、フィールド 1 件
+　　- フィールド WorkloadName（18 行目）… Visual Studio で Web アプリを作るときに必要なワークロード。
+　　- メソッド CreateWebProject（21 行目）… プロジェクト作成のダイアログで選ぶ内容。
+　　- メソッド DescribeAuthentication（47 行目）… 説明用の文字列を返す処理
+　　- メソッド AddRazorPage（53 行目）… Razor ページ（.cshtml と .cshtml.cs の 2 枚 1 組）を追加する。
+　　- メソッド AddPageModel（85 行目）… ページの処理（PageModel）を書く。
+　　- メソッド AddRazorSupportFile（94 行目）… レイアウト・共通設定（_Layout.cshtml など）を追加する。
+　　- メソッド AddController（116 行目）… コントローラーを追加する。
+　　- メソッド AddStaticFile（130 行目）… wwwroot に静的ファイルを置く。
+　　- メソッド Run（144 行目）… 実行して、ブラウザーで確かめる。
+　　- メソッド TrustDevelopmentCertificate（165 行目）… 初回だけ必要になる HTTPS の開発用証明書。
+　　- メソッド CommonWebIssues（172 行目）… Web アプリで実行時によくあるつまずき。
+　　- メソッド GeneratedFiles（216 行目）… Web アプリで自動生成されるもの（obj / bin 以外）。
+　　- メソッド RazorPitfalls（230 行目）… Razor の書き方のうち、初心者がつまずきやすいもの。
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・15 〜 236 行目: クラス AspNetGuide … ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。 WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」で、作成時に認証・HTTPS を選ぶ ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行すると、ウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot に置いたファイルは、ビルドしなくてもそのまま配られる
+・18 行目: フィールド WorkloadName … Visual Studio で Web アプリを作るときに必要なワークロード。
+・21 〜 45 行目: メソッド CreateWebProject … プロジェクト作成のダイアログで選ぶ内容。
+・47 〜 50 行目: メソッド DescribeAuthentication … 説明用の文字列を返す処理
+・53 〜 82 行目: メソッド AddRazorPage … Razor ページ（.cshtml と .cshtml.cs の 2 枚 1 組）を追加する。
+・85 〜 91 行目: メソッド AddPageModel … ページの処理（PageModel）を書く。
+・94 〜 113 行目: メソッド AddRazorSupportFile … レイアウト・共通設定（_Layout.cshtml など）を追加する。
+・116 〜 127 行目: メソッド AddController … コントローラーを追加する。
+・130 〜 141 行目: メソッド AddStaticFile … wwwroot に静的ファイルを置く。
+・144 〜 162 行目: メソッド Run … 実行して、ブラウザーで確かめる。
+・165 〜 169 行目: メソッド TrustDevelopmentCertificate … 初回だけ必要になる HTTPS の開発用証明書。
+・172 〜 213 行目: メソッド CommonWebIssues … Web アプリで実行時によくあるつまずき。
+・216 〜 227 行目: メソッド GeneratedFiles … Web アプリで自動生成されるもの（obj / bin 以外）。
+・230 〜 235 行目: メソッド RazorPitfalls … Razor の書き方のうち、初心者がつまずきやすいもの。
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・LaunchProfileInfo（src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs）
+・VisualStudioGuide（src\SourceTutor.Core\Generation\VisualStudioGuide.cs）
+・AspNetStyle（src\SourceTutor.Core\Models\Enums.cs）
+・ProjectDescriptor（src\SourceTutor.Core\Models\SourceModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetGuide。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 67　src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs を作る
+
+**ねらい**　クラス TutorialBuilder — 手順書のうち、ASP.NET Core（Web アプリ）に関する章。 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ） ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot のファイルはビルドせずそのまま配られる ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。
+
+**対象ファイル**　`src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SourceModels.cs、Enums.cs、LaunchSettingsParser.cs、ScanModels.cs、AspNetGuide.cs、TutorialModels.cs、SqlScriptParser.cs、VisualStudioGuide.cs を使います。
+逆に、このファイルは CodeExplainer.AspNet.cs、TutorialService.cs、AspNetTutorialTests.cs、ExplainerDetailTests.cs、ExporterTests.cs、JavaScriptAnalysisTests.cs ほか 2 件 から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Generation
+ファイル名: TutorialBuilder.AspNet.cs
+行数: 312 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Generation フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に TutorialBuilder.AspNet.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Text;
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Generation;
+
+/// <summary>
+/// 手順書のうち、ASP.NET Core（Web アプリ）に関する章。
+///
+/// 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。
+///   ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ）
+///   ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる
+///   ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる）
+///   ・wwwroot のファイルはビルドせずそのまま配られる
+/// ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。
+/// </summary>
+public sealed partial class TutorialBuilder
+{
+    /// <summary>ASP.NET Core の画面まわりのファイルか。</summary>
+    private static bool IsAspNetFile(SourceFileRecord file) =>
+        file.Role is FileRole.RazorPage or FileRole.RazorPageModel or FileRole.RazorLayout
+            or FileRole.MvcController or FileRole.StaticWebAsset;
+
+    /// <summary>F5 で開く URL などが書かれている launchSettings.json のプロファイル。</summary>
+    private static LaunchProfileInfo? FindLaunchProfile(AnalysisResult analysis)
+    {
+        var file = analysis.Files.FirstOrDefault(f => LaunchSettingsParser.IsLaunchSettings(f.RelativePath));
+        if (file is null)
+        {
+            return null;
+        }
+
+        var profiles = LaunchSettingsParser.Parse(file.Content);
+        return profiles.FirstOrDefault(p => string.Equals(p.CommandName, "Project", StringComparison.OrdinalIgnoreCase))
+               ?? profiles.FirstOrDefault();
+    }
+
+    /// <summary>Web アプリのプロジェクト（無ければ先頭のプロジェクト）。</summary>
+    private static ProjectDescriptor? FindAspNetProject(AnalysisResult analysis) =>
+        analysis.WebProjects.FirstOrDefault() ?? analysis.DotNetProjects.FirstOrDefault();
+
+    /// <summary>.cshtml に対応する .cshtml.cs（処理を書く相方）。</summary>
+    private static SourceFileRecord? FindPageModel(AnalysisResult analysis, SourceFileRecord page) =>
+        page.Role != FileRole.RazorPage
+            ? null
+            : analysis.Files.FirstOrDefault(f =>
+                f.Role == FileRole.RazorPageModel
+                && string.Equals(f.RelativePath, page.RelativePath + ".cs", StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>その .cshtml.cs が、ページと対になっているか（対なら単独では手順に出さない）。</summary>
+    private static bool HasOwningPage(AnalysisResult analysis, SourceFileRecord pageModel) =>
+        pageModel.Role == FileRole.RazorPageModel
+        && pageModel.RelativePath.EndsWith(".cs", StringComparison.OrdinalIgnoreCase)
+        && analysis.Files.Any(f => f.Role == FileRole.RazorPage
+                                   && string.Equals(f.RelativePath,
+                                       pageModel.RelativePath[..^3], StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>ASP.NET のファイルを追加する操作文。</summary>
+    private static List<string> AspNetOperations(AnalysisResult analysis, SourceFileRecord file, string projectName) =>
+        file.Role switch
+        {
+            FileRole.RazorPage => AspNetGuide.AddRazorPage(file, projectName, FindPageModel(analysis, file) is not null),
+            FileRole.RazorPageModel => AspNetGuide.AddPageModel(file, Path.GetFileName(file.RelativePath[..^3])),
+            FileRole.RazorLayout => AspNetGuide.AddRazorSupportFile(file, projectName),
+            FileRole.MvcController => AspNetGuide.AddController(file, projectName),
+            FileRole.StaticWebAsset => AspNetGuide.AddStaticFile(file, projectName),
+            _ => new List<string>(),
+        };
+
+    // =======================================================================
+    // 開発環境（Visual Studio のワークロード）
+    // =======================================================================
+
+    private void AddAspNetEnvironmentStep(TutorialDocument document, AnalysisResult analysis)
+    {
+        var step = AddStep(document, $"[{AspNetGuide.WorkloadName}] のワークロードを入れる", StepKind.Environment);
+        step.Goal = "Web アプリのテンプレートと、ブラウザーでのデバッグを使えるようにする。";
+        step.Body = string.Join(Environment.NewLine,
+            "ASP.NET Core は「Web サーバーの機能を持った .NET のアプリ」です。",
+            "Visual Studio のインストーラーで次のワークロードを入れると、テンプレートと実行環境が一緒に入ります。",
+            string.Empty,
+            $"・{AspNetGuide.WorkloadName}　… ASP.NET Core のプロジェクトテンプレート、Razor エディター、ブラウザー連携",
+            string.Empty,
+            "すでに Visual Studio を入れている場合は、[ツール] > [ツールと機能を取得] から後で追加できます。");
+        step.IdeOperations.Add("Visual Studio Installer を開き、[変更] を押す。");
+        step.IdeOperations.Add($"[ワークロード] タブで [{AspNetGuide.WorkloadName}] にチェックを入れる。");
+        step.IdeOperations.Add("右下の [変更] を押して、インストールが終わるまで待つ。");
+        step.IdeOperations.AddRange(AspNetGuide.TrustDevelopmentCertificate());
+        step.CheckPoints.Add("[新しいプロジェクトの作成] で「ASP.NET Core Web アプリ」が検索できる。");
+        step.Pitfalls.Add("ワークロードを入れずにプロジェクトを開くと、.cshtml の色分けや入力補完が効かない。");
+
+        var framework = analysis.WebProjects.Select(p => p.TargetFramework).FirstOrDefault(f => f is not null);
+        if (framework is not null)
+        {
+            step.CheckPoints.Add($"このアプリは {framework} 向け。ASP.NET Core のランタイムも同じ版が必要（.NET SDK に含まれる）。");
+        }
+    }
+
+    // =======================================================================
+    // 実行（ブラウザーで確かめる）
+    // =======================================================================
+
+    private void BuildAspNetRunChapter(TutorialDocument document, AnalysisResult analysis, bool usesSqlServer)
+    {
+        StartChapter("実行してブラウザーで確かめる");
+
+        var project = FindAspNetProject(analysis);
+        var profile = FindLaunchProfile(analysis);
+        var url = profile?.FirstUrl;
+
+        if (usesSqlServer)
+        {
+            var connection = AddStep(document, "接続文字列を確認する", StepKind.Verify);
+            connection.Goal = "アプリがデータベースを見つけられるようにする。ここを間違えると、最初の画面を開いた時点でエラーになる。";
+            var database = analysis.Files
+                .Where(f => f.Role == FileRole.SqlScript)
+                .Select(f => SqlScriptParser.Parse(f.Content).Databases.FirstOrDefault())
+                .FirstOrDefault(n => n is not null);
+            connection.IdeOperations.AddRange(VisualStudioGuide.CheckConnectionString(database));
+            connection.Body = "Web アプリでは appsettings.json が実行時に読み込まれます。"
+                              + "開発中は appsettings.Development.json の値が優先されるので、両方を確認します。";
+            connection.CheckPoints.Add("appsettings.json の ConnectionStrings が、前の章で作ったデータベースを指している。");
+            connection.Pitfalls.Add("JSON の中の \\ は 2 つ重ねる。Server=.\\\\SQLEXPRESS と書く。");
+        }
+
+        var run = AddStep(document, "実行する（F5）", StepKind.Run);
+        run.Goal = "ブラウザーでアプリを開く。ここまでの手順が正しければ、トップページが表示される。";
+        run.IdeOperations.AddRange(AspNetGuide.Run(project?.Name ?? analysis.ProjectName, profile));
+        run.Body = BuildAspNetRunBody(analysis, profile);
+        run.CheckPoints.Add(url is null
+            ? "ブラウザーが自動で開き、トップページが表示される。"
+            : $"ブラウザーが自動で開き、{url} でトップページが表示される。");
+        run.CheckPoints.Add("Visual Studio の [出力] ウィンドウに「Now listening on: …」と出ている（これが待ち受け開始の合図）。");
+        run.Pitfalls.Add("ブラウザーを閉じてもアプリは動いたまま。必ず Shift+F5 で止める（止めないと次の実行でポートが使用中になる）。");
+
+        var pages = analysis.Files
+            .Where(f => f.Role == FileRole.RazorPage)
+            .OrderBy(f => f.TeachOrder)
+            .ToList();
+        if (pages.Count > 0)
+        {
+            var verify = AddStep(document, $"画面ごとの動作確認（{pages.Count} ページ）", StepKind.Verify);
+            verify.Goal = "作ったページが、想定どおりの URL で開くかを 1 つずつ確かめる。";
+            var body = new StringBuilder();
+            body.AppendLine("ブラウザーのアドレス欄に、次の URL を順に入れて確認します。");
+            body.AppendLine("（Razor Pages の URL は Pages フォルダーからの相対パスで決まります。）");
+            body.AppendLine();
+            foreach (var page in pages.Take(60))
+            {
+                var route = DescribePageUrl(analysis, page, url);
+                body.AppendLine($"・{route}");
+                body.AppendLine($"　　{page.RelativePath}　{page.Summary}");
+            }
+
+            if (pages.Count > 60)
+            {
+                body.AppendLine($"　… ほか {pages.Count - 60} ページ");
+            }
+
+            verify.Body = body.ToString().TrimEnd();
+            verify.CheckPoints.Add("どのページも 404 にならず、画面が表示される。");
+            verify.Pitfalls.Add("404 になるページは、.cshtml の 1 行目に @page が無いか、ファイルの場所が違う。");
+        }
+
+        var issues = AddStep(document, "うまく動かないときの調べ方", StepKind.Troubleshoot);
+        issues.Goal = "Web アプリ特有のつまずきを切り分ける。";
+        var issueBody = new StringBuilder();
+        issueBody.AppendLine("■ まず見る場所");
+        issueBody.AppendLine("　・Visual Studio の [出力] ウィンドウ　… サーバー側のログ（例外はここに出る）");
+        issueBody.AppendLine("　・ブラウザーの F12 > [ネットワーク]　… どの URL が 404 / 500 になっているか");
+        issueBody.AppendLine("　・ブラウザーの F12 > [コンソール]　… JavaScript のエラー");
+        issueBody.AppendLine();
+        foreach (var (symptom, cause, fix) in AspNetGuide.CommonWebIssues(analysis.AspNet))
+        {
+            issueBody.AppendLine($"● {symptom}");
+            issueBody.AppendLine($"　原因: {cause}");
+            issueBody.AppendLine($"　対処: {fix}");
+            issueBody.AppendLine();
+        }
+
+        if (usesSqlServer)
+        {
+            foreach (var (symptom, cause, fix) in VisualStudioGuide.CommonRuntimeIssues(true)
+                         .Where(i => i.Symptom.StartsWith("SqlException", StringComparison.Ordinal)))
+            {
+                issueBody.AppendLine($"● {symptom}");
+                issueBody.AppendLine($"　原因: {cause}");
+                issueBody.AppendLine($"　対処: {fix}");
+                issueBody.AppendLine();
+            }
+        }
+
+        issues.Body = issueBody.ToString().TrimEnd();
+        issues.CheckPoints.Add("例外が出た行は、F9 でブレークポイントを置いて F5 で再実行すると追える。");
+    }
+
+    private static string BuildAspNetRunBody(AnalysisResult analysis, LaunchProfileInfo? profile)
+    {
+        var body = new StringBuilder();
+        body.AppendLine("Web アプリの実行は、WinForms と次の点が違います。");
+        body.AppendLine();
+        body.AppendLine("・F5 を押すと、アプリ自体が「小さな Web サーバー（Kestrel）」として起動し、ブラウザーが開きます。");
+        body.AppendLine("・画面はブラウザーの中に出ます。Visual Studio のウィンドウは出ません。");
+        body.AppendLine("・.cshtml を書き換えて保存すると、ブラウザーを更新するだけで反映されます（ホット リロード）。");
+        body.AppendLine("　C# のコード（.cshtml.cs や Program.cs）を変えたときは、停止して F5 で起動し直すのが確実です。");
+
+        if (profile is not null)
+        {
+            body.AppendLine();
+            body.AppendLine("Properties\\launchSettings.json に、起動のしかたが書かれています。");
+            body.AppendLine($"　・プロファイル名: {profile.Name}");
+            if (profile.ApplicationUrl is not null)
+            {
+                body.AppendLine($"　・待ち受ける URL: {profile.ApplicationUrl}");
+            }
+
+            if (profile.Environment is not null)
+            {
+                body.AppendLine($"　・環境: ASPNETCORE_ENVIRONMENT = {profile.Environment}"
+                                + "（Development のときだけ、詳しいエラー画面が出る）");
+            }
+
+            body.AppendLine($"　・ブラウザーを自動で開く: {(profile.LaunchBrowser ? "はい" : "いいえ")}");
+        }
+
+        var entry = analysis.Files.FirstOrDefault(f =>
+            f.Role == FileRole.EntryPoint && f.FileName.Equals("Program.cs", StringComparison.OrdinalIgnoreCase));
+        if (entry is not null)
+        {
+            body.AppendLine();
+            body.AppendLine($"どのページを最初に開くか、どの機能を有効にするかは {entry.RelativePath} に書かれています。");
+        }
+
+        return body.ToString().TrimEnd();
+    }
+
+    /// <summary>Razor ページのファイル位置から、開く URL を作る。</summary>
+    internal static string DescribePageUrl(AnalysisResult analysis, SourceFileRecord page, string? baseUrl)
+    {
+        var route = analysis.RazorSyntax.TryGetValue(page.RelativePath, out var syntax) ? syntax.PageRoute : null;
+        string path;
+
+        if (!string.IsNullOrWhiteSpace(route) && route!.StartsWith('/'))
+        {
+            path = route;
+        }
+        else
+        {
+            // Pages\Expense\List.cshtml → /Expense/List、Pages\Index.cshtml → /
+            var relative = page.RelativePath.Replace('/', '\\');
+            var index = relative.IndexOf("Pages\\", StringComparison.OrdinalIgnoreCase);
+            var tail = index >= 0 ? relative[(index + 6)..] : Path.GetFileName(relative);
+            tail = tail[..^Path.GetExtension(tail).Length];
+            path = "/" + tail.Replace('\\', '/');
+            if (path.EndsWith("/Index", StringComparison.OrdinalIgnoreCase))
+            {
+                path = path[..^6];
+            }
+
+            if (path.Length == 0)
+            {
+                path = "/";
+            }
+        }
+
+        return baseUrl is null ? path : baseUrl.TrimEnd('/') + path;
+    }
+
+    // =======================================================================
+    // 自動生成されるもの
+    // =======================================================================
+
+    private static void AppendAspNetGeneratedBody(StringBuilder body)
+    {
+        body.AppendLine();
+        body.AppendLine("● Web アプリで一緒に作られるもの");
+        foreach (var (name, reason) in AspNetGuide.GeneratedFiles())
+        {
+            body.AppendLine($"　・{name}　… {reason}");
+        }
+    }
+
+    // =======================================================================
+    // 章の名前（ASP.NET 向け）
+    // =======================================================================
+
+    private static string? DescribeAspNetLayerChapter(CodeLayer layer, AspNetStyle style) => layer switch
+    {
+        CodeLayer.UiForm => style switch
+        {
+            AspNetStyle.RazorPages => "画面（Razor ページ）を作る",
+            AspNetStyle.Mvc => "コントローラーと画面（ビュー）を作る",
+            AspNetStyle.Blazor => "画面（コンポーネント）を作る",
+            AspNetStyle.WebApi or AspNetStyle.MinimalApi => "API（コントローラー）を作る",
+            _ => null,
+        },
+        CodeLayer.UiSupport => "画面の土台（レイアウト・静的ファイル）を作る",
+        CodeLayer.EntryPoint => "起動処理（Program.cs）を作る",
+        _ => null,
+    };
+
+    private static string? DescribeAspNetLayerGoal(CodeLayer layer, AspNetStyle style) => layer switch
+    {
+        CodeLayer.UiForm => style == AspNetStyle.RazorPages
+            ? "ブラウザーで開く画面を作る。1 ページは .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組。"
+            : "ブラウザーからの要求を受け取り、画面や JSON を返す部分を作る。",
+        CodeLayer.UiSupport => "全ページ共通の枠（レイアウト）と、そのまま配られる静的ファイルを用意する。",
+        CodeLayer.EntryPoint => "使う機能の登録（DI）と、要求の通り道（ミドルウェア）を決める。ここが Web アプリの起点になる。",
+        _ => null,
+    };
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs は「処理の流れ」にあたるソースコードです。 クラス TutorialBuilder を 1 つ宣言しています。 役割は「手順書のうち、ASP.NET Core（Web アプリ）に関する章。 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ） ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot のファイルはビルドせずそのまま配られる ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Generation … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス TutorialBuilder
+　目的: 手順書のうち、ASP.NET Core（Web アプリ）に関する章。 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ） ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot のファイルはビルドせずそのまま配られる ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。
+　修飾子: public sealed partial　… どこからでも使える／これ以上継承させない／同じ型を複数ファイルに分けて書いている
+　場所: 17 行目 〜 311 行目
+　メンバー: メソッド 13 件
+　　- メソッド IsAspNetFile（20 行目）… ASP.NET Core の画面まわりのファイルか。
+　　- メソッド FindLaunchProfile（25 行目）… F5 で開く URL などが書かれている launchSettings.json のプロファイル。
+　　- メソッド FindAspNetProject（39 行目）… Web アプリのプロジェクト（無ければ先頭のプロジェクト）。
+　　- メソッド FindPageModel（43 行目）… .cshtml に対応する .cshtml.cs（処理を書く相方）。
+　　- メソッド HasOwningPage（51 行目）… その .cshtml.cs が、ページと対になっているか（対なら単独では手順に出さない）。
+　　- メソッド AspNetOperations（59 行目）… ASP.NET のファイルを追加する操作文。
+　　- メソッド AddAspNetEnvironmentStep（74 行目）… 追加する処理
+　　- メソッド BuildAspNetRunChapter（103 行目）… 組み立てて作る処理
+　　- メソッド BuildAspNetRunBody（197 行目）… 組み立てて作る処理
+　　- メソッド DescribePageUrl（238 行目）… Razor ページのファイル位置から、開く URL を作る。
+　　- メソッド AppendAspNetGeneratedBody（273 行目）… この型が提供する処理
+　　- メソッド DescribeAspNetLayerChapter（287 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeAspNetLayerGoal（302 行目）… 説明用の文字列を返す処理
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・17 〜 311 行目: クラス TutorialBuilder … 手順書のうち、ASP.NET Core（Web アプリ）に関する章。 同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET Core Web アプリ」になる（作成時に認証と HTTPS を選ぶ） ・画面が .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組になる ・実行するとウィンドウではなくブラウザーが開く（URL は launchSettings.json で決まる） ・wwwroot のファイルはビルドせずそのまま配られる ファイルを 1 つずつ作る章の流れ（層ごとに分ける）は、WinForms と同じ。
+・20 〜 22 行目: メソッド IsAspNetFile … ASP.NET Core の画面まわりのファイルか。
+・25 〜 36 行目: メソッド FindLaunchProfile … F5 で開く URL などが書かれている launchSettings.json のプロファイル。
+・39 〜 40 行目: メソッド FindAspNetProject … Web アプリのプロジェクト（無ければ先頭のプロジェクト）。
+・43 〜 48 行目: メソッド FindPageModel … .cshtml に対応する .cshtml.cs（処理を書く相方）。
+・51 〜 56 行目: メソッド HasOwningPage … その .cshtml.cs が、ページと対になっているか（対なら単独では手順に出さない）。
+・59 〜 68 行目: メソッド AspNetOperations … ASP.NET のファイルを追加する操作文。
+・74 〜 97 行目: メソッド AddAspNetEnvironmentStep … 追加する処理
+・103 〜 195 行目: メソッド BuildAspNetRunChapter … 組み立てて作る処理
+・197 〜 235 行目: メソッド BuildAspNetRunBody … 組み立てて作る処理
+・238 〜 267 行目: メソッド DescribePageUrl … Razor ページのファイル位置から、開く URL を作る。
+・273 〜 281 行目: メソッド AppendAspNetGeneratedBody … この型が提供する処理
+・287 〜 300 行目: メソッド DescribeAspNetLayerChapter … 説明用の文字列を返す処理
+・302 〜 310 行目: メソッド DescribeAspNetLayerGoal … 説明用の文字列を返す処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・partial クラス　… 1 つのクラスを複数ファイルに分けて書く仕組み。Windows フォームは手書き部分と自動生成部分を partial で分けている。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・LaunchProfileInfo（src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs）
+・SqlScriptParser（src\SourceTutor.Core\Analysis\SqlScriptParser.cs）
+・AspNetGuide（src\SourceTutor.Core\Generation\AspNetGuide.cs）
+・VisualStudioGuide（src\SourceTutor.Core\Generation\VisualStudioGuide.cs）
+・FileRole（src\SourceTutor.Core\Models\Enums.cs）
+・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
+・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
+・TutorialDocument（src\SourceTutor.Core\Models\TutorialModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: TutorialBuilder。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（TutorialBuilder.AspNet.cs）と型名（TutorialBuilder）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- partial が付いている型は、別のファイルにも続きがある。片方だけ貼ってもビルドは通るが、動作は不完全になる。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 68　src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs を作る
+
+**ねらい**　クラス CodeExplainer — 解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。
+
+**対象ファイル**　`src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った SourceModels.cs、LaunchSettingsParser.cs、Enums.cs、ScanModels.cs、AspNetGuide.cs、RazorParser.cs、TutorialBuilder.AspNet.cs を使います。
+逆に、このファイルは TutorialBuilder.cs、TutorialService.cs、ExplainerDetailTests.cs、ExporterTests.cs、GenerationTests.cs、RepositoryTests.cs ほか 1 件 から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: src\SourceTutor.Core\Generation
+ファイル名: CodeExplainer.AspNet.cs
+行数: 263 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Core の Generation フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に CodeExplainer.AspNet.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using System.Text;
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Core.Generation;
+
+/// <summary>
+/// 解説のうち、ASP.NET Core（Razor）のファイルに関する部分。
+/// Razor は「HTML の中に @ で C# を書く」形なので、
+/// ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。
+/// </summary>
+public sealed partial class CodeExplainer
+{
+    /// <summary>Razor のディレクティブ（@ で始まる指示）の意味。</summary>
+    private static readonly Dictionary<string, string> RazorDirectivePurposes = new(StringComparer.Ordinal)
+    {
+        ["page"] = "このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。",
+        ["model"] = "このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。",
+        ["using"] = "このページの中で使う名前空間。C# の using と同じ。",
+        ["inject"] = "登録済みのサービス（DI）を、このページで受け取る。",
+        ["namespace"] = "生成されるクラスの名前空間。",
+        ["inherits"] = "このページの基底クラス。共通の処理を持たせたいときに使う。",
+        ["implements"] = "実装するインターフェイス（Blazor）。",
+        ["layout"] = "共通の枠（レイアウト）の指定（Blazor）。",
+        ["attribute"] = "生成されるクラスに付ける属性（[Authorize] など）。",
+        ["section"] = "レイアウト側の @RenderSection に差し込むかたまり。",
+        ["functions"] = "このページだけで使うメソッド・プロパティを書くところ。",
+        ["code"] = "コンポーネントの処理を書くところ（Blazor）。",
+        ["addTagHelper"] = "使えるようにするタグヘルパーの指定。ふつうは _ViewImports.cshtml に 1 回だけ書く。",
+        ["removeTagHelper"] = "タグヘルパーを無効にする指定。",
+        ["tagHelperPrefix"] = "タグヘルパーに付ける接頭辞の指定。",
+        ["rendermode"] = "描画のしかた（サーバー / WebAssembly）の指定（Blazor）。",
+        ["typeparam"] = "コンポーネントの型引数（Blazor）。",
+        ["preservewhitespace"] = "空白をそのまま残すかの指定（Blazor）。",
+    };
+
+    /// <summary>よく使うタグヘルパー属性の意味。</summary>
+    private static readonly (string Prefix, string Meaning)[] TagHelperPurposes =
+    [
+        ("asp-page-handler", "押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する"),
+        ("asp-page", "移動先の Razor ページを指定する。URL の組み立ては ASP.NET がやってくれる"),
+        ("asp-route-", "リンクや送信先に付ける値（asp-route-id なら id）"),
+        ("asp-controller", "移動先のコントローラー（MVC）"),
+        ("asp-action", "移動先のアクション（MVC）"),
+        ("asp-for", "モデルのどのプロパティと結び付けるか。入力欄の name / id と検証属性が自動で付く"),
+        ("asp-items", "選択肢（&lt;select&gt;）に並べる一覧"),
+        ("asp-validation-for", "そのプロパティの入力エラーを表示する場所"),
+        ("asp-validation-summary", "入力エラーをまとめて表示する場所"),
+        ("asp-append-version", "ファイルの内容が変わったときだけ、ブラウザーのキャッシュを更新させる"),
+        ("asp-antiforgery", "偽造防止トークンを入れるかどうか"),
+    ];
+
+    /// <summary>launchSettings.json（F5 のときの動かし方）の読み方。</summary>
+    private static void AppendLaunchSettingsExplanation(StringBuilder builder, SourceFileRecord file)
+    {
+        builder.AppendLine("F5（デバッグ実行）で、どの URL で待ち受け、どの環境変数を付け、ブラウザーを開くかを書いたファイルです。");
+        builder.AppendLine("プロジェクトを作ったときに Visual Studio が作ります。"
+                           + "[プロジェクトのプロパティ] > [デバッグ] からも編集できます。");
+        builder.AppendLine("自分の開発機のための設定なので、発行（publish）したものには含まれません。");
+
+        var profiles = LaunchSettingsParser.Parse(file.Content);
+        if (profiles.Count == 0)
+        {
+            return;
+        }
+
+        builder.AppendLine();
+        builder.AppendLine("■ このファイルに書かれている起動のしかた");
+        foreach (var profile in profiles)
+        {
+            builder.AppendLine($"・{profile.Name}");
+            if (profile.ApplicationUrl is not null)
+            {
+                builder.AppendLine($"　　待ち受ける URL: {profile.ApplicationUrl}"
+                                   + "（この番号が使われていると起動に失敗するので、ふさがっていたら別の番号に変える）");
+            }
+
+            if (profile.Environment is not null)
+            {
+                builder.AppendLine($"　　ASPNETCORE_ENVIRONMENT: {profile.Environment}"
+                                   + "（Development のときだけ、例外の詳細が画面に出る）");
+            }
+
+            builder.AppendLine($"　　ブラウザーを自動で開く: {(profile.LaunchBrowser ? "はい" : "いいえ")}");
+        }
+    }
+
+    /// <summary>PageModel / コントローラーの C# に、ASP.NET 特有の読み方を足す。</summary>
+    private static void AppendAspNetNotes(StringBuilder builder, SourceFileRecord file)
+    {
+        switch (file.Role)
+        {
+            case FileRole.RazorPageModel:
+                builder.AppendLine("■ ページの処理（PageModel）の読み方");
+                builder.AppendLine("・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。");
+                builder.AppendLine("・OnPostSave のように名前を足すと、画面側で asp-page-handler=\"Save\" と書いたボタンから呼べます。");
+                builder.AppendLine("・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。");
+                builder.AppendLine("・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。");
+                builder.AppendLine("・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。");
+                builder.AppendLine();
+                break;
+
+            case FileRole.MvcController:
+                builder.AppendLine("■ コントローラーの読み方");
+                builder.AppendLine("・public なメソッド 1 つが「アクション」で、URL の 1 か所に対応します。");
+                builder.AppendLine("・View(...) は画面（.cshtml）を返し、Json(...) / Ok(...) はデータをそのまま返します。");
+                builder.AppendLine("・引数には、URL やフォームから来た値が自動で入ります（モデル バインド）。");
+                builder.AppendLine();
+                break;
+        }
+    }
+
+    private void ExplainRazor(StringBuilder builder, SourceFileRecord file, AnalysisResult analysis)
+    {
+        analysis.RazorSyntax.TryGetValue(file.RelativePath, out var syntax);
+
+        builder.AppendLine("■ このファイルの役割");
+        builder.AppendLine(DescribeRazorPurpose(file, syntax, analysis));
+        builder.AppendLine();
+
+        if (syntax is null)
+        {
+            builder.AppendLine("Razor（.cshtml）は「HTML の中に @ で C# を書く」ファイルです。内容をそのまま貼り付けてください。");
+            return;
+        }
+
+        if (syntax.Directives.Count > 0)
+        {
+            builder.AppendLine("■ 先頭の指示（ディレクティブ）");
+            foreach (var directive in syntax.Directives.GroupBy(d => d.Name).Select(g => g.First()))
+            {
+                var meaning = RazorDirectivePurposes.TryGetValue(directive.Name, out var text)
+                    ? text
+                    : "Razor の指示。";
+                builder.AppendLine($"・@{directive.Name}{(directive.Value.Length > 0 ? " " + directive.Value : string.Empty)}");
+                builder.AppendLine($"　　{meaning}");
+            }
+
+            builder.AppendLine();
+        }
+
+        if (!string.IsNullOrWhiteSpace(syntax.ModelType))
+        {
+            builder.AppendLine("■ 画面が受け取るデータ");
+            builder.AppendLine($"このページは {syntax.ModelType} を受け取り、本文では Model という名前で使います。");
+            var model = analysis.Dependencies
+                .Where(d => string.Equals(d.FromPath, file.RelativePath, StringComparison.OrdinalIgnoreCase))
+                .Select(d => d.ToPath)
+                .FirstOrDefault(p => p is not null && p.EndsWith(".cs", StringComparison.OrdinalIgnoreCase));
+            if (model is not null)
+            {
+                builder.AppendLine($"中身は {model} に書きます（先に作っていなければ、次の手順で作ります）。");
+            }
+
+            builder.AppendLine();
+        }
+
+        if (syntax.Injects.Count > 0)
+        {
+            builder.AppendLine("■ 受け取っているサービス（@inject）");
+            foreach (var inject in syntax.Injects)
+            {
+                builder.AppendLine($"・{inject}");
+            }
+
+            builder.AppendLine("　　Program.cs で登録しておいたものが、ここへ渡されます（登録漏れがあると実行時に例外になります）。");
+            builder.AppendLine();
+        }
+
+        if (syntax.Sections.Count > 0)
+        {
+            builder.AppendLine("■ セクション");
+            foreach (var section in syntax.Sections)
+            {
+                builder.AppendLine($"・@section {section}　… レイアウト側の @RenderSection(\"{section}\", …) の位置に差し込まれます。");
+            }
+
+            builder.AppendLine();
+        }
+
+        var tagHelpers = syntax.TagHelpers.ToList();
+        if (tagHelpers.Count > 0)
+        {
+            builder.AppendLine("■ 使っているタグヘルパー");
+            builder.AppendLine("タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。");
+            foreach (var helper in tagHelpers.Take(12))
+            {
+                builder.AppendLine($"・{helper}　… {DescribeTagHelper(helper)}");
+            }
+
+            if (tagHelpers.Count > 12)
+            {
+                builder.AppendLine($"　… ほか {tagHelpers.Count - 12} 種");
+            }
+
+            builder.AppendLine();
+        }
+
+        if (syntax.HasCodeBlock)
+        {
+            builder.AppendLine("■ 埋め込みの C#");
+            builder.AppendLine("@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。");
+            builder.AppendLine("処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。");
+            builder.AppendLine();
+        }
+
+        builder.AppendLine("■ 書き方のポイント");
+        foreach (var pitfall in AspNetGuide.RazorPitfalls())
+        {
+            builder.AppendLine($"・{pitfall}");
+        }
+    }
+
+    private static string DescribeRazorPurpose(SourceFileRecord file, RazorSyntaxSummary? syntax,
+        AnalysisResult analysis)
+    {
+        if (file.Role == FileRole.RazorLayout)
+        {
+            return file.FileName switch
+            {
+                "_Layout.cshtml" =>
+                    "全ページ共通の枠です。ヘッダー・メニュー・読み込む CSS / JavaScript をここに書き、"
+                    + "各ページの中身は @RenderBody() の位置に差し込まれます。",
+                "_ViewStart.cshtml" =>
+                    "すべてのページの実行前に読まれるファイルです。ふつうは Layout = \"_Layout\"; の 1 行だけを書き、"
+                    + "全ページのレイアウトをまとめて指定します。",
+                "_ViewImports.cshtml" =>
+                    "すべてのページに共通で適用する @using とタグヘルパーの登録を書くファイルです。"
+                    + "ここに書いておくと、各ページで毎回書かなくて済みます。",
+                _ => "直接 URL では開かない、画面の土台になる Razor ファイルです（ファイル名が _ で始まるものは、それ自体をページとして開けません）。",
+            };
+        }
+
+        if (syntax?.IsPage == true)
+        {
+            var url = TutorialBuilder.DescribePageUrl(analysis, file, null);
+            return $"ブラウザーで開く画面です。URL は {url} になります（1 行目の @page があることで、URL から開けるページになります）。";
+        }
+
+        return "画面の一部として、ほかのページから呼び出される Razor ファイルです（部分ビュー・コンポーネント）。";
+    }
+
+    private static string DescribeTagHelper(string helper)
+    {
+        foreach (var (prefix, meaning) in TagHelperPurposes)
+        {
+            if (helper.StartsWith(prefix, StringComparison.Ordinal))
+            {
+                return meaning;
+            }
+        }
+
+        return helper switch
+        {
+            "<partial>" => "別の .cshtml をこの場所に差し込む",
+            "<environment>" => "開発中と本番で、読み込むファイルを切り替える",
+            "<cache>" => "中身を一定時間だけ覚えておいて、再利用する",
+            "<component>" => "Blazor のコンポーネントを埋め込む",
+            _ => "ASP.NET Core が用意しているタグヘルパー",
+        };
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs は「処理の流れ」にあたるソースコードです。 クラス CodeExplainer を 1 つ宣言しています。 役割は「解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Core.Generation … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス CodeExplainer
+　目的: 解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。
+　修飾子: public sealed partial　… どこからでも使える／これ以上継承させない／同じ型を複数ファイルに分けて書いている
+　場所: 12 行目 〜 262 行目
+　メンバー: メソッド 6 件、フィールド 1 件
+　　- フィールド RazorDirectivePurposes（15 行目）… Razor のディレクティブ（@ で始まる指示）の意味。
+　　- メソッド readonly（38 行目）… よく使うタグヘルパー属性の意味。
+　　- メソッド AppendLaunchSettingsExplanation（54 行目）… launchSettings.json（F5 のときの動かし方）の読み方。
+　　- メソッド AppendAspNetNotes（89 行目）… PageModel / コントローラーの C# に、ASP.NET 特有の読み方を足す。
+　　- メソッド ExplainRazor（113 行目）… この型が提供する処理
+　　- メソッド DescribeRazorPurpose（214 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeTagHelper（243 行目）… 説明用の文字列を返す処理
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・12 〜 262 行目: クラス CodeExplainer … 解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。
+・15 〜 35 行目: フィールド RazorDirectivePurposes … Razor のディレクティブ（@ で始まる指示）の意味。
+・38 〜 51 行目: メソッド readonly … よく使うタグヘルパー属性の意味。
+・54 〜 86 行目: メソッド AppendLaunchSettingsExplanation … launchSettings.json（F5 のときの動かし方）の読み方。
+・89 〜 111 行目: メソッド AppendAspNetNotes … PageModel / コントローラーの C# に、ASP.NET 特有の読み方を足す。
+・113 〜 212 行目: メソッド ExplainRazor … この型が提供する処理
+・214 〜 241 行目: メソッド DescribeRazorPurpose … 説明用の文字列を返す処理
+・243 〜 261 行目: メソッド DescribeTagHelper … 説明用の文字列を返す処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・partial クラス　… 1 つのクラスを複数ファイルに分けて書く仕組み。Windows フォームは手書き部分と自動生成部分を partial で分けている。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・LaunchSettingsParser（src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs）
+・RazorSyntaxSummary（src\SourceTutor.Core\Analysis\RazorParser.cs）
+・AspNetGuide（src\SourceTutor.Core\Generation\AspNetGuide.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
+・FileRole（src\SourceTutor.Core\Models\Enums.cs）
+・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
+・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: CodeExplainer。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（CodeExplainer.AspNet.cs）と型名（CodeExplainer）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- partial が付いている型は、別のファイルにも続きがある。片方だけ貼ってもビルドは通るが、動作は不完全になる。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 69　src\SourceTutor.Core\Generation\CodeExplainer.cs を作る
 
 **ねらい**　クラス CodeExplainer — 解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる。
 
 **対象ファイル**　`src\SourceTutor.Core\Generation\CodeExplainer.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った SourceModels.cs、ScanModels.cs、TutorialModels.cs、Enums.cs、SolutionAnalyzer.cs、CSharpParser.cs、FileClassifier.cs、SqlScriptParser.cs を使います。
-逆に、このファイルは TutorialBuilder.cs、TutorialService.cs、ExplainerDetailTests.cs、ExporterTests.cs、GenerationTests.cs、RepositoryTests.cs ほか 1 件 から使われます。
+このファイルは、すでに作った SourceModels.cs、ScanModels.cs、TutorialModels.cs、Enums.cs、SolutionAnalyzer.cs、CSharpParser.cs、FileClassifier.cs、SqlScriptParser.cs、LaunchSettingsParser.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Generation
 ファイル名: CodeExplainer.cs
-行数: 693 行
+行数: 709 行
 
 **Visual Studio での操作**
 
@@ -15317,6 +19664,11 @@ public sealed partial class CodeExplainer
         ("Main", "プログラムの入口。ここから実行が始まる"),
         ("Dispose", "使い終わった資源（接続・ファイルなど）の後片付け"),
         ("OnLoad", "画面が表示される直前に呼ばれる処理"),
+        // ASP.NET Core（Razor Pages）のハンドラー。名前で呼ばれ方が決まる
+        ("OnGet", "この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する"),
+        ("OnPost", "フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する"),
+        ("OnPut", "PUT で呼ばれる処理"),
+        ("OnDelete", "DELETE で呼ばれる処理"),
         ("On", "何かが起きたときに呼ばれる処理（イベントの受け口）"),
         ("Try", "失敗しても例外を投げず、成功したかどうかを bool で返す形"),
         ("Get", "値を取り出す処理"),
@@ -15409,6 +19761,9 @@ public sealed partial class CodeExplainer
             case LanguageKind.Vue:
                 ExplainJavaScript(builder, file, analysis);
                 break;
+            case LanguageKind.Razor:
+                ExplainRazor(builder, file, analysis);
+                break;
             case LanguageKind.Html:
                 ExplainHtml(builder, file, analysis);
                 break;
@@ -15431,6 +19786,8 @@ public sealed partial class CodeExplainer
         builder.AppendLine("■ このファイルの役割");
         builder.AppendLine(DescribeFilePurpose(file, syntax));
         builder.AppendLine();
+
+        AppendAspNetNotes(builder, file);
 
         if (syntax is not null && syntax.Usings.Count > 0)
         {
@@ -15936,6 +20293,12 @@ public sealed partial class CodeExplainer
             builder.AppendLine("接続文字列などの「環境によって変わる値」を、コードから切り離して置くためのファイルです。");
             builder.AppendLine("値を変えるだけで接続先を差し替えられるので、コードを直してビルドし直す必要がありません。");
             builder.AppendLine("プロジェクトのプロパティで「出力ディレクトリにコピー」を設定しないと、実行時に見つからない点に注意してください。");
+            builder.AppendLine("ASP.NET Core では、実行時にこのファイルが自動で読み込まれます"
+                               + "（開発中は appsettings.Development.json の値が優先されます）。");
+        }
+        else if (LaunchSettingsParser.IsLaunchSettings(file.RelativePath))
+        {
+            AppendLaunchSettingsExplanation(builder, file);
         }
         else
         {
@@ -15985,52 +20348,52 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 ● クラス CodeExplainer
 　目的: 解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる。
 　修飾子: public sealed partial　… どこからでも使える／これ以上継承させない／同じ型を複数ファイルに分けて書いている
-　場所: 12 行目 〜 692 行目
+　場所: 12 行目 〜 708 行目
 　メンバー: コンストラクター 1 件、メソッド 17 件、フィールド 2 件
 　　- フィールド NamespacePurposes（15 行目）… using に出てくる名前空間が何を提供するか。
 　　- メソッド readonly（39 行目）… メソッド名の先頭から分かる役割。
-　　- フィールド _glossary（93 行目）… この型が内部で持つ値
-　　- コンストラクター CodeExplainer（95 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- メソッド Explain（101 行目）… 1 ファイル分の解説本文を作る。
-　　- メソッド ExplainCSharp（151 行目）… この型が提供する処理
-　　- メソッド AppendTypeExplanation（232 行目）… この型が提供する処理
-　　- メソッド BuildWalkthrough（290 行目）… 行番号つきの読み進め方（逐条解説の骨格）。
-　　- メソッド DescribeFilePurpose（320 行目）… ファイルの役割を 1〜3 文で述べる。
-　　- メソッド StartsWithWord（352 行目）… 名前が「その語」で始まっているか。語の切れ目（次が大文字か終端）まで見て、 TotalLines を To + talLines と読んでしまうような誤判定を防ぐ。
-　　- メソッド DescribeNamespace（364 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeModifiers（381 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeBaseTypes（410 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeByName（434 行目）… メソッド名などから役割を推測した説明。
-　　- メソッド DetectFeatures（485 行目）… ソース内に出てくる文法・用語を、用語集から選び出す。
-　　- メソッド ExplainSql（509 行目）… この型が提供する処理
-　　- メソッド ExplainProjectFile（583 行目）… この型が提供する処理
-　　- メソッド DescribeMsBuildProperty（630 行目）… 説明用の文字列を返す処理
-　　- メソッド ExplainJson（656 行目）… この型が提供する処理
-　　- メソッド ExplainSolutionFile（676 行目）… この型が提供する処理
+　　- フィールド _glossary（98 行目）… この型が内部で持つ値
+　　- コンストラクター CodeExplainer（100 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド Explain（106 行目）… 1 ファイル分の解説本文を作る。
+　　- メソッド ExplainCSharp（159 行目）… この型が提供する処理
+　　- メソッド AppendTypeExplanation（242 行目）… この型が提供する処理
+　　- メソッド BuildWalkthrough（300 行目）… 行番号つきの読み進め方（逐条解説の骨格）。
+　　- メソッド DescribeFilePurpose（330 行目）… ファイルの役割を 1〜3 文で述べる。
+　　- メソッド StartsWithWord（362 行目）… 名前が「その語」で始まっているか。語の切れ目（次が大文字か終端）まで見て、 TotalLines を To + talLines と読んでしまうような誤判定を防ぐ。
+　　- メソッド DescribeNamespace（374 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeModifiers（391 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeBaseTypes（420 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeByName（444 行目）… メソッド名などから役割を推測した説明。
+　　- メソッド DetectFeatures（495 行目）… ソース内に出てくる文法・用語を、用語集から選び出す。
+　　- メソッド ExplainSql（519 行目）… この型が提供する処理
+　　- メソッド ExplainProjectFile（593 行目）… この型が提供する処理
+　　- メソッド DescribeMsBuildProperty（640 行目）… 説明用の文字列を返す処理
+　　- メソッド ExplainJson（666 行目）… この型が提供する処理
+　　- メソッド ExplainSolutionFile（692 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・12 〜 692 行目: クラス CodeExplainer … 解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる。
+・12 〜 708 行目: クラス CodeExplainer … 解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる。
 ・15 〜 36 行目: フィールド NamespacePurposes … using に出てくる名前空間が何を提供するか。
-・39 〜 91 行目: メソッド readonly … メソッド名の先頭から分かる役割。
-・93 行目: フィールド _glossary … この型が内部で持つ値
-・95 〜 98 行目: コンストラクター CodeExplainer … この型を new したときに 1 回だけ動く初期化処理
-・101 〜 149 行目: メソッド Explain … 1 ファイル分の解説本文を作る。
-・151 〜 230 行目: メソッド ExplainCSharp … この型が提供する処理
-・232 〜 287 行目: メソッド AppendTypeExplanation … この型が提供する処理
-・290 〜 317 行目: メソッド BuildWalkthrough … 行番号つきの読み進め方（逐条解説の骨格）。
-・320 〜 346 行目: メソッド DescribeFilePurpose … ファイルの役割を 1〜3 文で述べる。
-・352 〜 362 行目: メソッド StartsWithWord … 名前が「その語」で始まっているか。語の切れ目（次が大文字か終端）まで見て、 TotalLines を To + talLines と読んでしまうような誤判定を防ぐ。
-・364 〜 379 行目: メソッド DescribeNamespace … 説明用の文字列を返す処理
-・381 〜 408 行目: メソッド DescribeModifiers … 説明用の文字列を返す処理
-・410 〜 431 行目: メソッド DescribeBaseTypes … 説明用の文字列を返す処理
-・434 〜 482 行目: メソッド DescribeByName … メソッド名などから役割を推測した説明。
-・485 〜 507 行目: メソッド DetectFeatures … ソース内に出てくる文法・用語を、用語集から選び出す。
-・509 〜 581 行目: メソッド ExplainSql … この型が提供する処理
-・583 〜 628 行目: メソッド ExplainProjectFile … この型が提供する処理
-・630 〜 654 行目: メソッド DescribeMsBuildProperty … 説明用の文字列を返す処理
-・656 〜 674 行目: メソッド ExplainJson … この型が提供する処理
-・676 〜 691 行目: メソッド ExplainSolutionFile … この型が提供する処理
+・39 〜 96 行目: メソッド readonly … メソッド名の先頭から分かる役割。
+・98 行目: フィールド _glossary … この型が内部で持つ値
+・100 〜 103 行目: コンストラクター CodeExplainer … この型を new したときに 1 回だけ動く初期化処理
+・106 〜 157 行目: メソッド Explain … 1 ファイル分の解説本文を作る。
+・159 〜 240 行目: メソッド ExplainCSharp … この型が提供する処理
+・242 〜 297 行目: メソッド AppendTypeExplanation … この型が提供する処理
+・300 〜 327 行目: メソッド BuildWalkthrough … 行番号つきの読み進め方（逐条解説の骨格）。
+・330 〜 356 行目: メソッド DescribeFilePurpose … ファイルの役割を 1〜3 文で述べる。
+・362 〜 372 行目: メソッド StartsWithWord … 名前が「その語」で始まっているか。語の切れ目（次が大文字か終端）まで見て、 TotalLines を To + talLines と読んでしまうような誤判定を防ぐ。
+・374 〜 389 行目: メソッド DescribeNamespace … 説明用の文字列を返す処理
+・391 〜 418 行目: メソッド DescribeModifiers … 説明用の文字列を返す処理
+・420 〜 441 行目: メソッド DescribeBaseTypes … 説明用の文字列を返す処理
+・444 〜 492 行目: メソッド DescribeByName … メソッド名などから役割を推測した説明。
+・495 〜 517 行目: メソッド DetectFeatures … ソース内に出てくる文法・用語を、用語集から選び出す。
+・519 〜 591 行目: メソッド ExplainSql … この型が提供する処理
+・593 〜 638 行目: メソッド ExplainProjectFile … この型が提供する処理
+・640 〜 664 行目: メソッド DescribeMsBuildProperty … 説明用の文字列を返す処理
+・666 〜 690 行目: メソッド ExplainJson … この型が提供する処理
+・692 〜 707 行目: メソッド ExplainSolutionFile … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -16051,6 +20414,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 ■ このファイルが使っている、自分で作った型
 ・CSharpSyntaxSummary（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
+・LaunchSettingsParser（src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs）
 ・SolutionAnalyzer（src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs）
 ・SqlScriptParser（src\SourceTutor.Core\Analysis\SqlScriptParser.cs）
 ・LanguageKind（src\SourceTutor.Core\Models\Enums.cs）
@@ -16068,11 +20432,11 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 **つまずきやすい点**
 
 - partial が付いている型は、別のファイルにも続きがある。片方だけ貼ってもビルドは通るが、動作は不完全になる。
-- 693 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 709 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 62　src\SourceTutor.Core\Generation\CodeExplainer.JavaScript.cs を作る
+### 手順 70　src\SourceTutor.Core\Generation\CodeExplainer.JavaScript.cs を作る
 
 **ねらい**　クラス CodeExplainer — JavaScript / TypeScript / Vue / HTML / CSS の解説部分。 C# 側と同じ順番（役割 → 読み込み → 公開するもの → 中身 → 書き方）で書く。
 
@@ -16656,7 +21020,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 63　src\SourceTutor.Core\Generation\ItemTemplateResolver.cs を作る
+### 手順 71　src\SourceTutor.Core\Generation\ItemTemplateResolver.cs を作る
 
 **ねらい**　クラス ItemTemplateResolver — 「このファイルは Visual Studio のどの項目テンプレートで追加するか」を決める。 判定表はデータベース（m_item_template）に持ち、合致するものが無いときだけ既定値を使う。
 
@@ -16836,7 +21200,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 64　src\SourceTutor.Core\Generation\NodeGuide.cs を作る
+### 手順 72　src\SourceTutor.Core\Generation\NodeGuide.cs を作る
 
 **ねらい**　クラス NodeGuide — JavaScript（Node.js / npm / Visual Studio Code）の操作を、初心者がそのまま追える文章にする。 C# 側の  と同じ役割で、 「どこを開いて、何と入力して、何を押すか」まで書く。 ブラウザーアプリは Visual Studio のような「画面のデザイナー」を使わず、 ターミナルのコマンドとテキストエディターで作るので、操作の書き方もそれに合わせる。
 
@@ -17359,506 +21723,20 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 65　src\SourceTutor.Core\Generation\VisualStudioGuide.cs を作る
-
-**ねらい**　クラス VisualStudioGuide — Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
-
-**対象ファイル**　`src\SourceTutor.Core\Generation\VisualStudioGuide.cs`
-
-■ なぜ、この順番で作るのか
-このファイルは、すでに作った SourceModels.cs、Enums.cs を使います。
-逆に、このファイルは TutorialBuilder.cs、TutorialBuilder.JavaScript.cs、MainForm.cs、ExplainerDetailTests.cs、GenerationTests.cs から使われます。
-
-■ 追加のしかた
-テンプレート: クラス　（[C#] > [コード] > [クラス]）
-置き場所: src\SourceTutor.Core\Generation
-ファイル名: VisualStudioGuide.cs
-行数: 364 行
-
-**Visual Studio での操作**
-
-1. [ソリューション エクスプローラー] で SourceTutor.Core の Generation フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
-2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
-3. [名前] に VisualStudioGuide.cs と入力して [追加] を押す。
-4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
-5. Ctrl+S で保存する。
-    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
-
-**入力するコード**
-
-```csharp
-using SourceTutor.Core.Analysis;
-using SourceTutor.Core.Models;
-
-namespace SourceTutor.Core.Generation;
-
-/// <summary>
-/// Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。
-/// 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。
-/// 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
-/// </summary>
-public static class VisualStudioGuide
-{
-    public const string ProductName = "Visual Studio Community 2022";
-
-    /// <summary>開発環境の用意。</summary>
-    public static List<string> InstallVisualStudio(bool needsSqlServer, bool needsWindowsForms) =>
-    [
-        "ブラウザーで https://visualstudio.microsoft.com/ja/vs/community/ を開き、[Community 2022 のダウンロード] を押す。",
-        "ダウンロードした VisualStudioSetup.exe を実行する。ユーザーアカウント制御の確認が出たら [はい] を押す。",
-        "[ワークロード] タブが表示されたら、次のワークロードにチェックを入れる。",
-        needsWindowsForms
-            ? "　・.NET デスクトップ開発　（Windows フォームの画面デザイナーが入る。今回いちばん重要）"
-            : "　・.NET デスクトップ開発",
-        needsSqlServer
-            ? "　・データの保存と処理　（SQL Server 関連のツールが入る）"
-            : "　（そのほかのワークロードは今回は不要）",
-        "右下の [インストール] を押す。回線によって 20〜60 分ほどかかる。",
-        "完了したらいったん Windows を再起動する。",
-        "スタートメニューから Visual Studio 2022 を起動し、Microsoft アカウントでサインインする（無償の Community 版はサインインが必要）。",
-    ];
-
-    public static List<string> InstallDotNetSdk(string? targetFramework)
-    {
-        var version = ExtractDotNetVersion(targetFramework);
-        return
-        [
-            $"Visual Studio のインストーラーで [.NET デスクトップ開発] を入れると、対応する .NET SDK も一緒に入る。",
-            $"この手順書のソースは {targetFramework ?? "net8.0"} 向けなので、.NET {version} の SDK が必要。",
-            "スタートメニューから [ターミナル]（または コマンド プロンプト）を開き、dotnet --list-sdks と入力して Enter。",
-            $"一覧に {version}. で始まる行があれば準備完了。無ければ https://dotnet.microsoft.com/ja-jp/download から .NET {version} SDK を入れる。",
-        ];
-    }
-
-    public static List<string> InstallSqlServer() =>
-    [
-        "ブラウザーで https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads を開き、[Express] の [今すぐダウンロード] を押す。",
-        "ダウンロードした SQL2022-SSEI-Expr.exe を実行し、インストールの種類で [基本] を選ぶ。",
-        "ライセンス条項に同意して進めると、既定のインスタンス名 SQLEXPRESS でインストールされる。",
-        "完了画面に出る「インスタンス名」と「接続文字列」をメモしておく（後で接続文字列に使う）。",
-        "続けて [SSMS のインストール] を押し、SQL Server Management Studio（SSMS）も入れる。データベースの中身を目で確認するために使う。",
-        "スタートメニューから SSMS を起動し、サーバー名に .\\SQLEXPRESS、認証に [Windows 認証] を選んで [接続] を押す。左側にツリーが出れば成功。",
-    ];
-
-    /// <summary>ソリューションを新規作成する。</summary>
-    public static List<string> CreateSolution(string solutionName, string? location) =>
-    [
-        $"{ProductName} を起動する。",
-        "スタート画面の右側で [新しいプロジェクトの作成] を押す。",
-        "検索ボックスに「ソリューション」と入力し、一覧から [空のソリューション] を選んで [次へ] を押す。",
-        $"[ソリューション名] に {solutionName} と入力する。",
-        location is null
-            ? "[場所] は分かりやすいフォルダー（例: C:\\work）にする。深い階層や日本語を含むパスは避けると安全。"
-            : $"[場所] に {location} を指定する。",
-        "[作成] を押す。右側の [ソリューション エクスプローラー] に、プロジェクトがまだ 1 つも無いソリューションが表示される。",
-    ];
-
-    /// <summary>プロジェクトを追加する。</summary>
-    public static List<string> CreateProject(ProjectDescriptor project, string solutionName)
-    {
-        var steps = new List<string>
-        {
-            "[ソリューション エクスプローラー] でソリューション名を右クリックし、[追加] > [新しいプロジェクト] を選ぶ。",
-            $"検索ボックスに「{project.TemplateName}」と入力し、言語が [C#] になっている項目を選んで [次へ] を押す。",
-            $"[プロジェクト名] に {project.Name} と入力する。",
-            "[場所] は既定（ソリューションのフォルダー）のままにする。",
-        };
-
-        if (project.TargetFramework is not null)
-        {
-            steps.Add($"[フレームワーク] で {project.TargetFramework} を選ぶ。一覧に無い場合は、その .NET SDK が入っていない。");
-        }
-
-        if (project.IsTestProject)
-        {
-            steps.Add("[テスト フレームワーク] は xUnit のままにする。");
-        }
-
-        steps.Add("[作成] を押す。");
-
-        if (project.UseWindowsForms)
-        {
-            steps.Add("作成直後は Form1.cs が開いた状態になる。この手順書では自分で画面を追加するので、Form1.cs / Form1.Designer.cs / Form1.resx は右クリック > [削除] で消しておく。");
-        }
-
-        if (project.IsTestProject)
-        {
-            steps.Add("作成直後にできる UnitTest1.cs は使わないので、右クリック > [削除] で消しておく。");
-        }
-
-        steps.Add($"[ソリューション エクスプローラー] に {solutionName} の下に {project.Name} が並んだことを確認する。");
-        return steps;
-    }
-
-    /// <summary>NuGet パッケージを入れる。</summary>
-    public static List<string> AddPackage(string projectName, PackageReferenceInfo package) =>
-    [
-        $"[ソリューション エクスプローラー] で {projectName} を右クリックし、[NuGet パッケージの管理] を選ぶ。",
-        "[参照] タブを開き、検索ボックスに " + package.PackageId + " と入力する。",
-        $"作成者が Microsoft などの正しいパッケージを選び、右側の [バージョン] で {package.Version ?? "最新の安定版"} を選ぶ。",
-        "[インストール] を押す。ライセンスの同意画面が出たら [同意する] を押す。",
-        "[出力] ウィンドウに「正常にインストールされました」と出れば完了。",
-        $"（コマンドで入れる場合）ターミナルでプロジェクトのフォルダーへ移動し、dotnet add package {package.PackageId}"
-            + (package.Version is null ? string.Empty : $" --version {package.Version}") + " を実行する。",
-    ];
-
-    /// <summary>プロジェクト参照を追加する。</summary>
-    public static List<string> AddProjectReference(string fromProject, string toProject) =>
-    [
-        $"[ソリューション エクスプローラー] で {fromProject} の下にある [依存関係] を右クリックし、[プロジェクト参照の追加] を選ぶ。",
-        $"[プロジェクト] の一覧で {toProject} にチェックを入れて [OK] を押す。",
-        $"これで {fromProject} から {toProject} の public な型が使えるようになる。",
-        "※ 逆向きにも参照を付けると「循環参照」でビルドできなくなるので、向きを間違えないこと。",
-    ];
-
-    /// <summary>フォルダーを作る。</summary>
-    public static List<string> CreateFolder(string projectName, string folderPath)
-    {
-        var segments = folderPath.Split('\\', StringSplitOptions.RemoveEmptyEntries);
-        var steps = new List<string>();
-        if (segments.Length <= 1)
-        {
-            steps.Add($"[ソリューション エクスプローラー] で {projectName} を右クリックし、[追加] > [新しいフォルダー] を選ぶ。");
-            steps.Add($"名前を {folderPath} に変えて Enter を押す。");
-            return steps;
-        }
-
-        steps.Add($"[ソリューション エクスプローラー] で {projectName} を右クリックし、[追加] > [新しいフォルダー] を選んで {segments[0]} を作る。");
-        for (var i = 1; i < segments.Length; i++)
-        {
-            steps.Add($"作った {segments[i - 1]} フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで {segments[i]} を作る。");
-        }
-
-        return steps;
-    }
-
-    /// <summary>ファイルを追加する。</summary>
-    /// <param name="designerFilesExpected">
-    /// 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、
-    /// フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
-    /// </param>
-    public static List<string> AddFile(SourceFileRecord file, ItemTemplateRule template, string projectName,
-        bool designerFilesExpected = true)
-    {
-        var folder = file.DirectoryPath;
-        var projectRelativeFolder = StripProjectPrefix(folder, projectName);
-        var target = string.IsNullOrEmpty(projectRelativeFolder)
-            ? $"{projectName}（プロジェクト名）"
-            : $"{projectName} の {projectRelativeFolder} フォルダー";
-
-        var steps = new List<string>
-        {
-            $"[ソリューション エクスプローラー] で {target} を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。",
-            $"左の一覧から {template.DialogPath} を選ぶ。",
-            $"[名前] に {file.FileName} と入力して [追加] を押す。",
-        };
-
-        if (file.Role is FileRole.WinFormsForm or FileRole.UserControl)
-        {
-            steps.Add("追加すると、同じ名前の .Designer.cs と .resx も一緒に作られる。これは Visual Studio が自動で作るファイルなので、自分で追加しなくてよい。");
-            steps.Add("デザイナー画面（灰色の四角）が開くので、いったん閉じる。ソリューション エクスプローラーで " + file.FileName + " を右クリックし、[コードの表示]（F7）でコードを開く。");
-            if (!designerFilesExpected)
-            {
-                steps.Add("※ このプロジェクトは画面をデザイナーではなくコードだけで組んでいる（元のソースに .Designer.cs が無い）。"
-                          + $"そのため、一緒に作られた {Path.GetFileNameWithoutExtension(file.FileName)}.Designer.cs と "
-                          + $"{Path.GetFileNameWithoutExtension(file.FileName)}.resx は右クリック > [削除] で消し、"
-                          + "[C#] > [コード] > [クラス] で追加したのと同じ状態にしてよい。");
-            }
-        }
-
-        if (file.Language == LanguageKind.CSharp)
-        {
-            steps.Add("自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。");
-        }
-        else
-        {
-            steps.Add("開いたファイルの中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付ける。");
-        }
-
-        steps.Add("Ctrl+S で保存する。");
-        return steps;
-    }
-
-    /// <summary>ビルドする。</summary>
-    public static List<string> Build() =>
-    [
-        "メニューの [ビルド] > [ソリューションのビルド] を選ぶ（Ctrl+Shift+B）。",
-        "下部の [出力] ウィンドウに「ビルド: 成功 n、失敗 0」と出れば成功。",
-        "失敗した場合は [表示] > [エラー一覧] を開き、いちばん上のエラーをダブルクリックすると該当行へ飛べる。",
-        "エラーは上から 1 件ずつ直す。1 つの打ち間違いが複数のエラーになって見えることが多い。",
-    ];
-
-    /// <summary>実行する。</summary>
-    public static List<string> Run(string startupProjectName) =>
-    [
-        $"[ソリューション エクスプローラー] で {startupProjectName} を右クリックし、[スタートアップ プロジェクトに設定] を選ぶ（プロジェクトが太字になる）。",
-        "F5 を押す（デバッグ付き実行）。ビルドが走ってからアプリが起動する。",
-        "画面が出たら、想定どおりに表示されているかを確認する。",
-        "止めるときはアプリを閉じるか、Visual Studio の赤い ■ [デバッグの停止]（Shift+F5）を押す。",
-        "※ 例外で止まったときは、Visual Studio が該当行を黄色で示す。[ローカル] ウィンドウで変数の中身を確認できる。",
-    ];
-
-    /// <summary>テストを動かす。</summary>
-    public static List<string> RunTests(string testProjectName) =>
-    [
-        "メニューの [テスト] > [テスト エクスプローラー] を開く。",
-        $"{testProjectName} のテストが一覧に出るまで待つ（初回はビルドが走る）。",
-        "上部の [すべて実行]（Ctrl+R, A）を押す。",
-        "緑のチェックが付けば成功、赤い × は失敗。失敗したテストを選ぶと、下に「期待した値」と「実際の値」が出る。",
-        "（コマンドで動かす場合）ターミナルでソリューションのフォルダーへ移動し、dotnet test を実行する。",
-    ];
-
-    /// <summary>SQL スクリプトを実行する。</summary>
-    public static List<string> RunSqlScript(string fileName, string? databaseName) =>
-    [
-        "SSMS（SQL Server Management Studio）を起動し、サーバー名 .\\SQLEXPRESS に Windows 認証で接続する。",
-        $"メニューの [ファイル] > [開く] > [ファイル] から {fileName} を選ぶ。",
-        databaseName is null
-            ? "ツールバーのデータベース選択で master を選ぶ（スクリプトの中で USE 文が切り替える）。"
-            : $"ツールバーのデータベース選択で {databaseName} を選ぶ。スクリプトが CREATE DATABASE から始まる場合は master のままでよい。",
-        "F5（[実行]）を押す。下部の [メッセージ] に「コマンドは正常に完了しました」と出れば成功。",
-        $"（コマンドで実行する場合）ターミナルで sqlcmd -S .\\SQLEXPRESS -E -f 65001 -i {fileName} を実行する。"
-            + " -f 65001 は「ファイルが BOM 無し UTF-8 である」ことを伝える指定で、これが無いと日本語のコメントが化けて構文エラーになる。",
-    ];
-
-    /// <summary>接続文字列の確認。</summary>
-    public static List<string> CheckConnectionString(string? database) =>
-    [
-        "appsettings.json の接続文字列を確認する。",
-        $"Server=.\\SQLEXPRESS は「このパソコンの SQLEXPRESS という名前付きインスタンス」を指す。JSON では \\ を 2 つ重ねて \\\\ と書く。",
-        database is null
-            ? "Database= には接続先のデータベース名を書く。"
-            : $"Database={database} が、前の章で作ったデータベース名と一致しているかを確認する。",
-        "Trusted_Connection=True は「今 Windows にログインしているユーザーで接続する」という指定（パスワード不要）。",
-        "TrustServerCertificate=True / Encrypt=False は、ローカルの開発機で証明書の警告を避けるための指定。",
-    ];
-
-    /// <summary>ビルドエラーの読み方（よくあるもの）。</summary>
-    public static List<(string Message, string Cause, string Fix)> CommonBuildErrors() =>
-    [
-        ("CS0246: 型または名前空間の名前 'Xxx' が見つかりませんでした",
-            "その型をまだ作っていない、using が足りない、またはプロジェクト参照が無い。",
-            "手順の順番どおりに作れているかを確認する。別プロジェクトの型なら [依存関係] > [プロジェクト参照の追加] を確認する。"),
-        ("CS0103: 現在のコンテキストに 'xxx' という名前は存在しません",
-            "変数名・メソッド名の打ち間違い、または宣言した場所の外から使っている。",
-            "赤波線にマウスを当てると候補が出る。Ctrl+. でクイック アクションから修正できる。"),
-        ("CS1002: ; が必要です",
-            "行末のセミコロンが抜けている。",
-            "エラー行のすぐ上の行末を確認する。"),
-        ("CS0116: 名前空間はフィールドやメソッドなどのメンバーを直接含むことはできません",
-            "class の外にメソッドを書いてしまっている（閉じ括弧の数が合っていない）。",
-            "[編集] > [詳細] > [ドキュメントのフォーマット]（Ctrl+K, Ctrl+D）でインデントを整えると、括弧のずれを見つけやすい。"),
-        ("CS0234: 型または名前空間の名前 'Xxx' が名前空間 'Yyy' に存在しません",
-            "NuGet パッケージが入っていない。",
-            "[NuGet パッケージの管理] で該当パッケージが [インストール済み] にあるかを確認する。"),
-        ("CS8618: null 非許容のフィールドには、コンストラクターの終了時に null 以外の値が入っていなければなりません",
-            "Nullable を enable にしているため、初期値の無い参照型が警告される。",
-            "= string.Empty のように初期値を入れる、または型に ? を付ける。"),
-        ("MSB3027 / MSB3021: ファイルをコピーできませんでした",
-            "前回起動したアプリがまだ終了していない。",
-            "実行中のアプリを閉じてからビルドし直す。タスク マネージャーで残っていないかも確認する。"),
-    ];
-
-    /// <summary>実行時によくあるつまずき。</summary>
-    public static List<(string Symptom, string Cause, string Fix)> CommonRuntimeIssues(bool usesSqlServer)
-    {
-        var list = new List<(string, string, string)>
-        {
-            ("起動直後に何も起きずに終わる",
-                "スタートアップ プロジェクトがライブラリになっている。",
-                "実行したいプロジェクトを右クリックし [スタートアップ プロジェクトに設定] を選ぶ。"),
-            ("画面が真っ白／部品が出ない",
-                "デザイナーで部品を置いていない、またはコードで Controls.Add していない。",
-                "該当フォームのコードで部品の追加処理が実行されているかを確認する。"),
-            ("日本語が「?」や文字化けで表示される",
-                "ファイルの文字コードが合っていない。",
-                "[ファイル] > [名前を付けて保存] > [エンコード付きで保存] で「UTF-8（シグネチャ付き）」を選ぶ。"),
-        };
-
-        if (usesSqlServer)
-        {
-            list.Add(("SqlException: サーバーが見つかりませんでした（error: 26 / 40）",
-                "インスタンス名の間違い、または SQL Server サービスが停止している。",
-                "サービス（services.msc）で SQL Server (SQLEXPRESS) が [実行中] かを確認する。接続文字列の Server=.\\SQLEXPRESS を見直す。"));
-            list.Add(("SqlException: データベース \"xxx\" を開けません",
-                "データベースをまだ作っていない、または名前が違う。",
-                "SSMS でデータベースの一覧を確認し、前の章のスクリプトを実行し直す。"));
-            list.Add(("SqlException: ログインに失敗しました",
-                "Windows 認証のユーザーに権限が無い。",
-                "SSMS で [セキュリティ] > [ログイン] に自分の Windows ユーザーがあるか、db_owner になっているかを確認する。"));
-        }
-
-        return list;
-    }
-
-    /// <summary>覚えておくと早いショートカット。</summary>
-    public static List<(string Key, string Meaning)> Shortcuts() =>
-    [
-        ("Ctrl+S", "保存"),
-        ("Ctrl+Shift+B", "ソリューションのビルド"),
-        ("F5", "デバッグ付き実行"),
-        ("Ctrl+F5", "デバッグなし実行（速い）"),
-        ("Shift+F5", "デバッグの停止"),
-        ("F9", "ブレークポイントの設定／解除"),
-        ("F10 / F11", "1 行ずつ実行（F11 はメソッドの中に入る）"),
-        ("Ctrl+Shift+A", "新しい項目の追加"),
-        ("F7 / Shift+F7", "コードの表示 / デザイナーの表示"),
-        ("F12", "定義へ移動"),
-        ("Ctrl+.", "クイック アクション（using の追加、名前の修正など）"),
-        ("Ctrl+K, Ctrl+D", "ドキュメントのフォーマット（インデントを整える）"),
-        ("Ctrl+R, A", "すべてのテストを実行"),
-        ("Ctrl+,", "すべてを検索（ファイル・型・メンバー）"),
-    ];
-
-    internal static string StripProjectPrefix(string folder, string projectName)
-    {
-        if (string.IsNullOrEmpty(folder))
-        {
-            return string.Empty;
-        }
-
-        var segments = folder.Split('\\', StringSplitOptions.RemoveEmptyEntries).ToList();
-        var index = segments.FindIndex(s => string.Equals(s, projectName, StringComparison.OrdinalIgnoreCase));
-        if (index >= 0)
-        {
-            segments = segments.Skip(index + 1).ToList();
-        }
-
-        return string.Join('\\', segments);
-    }
-
-    internal static string ExtractDotNetVersion(string? targetFramework)
-    {
-        if (string.IsNullOrWhiteSpace(targetFramework))
-        {
-            return "8";
-        }
-
-        var text = targetFramework.Split(';')[0].Trim();
-        if (text.StartsWith("net", StringComparison.OrdinalIgnoreCase))
-        {
-            var rest = text[3..];
-            var version = new string(rest.TakeWhile(c => char.IsDigit(c) || c == '.').ToArray()).TrimEnd('.');
-            if (version.Length > 0)
-            {
-                // net10.0 は「.NET 10」と呼ぶので、末尾の .0 は落とす
-                var parts = version.Split('.');
-                return parts.Length > 1 && parts[1] == "0" ? parts[0] : version;
-            }
-        }
-
-        return text;
-    }
-}
-```
-
-**コードの解説**
-
-■ このファイルの役割
-src\SourceTutor.Core\Generation\VisualStudioGuide.cs は「処理の流れ」にあたるソースコードです。 クラス VisualStudioGuide を 1 つ宣言しています。 役割は「Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。」です。
-
-■ 先頭の using（使う道具の宣言）
-ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
-・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
-・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
-
-■ 名前空間
-namespace SourceTutor.Core.Generation … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
-
-■ 宣言している型
-● クラス VisualStudioGuide
-　目的: Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
-　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 11 行目 〜 363 行目
-　メンバー: メソッド 19 件、フィールド 1 件
-　　- フィールド ProductName（13 行目）… この型が内部で持つ値
-　　- メソッド InstallVisualStudio（16 行目）… 開発環境の用意。
-　　- メソッド InstallDotNetSdk（32 行目）… この型が提供する処理
-　　- メソッド InstallSqlServer（44 行目）… この型が提供する処理
-　　- メソッド CreateSolution（55 行目）… ソリューションを新規作成する。
-　　- メソッド CreateProject（68 行目）… プロジェクトを追加する。
-　　- メソッド AddPackage（105 行目）… NuGet パッケージを入れる。
-　　- メソッド AddProjectReference（117 行目）… プロジェクト参照を追加する。
-　　- メソッド CreateFolder（126 行目）… フォルダーを作る。
-　　- メソッド AddFile（151 行目）… ファイルを追加する。 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、 フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
-　　- メソッド Build（194 行目）… ビルドする。
-　　- メソッド Run（203 行目）… 実行する。
-　　- メソッド RunTests（213 行目）… テストを動かす。
-　　- メソッド RunSqlScript（223 行目）… SQL スクリプトを実行する。
-　　- メソッド CheckConnectionString（236 行目）… 接続文字列の確認。
-　　- メソッド CommonBuildErrors（248 行目）… ビルドエラーの読み方（よくあるもの）。
-　　- メソッド CommonRuntimeIssues（274 行目）… 実行時によくあるつまずき。
-　　- メソッド Shortcuts（306 行目）… 覚えておくと早いショートカット。
-　　- メソッド StripProjectPrefix（324 行目）… この型が提供する処理
-　　- メソッド ExtractDotNetVersion（341 行目）… この型が提供する処理
-
-■ 行ごとの読み進め方
-・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
-・11 〜 363 行目: クラス VisualStudioGuide … Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2022（日本語 UI）の表記に合わせている。
-・13 行目: フィールド ProductName … この型が内部で持つ値
-・16 〜 30 行目: メソッド InstallVisualStudio … 開発環境の用意。
-・32 〜 42 行目: メソッド InstallDotNetSdk … この型が提供する処理
-・44 〜 52 行目: メソッド InstallSqlServer … この型が提供する処理
-・55 〜 65 行目: メソッド CreateSolution … ソリューションを新規作成する。
-・68 〜 102 行目: メソッド CreateProject … プロジェクトを追加する。
-・105 〜 114 行目: メソッド AddPackage … NuGet パッケージを入れる。
-・117 〜 123 行目: メソッド AddProjectReference … プロジェクト参照を追加する。
-・126 〜 144 行目: メソッド CreateFolder … フォルダーを作る。
-・151 〜 191 行目: メソッド AddFile … ファイルを追加する。 元のソースに同名の .Designer.cs があるか。無い場合は「画面をコードだけで組んでいる」ので、 フォームテンプレートで追加したあとに付随ファイルを消す案内に切り替える。
-・194 〜 200 行目: メソッド Build … ビルドする。
-・203 〜 210 行目: メソッド Run … 実行する。
-・213 〜 220 行目: メソッド RunTests … テストを動かす。
-・223 〜 233 行目: メソッド RunSqlScript … SQL スクリプトを実行する。
-・236 〜 245 行目: メソッド CheckConnectionString … 接続文字列の確認。
-・248 〜 271 行目: メソッド CommonBuildErrors … ビルドエラーの読み方（よくあるもの）。
-・274 〜 303 行目: メソッド CommonRuntimeIssues … 実行時によくあるつまずき。
-・306 〜 322 行目: メソッド Shortcuts … 覚えておくと早いショートカット。
-・324 〜 339 行目: メソッド StripProjectPrefix … この型が提供する処理
-・341 〜 362 行目: メソッド ExtractDotNetVersion … この型が提供する処理
-
-■ このファイルに出てくる C# の書き方
-・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
-・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
-・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
-・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
-・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
-・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
-・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
-・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
-・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
-・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
-
-■ このファイルが使っている、自分で作った型
-・FileRole（src\SourceTutor.Core\Models\Enums.cs）
-・ProjectDescriptor（src\SourceTutor.Core\Models\SourceModels.cs）
-これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
-
-**確認**
-
-- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: VisualStudioGuide。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
-
-**つまずきやすい点**
-
-- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
-
-
-### 手順 66　src\SourceTutor.Core\Generation\TutorialBuilder.cs を作る
+### 手順 73　src\SourceTutor.Core\Generation\TutorialBuilder.cs を作る
 
 **ねらい**　クラス TutorialBuilder — 解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順に並ぶので、 手順どおりに進めれば「まだ無い型を使う」状態になりにくい。
 
 **対象ファイル**　`src\SourceTutor.Core\Generation\TutorialBuilder.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った ItemTemplateResolver.cs、CodeExplainer.cs、LanguageModels.cs、TutorialModels.cs、ScanModels.cs、Enums.cs、VisualStudioGuide.cs、FileClassifier.cs、NodeGuide.cs、SqlScriptParser.cs、SourceModels.cs、JavaScriptParser.cs、DependencyAnalyzer.cs を使います。
-逆に、このファイルは TutorialService.cs、ExplainerDetailTests.cs、ExporterTests.cs、JavaScriptAnalysisTests.cs、RepositoryTests.cs、TutorialBuilderTests.cs から使われます。
+このファイルは、すでに作った ItemTemplateResolver.cs、CodeExplainer.AspNet.cs、LanguageModels.cs、TutorialModels.cs、ScanModels.cs、Enums.cs、VisualStudioGuide.cs、FileClassifier.cs、NodeGuide.cs、SqlScriptParser.cs、SourceModels.cs、AspNetDocsParser.cs、JavaScriptParser.cs、DependencyAnalyzer.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Generation
 ファイル名: TutorialBuilder.cs
-行数: 1,508 行
+行数: 1,628 行
 
 **Visual Studio での操作**
 
@@ -17875,6 +21753,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 using System.Text;
 using System.Text.Json;
 using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Definitions;
 using SourceTutor.Core.Models;
 
 namespace SourceTutor.Core.Generation;
@@ -17928,7 +21807,9 @@ public sealed partial class TutorialBuilder
                 : opt.Title!,
             Subtitle = analysis.Stack == StackKind.JavaScript
                 ? $"{NodeGuide.EditorName} + Node.js / {analysis.DetectedKind}"
-                : $"{VisualStudioGuide.ProductName} / {analysis.DetectedKind}",
+                : analysis.IsAspNet
+                    ? $"{VisualStudioGuide.ProductName}（{AspNetGuide.WorkloadName}） / {analysis.DetectedKind}"
+                    : $"{VisualStudioGuide.ProductName} / {analysis.DetectedKind}",
             OptionsJson = JsonSerializer.Serialize(opt, new JsonSerializerOptions { WriteIndented = false }),
             GeneratedAt = DateTime.Now,
         };
@@ -18003,7 +21884,15 @@ public sealed partial class TutorialBuilder
         else
         {
             BuildBuildChapter(document, analysis);
-            BuildRunChapter(document, analysis, usesSqlServer);
+            if (analysis.IsAspNet)
+            {
+                BuildAspNetRunChapter(document, analysis, usesSqlServer);
+            }
+            else
+            {
+                BuildRunChapter(document, analysis, usesSqlServer);
+            }
+
             if (opt.IncludeTests)
             {
                 BuildTestChapter(document, analysis);
@@ -18078,7 +21967,8 @@ public sealed partial class TutorialBuilder
 
         var install = AddStep(document, $"{VisualStudioGuide.ProductName} をインストールする", StepKind.Environment);
         install.Goal = "C# を書いてビルドできる環境を用意する。Community 版は個人利用・学習では無償で使える。";
-        install.IdeOperations.AddRange(VisualStudioGuide.InstallVisualStudio(usesSqlServer, needsWindowsForms));
+        install.IdeOperations.AddRange(
+            VisualStudioGuide.InstallVisualStudio(usesSqlServer, needsWindowsForms, analysis.IsAspNet));
         install.CheckPoints.Add("Visual Studio の [ヘルプ] > [Microsoft Visual Studio のバージョン情報] でバージョンが表示される。");
         install.Pitfalls.Add("ワークロードの選択を飛ばすと、C# のプロジェクトテンプレートが出てこない。後から [ツール] > [ツールと機能を取得] で追加できる。");
         if (needsWindowsForms)
@@ -18092,6 +21982,11 @@ public sealed partial class TutorialBuilder
         sdk.IdeOperations.AddRange(VisualStudioGuide.InstallDotNetSdk(framework));
         sdk.CheckPoints.Add("dotnet --list-sdks の出力に、必要なバージョンが含まれている。");
         sdk.Pitfalls.Add("SDK のバージョンが足りないと、プロジェクト作成画面の [フレームワーク] に目的のバージョンが出てこない。");
+
+        if (analysis.IsAspNet)
+        {
+            AddAspNetEnvironmentStep(document, analysis);
+        }
 
         if (usesSqlServer)
         {
@@ -18354,15 +22249,17 @@ public sealed partial class TutorialBuilder
     {
         var targets = analysis.Files
             .Where(f => IsCodeStepTarget(f, options))
+            // .cshtml.cs は対になる .cshtml の直後に出すので、ここでは並べない
+            .Where(f => !HasOwningPage(analysis, f))
             .OrderBy(f => f.TeachOrder)
             .ToList();
 
         foreach (var layerGroup in targets.GroupBy(f => f.Layer).OrderBy(g => (int)g.Key))
         {
-            StartChapter($"{DescribeLayerChapter(layerGroup.Key, analysis.Stack, HasBrowserSide(analysis))}");
+            StartChapter($"{DescribeLayerChapter(layerGroup.Key, analysis.Stack, HasBrowserSide(analysis), analysis.AspNet)}");
 
             var intro = AddStep(document, $"この章で作るファイル（{layerGroup.Count()} 件）", StepKind.Overview);
-            intro.Goal = DescribeLayerGoal(layerGroup.Key, analysis.Stack, HasBrowserSide(analysis));
+            intro.Goal = DescribeLayerGoal(layerGroup.Key, analysis.Stack, HasBrowserSide(analysis), analysis.AspNet);
             var body = new StringBuilder();
             foreach (var file in layerGroup)
             {
@@ -18381,6 +22278,13 @@ public sealed partial class TutorialBuilder
                 foreach (var companion in companions)
                 {
                     AddGeneratedCompanionStep(document, analysis, options, companion, file);
+                }
+
+                // Razor ページは .cshtml と .cshtml.cs の 2 枚 1 組。続けて処理側も書く
+                var pageModel = FindPageModel(analysis, file);
+                if (pageModel is not null && IsCodeStepTarget(pageModel, options))
+                {
+                    AddFileStep(document, analysis, options, pageModel);
                 }
             }
         }
@@ -18401,7 +22305,9 @@ public sealed partial class TutorialBuilder
             : TutorialStep.DefaultOperationsTitle;
         step.IdeOperations.AddRange(IsJsFile(file)
             ? NodeGuide.AddFile(file)
-            : VisualStudioGuide.AddFile(file, template, owner, hasDesignerCompanion));
+            : IsAspNetFile(file)
+                ? AspNetOperations(analysis, file, owner)
+                : VisualStudioGuide.AddFile(file, template, owner, hasDesignerCompanion));
         if (!string.IsNullOrWhiteSpace(template.Remarks))
         {
             step.IdeOperations.Add($"※ {template.Remarks}");
@@ -18525,12 +22431,22 @@ public sealed partial class TutorialBuilder
             body.AppendLine("　この 2 つは「自動生成」ですが、obj の中とは違って ソース管理に含めるファイル です（消えると画面が失われる）。");
         }
 
+        if (analysis.IsAspNet)
+        {
+            AppendAspNetGeneratedBody(body);
+        }
+
         body.AppendLine();
         body.AppendLine("● ソリューション／プロジェクトのファイル");
         body.AppendLine("　・.sln、.csproj　… 最初の作成時に生成され、以後もプロジェクト追加や NuGet 追加の操作で自動更新される。");
         body.AppendLine("　・.vs フォルダー　… Visual Studio が使う作業用データ（開いていたファイルなど）。ソース管理には入れない。");
         step.Body = body.ToString().TrimEnd();
         step.CheckPoints.Add("ビルド後に obj と bin フォルダーができている。");
+        if (analysis.IsAspNet)
+        {
+            step.CheckPoints.Add("Properties\\launchSettings.json に、F5 で開く URL が書かれている。");
+            step.Pitfalls.Add("launchSettings.json は開発機ごとの設定。発行（publish）したものには含まれないので、本番のポートは別途決める。");
+        }
         step.Pitfalls.Add("obj / bin / .vs は Git などのソース管理に入れない（.gitignore に書く）。入れると容量が膨らみ、環境ごとの差分で衝突する。");
         step.Pitfalls.Add("挙動が怪しいときは obj と bin を削除してからビルドし直すと直ることがある（[ビルド] > [ソリューションのクリーン]）。");
 
@@ -18746,7 +22662,9 @@ public sealed partial class TutorialBuilder
             return;
         }
 
-        var languageName = analysis.Stack == StackKind.JavaScript ? "JavaScript" : "C#";
+        var languageName = analysis.Stack == StackKind.JavaScript
+            ? "JavaScript"
+            : analysis.IsAspNet ? "C# / ASP.NET Core" : "C#";
         var step = AddStep(document, $"このソースで使っている {languageName} のキーワード・API（{used.Count} 語）",
             StepKind.Glossary);
         step.Goal = "コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。";
@@ -18754,7 +22672,9 @@ public sealed partial class TutorialBuilder
         var builder = new StringBuilder();
         builder.AppendLine(analysis.Stack == StackKind.JavaScript
             ? "分類は MDN・Node.js・React・Vue の公式ドキュメントに従っています。"
-            : "分類は Microsoft 公式の「C# のキーワード」に従っています。");
+            : analysis.IsAspNet
+                ? "分類は Microsoft 公式の「C# のキーワード」と「ASP.NET Core ドキュメント」に従っています。"
+                : "分類は Microsoft 公式の「C# のキーワード」に従っています。");
         builder.AppendLine("予約語は識別子に使えません。文脈キーワードは決まった場所でだけ特別な意味になり、"
                            + "それ以外の場所では変数名などに使えます。");
         builder.AppendLine();
@@ -18786,6 +22706,11 @@ public sealed partial class TutorialBuilder
         if (analysis.Stack is StackKind.DotNet or StackKind.Mixed)
         {
             techs.Add(DefinitionTech.CSharp);
+
+            if (analysis.IsAspNet)
+            {
+                techs.Add(DefinitionTech.AspNet);
+            }
         }
 
         if (analysis.Stack is StackKind.JavaScript or StackKind.Mixed)
@@ -18867,6 +22792,23 @@ public sealed partial class TutorialBuilder
                    || importedPackages.Contains(StripModulePrefix(keyword.Keyword));
         }
 
+        // ASP.NET Core は書き方がふつうの識別子と違うので、別に突き合わせる
+        if (keyword.Tech == DefinitionTech.AspNet)
+        {
+            return keyword.Category switch
+            {
+                // @page などのディレクティブは、そのままの綴りで .cshtml に出てくる
+                KeywordCategory.Directive => tokens.Contains(keyword.Keyword),
+                // タグヘルパーは「<form> に asp- 属性が付いている」形で使う
+                KeywordCategory.TagHelper => tokens.Contains("<" + AspNetDocsParser.TargetTagOf(keyword.Keyword) + ">"),
+                // ミドルウェアは Program.cs の UseXxx / AddXxx で呼ばれる
+                KeywordCategory.Middleware => tokens.Contains("Use" + keyword.Keyword.Replace(" ", string.Empty))
+                                              || tokens.Contains("Add" + keyword.Keyword.Replace(" ", string.Empty))
+                                              || tokens.Contains("Map" + keyword.Keyword.Replace(" ", string.Empty)),
+                _ => tokens.Contains(keyword.Keyword),
+            };
+        }
+
         return tokens.Contains(keyword.Keyword) || tokens.Contains(StripModulePrefix(keyword.Keyword));
     }
 
@@ -18874,6 +22816,30 @@ public sealed partial class TutorialBuilder
     private static HashSet<string> CollectIdentifiers(AnalysisResult analysis)
     {
         var tokens = new HashSet<string>(StringComparer.Ordinal);
+
+        // Razor（.cshtml）は @page などの指示と、asp- 属性の付いたタグを拾う
+        foreach (var (path, razor) in analysis.RazorSyntax)
+        {
+            foreach (var directive in razor.Directives)
+            {
+                tokens.Add("@" + directive.Name);
+            }
+
+            foreach (var helper in razor.TagHelpers)
+            {
+                tokens.Add(helper);
+            }
+
+            var file = analysis.FindByPath(path);
+            if (file?.Content is { Length: > 0 } content && razor.TagHelpers.Any(t => t.StartsWith("asp-", StringComparison.Ordinal)))
+            {
+                foreach (var match in HtmlTagRegex.Matches(content).Cast<System.Text.RegularExpressions.Match>())
+                {
+                    tokens.Add("<" + match.Groups[1].Value.ToLowerInvariant() + ">");
+                }
+            }
+        }
+
         foreach (var file in analysis.Files.Where(f =>
                      f.Language == LanguageKind.CSharp || JavaScriptParser.IsJavaScriptFamily(f.Language)))
         {
@@ -18906,6 +22872,10 @@ public sealed partial class TutorialBuilder
 
     private static readonly System.Text.RegularExpressions.Regex IdentifierRegex =
         new(@"[A-Za-z_][A-Za-z0-9_]*", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+    /// <summary>Razor の中の HTML タグ名（タグヘルパーを使っているかの判定に使う）。</summary>
+    private static readonly System.Text.RegularExpressions.Regex HtmlTagRegex =
+        new(@"<([a-zA-Z][a-zA-Z0-9-]*)", System.Text.RegularExpressions.RegexOptions.Compiled);
 
     // =======================================================================
     // 部品
@@ -19076,6 +23046,16 @@ public sealed partial class TutorialBuilder
             .Select(f => f!)
             .ToList();
 
+        // .cshtml と .cshtml.cs は 2 枚 1 組で、必ずこの順に並べて作る。
+        // 依存の向きは「.cshtml → PageModel」だが、手順としては .cshtml が先なので、別の文にする
+        var pageModel = FindPageModel(analysis, file);
+        if (pageModel is not null)
+        {
+            dependencies.RemoveAll(f => ReferenceEquals(f, pageModel));
+            builder.AppendLine($"このファイルは見た目（HTML）です。処理を書く {pageModel.FileName} は、"
+                               + "同時に作られるので、次の手順で続けて書きます。");
+        }
+
         var already = dependencies.Where(f => f.TeachOrder < file.TeachOrder).ToList();
         var later = dependencies.Where(f => f.TeachOrder > file.TeachOrder).ToList();
 
@@ -19089,7 +23069,7 @@ public sealed partial class TutorialBuilder
             builder.AppendLine($"まだ作っていない {string.Join("、", later.Select(f => f.FileName).Distinct())} も使うため、ここではビルドが通りません（後の手順で解消します）。");
         }
 
-        if (already.Count == 0 && later.Count == 0)
+        if (already.Count == 0 && later.Count == 0 && pageModel is null)
         {
             builder.AppendLine("このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。");
         }
@@ -19296,8 +23276,17 @@ public sealed partial class TutorialBuilder
             ?.OwningProject;
 
     private static string DescribeLayerChapter(CodeLayer layer, StackKind stack = StackKind.DotNet,
-        bool hasBrowserSide = true)
+        bool hasBrowserSide = true, AspNetStyle aspNet = AspNetStyle.None)
     {
+        if (aspNet != AspNetStyle.None && stack != StackKind.JavaScript)
+        {
+            var aspNetTitle = DescribeAspNetLayerChapter(layer, aspNet);
+            if (aspNetTitle is not null)
+            {
+                return aspNetTitle;
+            }
+        }
+
         if (stack == StackKind.JavaScript)
         {
             switch (layer)
@@ -19337,8 +23326,17 @@ public sealed partial class TutorialBuilder
     };
 
     private static string DescribeLayerGoal(CodeLayer layer, StackKind stack = StackKind.DotNet,
-        bool hasBrowserSide = true)
+        bool hasBrowserSide = true, AspNetStyle aspNet = AspNetStyle.None)
     {
+        if (aspNet != AspNetStyle.None && stack != StackKind.JavaScript)
+        {
+            var aspNetGoal = DescribeAspNetLayerGoal(layer, aspNet);
+            if (aspNetGoal is not null)
+            {
+                return aspNetGoal;
+            }
+        }
+
         if (stack == StackKind.JavaScript && layer == CodeLayer.EntryPoint && !hasBrowserSide)
         {
             return "サーバーの入口を書く。ここでポートを開き、作ったルートをまとめて登録する。";
@@ -19391,6 +23389,7 @@ src\SourceTutor.Core\Generation\TutorialBuilder.cs は「処理の流れ」に�
 ・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
 ・using System.Text.Json;　… JSON の読み書き
 ・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Definitions;　… このソリューションの中の Definitions 関連の型
 ・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
 
 ■ 名前空間
@@ -19400,124 +23399,127 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 ● クラス TutorialBuilder
 　目的: 解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順に並ぶので、 手順どおりに進めれば「まだ無い型を使う」状態になりにくい。
 　修飾子: public sealed partial　… どこからでも使える／これ以上継承させない／同じ型を複数ファイルに分けて書いている
-　場所: 14 行目 〜 1507 行目
-　メンバー: コンストラクター 1 件、メソッド 43 件、フィールド 9 件
-　　- フィールド _templates（16 行目）… この型が内部で持つ値
-　　- フィールド _explainer（17 行目）… この型が内部で持つ値
-　　- フィールド _languageKeywords（20 行目）… Microsoft 公式から取り込んだ C# のキーワード（⑦ 定義の更新で取得する）。
-　　- フィールド _chapterNo（22 行目）… この型が内部で持つ値
-　　- フィールド _chapterTitle（23 行目）… この型が内部で持つ値
-　　- フィールド _stepNo（24 行目）… この型が内部で持つ値
-　　- フィールド _operationsTitle（27 行目）… この手順書の既定の操作欄見出し（スタックで変わる）。
-　　- コンストラクター TutorialBuilder（29 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- メソッド Build（37 行目）… 組み立てて作る処理
-　　- メソッド BuildOverviewChapter（161 行目）… 組み立てて作る処理
-　　- メソッド BuildEnvironmentChapter（200 行目）… 組み立てて作る処理
-　　- メソッド BuildSolutionChapter（233 行目）… 組み立てて作る処理
-　　- メソッド BuildFolderChapter（353 行目）… 組み立てて作る処理
-　　- メソッド BuildDatabaseChapter（425 行目）… 組み立てて作る処理
-　　- メソッド BuildSourceChapters（479 行目）… 組み立てて作る処理
-　　- メソッド AddFileStep（515 行目）… 追加する処理
-　　- メソッド AddGeneratedCompanionStep（583 行目）… 追加する処理
-　　- メソッド BuildGeneratedFileChapter（611 行目）… 組み立てて作る処理
-　　- メソッド AppendFoundGeneratedFiles（667 行目）… 読み込んだソースの中に実際に入っていた生成物を一覧にする。
-　　- メソッド BuildBuildChapter（691 行目）… 組み立てて作る処理
-　　- メソッド BuildRunChapter（726 行目）… 組み立てて作る処理
-　　- メソッド BuildTestChapter（788 行目）… 組み立てて作る処理
-　　- メソッド BuildGlossaryChapter（811 行目）… 組み立てて作る処理
-　　- メソッド AddUsedKeywordStep（851 行目）… ソースで実際に使われている C# のキーワードを、Microsoft 公式の分類つきで並べる。 分類と説明ページの URL は「⑦ 定義の更新」で公式から取り込んだものを使うので、 言語に語が増えたら、この一覧にも自動で反映される。
-　　- メソッド TechsFor（908 行目）… この手順書で対象にする技術区分。 C# のソースなら C# の定義、JavaScript のソースなら JavaScript と、使っているフレームワークの定義を見る。
-　　- メソッド NormalizeKeywordForSearch（941 行目）… 定義に載っている書き方を、ソース中の綴りに合わせる。 「node:fs」→「fs」、Vue や React の「ref()」→「ref」。 公式の一覧は呼び出しの形で書かれているが、ソースに出てくるのは名前だけのため。
-　　- メソッド DescribeKeywordGroup（944 行目）… 用語集の小見出し。「Vue の API」のように、英字の分類名の前には空白を入れる。
-　　- メソッド StripModulePrefix（951 行目）… この型が提供する処理
-　　- メソッド CollectImportedPackages（958 行目）… import / require で実際に読み込んでいるパッケージ名。
-　　- メソッド IsActuallyUsed（982 行目）… その語を用語集に載せるか。 組み込みモジュールは「実際に import しているか」で判断する （path や fs は、ふつうの変数名としても出てくるため）。 使われなくなった古い予約語（ECMAScript 1〜3）は、名前が一致しても載せない。
-　　- メソッド CollectIdentifiers（1000 行目）… ソースに出てくる識別子（＝キーワード候補）を集める。
-　　- フィールド DirectiveRegex（1030 行目）… Vue のディレクティブ（v-if / v-for …）と、組み込みコンポーネント（&lt;Teleport&gt;）。
-　　- フィールド IdentifierRegex（1033 行目）… この型が内部で持つ値
-　　- メソッド StartChapter（1040 行目）… 開始する処理
-　　- メソッド AddStep（1046 行目）… 追加する処理
-　　- メソッド BuildOverviewBody（1064 行目）… 組み立てて作る処理
-　　- メソッド BuildFlowBody（1119 行目）… 組み立てて作る処理
-　　- メソッド BuildProjectBody（1135 行目）… 組み立てて作る処理
-　　- メソッド DescribeProjectPurpose（1165 行目）… 説明用の文字列を返す処理
-　　- メソッド BuildFileBody（1192 行目）… 組み立てて作る処理
-　　- メソッド BuildPitfalls（1254 行目）… 組み立てて作る処理
-　　- メソッド BuildExpectedNamespace（1320 行目）… フォルダー構成から、Visual Studio が既定で付ける名前空間を推測する。
-　　- メソッド FindUnmetDependencies（1340 行目）… この手順の時点でまだ作られていない依存先の型名。
-　　- メソッド FindCompanions（1352 行目）… フォームに付いてくる Designer / resx を探す。
-　　- メソッド IsCodeStepTarget（1371 行目）… 手順として「作る」対象になるファイルか。
-　　- メソッド OrderProjects（1404 行目）… 参照される側を先にしたプロジェクトの並び。
-　　- メソッド FindOwningProject（1419 行目）… 条件に合うものを探す処理
-　　- メソッド DescribeLayerChapter（1424 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeLayerChapterCore（1448 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeLayerGoal（1465 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeLayerGoalCore（1476 行目）… 説明用の文字列を返す処理
-　　- メソッド DescribeDepth（1491 行目）… 説明用の文字列を返す処理
-　　- メソッド CategoryOrder（1498 行目）… この型が提供する処理
+　場所: 15 行目 〜 1627 行目
+　メンバー: コンストラクター 1 件、メソッド 43 件、フィールド 10 件
+　　- フィールド _templates（17 行目）… この型が内部で持つ値
+　　- フィールド _explainer（18 行目）… この型が内部で持つ値
+　　- フィールド _languageKeywords（21 行目）… Microsoft 公式から取り込んだ C# のキーワード（⑦ 定義の更新で取得する）。
+　　- フィールド _chapterNo（23 行目）… この型が内部で持つ値
+　　- フィールド _chapterTitle（24 行目）… この型が内部で持つ値
+　　- フィールド _stepNo（25 行目）… この型が内部で持つ値
+　　- フィールド _operationsTitle（28 行目）… この手順書の既定の操作欄見出し（スタックで変わる）。
+　　- コンストラクター TutorialBuilder（30 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド Build（38 行目）… 組み立てて作る処理
+　　- メソッド BuildOverviewChapter（172 行目）… 組み立てて作る処理
+　　- メソッド BuildEnvironmentChapter（211 行目）… 組み立てて作る処理
+　　- メソッド BuildSolutionChapter（250 行目）… 組み立てて作る処理
+　　- メソッド BuildFolderChapter（370 行目）… 組み立てて作る処理
+　　- メソッド BuildDatabaseChapter（442 行目）… 組み立てて作る処理
+　　- メソッド BuildSourceChapters（496 行目）… 組み立てて作る処理
+　　- メソッド AddFileStep（541 行目）… 追加する処理
+　　- メソッド AddGeneratedCompanionStep（611 行目）… 追加する処理
+　　- メソッド BuildGeneratedFileChapter（639 行目）… 組み立てて作る処理
+　　- メソッド AppendFoundGeneratedFiles（705 行目）… 読み込んだソースの中に実際に入っていた生成物を一覧にする。
+　　- メソッド BuildBuildChapter（729 行目）… 組み立てて作る処理
+　　- メソッド BuildRunChapter（764 行目）… 組み立てて作る処理
+　　- メソッド BuildTestChapter（826 行目）… 組み立てて作る処理
+　　- メソッド BuildGlossaryChapter（849 行目）… 組み立てて作る処理
+　　- メソッド AddUsedKeywordStep（889 行目）… ソースで実際に使われている C# のキーワードを、Microsoft 公式の分類つきで並べる。 分類と説明ページの URL は「⑦ 定義の更新」で公式から取り込んだものを使うので、 言語に語が増えたら、この一覧にも自動で反映される。
+　　- メソッド TechsFor（950 行目）… この手順書で対象にする技術区分。 C# のソースなら C# の定義、JavaScript のソースなら JavaScript と、使っているフレームワークの定義を見る。
+　　- メソッド NormalizeKeywordForSearch（988 行目）… 定義に載っている書き方を、ソース中の綴りに合わせる。 「node:fs」→「fs」、Vue や React の「ref()」→「ref」。 公式の一覧は呼び出しの形で書かれているが、ソースに出てくるのは名前だけのため。
+　　- メソッド DescribeKeywordGroup（991 行目）… 用語集の小見出し。「Vue の API」のように、英字の分類名の前には空白を入れる。
+　　- メソッド StripModulePrefix（998 行目）… この型が提供する処理
+　　- メソッド CollectImportedPackages（1005 行目）… import / require で実際に読み込んでいるパッケージ名。
+　　- メソッド IsActuallyUsed（1029 行目）… その語を用語集に載せるか。 組み込みモジュールは「実際に import しているか」で判断する （path や fs は、ふつうの変数名としても出てくるため）。 使われなくなった古い予約語（ECMAScript 1〜3）は、名前が一致しても載せない。
+　　- メソッド CollectIdentifiers（1064 行目）… ソースに出てくる識別子（＝キーワード候補）を集める。
+　　- フィールド DirectiveRegex（1118 行目）… Vue のディレクティブ（v-if / v-for …）と、組み込みコンポーネント（&lt;Teleport&gt;）。
+　　- フィールド IdentifierRegex（1121 行目）… この型が内部で持つ値
+　　- フィールド HtmlTagRegex（1125 行目）… Razor の中の HTML タグ名（タグヘルパーを使っているかの判定に使う）。
+　　- メソッド StartChapter（1132 行目）… 開始する処理
+　　- メソッド AddStep（1138 行目）… 追加する処理
+　　- メソッド BuildOverviewBody（1156 行目）… 組み立てて作る処理
+　　- メソッド BuildFlowBody（1211 行目）… 組み立てて作る処理
+　　- メソッド BuildProjectBody（1227 行目）… 組み立てて作る処理
+　　- メソッド DescribeProjectPurpose（1257 行目）… 説明用の文字列を返す処理
+　　- メソッド BuildFileBody（1284 行目）… 組み立てて作る処理
+　　- メソッド BuildPitfalls（1356 行目）… 組み立てて作る処理
+　　- メソッド BuildExpectedNamespace（1422 行目）… フォルダー構成から、Visual Studio が既定で付ける名前空間を推測する。
+　　- メソッド FindUnmetDependencies（1442 行目）… この手順の時点でまだ作られていない依存先の型名。
+　　- メソッド FindCompanions（1454 行目）… フォームに付いてくる Designer / resx を探す。
+　　- メソッド IsCodeStepTarget（1473 行目）… 手順として「作る」対象になるファイルか。
+　　- メソッド OrderProjects（1506 行目）… 参照される側を先にしたプロジェクトの並び。
+　　- メソッド FindOwningProject（1521 行目）… 条件に合うものを探す処理
+　　- メソッド DescribeLayerChapter（1526 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeLayerChapterCore（1559 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeLayerGoal（1576 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeLayerGoalCore（1596 行目）… 説明用の文字列を返す処理
+　　- メソッド DescribeDepth（1611 行目）… 説明用の文字列を返す処理
+　　- メソッド CategoryOrder（1618 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
-・1 〜 4 行目あたり: using の並び。使う道具を宣言している部分です。
-・14 〜 1507 行目: クラス TutorialBuilder … 解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順に並ぶので、 手順どおりに進めれば「まだ無い型を使う」状態になりにくい。
-・16 行目: フィールド _templates … この型が内部で持つ値
-・17 行目: フィールド _explainer … この型が内部で持つ値
-・20 行目: フィールド _languageKeywords … Microsoft 公式から取り込んだ C# のキーワード（⑦ 定義の更新で取得する）。
-・22 行目: フィールド _chapterNo … この型が内部で持つ値
-・23 行目: フィールド _chapterTitle … この型が内部で持つ値
-・24 行目: フィールド _stepNo … この型が内部で持つ値
-・27 行目: フィールド _operationsTitle … この手順書の既定の操作欄見出し（スタックで変わる）。
-・29 〜 35 行目: コンストラクター TutorialBuilder … この型を new したときに 1 回だけ動く初期化処理
-・37 〜 155 行目: メソッド Build … 組み立てて作る処理
-・161 〜 198 行目: メソッド BuildOverviewChapter … 組み立てて作る処理
-・200 〜 231 行目: メソッド BuildEnvironmentChapter … 組み立てて作る処理
-・233 〜 351 行目: メソッド BuildSolutionChapter … 組み立てて作る処理
-・353 〜 423 行目: メソッド BuildFolderChapter … 組み立てて作る処理
-・425 〜 477 行目: メソッド BuildDatabaseChapter … 組み立てて作る処理
-・479 〜 513 行目: メソッド BuildSourceChapters … 組み立てて作る処理
-・515 〜 581 行目: メソッド AddFileStep … 追加する処理
-・583 〜 609 行目: メソッド AddGeneratedCompanionStep … 追加する処理
-・611 〜 664 行目: メソッド BuildGeneratedFileChapter … 組み立てて作る処理
-・667 〜 689 行目: メソッド AppendFoundGeneratedFiles … 読み込んだソースの中に実際に入っていた生成物を一覧にする。
-・691 〜 724 行目: メソッド BuildBuildChapter … 組み立てて作る処理
-・726 〜 786 行目: メソッド BuildRunChapter … 組み立てて作る処理
-・788 〜 809 行目: メソッド BuildTestChapter … 組み立てて作る処理
-・811 〜 844 行目: メソッド BuildGlossaryChapter … 組み立てて作る処理
-・851 〜 902 行目: メソッド AddUsedKeywordStep … ソースで実際に使われている C# のキーワードを、Microsoft 公式の分類つきで並べる。 分類と説明ページの URL は「⑦ 定義の更新」で公式から取り込んだものを使うので、 言語に語が増えたら、この一覧にも自動で反映される。
-・908 〜 934 行目: メソッド TechsFor … この手順書で対象にする技術区分。 C# のソースなら C# の定義、JavaScript のソースなら JavaScript と、使っているフレームワークの定義を見る。
-・941 行目: メソッド NormalizeKeywordForSearch … 定義に載っている書き方を、ソース中の綴りに合わせる。 「node:fs」→「fs」、Vue や React の「ref()」→「ref」。 公式の一覧は呼び出しの形で書かれているが、ソースに出てくるのは名前だけのため。
-・944 〜 949 行目: メソッド DescribeKeywordGroup … 用語集の小見出し。「Vue の API」のように、英字の分類名の前には空白を入れる。
-・951 〜 955 行目: メソッド StripModulePrefix … この型が提供する処理
-・958 〜 974 行目: メソッド CollectImportedPackages … import / require で実際に読み込んでいるパッケージ名。
-・982 〜 997 行目: メソッド IsActuallyUsed … その語を用語集に載せるか。 組み込みモジュールは「実際に import しているか」で判断する （path や fs は、ふつうの変数名としても出てくるため）。 使われなくなった古い予約語（ECMAScript 1〜3）は、名前が一致しても載せない。
-・1000 〜 1027 行目: メソッド CollectIdentifiers … ソースに出てくる識別子（＝キーワード候補）を集める。
-・1030 〜 1031 行目: フィールド DirectiveRegex … Vue のディレクティブ（v-if / v-for …）と、組み込みコンポーネント（&lt;Teleport&gt;）。
-・1033 〜 1034 行目: フィールド IdentifierRegex … この型が内部で持つ値
-・1040 〜 1044 行目: メソッド StartChapter … 開始する処理
-・1046 〜 1062 行目: メソッド AddStep … 追加する処理
-・1064 〜 1117 行目: メソッド BuildOverviewBody … 組み立てて作る処理
-・1119 〜 1133 行目: メソッド BuildFlowBody … 組み立てて作る処理
-・1135 〜 1163 行目: メソッド BuildProjectBody … 組み立てて作る処理
-・1165 〜 1190 行目: メソッド DescribeProjectPurpose … 説明用の文字列を返す処理
-・1192 〜 1252 行目: メソッド BuildFileBody … 組み立てて作る処理
-・1254 〜 1317 行目: メソッド BuildPitfalls … 組み立てて作る処理
-・1320 〜 1337 行目: メソッド BuildExpectedNamespace … フォルダー構成から、Visual Studio が既定で付ける名前空間を推測する。
-・1340 〜 1349 行目: メソッド FindUnmetDependencies … この手順の時点でまだ作られていない依存先の型名。
-・1352 〜 1368 行目: メソッド FindCompanions … フォームに付いてくる Designer / resx を探す。
-・1371 〜 1401 行目: メソッド IsCodeStepTarget … 手順として「作る」対象になるファイルか。
-・1404 〜 1417 行目: メソッド OrderProjects … 参照される側を先にしたプロジェクトの並び。
-・1419 〜 1422 行目: メソッド FindOwningProject … 条件に合うものを探す処理
-・1424 〜 1446 行目: メソッド DescribeLayerChapter … 説明用の文字列を返す処理
-・1448 〜 1463 行目: メソッド DescribeLayerChapterCore … 説明用の文字列を返す処理
-・1465 〜 1474 行目: メソッド DescribeLayerGoal … 説明用の文字列を返す処理
-・1476 〜 1489 行目: メソッド DescribeLayerGoalCore … 説明用の文字列を返す処理
-・1491 〜 1496 行目: メソッド DescribeDepth … 説明用の文字列を返す処理
-・1498 〜 1506 行目: メソッド CategoryOrder … この型が提供する処理
+・1 〜 5 行目あたり: using の並び。使う道具を宣言している部分です。
+・15 〜 1627 行目: クラス TutorialBuilder … 解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順に並ぶので、 手順どおりに進めれば「まだ無い型を使う」状態になりにくい。
+・17 行目: フィールド _templates … この型が内部で持つ値
+・18 行目: フィールド _explainer … この型が内部で持つ値
+・21 行目: フィールド _languageKeywords … Microsoft 公式から取り込んだ C# のキーワード（⑦ 定義の更新で取得する）。
+・23 行目: フィールド _chapterNo … この型が内部で持つ値
+・24 行目: フィールド _chapterTitle … この型が内部で持つ値
+・25 行目: フィールド _stepNo … この型が内部で持つ値
+・28 行目: フィールド _operationsTitle … この手順書の既定の操作欄見出し（スタックで変わる）。
+・30 〜 36 行目: コンストラクター TutorialBuilder … この型を new したときに 1 回だけ動く初期化処理
+・38 〜 166 行目: メソッド Build … 組み立てて作る処理
+・172 〜 209 行目: メソッド BuildOverviewChapter … 組み立てて作る処理
+・211 〜 248 行目: メソッド BuildEnvironmentChapter … 組み立てて作る処理
+・250 〜 368 行目: メソッド BuildSolutionChapter … 組み立てて作る処理
+・370 〜 440 行目: メソッド BuildFolderChapter … 組み立てて作る処理
+・442 〜 494 行目: メソッド BuildDatabaseChapter … 組み立てて作る処理
+・496 〜 539 行目: メソッド BuildSourceChapters … 組み立てて作る処理
+・541 〜 609 行目: メソッド AddFileStep … 追加する処理
+・611 〜 637 行目: メソッド AddGeneratedCompanionStep … 追加する処理
+・639 〜 702 行目: メソッド BuildGeneratedFileChapter … 組み立てて作る処理
+・705 〜 727 行目: メソッド AppendFoundGeneratedFiles … 読み込んだソースの中に実際に入っていた生成物を一覧にする。
+・729 〜 762 行目: メソッド BuildBuildChapter … 組み立てて作る処理
+・764 〜 824 行目: メソッド BuildRunChapter … 組み立てて作る処理
+・826 〜 847 行目: メソッド BuildTestChapter … 組み立てて作る処理
+・849 〜 882 行目: メソッド BuildGlossaryChapter … 組み立てて作る処理
+・889 〜 944 行目: メソッド AddUsedKeywordStep … ソースで実際に使われている C# のキーワードを、Microsoft 公式の分類つきで並べる。 分類と説明ページの URL は「⑦ 定義の更新」で公式から取り込んだものを使うので、 言語に語が増えたら、この一覧にも自動で反映される。
+・950 〜 981 行目: メソッド TechsFor … この手順書で対象にする技術区分。 C# のソースなら C# の定義、JavaScript のソースなら JavaScript と、使っているフレームワークの定義を見る。
+・988 行目: メソッド NormalizeKeywordForSearch … 定義に載っている書き方を、ソース中の綴りに合わせる。 「node:fs」→「fs」、Vue や React の「ref()」→「ref」。 公式の一覧は呼び出しの形で書かれているが、ソースに出てくるのは名前だけのため。
+・991 〜 996 行目: メソッド DescribeKeywordGroup … 用語集の小見出し。「Vue の API」のように、英字の分類名の前には空白を入れる。
+・998 〜 1002 行目: メソッド StripModulePrefix … この型が提供する処理
+・1005 〜 1021 行目: メソッド CollectImportedPackages … import / require で実際に読み込んでいるパッケージ名。
+・1029 〜 1061 行目: メソッド IsActuallyUsed … その語を用語集に載せるか。 組み込みモジュールは「実際に import しているか」で判断する （path や fs は、ふつうの変数名としても出てくるため）。 使われなくなった古い予約語（ECMAScript 1〜3）は、名前が一致しても載せない。
+・1064 〜 1115 行目: メソッド CollectIdentifiers … ソースに出てくる識別子（＝キーワード候補）を集める。
+・1118 〜 1119 行目: フィールド DirectiveRegex … Vue のディレクティブ（v-if / v-for …）と、組み込みコンポーネント（&lt;Teleport&gt;）。
+・1121 〜 1122 行目: フィールド IdentifierRegex … この型が内部で持つ値
+・1125 〜 1126 行目: フィールド HtmlTagRegex … Razor の中の HTML タグ名（タグヘルパーを使っているかの判定に使う）。
+・1132 〜 1136 行目: メソッド StartChapter … 開始する処理
+・1138 〜 1154 行目: メソッド AddStep … 追加する処理
+・1156 〜 1209 行目: メソッド BuildOverviewBody … 組み立てて作る処理
+・1211 〜 1225 行目: メソッド BuildFlowBody … 組み立てて作る処理
+・1227 〜 1255 行目: メソッド BuildProjectBody … 組み立てて作る処理
+・1257 〜 1282 行目: メソッド DescribeProjectPurpose … 説明用の文字列を返す処理
+・1284 〜 1354 行目: メソッド BuildFileBody … 組み立てて作る処理
+・1356 〜 1419 行目: メソッド BuildPitfalls … 組み立てて作る処理
+・1422 〜 1439 行目: メソッド BuildExpectedNamespace … フォルダー構成から、Visual Studio が既定で付ける名前空間を推測する。
+・1442 〜 1451 行目: メソッド FindUnmetDependencies … この手順の時点でまだ作られていない依存先の型名。
+・1454 〜 1470 行目: メソッド FindCompanions … フォームに付いてくる Designer / resx を探す。
+・1473 〜 1503 行目: メソッド IsCodeStepTarget … 手順として「作る」対象になるファイルか。
+・1506 〜 1519 行目: メソッド OrderProjects … 参照される側を先にしたプロジェクトの並び。
+・1521 〜 1524 行目: メソッド FindOwningProject … 条件に合うものを探す処理
+・1526 〜 1557 行目: メソッド DescribeLayerChapter … 説明用の文字列を返す処理
+・1559 〜 1574 行目: メソッド DescribeLayerChapterCore … 説明用の文字列を返す処理
+・1576 〜 1594 行目: メソッド DescribeLayerGoal … 説明用の文字列を返す処理
+・1596 〜 1609 行目: メソッド DescribeLayerGoalCore … 説明用の文字列を返す処理
+・1611 〜 1616 行目: メソッド DescribeDepth … 説明用の文字列を返す処理
+・1618 〜 1626 行目: メソッド CategoryOrder … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
 ・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
 ・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
 ・DOM　… ブラウザーが読み込んだ HTML を、操作できる形（木構造）にしたもの。React や Vue は、この書き換えを肩代わりしてくれる。
 ・ES モジュール　… import / export でファイル同士をつなぐ、JavaScript の標準のモジュール方式。package.json に "type": "module" と書くと有効になる。
@@ -19539,7 +23541,8 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 ・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
 ・JavaScriptParser（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
 ・SqlScriptParser（src\SourceTutor.Core\Analysis\SqlScriptParser.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・AspNetDocsParser（src\SourceTutor.Core\Definitions\AspNetDocsParser.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・ItemTemplateResolver（src\SourceTutor.Core\Generation\ItemTemplateResolver.cs）
 ・NodeGuide（src\SourceTutor.Core\Generation\NodeGuide.cs）
 ・VisualStudioGuide（src\SourceTutor.Core\Generation\VisualStudioGuide.cs）
@@ -19560,11 +23563,11 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 
 - partial が付いている型は、別のファイルにも続きがある。片方だけ貼ってもビルドは通るが、動作は不完全になる。
 - コンストラクターの InitializeComponent() は、同名の .Designer.cs にあるメソッドを呼んでいる。Designer 側を作る（または貼る）前だと CS0103 になる。
-- 1,508 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 1,628 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 67　src\SourceTutor.Core\Generation\TutorialBuilder.JavaScript.cs を作る
+### 手順 74　src\SourceTutor.Core\Generation\TutorialBuilder.JavaScript.cs を作る
 
 **ねらい**　クラス TutorialBuilder — 手順書のうち、JavaScript（Node.js / React / Vue）のブラウザーアプリに関する章。 C# 側と違うのは主に 3 点で、この部分だけを差し替えている。 ・開発環境が Visual Studio ではなく「Node.js + エディター + ターミナル」になる ・プロジェクトの作成が「テンプレート選択」ではなく npm のコマンドになる ・ビルド・実行・テストが npm script（npm run dev / build / test）になる ファイルを 1 つずつ作っていく章（層ごとの章）は C# と共通で、操作の書き方だけ変わる。
 
@@ -19577,7 +23580,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Generation
 ファイル名: TutorialBuilder.JavaScript.cs
-行数: 609 行
+行数: 614 行
 
 **Visual Studio での操作**
 
@@ -19616,12 +23619,17 @@ public sealed partial class TutorialBuilder
         return step;
     }
 
-    /// <summary>このファイルは JavaScript 側の書き方で説明するか。</summary>
+    /// <summary>
+    /// このファイルは JavaScript 側の書き方で説明するか。
+    /// wwwroot\js\site.js のように「ASP.NET Core が配る JavaScript」は、npm ではなく
+    /// Visual Studio で追加するので、ASP.NET 側のファイルはここから外す。
+    /// </summary>
     private static bool IsJsFile(SourceFileRecord file) =>
-        JavaScriptParser.IsJavaScriptFamily(file.Language)
-        || file.Role is FileRole.PackageManifest or FileRole.LockFile or FileRole.BuildConfig
-            or FileRole.WebPage or FileRole.Component or FileRole.WebView or FileRole.StyleSheet
-            or FileRole.JsModule or FileRole.ServerRoute;
+        !IsAspNetFile(file)
+        && (JavaScriptParser.IsJavaScriptFamily(file.Language)
+            || file.Role is FileRole.PackageManifest or FileRole.LockFile or FileRole.BuildConfig
+                or FileRole.WebPage or FileRole.Component or FileRole.WebView or FileRole.StyleSheet
+                or FileRole.JsModule or FileRole.ServerRoute);
 
     /// <summary>画面側（ブラウザー）の package.json。</summary>
     private static ProjectDescriptor? FindWebProject(AnalysisResult analysis) =>
@@ -20219,51 +24227,50 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 ● クラス TutorialBuilder
 　目的: 手順書のうち、JavaScript（Node.js / React / Vue）のブラウザーアプリに関する章。 C# 側と違うのは主に 3 点で、この部分だけを差し替えている。 ・開発環境が Visual Studio ではなく「Node.js + エディター + ターミナル」になる ・プロジェクトの作成が「テンプレート選択」ではなく npm のコマンドになる ・ビルド・実行・テストが npm script（npm run dev / build / test）になる ファイルを 1 つずつ作っていく章（層ごとの章）は C# と共通で、操作の書き方だけ変わる。
 　修飾子: public sealed partial　… どこからでも使える／これ以上継承させない／同じ型を複数ファイルに分けて書いている
-　場所: 16 行目 〜 608 行目
+　場所: 16 行目 〜 613 行目
 　メンバー: メソッド 17 件
 　　- メソッド AddJsStep（19 行目）… JavaScript 側の手順を作る（操作欄の見出しをターミナル用にする）。
-　　- メソッド IsJsFile（27 行目）… このファイルは JavaScript 側の書き方で説明するか。
-　　- メソッド FindWebProject（34 行目）… 画面側（ブラウザー）の package.json。
-　　- メソッド FindServerProject（39 行目）… サーバー側（Node.js）の package.json。
-　　- メソッド FindRootProject（43 行目）… リポジトリ全体のまとめ役（ルート直下の package.json）。
-　　- メソッド HasBrowserSide（50 行目）… ブラウザーで開く画面がこのソースに含まれているか。 サーバーだけのプロジェクトに「ブラウザーで画面が出る」と書かないための判定。
-　　- メソッド BuildJsEnvironmentChapter（58 行目）… 組み立てて作る処理
-　　- メソッド BuildJsProjectChapter（109 行目）… 組み立てて作る処理
-　　- メソッド DescribeJsProjectPurpose（231 行目）… 説明用の文字列を返す処理
-　　- メソッド BuildJsProjectBody（252 行目）… 組み立てて作る処理
-　　- メソッド BuildPackageTable（290 行目）… 組み立てて作る処理
-　　- メソッド DescribeBuildConfig（324 行目）… 説明用の文字列を返す処理
-　　- メソッド BuildJsPitfalls（351 行目）… JavaScript のファイルでよくあるつまずき。
-　　- メソッド AppendJsGeneratedFileBody（405 行目）… JavaScript 側の「自動で増えるもの」の説明を足す。
-　　- メソッド BuildJsBuildChapter（432 行目）… 組み立てて作る処理
-　　- メソッド BuildJsRunChapter（490 行目）… 組み立てて作る処理
-　　- メソッド BuildJsTestChapter（586 行目）… 組み立てて作る処理
+　　- メソッド IsJsFile（31 行目）… このファイルは JavaScript 側の書き方で説明するか。 wwwroot\js\site.js のように「ASP.NET Core が配る JavaScript」は、npm ではなく Visual Studio で追加するので、ASP.NET 側のファイルはここから外す。
+　　- メソッド FindWebProject（39 行目）… 画面側（ブラウザー）の package.json。
+　　- メソッド FindServerProject（44 行目）… サーバー側（Node.js）の package.json。
+　　- メソッド FindRootProject（48 行目）… リポジトリ全体のまとめ役（ルート直下の package.json）。
+　　- メソッド HasBrowserSide（55 行目）… ブラウザーで開く画面がこのソースに含まれているか。 サーバーだけのプロジェクトに「ブラウザーで画面が出る」と書かないための判定。
+　　- メソッド BuildJsEnvironmentChapter（63 行目）… 組み立てて作る処理
+　　- メソッド BuildJsProjectChapter（114 行目）… 組み立てて作る処理
+　　- メソッド DescribeJsProjectPurpose（236 行目）… 説明用の文字列を返す処理
+　　- メソッド BuildJsProjectBody（257 行目）… 組み立てて作る処理
+　　- メソッド BuildPackageTable（295 行目）… 組み立てて作る処理
+　　- メソッド DescribeBuildConfig（329 行目）… 説明用の文字列を返す処理
+　　- メソッド BuildJsPitfalls（356 行目）… JavaScript のファイルでよくあるつまずき。
+　　- メソッド AppendJsGeneratedFileBody（410 行目）… JavaScript 側の「自動で増えるもの」の説明を足す。
+　　- メソッド BuildJsBuildChapter（437 行目）… 組み立てて作る処理
+　　- メソッド BuildJsRunChapter（495 行目）… 組み立てて作る処理
+　　- メソッド BuildJsTestChapter（591 行目）… 組み立てて作る処理
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・16 〜 608 行目: クラス TutorialBuilder … 手順書のうち、JavaScript（Node.js / React / Vue）のブラウザーアプリに関する章。 C# 側と違うのは主に 3 点で、この部分だけを差し替えている。 ・開発環境が Visual Studio ではなく「Node.js + エディター + ターミナル」になる ・プロジェクトの作成が「テンプレート選択」ではなく npm のコマンドになる ・ビルド・実行・テストが npm script（npm run dev / build / test）になる ファイルを 1 つずつ作っていく章（層ごとの章）は C# と共通で、操作の書き方だけ変わる。
+・16 〜 613 行目: クラス TutorialBuilder … 手順書のうち、JavaScript（Node.js / React / Vue）のブラウザーアプリに関する章。 C# 側と違うのは主に 3 点で、この部分だけを差し替えている。 ・開発環境が Visual Studio ではなく「Node.js + エディター + ターミナル」になる ・プロジェクトの作成が「テンプレート選択」ではなく npm のコマンドになる ・ビルド・実行・テストが npm script（npm run dev / build / test）になる ファイルを 1 つずつ作っていく章（層ごとの章）は C# と共通で、操作の書き方だけ変わる。
 ・19 〜 24 行目: メソッド AddJsStep … JavaScript 側の手順を作る（操作欄の見出しをターミナル用にする）。
-・27 〜 31 行目: メソッド IsJsFile … このファイルは JavaScript 側の書き方で説明するか。
-・34 〜 36 行目: メソッド FindWebProject … 画面側（ブラウザー）の package.json。
-・39 〜 40 行目: メソッド FindServerProject … サーバー側（Node.js）の package.json。
-・43 〜 44 行目: メソッド FindRootProject … リポジトリ全体のまとめ役（ルート直下の package.json）。
-・50 〜 52 行目: メソッド HasBrowserSide … ブラウザーで開く画面がこのソースに含まれているか。 サーバーだけのプロジェクトに「ブラウザーで画面が出る」と書かないための判定。
-・58 〜 103 行目: メソッド BuildJsEnvironmentChapter … 組み立てて作る処理
-・109 〜 229 行目: メソッド BuildJsProjectChapter … 組み立てて作る処理
-・231 〜 250 行目: メソッド DescribeJsProjectPurpose … 説明用の文字列を返す処理
-・252 〜 288 行目: メソッド BuildJsProjectBody … 組み立てて作る処理
-・290 〜 322 行目: メソッド BuildPackageTable … 組み立てて作る処理
-・324 〜 348 行目: メソッド DescribeBuildConfig … 説明用の文字列を返す処理
-・351 〜 398 行目: メソッド BuildJsPitfalls … JavaScript のファイルでよくあるつまずき。
-・405 〜 426 行目: メソッド AppendJsGeneratedFileBody … JavaScript 側の「自動で増えるもの」の説明を足す。
-・432 〜 488 行目: メソッド BuildJsBuildChapter … 組み立てて作る処理
-・490 〜 584 行目: メソッド BuildJsRunChapter … 組み立てて作る処理
-・586 〜 607 行目: メソッド BuildJsTestChapter … 組み立てて作る処理
+・31 〜 36 行目: メソッド IsJsFile … このファイルは JavaScript 側の書き方で説明するか。 wwwroot\js\site.js のように「ASP.NET Core が配る JavaScript」は、npm ではなく Visual Studio で追加するので、ASP.NET 側のファイルはここから外す。
+・39 〜 41 行目: メソッド FindWebProject … 画面側（ブラウザー）の package.json。
+・44 〜 45 行目: メソッド FindServerProject … サーバー側（Node.js）の package.json。
+・48 〜 49 行目: メソッド FindRootProject … リポジトリ全体のまとめ役（ルート直下の package.json）。
+・55 〜 57 行目: メソッド HasBrowserSide … ブラウザーで開く画面がこのソースに含まれているか。 サーバーだけのプロジェクトに「ブラウザーで画面が出る」と書かないための判定。
+・63 〜 108 行目: メソッド BuildJsEnvironmentChapter … 組み立てて作る処理
+・114 〜 234 行目: メソッド BuildJsProjectChapter … 組み立てて作る処理
+・236 〜 255 行目: メソッド DescribeJsProjectPurpose … 説明用の文字列を返す処理
+・257 〜 293 行目: メソッド BuildJsProjectBody … 組み立てて作る処理
+・295 〜 327 行目: メソッド BuildPackageTable … 組み立てて作る処理
+・329 〜 353 行目: メソッド DescribeBuildConfig … 説明用の文字列を返す処理
+・356 〜 403 行目: メソッド BuildJsPitfalls … JavaScript のファイルでよくあるつまずき。
+・410 〜 431 行目: メソッド AppendJsGeneratedFileBody … JavaScript 側の「自動で増えるもの」の説明を足す。
+・437 〜 493 行目: メソッド BuildJsBuildChapter … 組み立てて作る処理
+・495 〜 589 行目: メソッド BuildJsRunChapter … 組み立てて作る処理
+・591 〜 612 行目: メソッド BuildJsTestChapter … 組み立てて作る処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
 ・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
-・npm　… JavaScript の部品（パッケージ）を入れる・管理する仕組み。Node.js を入れると一緒に入る。npm install で package.json に書いた部品を node_modules に取り込む。
 ・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
 ・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
 ・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
@@ -20300,11 +24307,11 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 
 - ファイル名（TutorialBuilder.JavaScript.cs）と型名（TutorialBuilder）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
 - partial が付いている型は、別のファイルにも続きがある。片方だけ貼ってもビルドは通るが、動作は不完全になる。
-- 609 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 614 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 68　src\SourceTutor.Core\Services\RegistrationService.cs を作る
+### 手順 75　src\SourceTutor.Core\Services\RegistrationService.cs を作る
 
 **ねらい**　クラス RegistrationService — フォルダーを読み込んで解析し、データベースに登録するまでの流れ。
 
@@ -20312,7 +24319,7 @@ namespace SourceTutor.Core.Generation … このファイルの型は、すべ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った ProjectRepository.cs、MasterRepository.cs、ScanModels.cs、SourceScanner.cs、SolutionAnalyzer.cs、SourceModels.cs を使います。
-逆に、このファイルは BulkRegistrationService.cs、AppServices.cs、BulkRegistrationTests.cs から使われます。
+逆に、このファイルは AppServices.cs、BulkRegistrationService.cs、BulkRegistrationTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -20472,7 +24479,7 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 69　src\SourceTutor.Core\Services\BulkRegistrationService.cs を作る
+### 手順 76　src\SourceTutor.Core\Services\BulkRegistrationService.cs を作る
 
 **ねらい**　クラス BulkRegistrationService — 親フォルダーの下にある複数のプロジェクトを探して、まとめて登録する。 1 件ごとに独立したトランザクションで登録するので、途中で失敗しても それまでに成功した分は残り、残りの処理も続く。
 
@@ -20981,15 +24988,15 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 70　src\SourceTutor.Core\Services\TutorialService.cs を作る
+### 手順 77　src\SourceTutor.Core\Services\TutorialService.cs を作る
 
 **ねらい**　クラス TutorialService、列挙型 ExportFormat — 手順書の生成・保存・書き出し。
 
 **対象ファイル**　`src\SourceTutor.Core\Services\TutorialService.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った ProjectRepository.cs、TutorialRepository.cs、MasterRepository.cs、LanguageDefinitionRepository.cs、TutorialModels.cs、ScanModels.cs、LanguageModels.cs、TutorialBuilder.cs、ItemTemplateResolver.cs、CodeExplainer.cs、SolutionAnalyzer.cs、MarkdownExporter.cs、HtmlExporter.cs、TextExporter.cs を使います。
-逆に、このファイルは AppServices.cs、ExportView.cs、DefinitionTests.cs、ExporterTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
+このファイルは、すでに作った ProjectRepository.cs、TutorialRepository.cs、MasterRepository.cs、LanguageDefinitionRepository.cs、TutorialModels.cs、ScanModels.cs、LanguageModels.cs、TutorialBuilder.AspNet.cs、ItemTemplateResolver.cs、CodeExplainer.AspNet.cs、SolutionAnalyzer.cs、MarkdownExporter.cs、HtmlExporter.cs、TextExporter.cs を使います。
+逆に、このファイルは ExportView.cs、AppServices.cs、DefinitionTests.cs、ExporterTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -21232,9 +25239,9 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ・HtmlExporter（src\SourceTutor.Core\Export\HtmlExporter.cs）
 ・MarkdownExporter（src\SourceTutor.Core\Export\MarkdownExporter.cs）
 ・TextExporter（src\SourceTutor.Core\Export\TextExporter.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・ItemTemplateResolver（src\SourceTutor.Core\Generation\ItemTemplateResolver.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・LanguageKeyword（src\SourceTutor.Core\Models\LanguageModels.cs）
 ・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
 ・TutorialDocument（src\SourceTutor.Core\Models\TutorialModels.cs）
@@ -21255,21 +25262,21 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 71　src\SourceTutor.Core\Services\LanguageDefinitionService.cs を作る
+### 手順 78　src\SourceTutor.Core\Services\LanguageDefinitionService.cs を作る
 
 **ねらい**　クラス LanguageDefinitionService — C# の言語定義を Microsoft 公式から取り込む。 流れは「取得 → 解析 → 差分の提示 → （ボタンで）反映」の 2 段階。 いきなり書き換えず差分を見せるのは、公式側の記事構成が変わったときに おかしな内容で上書きしてしまわないようにするため。
 
 **対象ファイル**　`src\SourceTutor.Core\Services\LanguageDefinitionService.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った LanguageDefinitionRepository.cs、MasterRepository.cs、DefinitionDownloader.cs、LanguageModels.cs、MicrosoftDocsParser.cs、JsDocsParser.cs、CSharpParser.cs、JavaScriptParser.cs を使います。
+このファイルは、すでに作った LanguageDefinitionRepository.cs、MasterRepository.cs、DefinitionDownloader.cs、LanguageModels.cs、MicrosoftDocsParser.cs、JsDocsParser.cs、AspNetDocsParser.cs、CSharpParser.cs、JavaScriptParser.cs、RazorParser.cs を使います。
 逆に、このファイルは AppServices.cs、DefinitionTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Services
 ファイル名: LanguageDefinitionService.cs
-行数: 394 行
+行数: 424 行
 
 **Visual Studio での操作**
 
@@ -21477,6 +25484,26 @@ public sealed class LanguageDefinitionService
             case DefinitionTech.Vue:
                 result.Keywords.AddRange(JsDocsParser.ParseVueApi(content, source.SourceKey, source.Url));
                 break;
+
+            case DefinitionTech.AspNet:
+                switch (source.Kind)
+                {
+                    case DefinitionSourceKind.Keywords:
+                        result.Keywords.AddRange(AspNetDocsParser.ParseRazorDirectives(content, source.SourceKey));
+                        break;
+                    case DefinitionSourceKind.VersionHistory:
+                        result.Features.AddRange(AspNetDocsParser.ParseReleases(content, source.SourceKey));
+                        break;
+                    default:
+                        // API 一覧は「タグヘルパー」と「ミドルウェア」の 2 種類。取得元の URL で見分ける
+                        result.Keywords.AddRange(
+                            source.Url.Contains("middleware", StringComparison.OrdinalIgnoreCase)
+                                ? AspNetDocsParser.ParseMiddleware(content, source.SourceKey)
+                                : AspNetDocsParser.ParseTagHelpers(content, source.SourceKey));
+                        break;
+                }
+
+                break;
         }
     }
 
@@ -21549,7 +25576,7 @@ public sealed class LanguageDefinitionService
                 {
                     Kind = DefinitionChangeKind.Added,
                     ItemType = "機能",
-                    Name = $"C# {feature.Version} {feature.FeatureName}",
+                    Name = DescribeFeature(feature),
                     After = feature.Description,
                     SourceKey = feature.SourceKey,
                 });
@@ -21562,7 +25589,7 @@ public sealed class LanguageDefinitionService
                 {
                     Kind = DefinitionChangeKind.Changed,
                     ItemType = "機能",
-                    Name = $"C# {feature.Version} {feature.FeatureName}",
+                    Name = DescribeFeature(feature),
                     Before = before.Description,
                     After = feature.Description,
                     SourceKey = feature.SourceKey,
@@ -21577,18 +25604,25 @@ public sealed class LanguageDefinitionService
             {
                 Kind = DefinitionChangeKind.Removed,
                 ItemType = "機能",
-                Name = $"C# {removed.Version} {removed.FeatureName}",
+                Name = DescribeFeature(removed),
                 Before = removed.Description,
                 SourceKey = removed.SourceKey,
             });
         }
     }
 
+    /// <summary>差分一覧に出す機能の表示名（技術ごとに頭を変える）。</summary>
+    private static string DescribeFeature(LanguageFeature feature) =>
+        feature.FeatureName.StartsWith(feature.TechLabel, StringComparison.Ordinal)
+            ? feature.FeatureName
+            : $"{feature.TechLabel} {feature.Version} {feature.FeatureName}";
+
     /// <summary>解析器がまだ知らないキーワードを拾う（＝仕様追従が要るかもしれない箇所）。</summary>
     private static void BuildUnknownToParser(DefinitionUpdatePlan plan)
     {
         foreach (var keyword in plan.Keywords
-                     .Where(k => k.Category is KeywordCategory.Reserved or KeywordCategory.Contextual)
+                     .Where(k => k.Category is KeywordCategory.Reserved or KeywordCategory.Contextual
+                         || (k.Tech == DefinitionTech.AspNet && k.Category == KeywordCategory.Directive))
                      .Where(IsUnknownToParser)
                      .OrderBy(k => k.Tech)
                      .ThenBy(k => k.Keyword, StringComparer.Ordinal))
@@ -21606,6 +25640,9 @@ public sealed class LanguageDefinitionService
     {
         DefinitionTech.CSharp => !CSharpParser.ReviewedKeywords.Contains(keyword.Keyword),
         DefinitionTech.JavaScript => !JavaScriptParser.ReviewedKeywords.Contains(keyword.Keyword),
+        // Razor は @page のように @ 付きで載り、@bind:culture のような修飾子つきもある
+        DefinitionTech.AspNet => keyword.Category == KeywordCategory.Directive
+                                 && !RazorParser.IsKnownDirective(keyword.Keyword),
         _ => false,
     };
 
@@ -21697,8 +25734,8 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ● クラス LanguageDefinitionService
 　目的: C# の言語定義を Microsoft 公式から取り込む。 流れは「取得 → 解析 → 差分の提示 → （ボタンで）反映」の 2 段階。 いきなり書き換えず差分を見せるのは、公式側の記事構成が変わったときに おかしな内容で上書きしてしまわないようにするため。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 15 行目 〜 393 行目
-　メンバー: コンストラクター 1 件、メソッド 13 件、フィールド 3 件
+　場所: 15 行目 〜 423 行目
+　メンバー: コンストラクター 1 件、メソッド 14 件、フィールド 3 件
 　　- フィールド _definitions（17 行目）… この型が内部で持つ値
 　　- フィールド _master（18 行目）… この型が内部で持つ値
 　　- フィールド _downloaderFactory（19 行目）… この型が内部で持つ値
@@ -21710,16 +25747,17 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 　　- メソッド FetchAsync（40 行目）… 公式から取得して、いまの定義との差分を作る。データベースはまだ書き換えない。
 　　- メソッド FetchOneAsync（82 行目）… 取ってくる処理
 　　- メソッド Parse（140 行目）… 取得した本文を、取得元の「技術」と「種別」に合わせて解析する。 C# は Microsoft のドキュメント、JavaScript 側は MDN / TC39 / Node.js / React / Vue の原典。
-　　- メソッド BuildChanges（199 行目）… いまの定義と取得した定義を突き合わせて、追加・変更・削除を並べる。
-　　- メソッド BuildUnknownToParser（303 行目）… 解析器がまだ知らないキーワードを拾う（＝仕様追従が要るかもしれない箇所）。
-　　- メソッド IsUnknownToParser（320 行目）… その語を、このアプリの解析器が把握しているか。 C# と JavaScript は自作パーサーがあるので、そこに無い語は「追従が要るかもしれない」と出す。 フレームワークの API（React / Vue）や Node.js のモジュールは、解析器の知識とは無関係なので対象外。
-　　- メソッド DescribeKeyword（327 行目）… 説明用の文字列を返す処理
-　　- メソッド Apply（339 行目）… 差分を反映する。取得に失敗した取得元の分は触らない。
-　　- メソッド LoadSettingsSafely（382 行目）… 読み込む処理
+　　- メソッド BuildChanges（219 行目）… いまの定義と取得した定義を突き合わせて、追加・変更・削除を並べる。
+　　- メソッド DescribeFeature（323 行目）… 差分一覧に出す機能の表示名（技術ごとに頭を変える）。
+　　- メソッド BuildUnknownToParser（329 行目）… 解析器がまだ知らないキーワードを拾う（＝仕様追従が要るかもしれない箇所）。
+　　- メソッド IsUnknownToParser（347 行目）… その語を、このアプリの解析器が把握しているか。 C# と JavaScript は自作パーサーがあるので、そこに無い語は「追従が要るかもしれない」と出す。 フレームワークの API（React / Vue）や Node.js のモジュールは、解析器の知識とは無関係なので対象外。
+　　- メソッド DescribeKeyword（357 行目）… 説明用の文字列を返す処理
+　　- メソッド Apply（369 行目）… 差分を反映する。取得に失敗した取得元の分は触らない。
+　　- メソッド LoadSettingsSafely（412 行目）… 読み込む処理
 
 ■ 行ごとの読み進め方
 ・1 〜 4 行目あたり: using の並び。使う道具を宣言している部分です。
-・15 〜 393 行目: クラス LanguageDefinitionService … C# の言語定義を Microsoft 公式から取り込む。 流れは「取得 → 解析 → 差分の提示 → （ボタンで）反映」の 2 段階。 いきなり書き換えず差分を見せるのは、公式側の記事構成が変わったときに おかしな内容で上書きしてしまわないようにするため。
+・15 〜 423 行目: クラス LanguageDefinitionService … C# の言語定義を Microsoft 公式から取り込む。 流れは「取得 → 解析 → 差分の提示 → （ボタンで）反映」の 2 段階。 いきなり書き換えず差分を見せるのは、公式側の記事構成が変わったときに おかしな内容で上書きしてしまわないようにするため。
 ・17 行目: フィールド _definitions … この型が内部で持つ値
 ・18 行目: フィールド _master … この型が内部で持つ値
 ・19 行目: フィールド _downloaderFactory … この型が内部で持つ値
@@ -21730,13 +25768,14 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ・36 〜 37 行目: メソッド GetUpdateLogs … 値を取り出す処理
 ・40 〜 80 行目: メソッド FetchAsync … 公式から取得して、いまの定義との差分を作る。データベースはまだ書き換えない。
 ・82 〜 134 行目: メソッド FetchOneAsync … 取ってくる処理
-・140 〜 196 行目: メソッド Parse … 取得した本文を、取得元の「技術」と「種別」に合わせて解析する。 C# は Microsoft のドキュメント、JavaScript 側は MDN / TC39 / Node.js / React / Vue の原典。
-・199 〜 300 行目: メソッド BuildChanges … いまの定義と取得した定義を突き合わせて、追加・変更・削除を並べる。
-・303 〜 313 行目: メソッド BuildUnknownToParser … 解析器がまだ知らないキーワードを拾う（＝仕様追従が要るかもしれない箇所）。
-・320 〜 325 行目: メソッド IsUnknownToParser … その語を、このアプリの解析器が把握しているか。 C# と JavaScript は自作パーサーがあるので、そこに無い語は「追従が要るかもしれない」と出す。 フレームワークの API（React / Vue）や Node.js のモジュールは、解析器の知識とは無関係なので対象外。
-・327 〜 336 行目: メソッド DescribeKeyword … 説明用の文字列を返す処理
-・339 〜 380 行目: メソッド Apply … 差分を反映する。取得に失敗した取得元の分は触らない。
-・382 〜 392 行目: メソッド LoadSettingsSafely … 読み込む処理
+・140 〜 216 行目: メソッド Parse … 取得した本文を、取得元の「技術」と「種別」に合わせて解析する。 C# は Microsoft のドキュメント、JavaScript 側は MDN / TC39 / Node.js / React / Vue の原典。
+・219 〜 320 行目: メソッド BuildChanges … いまの定義と取得した定義を突き合わせて、追加・変更・削除を並べる。
+・323 〜 326 行目: メソッド DescribeFeature … 差分一覧に出す機能の表示名（技術ごとに頭を変える）。
+・329 〜 340 行目: メソッド BuildUnknownToParser … 解析器がまだ知らないキーワードを拾う（＝仕様追従が要るかもしれない箇所）。
+・347 〜 355 行目: メソッド IsUnknownToParser … その語を、このアプリの解析器が把握しているか。 C# と JavaScript は自作パーサーがあるので、そこに無い語は「追従が要るかもしれない」と出す。 フレームワークの API（React / Vue）や Node.js のモジュールは、解析器の知識とは無関係なので対象外。
+・357 〜 366 行目: メソッド DescribeKeyword … 説明用の文字列を返す処理
+・369 〜 410 行目: メソッド Apply … 差分を反映する。取得に失敗した取得元の分は触らない。
+・412 〜 422 行目: メソッド LoadSettingsSafely … 読み込む処理
 
 ■ このファイルに出てくる C# の書き方
 ・IDisposable　… 後片付けが必要な型が実装するインターフェイス。Dispose() で解放する。using と組み合わせて使う。
@@ -21763,6 +25802,8 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ■ このファイルが使っている、自分で作った型
 ・CSharpParser（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・JavaScriptParser（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
+・RazorParser（src\SourceTutor.Core\Analysis\RazorParser.cs）
+・AspNetDocsParser（src\SourceTutor.Core\Definitions\AspNetDocsParser.cs）
 ・IDefinitionDownloader（src\SourceTutor.Core\Definitions\DefinitionDownloader.cs）
 ・JsDocsParser（src\SourceTutor.Core\Definitions\JsDocsParser.cs）
 ・MicrosoftDocsParser（src\SourceTutor.Core\Definitions\MicrosoftDocsParser.cs）
@@ -21779,24 +25820,25 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 
 **つまずきやすい点**
 
+- 424 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 72　src\SourceTutor.Core\Services\AppServices.cs を作る
+### 手順 79　src\SourceTutor.Core\Services\AppServices.cs を作る
 
 **ねらい**　クラス AppServices — アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。
 
 **対象ファイル**　`src\SourceTutor.Core\Services\AppServices.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った AppConfig.cs、SqlDatabase.cs、MasterRepository.cs、ProjectRepository.cs、TutorialRepository.cs、LanguageDefinitionRepository.cs、RegistrationService.cs、BulkRegistrationService.cs、TutorialService.cs、LanguageDefinitionService.cs、ScanModels.cs、TutorialModels.cs を使います。
-逆に、このファイルは ViewBase.cs、AnalysisView.cs、DefinitionView.cs、ExportView.cs、GenerateView.cs、ReaderView.cs ほか 8 件 から使われます。
+このファイルは、すでに作った AppConfig.cs、SqlDatabase.cs、MasterRepository.cs、ProjectRepository.cs、TutorialRepository.cs、LanguageDefinitionRepository.cs、RegistrationService.cs、BulkRegistrationService.cs、TutorialService.cs、LanguageDefinitionService.cs、MaintenanceService.cs、ScanModels.cs、TutorialModels.cs を使います。
+逆に、このファイルは BulkRegisterForm.cs、MainForm.cs、Program.cs、AnalysisView.cs、DefinitionView.cs、ExportView.cs ほか 8 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.Core\Services
 ファイル名: AppServices.cs
-行数: 82 行
+行数: 86 行
 
 **Visual Studio での操作**
 
@@ -21834,6 +25876,7 @@ public sealed class AppServices
         BulkRegistration = new BulkRegistrationService(Registration, Projects);
         TutorialGeneration = new TutorialService(Projects, Tutorials, Master, LanguageDefinitions);
         Definitions = new LanguageDefinitionService(LanguageDefinitions, Master);
+        Maintenance = new MaintenanceService(Database);
     }
 
     public AppConfig Config { get; }
@@ -21848,6 +25891,9 @@ public sealed class AppServices
 
     /// <summary>C# の言語定義を Microsoft 公式から取り込む。</summary>
     public LanguageDefinitionService Definitions { get; }
+
+    /// <summary>登録したデータをまとめて消して、初期状態へ戻す。</summary>
+    public MaintenanceService Maintenance { get; }
 
     /// <summary>スキャン条件の既定値をマスタから作る。</summary>
     public ScanOptions BuildScanOptions()
@@ -21911,38 +25957,40 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ● クラス AppServices
 　目的: アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 11 行目 〜 81 行目
-　メンバー: コンストラクター 1 件、メソッド 2 件、プロパティ 10 件
+　場所: 11 行目 〜 85 行目
+　メンバー: コンストラクター 1 件、メソッド 2 件、プロパティ 11 件
 　　- コンストラクター AppServices（13 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Config（27 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Database（28 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Master（29 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Projects（30 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Tutorials（31 行目）… この型が持つ値の出し入れ口
-　　- プロパティ LanguageDefinitions（32 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Registration（33 行目）… この型が持つ値の出し入れ口
-　　- プロパティ BulkRegistration（34 行目）… この型が持つ値の出し入れ口
-　　- プロパティ TutorialGeneration（35 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Definitions（38 行目）… C# の言語定義を Microsoft 公式から取り込む。
-　　- メソッド BuildScanOptions（41 行目）… スキャン条件の既定値をマスタから作る。
-　　- メソッド BuildTutorialOptions（64 行目）… 手順書オプションの既定値をマスタから作る。
+　　- プロパティ Config（28 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Database（29 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Master（30 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Projects（31 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tutorials（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ LanguageDefinitions（33 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Registration（34 行目）… この型が持つ値の出し入れ口
+　　- プロパティ BulkRegistration（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ TutorialGeneration（36 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Definitions（39 行目）… C# の言語定義を Microsoft 公式から取り込む。
+　　- プロパティ Maintenance（42 行目）… 登録したデータをまとめて消して、初期状態へ戻す。
+　　- メソッド BuildScanOptions（45 行目）… スキャン条件の既定値をマスタから作る。
+　　- メソッド BuildTutorialOptions（68 行目）… 手順書オプションの既定値をマスタから作る。
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・11 〜 81 行目: クラス AppServices … アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。
-・13 〜 25 行目: コンストラクター AppServices … この型を new したときに 1 回だけ動く初期化処理
-・27 行目: プロパティ Config … この型が持つ値の出し入れ口
-・28 行目: プロパティ Database … この型が持つ値の出し入れ口
-・29 行目: プロパティ Master … この型が持つ値の出し入れ口
-・30 行目: プロパティ Projects … この型が持つ値の出し入れ口
-・31 行目: プロパティ Tutorials … この型が持つ値の出し入れ口
-・32 行目: プロパティ LanguageDefinitions … この型が持つ値の出し入れ口
-・33 行目: プロパティ Registration … この型が持つ値の出し入れ口
-・34 行目: プロパティ BulkRegistration … この型が持つ値の出し入れ口
-・35 行目: プロパティ TutorialGeneration … この型が持つ値の出し入れ口
-・38 行目: プロパティ Definitions … C# の言語定義を Microsoft 公式から取り込む。
-・41 〜 61 行目: メソッド BuildScanOptions … スキャン条件の既定値をマスタから作る。
-・64 〜 80 行目: メソッド BuildTutorialOptions … 手順書オプションの既定値をマスタから作る。
+・11 〜 85 行目: クラス AppServices … アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。
+・13 〜 26 行目: コンストラクター AppServices … この型を new したときに 1 回だけ動く初期化処理
+・28 行目: プロパティ Config … この型が持つ値の出し入れ口
+・29 行目: プロパティ Database … この型が持つ値の出し入れ口
+・30 行目: プロパティ Master … この型が持つ値の出し入れ口
+・31 行目: プロパティ Projects … この型が持つ値の出し入れ口
+・32 行目: プロパティ Tutorials … この型が持つ値の出し入れ口
+・33 行目: プロパティ LanguageDefinitions … この型が持つ値の出し入れ口
+・34 行目: プロパティ Registration … この型が持つ値の出し入れ口
+・35 行目: プロパティ BulkRegistration … この型が持つ値の出し入れ口
+・36 行目: プロパティ TutorialGeneration … この型が持つ値の出し入れ口
+・39 行目: プロパティ Definitions … C# の言語定義を Microsoft 公式から取り込む。
+・42 行目: プロパティ Maintenance … 登録したデータをまとめて消して、初期状態へ戻す。
+・45 〜 65 行目: メソッド BuildScanOptions … スキャン条件の既定値をマスタから作る。
+・68 〜 84 行目: メソッド BuildTutorialOptions … 手順書オプションの既定値をマスタから作る。
 
 ■ このファイルに出てくる C# の書き方
 ・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
@@ -21962,6 +26010,7 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 ・TutorialRepository（src\SourceTutor.Core\Repositories\TutorialRepository.cs）
 ・BulkRegistrationService（src\SourceTutor.Core\Services\BulkRegistrationService.cs）
 ・LanguageDefinitionService（src\SourceTutor.Core\Services\LanguageDefinitionService.cs）
+・MaintenanceService（src\SourceTutor.Core\Services\MaintenanceService.cs）
 ・RegistrationService（src\SourceTutor.Core\Services\RegistrationService.cs）
 ・TutorialService（src\SourceTutor.Core\Services\TutorialService.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
@@ -21979,7 +26028,7 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 
 ## 第 11 章　画面の土台と部品を作る
 
-### 手順 73　この章で作るファイル（10 件）
+### 手順 80　この章で作るファイル（10 件）
 
 **ねらい**　画面で共通に使う部品・見た目の設定を作る。
 
@@ -22005,7 +26054,7 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 　　クラス SourceBrowserView、クラス FileRow — ②登録したソースを見る。 ファイル一覧・本文・構造（クラスとメンバー）を並べて、何が入っているかを確認する。
 
 
-### 手順 74　src\SourceTutor.App\UiTheme.cs を作る
+### 手順 81　src\SourceTutor.App\UiTheme.cs を作る
 
 **ねらい**　クラス UiTheme — 画面全体で使う色とフォント、そして繰り返し使う部品の作り方をまとめる。
 
@@ -22013,13 +26062,13 @@ namespace SourceTutor.Core.Services … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは CodeViewer.cs、ViewBase.cs、AnalysisView.cs、DefinitionView.cs、ExportView.cs、GenerateView.cs ほか 5 件 から使われます。
+逆に、このファイルは CodeViewer.cs、BulkRegisterForm.cs、MainForm.cs、ResetDatabaseForm.cs、AnalysisView.cs、DefinitionView.cs ほか 6 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.App
 ファイル名: UiTheme.cs
-行数: 249 行
+行数: 272 行
 
 **Visual Studio での操作**
 
@@ -22056,6 +26105,29 @@ internal static class UiTheme
     public static Font HeadingFont { get; } = new("Yu Gothic UI", 12F, FontStyle.Bold);
     public static Font SubHeadingFont { get; } = new("Yu Gothic UI", 10F, FontStyle.Bold);
     public static Font CodeFont { get; } = new("Consolas", 9.5F);
+
+    /// <summary>
+    /// 実行ファイルに埋め込んだアイコン（.csproj の ApplicationIcon）を、ウィンドウにも使う。
+    /// タイトルバー・タスクバー・Alt+Tab の絵をエクスプローラーと同じにするため。
+    /// 取り出せない環境では既定のアイコンのままにする。
+    /// </summary>
+    public static void ApplyAppIcon(Form form)
+    {
+        try
+        {
+            AppIcon ??= Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+            if (AppIcon is not null)
+            {
+                form.Icon = AppIcon;
+            }
+        }
+        catch (Exception)
+        {
+            // アイコンが取れなくても、動作には影響させない
+        }
+    }
+
+    private static Icon? AppIcon;
 
     public static Label Heading(string text) => new()
     {
@@ -22300,8 +26372,8 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 ● クラス UiTheme
 　目的: 画面全体で使う色とフォント、そして繰り返し使う部品の作り方をまとめる。
 　修飾子: internal static　… 同じプロジェクトの中だけで使える／インスタンスを作らずに使う
-　場所: 7 行目 〜 248 行目
-　メンバー: メソッド 12 件、プロパティ 5 件、フィールド 9 件
+　場所: 7 行目 〜 271 行目
+　メンバー: メソッド 13 件、プロパティ 5 件、フィールド 10 件
 　　- フィールド Accent（9 行目）… この型が内部で持つ値
 　　- フィールド AccentLight（10 行目）… この型が内部で持つ値
 　　- フィールド Border（11 行目）… この型が内部で持つ値
@@ -22316,22 +26388,24 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 　　- プロパティ HeadingFont（21 行目）… この型が持つ値の出し入れ口
 　　- プロパティ SubHeadingFont（22 行目）… この型が持つ値の出し入れ口
 　　- プロパティ CodeFont（23 行目）… この型が持つ値の出し入れ口
-　　- メソッド Heading（25 行目）… この型が提供する処理
-　　- メソッド Caption（34 行目）… この型が提供する処理
-　　- メソッド FieldLabel（42 行目）… この型が提供する処理
-　　- メソッド PrimaryButton（52 行目）… この型が提供する処理
-　　- メソッド SecondaryButton（80 行目）… この型が提供する処理
-　　- メソッド NextStepBar（93 行目）… 画面の一番下に置く「次にやること」の帯。 どのタブでも同じ位置・同じ色に出すことで、次に押すボタンを迷わないようにする。
-　　- メソッド SetGuidance（133 行目）… 「次にやること」の帯の文言を差し替える。
-　　- メソッド Group（141 行目）… この型が提供する処理
-　　- メソッド ReadOnlyBox（149 行目）… 読み取る処理
-　　- メソッド Grid（160 行目）… 一覧に使う DataGridView の見た目をそろえる。
-　　- メソッド AddColumn（191 行目）… 列を 1 つ足す。fillWeight を指定すると、残り幅を比率で分け合う。
-　　- メソッド ApplySplitRatio（223 行目）… SplitContainer の位置を「割合」で決める。 生成直後は既定サイズのままなので、最初のサイズ確定時に一度だけ反映する （先に SplitterDistance や Panel1MinSize を入れると例外になることがある）。
+　　- メソッド ApplyAppIcon（30 行目）… 実行ファイルに埋め込んだアイコン（.csproj の ApplicationIcon）を、ウィンドウにも使う。 タイトルバー・タスクバー・Alt+Tab の絵をエクスプローラーと同じにするため。 取り出せない環境では既定のアイコンのままにする。
+　　- フィールド AppIcon（46 行目）… この型が内部で持つ値
+　　- メソッド Heading（48 行目）… この型が提供する処理
+　　- メソッド Caption（57 行目）… この型が提供する処理
+　　- メソッド FieldLabel（65 行目）… この型が提供する処理
+　　- メソッド PrimaryButton（75 行目）… この型が提供する処理
+　　- メソッド SecondaryButton（103 行目）… この型が提供する処理
+　　- メソッド NextStepBar（116 行目）… 画面の一番下に置く「次にやること」の帯。 どのタブでも同じ位置・同じ色に出すことで、次に押すボタンを迷わないようにする。
+　　- メソッド SetGuidance（156 行目）… 「次にやること」の帯の文言を差し替える。
+　　- メソッド Group（164 行目）… この型が提供する処理
+　　- メソッド ReadOnlyBox（172 行目）… 読み取る処理
+　　- メソッド Grid（183 行目）… 一覧に使う DataGridView の見た目をそろえる。
+　　- メソッド AddColumn（214 行目）… 列を 1 つ足す。fillWeight を指定すると、残り幅を比率で分け合う。
+　　- メソッド ApplySplitRatio（246 行目）… SplitContainer の位置を「割合」で決める。 生成直後は既定サイズのままなので、最初のサイズ確定時に一度だけ反映する （先に SplitterDistance や Panel1MinSize を入れると例外になることがある）。
 
 ■ 行ごとの読み進め方
 ・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
-・7 〜 248 行目: クラス UiTheme … 画面全体で使う色とフォント、そして繰り返し使う部品の作り方をまとめる。
+・7 〜 271 行目: クラス UiTheme … 画面全体で使う色とフォント、そして繰り返し使う部品の作り方をまとめる。
 ・9 行目: フィールド Accent … この型が内部で持つ値
 ・10 行目: フィールド AccentLight … この型が内部で持つ値
 ・11 行目: フィールド Border … この型が内部で持つ値
@@ -22346,24 +26420,27 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 ・21 行目: プロパティ HeadingFont … この型が持つ値の出し入れ口
 ・22 行目: プロパティ SubHeadingFont … この型が持つ値の出し入れ口
 ・23 行目: プロパティ CodeFont … この型が持つ値の出し入れ口
-・25 〜 32 行目: メソッド Heading … この型が提供する処理
-・34 〜 40 行目: メソッド Caption … この型が提供する処理
-・42 〜 50 行目: メソッド FieldLabel … この型が提供する処理
-・52 〜 78 行目: メソッド PrimaryButton … この型が提供する処理
-・80 〜 87 行目: メソッド SecondaryButton … この型が提供する処理
-・93 〜 130 行目: メソッド NextStepBar … 画面の一番下に置く「次にやること」の帯。 どのタブでも同じ位置・同じ色に出すことで、次に押すボタンを迷わないようにする。
-・133 〜 139 行目: メソッド SetGuidance … 「次にやること」の帯の文言を差し替える。
-・141 〜 147 行目: メソッド Group … この型が提供する処理
-・149 〜 157 行目: メソッド ReadOnlyBox … 読み取る処理
-・160 〜 188 行目: メソッド Grid … 一覧に使う DataGridView の見た目をそろえる。
-・191 〜 216 行目: メソッド AddColumn … 列を 1 つ足す。fillWeight を指定すると、残り幅を比率で分け合う。
-・223 〜 247 行目: メソッド ApplySplitRatio … SplitContainer の位置を「割合」で決める。 生成直後は既定サイズのままなので、最初のサイズ確定時に一度だけ反映する （先に SplitterDistance や Panel1MinSize を入れると例外になることがある）。
+・30 〜 44 行目: メソッド ApplyAppIcon … 実行ファイルに埋め込んだアイコン（.csproj の ApplicationIcon）を、ウィンドウにも使う。 タイトルバー・タスクバー・Alt+Tab の絵をエクスプローラーと同じにするため。 取り出せない環境では既定のアイコンのままにする。
+・46 行目: フィールド AppIcon … この型が内部で持つ値
+・48 〜 55 行目: メソッド Heading … この型が提供する処理
+・57 〜 63 行目: メソッド Caption … この型が提供する処理
+・65 〜 73 行目: メソッド FieldLabel … この型が提供する処理
+・75 〜 101 行目: メソッド PrimaryButton … この型が提供する処理
+・103 〜 110 行目: メソッド SecondaryButton … この型が提供する処理
+・116 〜 153 行目: メソッド NextStepBar … 画面の一番下に置く「次にやること」の帯。 どのタブでも同じ位置・同じ色に出すことで、次に押すボタンを迷わないようにする。
+・156 〜 162 行目: メソッド SetGuidance … 「次にやること」の帯の文言を差し替える。
+・164 〜 170 行目: メソッド Group … この型が提供する処理
+・172 〜 180 行目: メソッド ReadOnlyBox … 読み取る処理
+・183 〜 211 行目: メソッド Grid … 一覧に使う DataGridView の見た目をそろえる。
+・214 〜 239 行目: メソッド AddColumn … 列を 1 つ足す。fillWeight を指定すると、残り幅を比率で分け合う。
+・246 〜 270 行目: メソッド ApplySplitRatio … SplitContainer の位置を「割合」で決める。 生成直後は既定サイズのままなので、最初のサイズ確定時に一度だけ反映する （先に SplitterDistance や Panel1MinSize を入れると例外になることがある）。
 
 ■ このファイルに出てくる C# の書き方
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
 ・コントロール　… ボタンやテキストボックスなど画面部品のこと。フォームの Controls に追加すると表示される。
 ・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
 ・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
 ・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
 ・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
@@ -22386,7 +26463,7 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 75　src\SourceTutor.App\Controls\CodeViewer.cs を作る
+### 手順 82　src\SourceTutor.App\Controls\CodeViewer.cs を作る
 
 **ねらい**　クラス CodeViewer — 行番号を付けてソースコードを表示する読み取り専用ビューアー。 表示用テキストと元のテキストを別に持ち、コピー時は行番号を外せるようにしている。
 
@@ -22645,7 +26722,7 @@ namespace SourceTutor.App.Controls … このファイルの型は、すべて�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 76　src\SourceTutor.App\Views\ViewBase.cs を作る
+### 手順 83　src\SourceTutor.App\Views\ViewBase.cs を作る
 
 **ねらい**　列挙型 AppTab、クラス AppState、クラス ViewBase ほか 1 件 — タブの並び。ボタンから「次のタブへ進む」ときに使う。
 
@@ -22653,13 +26730,13 @@ namespace SourceTutor.App.Controls … このファイルの型は、すべて�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った AppServices.cs、UiTheme.cs、SourceModels.cs を使います。
-逆に、このファイルは AnalysisView.cs、DefinitionView.cs、ExportView.cs、GenerateView.cs、ReaderView.cs、RegisterView.cs ほか 2 件 から使われます。
+逆に、このファイルは MainForm.cs、AnalysisView.cs、DefinitionView.cs、ExportView.cs、GenerateView.cs、ReaderView.cs ほか 2 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: ユーザー コントロール (Windows フォーム)　（[C#] > [Windows Forms] > [ユーザー コントロール (Windows フォーム)]）
 置き場所: src\SourceTutor.App\Views
 ファイル名: ViewBase.cs
-行数: 150 行
+行数: 155 行
 
 **Visual Studio での操作**
 
@@ -22706,6 +26783,9 @@ internal sealed class AppState
     /// <summary>「次へ進む」ボタンからタブの切り替えを頼む。</summary>
     public event EventHandler<AppTab>? TabRequested;
 
+    /// <summary>言語・フレームワークの定義を取り込んだ（画面上端の帯を書き直す）。</summary>
+    public event EventHandler? DefinitionsChanged;
+
     /// <summary>いま選んでいるプロジェクト。</summary>
     public int? ProjectId { get; set; }
 
@@ -22717,6 +26797,8 @@ internal sealed class AppState
     public void NotifyTutorialsChanged() => TutorialsChanged?.Invoke(this, EventArgs.Empty);
 
     public void RequestTab(AppTab tab) => TabRequested?.Invoke(this, tab);
+
+    public void NotifyDefinitionsChanged() => DefinitionsChanged?.Invoke(this, EventArgs.Empty);
 }
 
 /// <summary>各タブの共通処理。</summary>
@@ -22852,77 +26934,81 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 ● クラス AppState
 　目的: 画面間で共有する状態。どのプロジェクト・どの手順書を見ているかを持つ。
 　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
-　場所: 20 行目 〜 42 行目
-　メンバー: メソッド 3 件、プロパティ 2 件、イベント 3 件
+　場所: 20 行目 〜 47 行目
+　メンバー: メソッド 4 件、プロパティ 2 件、イベント 4 件
 　　- イベント ProjectsChanged（23 行目）… 登録プロジェクトが増えた／消えた。
 　　- イベント TutorialsChanged（26 行目）… 手順書が増えた／消えた。
 　　- イベント TabRequested（29 行目）… 「次へ進む」ボタンからタブの切り替えを頼む。
-　　- プロパティ ProjectId（32 行目）… いま選んでいるプロジェクト。
-　　- プロパティ TutorialId（35 行目）… いま選んでいる手順書。
-　　- メソッド NotifyProjectsChanged（37 行目）… 値が変わったときに呼ばれる処理
-　　- メソッド NotifyTutorialsChanged（39 行目）… 値が変わったときに呼ばれる処理
-　　- メソッド RequestTab（41 行目）… この型が提供する処理
+　　- イベント DefinitionsChanged（32 行目）… 言語・フレームワークの定義を取り込んだ（画面上端の帯を書き直す）。
+　　- プロパティ ProjectId（35 行目）… いま選んでいるプロジェクト。
+　　- プロパティ TutorialId（38 行目）… いま選んでいる手順書。
+　　- メソッド NotifyProjectsChanged（40 行目）… 値が変わったときに呼ばれる処理
+　　- メソッド NotifyTutorialsChanged（42 行目）… 値が変わったときに呼ばれる処理
+　　- メソッド RequestTab（44 行目）… この型が提供する処理
+　　- メソッド NotifyDefinitionsChanged（46 行目）… 値が変わったときに呼ばれる処理
 
 ● クラス ViewBase
 　目的: 各タブの共通処理。
 　修飾子: internal abstract　… 同じプロジェクトの中だけで使える／そのままでは使えず、継承して完成させる
 　継承・実装: UserControl　… UserControl を継承しているので、フォームに貼り付けて使う部品になる
-　場所: 45 行目 〜 149 行目
+　場所: 50 行目 〜 154 行目
 　メンバー: クラス 1 件、コンストラクター 1 件、メソッド 7 件、プロパティ 2 件、イベント 1 件
-　　- コンストラクター ViewBase（47 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Services（57 行目）… この型が持つ値の出し入れ口
-　　- プロパティ State（58 行目）… この型が持つ値の出し入れ口
-　　- イベント StatusChanged（61 行目）… ステータスバーへ出す文字列。
-　　- メソッド OnActivated（64 行目）… タブが表示されたときに呼ばれる。
-　　- メソッド OnNavigatedTo（72 行目）… 他のタブの「次へ進む」ボタンから移ってきたときに呼ばれる。 次に押してほしいボタンへフォーカスを当てるために使う。
-　　- メソッド SetStatus（76 行目）… この型が提供する処理
-　　- メソッド GoTo（79 行目）… 指定のタブへ移動する。
-　　- メソッド ShowError（81 行目）… 画面に表示する処理
-　　- メソッド ProjectSelector（88 行目）… プロジェクト選択のコンボボックスを作る。
-　　- メソッド LoadProjects（98 行目）… コンボボックスに登録済みプロジェクトを読み込む。選択を保てる場合は保つ。
-　　- クラス ProjectItem（134 行目）… コンボボックスの表示用ラッパー。
+　　- コンストラクター ViewBase（52 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Services（62 行目）… この型が持つ値の出し入れ口
+　　- プロパティ State（63 行目）… この型が持つ値の出し入れ口
+　　- イベント StatusChanged（66 行目）… ステータスバーへ出す文字列。
+　　- メソッド OnActivated（69 行目）… タブが表示されたときに呼ばれる。
+　　- メソッド OnNavigatedTo（77 行目）… 他のタブの「次へ進む」ボタンから移ってきたときに呼ばれる。 次に押してほしいボタンへフォーカスを当てるために使う。
+　　- メソッド SetStatus（81 行目）… この型が提供する処理
+　　- メソッド GoTo（84 行目）… 指定のタブへ移動する。
+　　- メソッド ShowError（86 行目）… 画面に表示する処理
+　　- メソッド ProjectSelector（93 行目）… プロジェクト選択のコンボボックスを作る。
+　　- メソッド LoadProjects（103 行目）… コンボボックスに登録済みプロジェクトを読み込む。選択を保てる場合は保つ。
+　　- クラス ProjectItem（139 行目）… コンボボックスの表示用ラッパー。
 
 ● クラス ProjectItem
 　目的: コンボボックスの表示用ラッパー。
 　修飾子: protected sealed　… 自分と継承先だけで使える／これ以上継承させない
-　場所: 134 行目 〜 148 行目
+　場所: 139 行目 〜 153 行目
 　メンバー: コンストラクター 1 件、メソッド 1 件、プロパティ 3 件
-　　- コンストラクター ProjectItem（136 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Project（141 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectId（142 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Display（144 行目）… この型が持つ値の出し入れ口
-　　- メソッド ToString（147 行目）… 別の形へ変換する処理
+　　- コンストラクター ProjectItem（141 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Project（146 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectId（147 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Display（149 行目）… この型が持つ値の出し入れ口
+　　- メソッド ToString（152 行目）… 別の形へ変換する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
 ・8 〜 17 行目: 列挙型 AppTab … タブの並び。ボタンから「次のタブへ進む」ときに使う。
-・20 〜 42 行目: クラス AppState … 画面間で共有する状態。どのプロジェクト・どの手順書を見ているかを持つ。
+・20 〜 47 行目: クラス AppState … 画面間で共有する状態。どのプロジェクト・どの手順書を見ているかを持つ。
 ・23 行目: イベント ProjectsChanged … 登録プロジェクトが増えた／消えた。
 ・26 行目: イベント TutorialsChanged … 手順書が増えた／消えた。
 ・29 行目: イベント TabRequested … 「次へ進む」ボタンからタブの切り替えを頼む。
-・32 行目: プロパティ ProjectId … いま選んでいるプロジェクト。
-・35 行目: プロパティ TutorialId … いま選んでいる手順書。
-・37 行目: メソッド NotifyProjectsChanged … 値が変わったときに呼ばれる処理
-・39 行目: メソッド NotifyTutorialsChanged … 値が変わったときに呼ばれる処理
-・41 行目: メソッド RequestTab … この型が提供する処理
-・45 〜 149 行目: クラス ViewBase … 各タブの共通処理。
-・47 〜 55 行目: コンストラクター ViewBase … この型を new したときに 1 回だけ動く初期化処理
-・57 行目: プロパティ Services … この型が持つ値の出し入れ口
-・58 行目: プロパティ State … この型が持つ値の出し入れ口
-・61 行目: イベント StatusChanged … ステータスバーへ出す文字列。
-・64 〜 66 行目: メソッド OnActivated … タブが表示されたときに呼ばれる。
-・72 〜 74 行目: メソッド OnNavigatedTo … 他のタブの「次へ進む」ボタンから移ってきたときに呼ばれる。 次に押してほしいボタンへフォーカスを当てるために使う。
-・76 行目: メソッド SetStatus … この型が提供する処理
-・79 行目: メソッド GoTo … 指定のタブへ移動する。
-・81 〜 85 行目: メソッド ShowError … 画面に表示する処理
-・88 〜 95 行目: メソッド ProjectSelector … プロジェクト選択のコンボボックスを作る。
-・98 〜 131 行目: メソッド LoadProjects … コンボボックスに登録済みプロジェクトを読み込む。選択を保てる場合は保つ。
-・134 〜 148 行目: クラス ProjectItem … コンボボックスの表示用ラッパー。
-・136 〜 139 行目: コンストラクター ProjectItem … この型を new したときに 1 回だけ動く初期化処理
-・141 行目: プロパティ Project … この型が持つ値の出し入れ口
-・142 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
-・144 〜 145 行目: プロパティ Display … この型が持つ値の出し入れ口
-・147 行目: メソッド ToString … 別の形へ変換する処理
+・32 行目: イベント DefinitionsChanged … 言語・フレームワークの定義を取り込んだ（画面上端の帯を書き直す）。
+・35 行目: プロパティ ProjectId … いま選んでいるプロジェクト。
+・38 行目: プロパティ TutorialId … いま選んでいる手順書。
+・40 行目: メソッド NotifyProjectsChanged … 値が変わったときに呼ばれる処理
+・42 行目: メソッド NotifyTutorialsChanged … 値が変わったときに呼ばれる処理
+・44 行目: メソッド RequestTab … この型が提供する処理
+・46 行目: メソッド NotifyDefinitionsChanged … 値が変わったときに呼ばれる処理
+・50 〜 154 行目: クラス ViewBase … 各タブの共通処理。
+・52 〜 60 行目: コンストラクター ViewBase … この型を new したときに 1 回だけ動く初期化処理
+・62 行目: プロパティ Services … この型が持つ値の出し入れ口
+・63 行目: プロパティ State … この型が持つ値の出し入れ口
+・66 行目: イベント StatusChanged … ステータスバーへ出す文字列。
+・69 〜 71 行目: メソッド OnActivated … タブが表示されたときに呼ばれる。
+・77 〜 79 行目: メソッド OnNavigatedTo … 他のタブの「次へ進む」ボタンから移ってきたときに呼ばれる。 次に押してほしいボタンへフォーカスを当てるために使う。
+・81 行目: メソッド SetStatus … この型が提供する処理
+・84 行目: メソッド GoTo … 指定のタブへ移動する。
+・86 〜 90 行目: メソッド ShowError … 画面に表示する処理
+・93 〜 100 行目: メソッド ProjectSelector … プロジェクト選択のコンボボックスを作る。
+・103 〜 136 行目: メソッド LoadProjects … コンボボックスに登録済みプロジェクトを読み込む。選択を保てる場合は保つ。
+・139 〜 153 行目: クラス ProjectItem … コンボボックスの表示用ラッパー。
+・141 〜 144 行目: コンストラクター ProjectItem … この型を new したときに 1 回だけ動く初期化処理
+・146 行目: プロパティ Project … この型が持つ値の出し入れ口
+・147 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
+・149 〜 150 行目: プロパティ Display … この型が持つ値の出し入れ口
+・152 行目: メソッド ToString … 別の形へ変換する処理
 
 ■ このファイルに出てくる C# の書き方
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
@@ -22955,7 +27041,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 77　src\SourceTutor.App\Views\AnalysisView.cs を作る
+### 手順 84　src\SourceTutor.App\Views\AnalysisView.cs を作る
 
 **ねらい**　クラス AnalysisView、クラス DependencyRow、クラス PackageRow ほか 1 件 — ③解析結果を見る。 「どのファイルがどのファイルを使っているか」「どの順番で作るか」「何が自動生成か」を確認する。
 
@@ -23403,21 +27489,21 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 78　src\SourceTutor.App\Views\DefinitionView.cs を作る
+### 手順 85　src\SourceTutor.App\Views\DefinitionView.cs を作る
 
 **ねらい**　クラス DefinitionView、クラス SourceRow、クラス ChangeRow ほか 3 件 — ⑦ C# の定義を更新する。 C# の仕様は版が上がるたびに増えるので、キーワード・演算子・各版の新機能を Microsoft 公式のドキュメントから取り込み直せるようにしている。 いきなり書き換えず、［公式から取得して差分を確認］→［差分を反映］の 2 段階にしている。
 
 **対象ファイル**　`src\SourceTutor.App\Views\DefinitionView.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った ViewBase.cs、UiTheme.cs、LanguageModels.cs、AppServices.cs、CSharpParser.cs、JavaScriptParser.cs を使います。
+このファイルは、すでに作った ViewBase.cs、UiTheme.cs、LanguageModels.cs、AppServices.cs、CSharpParser.cs、JavaScriptParser.cs、RazorParser.cs を使います。
 逆に、このファイルは MainForm.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.App\Views
 ファイル名: DefinitionView.cs
-行数: 807 行
+行数: 812 行
 
 **Visual Studio での操作**
 
@@ -23566,7 +27652,7 @@ internal sealed class DefinitionView : ViewBase
 
         var caption = UiTheme.Caption(
             "C# も JavaScript も、版が上がるたびに使える語が増えます。"
-            + "C# は Microsoft、JavaScript は MDN・TC39・Node.js・React・Vue と、公式の一次情報から取り込みます。"
+            + "C# と ASP.NET Core は Microsoft、JavaScript は MDN・TC39・Node.js・React・Vue と、公式の一次情報から取り込みます。"
             + "手順書の用語説明と、解析器が追従できているかの確認に使います。"
             + "取得と反映は分かれています。ボタンを押したときだけ動き、自動では更新しません。");
         caption.Margin = new Padding(0, 0, 0, 4);
@@ -23664,12 +27750,12 @@ internal sealed class DefinitionView : ViewBase
         sourceToolbar.Controls.Add(UiTheme.Caption("行を選んで押すと、その公式ページをブラウザーで開きます（行のダブルクリックでも開きます）。"));
 
         _sourcePage = MakePage("取得元", _sources,
-            "どの公式ドキュメントから取り込むか（C# は Microsoft、JavaScript は MDN / TC39 / Node.js / React / Vue）。"
+            "どの公式ドキュメントから取り込むか（C# と ASP.NET Core は Microsoft、JavaScript は MDN / TC39 / Node.js / React / Vue）。"
             + "前回いつ取得できたかもここで分かります。", sourceToolbar);
         _changePage = MakePage("差分", _changes,
             "STEP 1 で見つかった違い。緑＝追加 / 黄＝変更 / 赤＝削除。ここを確認してから STEP 2 を押します。");
         _keywordPage = MakePage("キーワード・API", _keywords,
-            "いま登録されている語の一覧（予約語・演算子・Node.js のモジュール・React / Vue の API）。"
+            "いま登録されている語の一覧（予約語・演算子・Node.js のモジュール・React / Vue の API・Razor のディレクティブ・タグヘルパー・ミドルウェア）。"
             + "「解析器の扱い」が未確認の語は、このアプリがまだ確認していない語です。");
         _featurePage = MakePage("バージョン別の機能", _features,
             "C# 1.0 以降・ECMAScript の各版で何が増えたか、Node.js の版とサポート期限。");
@@ -24055,6 +28141,8 @@ internal sealed class DefinitionView : ViewBase
             LoadCurrent();
             _step2Status.Text = $"反映しました（差分 {applied} 件）。";
             _step2Status.ForeColor = UiTheme.OkFore;
+            // 画面上端の帯（件数と最終取得日時）も書き直す
+            State.NotifyDefinitionsChanged();
             if (_nextBar is not null)
             {
                 UiTheme.SetGuidance(_nextBar,
@@ -24187,6 +28275,9 @@ internal sealed class DefinitionView : ViewBase
                         : "未確認",
                     _ => "―",
                 },
+                // Razor のディレクティブ（@page など）は、このアプリの Razor 解析器が意味を知っているか
+                KeywordCategory.Directive when keyword.Tech == DefinitionTech.AspNet =>
+                    RazorParser.IsKnownDirective(keyword.Keyword) ? "確認済み" : "未確認",
                 _ => "―",
             };
         }
@@ -24261,7 +28352,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 　目的: ⑦ C# の定義を更新する。 C# の仕様は版が上がるたびに増えるので、キーワード・演算子・各版の新機能を Microsoft 公式のドキュメントから取り込み直せるようにしている。 いきなり書き換えず、［公式から取得して差分を確認］→［差分を反映］の 2 段階にしている。
 　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
 　継承・実装: ViewBase　… ViewBase の機能を受け継ぐ
-　場所: 17 行目 〜 806 行目
+　場所: 17 行目 〜 811 行目
 　メンバー: クラス 5 件、コンストラクター 1 件、メソッド 15 件、フィールド 34 件
 　　- フィールド _fetch（19 行目）… この型が内部で持つ値
 　　- フィールド _apply（20 行目）… この型が内部で持つ値
@@ -24310,78 +28401,78 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 　　- メソッド UpdateStepGuidance（441 行目）… STEP 1 / STEP 2 の状態表示と、画面下の「次にやること」を、いまの状況に合わせて書き換える。 ボタンが押せない理由を必ず文字で出す（無効なボタンだけでは理由が分からないため）。
 　　- メソッド FetchAsync（482 行目）… 取ってくる処理
 　　- メソッド Apply（596 行目）… 設定を反映する処理
-　　- メソッド OpenSelectedSource（647 行目）… 開く処理
-　　- メソッド SetRunning（664 行目）… この型が提供する処理
-　　- メソッド AppendLog（679 行目）… この型が提供する処理
-　　- クラス SourceRow（687 行目）… クラス
-　　- クラス ChangeRow（716 行目）… クラス
-　　- クラス KeywordRow（736 行目）… クラス
-　　- クラス FeatureRow（769 行目）… クラス
-　　- クラス LogRow（787 行目）… クラス
+　　- メソッド OpenSelectedSource（649 行目）… 開く処理
+　　- メソッド SetRunning（666 行目）… この型が提供する処理
+　　- メソッド AppendLog（681 行目）… この型が提供する処理
+　　- クラス SourceRow（689 行目）… クラス
+　　- クラス ChangeRow（718 行目）… クラス
+　　- クラス KeywordRow（738 行目）… クラス
+　　- クラス FeatureRow（774 行目）… クラス
+　　- クラス LogRow（792 行目）… クラス
 
 ● クラス SourceRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 687 行目 〜 714 行目
+　場所: 689 行目 〜 716 行目
 　メンバー: コンストラクター 1 件、プロパティ 7 件
-　　- コンストラクター SourceRow（689 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Tech（707 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Title（708 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Kind（709 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DocumentUpdatedOn（710 行目）… この型が持つ値の出し入れ口
-　　- プロパティ LastFetchedAt（711 行目）… この型が持つ値の出し入れ口
-　　- プロパティ LastStatus（712 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Url（713 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター SourceRow（691 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Tech（709 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Title（710 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Kind（711 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DocumentUpdatedOn（712 行目）… この型が持つ値の出し入れ口
+　　- プロパティ LastFetchedAt（713 行目）… この型が持つ値の出し入れ口
+　　- プロパティ LastStatus（714 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Url（715 行目）… この型が持つ値の出し入れ口
 
 ● クラス ChangeRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 716 行目 〜 734 行目
+　場所: 718 行目 〜 736 行目
 　メンバー: コンストラクター 1 件、プロパティ 6 件
-　　- コンストラクター ChangeRow（718 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Tech（728 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Kind（729 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ItemType（730 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Name（731 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Before（732 行目）… この型が持つ値の出し入れ口
-　　- プロパティ After（733 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター ChangeRow（720 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Tech（730 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Kind（731 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ItemType（732 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Name（733 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Before（734 行目）… この型が持つ値の出し入れ口
+　　- プロパティ After（735 行目）… この型が持つ値の出し入れ口
 
 ● クラス KeywordRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 736 行目 〜 767 行目
+　場所: 738 行目 〜 772 行目
 　メンバー: コンストラクター 1 件、プロパティ 6 件
-　　- コンストラクター KeywordRow（738 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Tech（761 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Category（762 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keyword（763 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Detail（764 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ParserState（765 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DocUrl（766 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター KeywordRow（740 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Tech（766 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Category（767 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keyword（768 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Detail（769 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ParserState（770 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DocUrl（771 行目）… この型が持つ値の出し入れ口
 
 ● クラス FeatureRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 769 行目 〜 785 行目
+　場所: 774 行目 〜 790 行目
 　メンバー: コンストラクター 1 件、プロパティ 5 件
-　　- コンストラクター FeatureRow（771 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Tech（780 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Version（781 行目）… この型が持つ値の出し入れ口
-　　- プロパティ FeatureName（782 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Description（783 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keywords（784 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター FeatureRow（776 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Tech（785 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Version（786 行目）… この型が持つ値の出し入れ口
+　　- プロパティ FeatureName（787 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Description（788 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keywords（789 行目）… この型が持つ値の出し入れ口
 
 ● クラス LogRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 787 行目 〜 805 行目
+　場所: 792 行目 〜 810 行目
 　メンバー: コンストラクター 1 件、プロパティ 6 件
-　　- コンストラクター LogRow（789 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ UpdatedAt（799 行目）… この型が持つ値の出し入れ口
-　　- プロパティ SourceKey（800 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Added（801 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Changed（802 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Removed（803 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Message（804 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター LogRow（794 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ UpdatedAt（804 行目）… この型が持つ値の出し入れ口
+　　- プロパティ SourceKey（805 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Added（806 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Changed（807 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Removed（808 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Message（809 行目）… この型が持つ値の出し入れ口
 
 ■ 行ごとの読み進め方
 ・1 〜 6 行目あたり: using の並び。使う道具を宣言している部分です。
-・17 〜 806 行目: クラス DefinitionView … ⑦ C# の定義を更新する。 C# の仕様は版が上がるたびに増えるので、キーワード・演算子・各版の新機能を Microsoft 公式のドキュメントから取り込み直せるようにしている。 いきなり書き換えず、［公式から取得して差分を確認］→［差分を反映］の 2 段階にしている。
+・17 〜 811 行目: クラス DefinitionView … ⑦ C# の定義を更新する。 C# の仕様は版が上がるたびに増えるので、キーワード・演算子・各版の新機能を Microsoft 公式のドキュメントから取り込み直せるようにしている。 いきなり書き換えず、［公式から取得して差分を確認］→［差分を反映］の 2 段階にしている。
 ・19 行目: フィールド _fetch … この型が内部で持つ値
 ・20 行目: フィールド _apply … この型が内部で持つ値
 ・21 行目: フィールド _cancel … この型が内部で持つ値
@@ -24428,50 +28519,50 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 ・407 〜 435 行目: メソッド UpdateTabTitles … タブの名前に件数を出す。数が見えると、どのタブを見ればよいかが分かる。
 ・441 〜 480 行目: メソッド UpdateStepGuidance … STEP 1 / STEP 2 の状態表示と、画面下の「次にやること」を、いまの状況に合わせて書き換える。 ボタンが押せない理由を必ず文字で出す（無効なボタンだけでは理由が分からないため）。
 ・482 〜 594 行目: メソッド FetchAsync … 取ってくる処理
-・596 〜 645 行目: メソッド Apply … 設定を反映する処理
-・647 〜 662 行目: メソッド OpenSelectedSource … 開く処理
-・664 〜 677 行目: メソッド SetRunning … この型が提供する処理
-・679 〜 685 行目: メソッド AppendLog … この型が提供する処理
-・687 〜 714 行目: クラス SourceRow … クラス
-・689 〜 705 行目: コンストラクター SourceRow … この型を new したときに 1 回だけ動く初期化処理
-・707 行目: プロパティ Tech … この型が持つ値の出し入れ口
-・708 行目: プロパティ Title … この型が持つ値の出し入れ口
-・709 行目: プロパティ Kind … この型が持つ値の出し入れ口
-・710 行目: プロパティ DocumentUpdatedOn … この型が持つ値の出し入れ口
-・711 行目: プロパティ LastFetchedAt … この型が持つ値の出し入れ口
-・712 行目: プロパティ LastStatus … この型が持つ値の出し入れ口
-・713 行目: プロパティ Url … この型が持つ値の出し入れ口
-・716 〜 734 行目: クラス ChangeRow … クラス
-・718 〜 726 行目: コンストラクター ChangeRow … この型を new したときに 1 回だけ動く初期化処理
-・728 行目: プロパティ Tech … この型が持つ値の出し入れ口
-・729 行目: プロパティ Kind … この型が持つ値の出し入れ口
-・730 行目: プロパティ ItemType … この型が持つ値の出し入れ口
-・731 行目: プロパティ Name … この型が持つ値の出し入れ口
-・732 行目: プロパティ Before … この型が持つ値の出し入れ口
-・733 行目: プロパティ After … この型が持つ値の出し入れ口
-・736 〜 767 行目: クラス KeywordRow … クラス
-・738 〜 759 行目: コンストラクター KeywordRow … この型を new したときに 1 回だけ動く初期化処理
-・761 行目: プロパティ Tech … この型が持つ値の出し入れ口
-・762 行目: プロパティ Category … この型が持つ値の出し入れ口
-・763 行目: プロパティ Keyword … この型が持つ値の出し入れ口
-・764 行目: プロパティ Detail … この型が持つ値の出し入れ口
-・765 行目: プロパティ ParserState … この型が持つ値の出し入れ口
-・766 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
-・769 〜 785 行目: クラス FeatureRow … クラス
-・771 〜 778 行目: コンストラクター FeatureRow … この型を new したときに 1 回だけ動く初期化処理
-・780 行目: プロパティ Tech … この型が持つ値の出し入れ口
-・781 行目: プロパティ Version … この型が持つ値の出し入れ口
-・782 行目: プロパティ FeatureName … この型が持つ値の出し入れ口
-・783 行目: プロパティ Description … この型が持つ値の出し入れ口
-・784 行目: プロパティ Keywords … この型が持つ値の出し入れ口
-・787 〜 805 行目: クラス LogRow … クラス
-・789 〜 797 行目: コンストラクター LogRow … この型を new したときに 1 回だけ動く初期化処理
-・799 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
-・800 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
-・801 行目: プロパティ Added … この型が持つ値の出し入れ口
-・802 行目: プロパティ Changed … この型が持つ値の出し入れ口
-・803 行目: プロパティ Removed … この型が持つ値の出し入れ口
-・804 行目: プロパティ Message … この型が持つ値の出し入れ口
+・596 〜 647 行目: メソッド Apply … 設定を反映する処理
+・649 〜 664 行目: メソッド OpenSelectedSource … 開く処理
+・666 〜 679 行目: メソッド SetRunning … この型が提供する処理
+・681 〜 687 行目: メソッド AppendLog … この型が提供する処理
+・689 〜 716 行目: クラス SourceRow … クラス
+・691 〜 707 行目: コンストラクター SourceRow … この型を new したときに 1 回だけ動く初期化処理
+・709 行目: プロパティ Tech … この型が持つ値の出し入れ口
+・710 行目: プロパティ Title … この型が持つ値の出し入れ口
+・711 行目: プロパティ Kind … この型が持つ値の出し入れ口
+・712 行目: プロパティ DocumentUpdatedOn … この型が持つ値の出し入れ口
+・713 行目: プロパティ LastFetchedAt … この型が持つ値の出し入れ口
+・714 行目: プロパティ LastStatus … この型が持つ値の出し入れ口
+・715 行目: プロパティ Url … この型が持つ値の出し入れ口
+・718 〜 736 行目: クラス ChangeRow … クラス
+・720 〜 728 行目: コンストラクター ChangeRow … この型を new したときに 1 回だけ動く初期化処理
+・730 行目: プロパティ Tech … この型が持つ値の出し入れ口
+・731 行目: プロパティ Kind … この型が持つ値の出し入れ口
+・732 行目: プロパティ ItemType … この型が持つ値の出し入れ口
+・733 行目: プロパティ Name … この型が持つ値の出し入れ口
+・734 行目: プロパティ Before … この型が持つ値の出し入れ口
+・735 行目: プロパティ After … この型が持つ値の出し入れ口
+・738 〜 772 行目: クラス KeywordRow … クラス
+・740 〜 764 行目: コンストラクター KeywordRow … この型を new したときに 1 回だけ動く初期化処理
+・766 行目: プロパティ Tech … この型が持つ値の出し入れ口
+・767 行目: プロパティ Category … この型が持つ値の出し入れ口
+・768 行目: プロパティ Keyword … この型が持つ値の出し入れ口
+・769 行目: プロパティ Detail … この型が持つ値の出し入れ口
+・770 行目: プロパティ ParserState … この型が持つ値の出し入れ口
+・771 行目: プロパティ DocUrl … この型が持つ値の出し入れ口
+・774 〜 790 行目: クラス FeatureRow … クラス
+・776 〜 783 行目: コンストラクター FeatureRow … この型を new したときに 1 回だけ動く初期化処理
+・785 行目: プロパティ Tech … この型が持つ値の出し入れ口
+・786 行目: プロパティ Version … この型が持つ値の出し入れ口
+・787 行目: プロパティ FeatureName … この型が持つ値の出し入れ口
+・788 行目: プロパティ Description … この型が持つ値の出し入れ口
+・789 行目: プロパティ Keywords … この型が持つ値の出し入れ口
+・792 〜 810 行目: クラス LogRow … クラス
+・794 〜 802 行目: コンストラクター LogRow … この型を new したときに 1 回だけ動く初期化処理
+・804 行目: プロパティ UpdatedAt … この型が持つ値の出し入れ口
+・805 行目: プロパティ SourceKey … この型が持つ値の出し入れ口
+・806 行目: プロパティ Added … この型が持つ値の出し入れ口
+・807 行目: プロパティ Changed … この型が持つ値の出し入れ口
+・808 行目: プロパティ Removed … この型が持つ値の出し入れ口
+・809 行目: プロパティ Message … この型が持つ値の出し入れ口
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -24501,6 +28592,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 ・ViewBase（src\SourceTutor.App\Views\ViewBase.cs）
 ・CSharpParser（src\SourceTutor.Core\Analysis\CSharpParser.cs）
 ・JavaScriptParser（src\SourceTutor.Core\Analysis\JavaScriptParser.cs）
+・RazorParser（src\SourceTutor.Core\Analysis\RazorParser.cs）
 ・DefinitionUpdatePlan（src\SourceTutor.Core\Models\LanguageModels.cs）
 ・AppServices（src\SourceTutor.Core\Services\AppServices.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
@@ -24513,11 +28605,11 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 
 **つまずきやすい点**
 
-- 807 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 812 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 79　src\SourceTutor.App\Views\ExportView.cs を作る
+### 手順 86　src\SourceTutor.App\Views\ExportView.cs を作る
 
 **ねらい**　クラス ExportView、クラス TutorialItem — ⑥手順書を書き出す。 Markdown / HTML / テキストの 3 形式で、そのまま配れるファイルにする。
 
@@ -24980,7 +29072,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 80　src\SourceTutor.App\Views\GenerateView.cs を作る
+### 手順 87　src\SourceTutor.App\Views\GenerateView.cs を作る
 
 **ねらい**　クラス GenerateView — ④手順書を作る。 登録済みのソースから「ゼロから同じものを作る手順」を生成し、データベースへ保存する。
 
@@ -25397,7 +29489,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 81　src\SourceTutor.App\Views\ReaderView.cs を作る
+### 手順 88　src\SourceTutor.App\Views\ReaderView.cs を作る
 
 **ねらい**　クラス ReaderView、クラス TutorialItem — ⑤手順書を読む。 左に章と手順、右に 1 手順の内容（ねらい・操作・コード・解説・確認・つまずき）を出す。
 
@@ -25953,22 +30045,22 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 82　src\SourceTutor.App\Views\RegisterView.cs を作る
+### 手順 89　src\SourceTutor.App\Views\RegisterView.cs を作る
 
 **ねらい**　クラス RegisterView、クラス ScanRow、クラス ProjectRow — ①ソース登録。 フォルダーを選んで読み込み、内容を確認したうえでデータベースへ登録する。
 
 **対象ファイル**　`src\SourceTutor.App\Views\RegisterView.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った ViewBase.cs、UiTheme.cs、ScanModels.cs、AppServices.cs、SourceModels.cs、FileClassifier.cs を使います。
-まだ作っていない BulkRegisterForm.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
+このファイルは、すでに作った ViewBase.cs、UiTheme.cs、ScanModels.cs、AppServices.cs、MaintenanceService.cs、SourceModels.cs、FileClassifier.cs を使います。
+まだ作っていない BulkRegisterForm.cs、ResetDatabaseForm.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
 逆に、このファイルは MainForm.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: src\SourceTutor.App\Views
 ファイル名: RegisterView.cs
-行数: 579 行
+行数: 647 行
 
 **Visual Studio での操作**
 
@@ -26009,6 +30101,7 @@ internal sealed class RegisterView : ViewBase
     private readonly Button _bulkButton = UiTheme.SecondaryButton("一括登録…", 120);
     private readonly Button _cancelButton = UiTheme.SecondaryButton("中止", 80);
     private readonly Button _deleteButton = UiTheme.SecondaryButton("選択を削除", 110);
+    private readonly Button _resetButton = UiTheme.SecondaryButton("すべて消して初期状態に戻す…", 210);
     private readonly Button _toGenerateButton = UiTheme.PrimaryButton("選んだプロジェクトの手順書を作る（④へ）", 290);
     private Panel? _nextBar;
     private readonly ProgressBar _progress = new()
@@ -26045,6 +30138,7 @@ internal sealed class RegisterView : ViewBase
         _bulkButton.Click += (_, _) => OpenBulkRegister();
         _cancelButton.Click += (_, _) => _cancellation?.Cancel();
         _deleteButton.Click += (_, _) => DeleteSelected();
+        _resetButton.Click += (_, _) => ResetDatabase();
         _toGenerateButton.Click += (_, _) => GoToGenerate();
         _registerButton.Enabled = false;
         _cancelButton.Enabled = false;
@@ -26167,6 +30261,8 @@ internal sealed class RegisterView : ViewBase
         };
         toolbar.Controls.Add(_deleteButton);
         toolbar.Controls.Add(UiTheme.Caption("削除すると、そのプロジェクトの手順書もまとめて消えます。"));
+        toolbar.Controls.Add(_resetButton);
+        toolbar.Controls.Add(UiTheme.Caption("登録と手順書をすべて消して、入れ直せる状態にします。"));
 
         group.Controls.Add(_projectGrid);
         group.Controls.Add(toolbar);
@@ -26449,6 +30545,7 @@ internal sealed class RegisterView : ViewBase
         _scanButton.Enabled = !running;
         _bulkButton.Enabled = !running;
         _deleteButton.Enabled = !running;
+        _resetButton.Enabled = !running;
         _folder.Enabled = !running;
         _projectName.Enabled = !running;
         _extensions.Enabled = !running;
@@ -26511,6 +30608,69 @@ internal sealed class RegisterView : ViewBase
         catch (Exception ex)
         {
             ShowError("削除に失敗しました", ex);
+        }
+    }
+
+    /// <summary>［ツール］メニューから全消去を頼まれたとき。</summary>
+    public void RequestReset() => ResetDatabase();
+
+    /// <summary>登録したソースと手順書をまとめて消して、初期状態へ戻す。</summary>
+    private void ResetDatabase()
+    {
+        try
+        {
+            var contents = Services.Maintenance.GetContents();
+            if (contents.IsEmpty)
+            {
+                MessageBox.Show(this,
+                    "登録したデータはまだありません（すでに初期状態です）。",
+                    "登録データの全消去", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            using var dialog = new ResetDatabaseForm(contents);
+            if (dialog.ShowDialog(this) != DialogResult.OK)
+            {
+                SetStatus("全消去は行いませんでした。");
+                return;
+            }
+
+            Cursor = Cursors.WaitCursor;
+            ResetResult result;
+            try
+            {
+                result = Services.Maintenance.ResetAll(dialog.IncludeDefinitions);
+            }
+            finally
+            {
+                Cursor = Cursors.Default;
+            }
+
+            _scanRows.Clear();
+            _analysis = null;
+            _registerButton.Enabled = false;
+            _summary.Text = string.Empty;
+            State.ProjectId = null;
+            State.TutorialId = null;
+            LoadProjectList();
+            State.NotifyProjectsChanged();
+            State.NotifyTutorialsChanged();
+            State.NotifyDefinitionsChanged();
+
+            SetStatus($"初期状態に戻しました（{result}）。");
+            MessageBox.Show(this,
+                "初期状態に戻しました。" + Environment.NewLine + Environment.NewLine
+                + result + Environment.NewLine
+                + (dialog.IncludeDefinitions
+                    ? "定義は ⑦ の［公式から取得して差分を確認］→［差分を反映する］で入れ直せます。"
+                    : "⑦ で取り込んだ定義はそのまま残っています。")
+                + Environment.NewLine + Environment.NewLine
+                + "① でフォルダーを選び、[読み込んで解析] からやり直せます。",
+                "登録データの全消去", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+        catch (Exception ex)
+        {
+            ShowError("全消去に失敗しました", ex);
         }
     }
 
@@ -26584,8 +30744,8 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 　目的: ①ソース登録。 フォルダーを選んで読み込み、内容を確認したうえでデータベースへ登録する。
 　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
 　継承・実装: ViewBase　… ViewBase の機能を受け継ぐ
-　場所: 14 行目 〜 578 行目
-　メンバー: クラス 2 件、コンストラクター 1 件、メソッド 20 件、フィールド 23 件
+　場所: 14 行目 〜 646 行目
+　メンバー: クラス 2 件、コンストラクター 1 件、メソッド 22 件、フィールド 24 件
 　　- フィールド _folder（16 行目）… この型が内部で持つ値
 　　- フィールド _projectName（17 行目）… この型が内部で持つ値
 　　- フィールド _note（18 行目）… この型が内部で持つ値
@@ -26598,71 +30758,74 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 　　- フィールド _bulkButton（25 行目）… この型が内部で持つ値
 　　- フィールド _cancelButton（26 行目）… この型が内部で持つ値
 　　- フィールド _deleteButton（27 行目）… この型が内部で持つ値
-　　- フィールド _toGenerateButton（28 行目）… この型が内部で持つ値
-　　- フィールド _nextBar（29 行目）… この型が内部で持つ値
-　　- フィールド _progress（30 行目）… この型が内部で持つ値
-　　- フィールド _cancellation（39 行目）… この型が内部で持つ値
-　　- フィールド _running（40 行目）… この型が内部で持つ値
-　　- フィールド _summary（41 行目）… この型が内部で持つ値
-　　- フィールド _scanGrid（42 行目）… この型が内部で持つ値
-　　- フィールド _projectGrid（43 行目）… この型が内部で持つ値
-　　- フィールド _scanRows（44 行目）… この型が内部で持つ値
-　　- フィールド _projectRows（45 行目）… この型が内部で持つ値
-　　- フィールド _analysis（47 行目）… この型が内部で持つ値
-　　- コンストラクター RegisterView（49 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- メソッド OnActivated（77 行目）… 何かが起きたときに呼ばれる処理（イベントの受け口）
-　　- メソッド OnNavigatedTo（79 行目）… 何かが起きたときに呼ばれる処理（イベントの受け口）
-　　- メソッド BuildLayout（81 行目）… 組み立てて作る処理
-　　- メソッド BuildInputPanel（101 行目）… 組み立てて作る処理
-　　- メソッド BuildScanPanel（165 行目）… 組み立てて作る処理
-　　- メソッド BuildProjectPanel（173 行目）… 組み立てて作る処理
-　　- メソッド BuildScanGrid（192 行目）… 組み立てて作る処理
-　　- メソッド BuildProjectGrid（212 行目）… 組み立てて作る処理
-　　- メソッド Browse（236 行目）… この型が提供する処理
-　　- メソッド BuildOptions（260 行目）… 組み立てて作る処理
-　　- メソッド Split（274 行目）… この型が提供する処理
-　　- メソッド ScanAsync（277 行目）… 順にたどって集める処理
-　　- メソッド RegisterAsync（346 行目）… この型が提供する処理
-　　- メソッド OpenBulkRegister（392 行目）… 一括登録の画面を開く。
-　　- メソッド GoToGenerate（418 行目）… 一覧で選んでいるプロジェクトを持って「④ 手順書を作る」へ移る。
-　　- メソッド SelectProject（433 行目）… 一覧の中から指定 ID の行を選ぶ。
-　　- メソッド UpdateNextStep（448 行目）… 「次にやること」の帯を、いまの選択に合わせて書き換える。
-　　- メソッド SetRunning（462 行目）… 処理中は操作を止め、動いていることが分かるようにする。
-　　- メソッド LoadProjectList（481 行目）… 読み込む処理
-　　- メソッド DeleteSelected（504 行目）… 削除する処理
-　　- クラス ScanRow（533 行目）… 順にたどって集める処理
-　　- クラス ProjectRow（557 行目）… クラス
+　　- フィールド _resetButton（28 行目）… この型が内部で持つ値
+　　- フィールド _toGenerateButton（29 行目）… この型が内部で持つ値
+　　- フィールド _nextBar（30 行目）… この型が内部で持つ値
+　　- フィールド _progress（31 行目）… この型が内部で持つ値
+　　- フィールド _cancellation（40 行目）… この型が内部で持つ値
+　　- フィールド _running（41 行目）… この型が内部で持つ値
+　　- フィールド _summary（42 行目）… この型が内部で持つ値
+　　- フィールド _scanGrid（43 行目）… この型が内部で持つ値
+　　- フィールド _projectGrid（44 行目）… この型が内部で持つ値
+　　- フィールド _scanRows（45 行目）… この型が内部で持つ値
+　　- フィールド _projectRows（46 行目）… この型が内部で持つ値
+　　- フィールド _analysis（48 行目）… この型が内部で持つ値
+　　- コンストラクター RegisterView（50 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド OnActivated（79 行目）… 何かが起きたときに呼ばれる処理（イベントの受け口）
+　　- メソッド OnNavigatedTo（81 行目）… 何かが起きたときに呼ばれる処理（イベントの受け口）
+　　- メソッド BuildLayout（83 行目）… 組み立てて作る処理
+　　- メソッド BuildInputPanel（103 行目）… 組み立てて作る処理
+　　- メソッド BuildScanPanel（167 行目）… 組み立てて作る処理
+　　- メソッド BuildProjectPanel（175 行目）… 組み立てて作る処理
+　　- メソッド BuildScanGrid（196 行目）… 組み立てて作る処理
+　　- メソッド BuildProjectGrid（216 行目）… 組み立てて作る処理
+　　- メソッド Browse（240 行目）… この型が提供する処理
+　　- メソッド BuildOptions（264 行目）… 組み立てて作る処理
+　　- メソッド Split（278 行目）… この型が提供する処理
+　　- メソッド ScanAsync（281 行目）… 順にたどって集める処理
+　　- メソッド RegisterAsync（350 行目）… この型が提供する処理
+　　- メソッド OpenBulkRegister（396 行目）… 一括登録の画面を開く。
+　　- メソッド GoToGenerate（422 行目）… 一覧で選んでいるプロジェクトを持って「④ 手順書を作る」へ移る。
+　　- メソッド SelectProject（437 行目）… 一覧の中から指定 ID の行を選ぶ。
+　　- メソッド UpdateNextStep（452 行目）… 「次にやること」の帯を、いまの選択に合わせて書き換える。
+　　- メソッド SetRunning（466 行目）… 処理中は操作を止め、動いていることが分かるようにする。
+　　- メソッド LoadProjectList（486 行目）… 読み込む処理
+　　- メソッド DeleteSelected（509 行目）… 削除する処理
+　　- メソッド RequestReset（539 行目）… ［ツール］メニューから全消去を頼まれたとき。
+　　- メソッド ResetDatabase（542 行目）… 登録したソースと手順書をまとめて消して、初期状態へ戻す。
+　　- クラス ScanRow（601 行目）… 順にたどって集める処理
+　　- クラス ProjectRow（625 行目）… クラス
 
 ● クラス ScanRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 533 行目 〜 555 行目
+　場所: 601 行目 〜 623 行目
 　メンバー: コンストラクター 1 件、プロパティ 8 件
-　　- コンストラクター ScanRow（535 行目）… 順にたどって集める処理
-　　- プロパティ TeachOrder（547 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Path（548 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Role（549 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Layer（550 行目）… この型が持つ値の出し入れ口
-　　- プロパティ IsGenerated（551 行目）… その状態に当てはまるかどうかを true / false で表す値
-　　- プロパティ Generated（552 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Lines（553 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Summary（554 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター ScanRow（603 行目）… 順にたどって集める処理
+　　- プロパティ TeachOrder（615 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Path（616 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Role（617 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Layer（618 行目）… この型が持つ値の出し入れ口
+　　- プロパティ IsGenerated（619 行目）… その状態に当てはまるかどうかを true / false で表す値
+　　- プロパティ Generated（620 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Lines（621 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Summary（622 行目）… この型が持つ値の出し入れ口
 
 ● クラス ProjectRow
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 557 行目 〜 577 行目
+　場所: 625 行目 〜 645 行目
 　メンバー: コンストラクター 1 件、プロパティ 7 件
-　　- コンストラクター ProjectRow（559 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ ProjectId（570 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Name（571 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Kind（572 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Files（573 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Lines（574 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ScannedAt（575 行目）… この型が持つ値の出し入れ口
-　　- プロパティ RootPath（576 行目）… この型が持つ値の出し入れ口
+　　- コンストラクター ProjectRow（627 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ ProjectId（638 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Name（639 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Kind（640 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Files（641 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Lines（642 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ScannedAt（643 行目）… この型が持つ値の出し入れ口
+　　- プロパティ RootPath（644 行目）… この型が持つ値の出し入れ口
 
 ■ 行ごとの読み進め方
 ・1 〜 6 行目あたり: using の並び。使う道具を宣言している部分です。
-・14 〜 578 行目: クラス RegisterView … ①ソース登録。 フォルダーを選んで読み込み、内容を確認したうえでデータベースへ登録する。
+・14 〜 646 行目: クラス RegisterView … ①ソース登録。 フォルダーを選んで読み込み、内容を確認したうえでデータベースへ登録する。
 ・16 行目: フィールド _folder … この型が内部で持つ値
 ・17 行目: フィールド _projectName … この型が内部で持つ値
 ・18 行目: フィールド _note … この型が内部で持つ値
@@ -26675,57 +30838,60 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 ・25 行目: フィールド _bulkButton … この型が内部で持つ値
 ・26 行目: フィールド _cancelButton … この型が内部で持つ値
 ・27 行目: フィールド _deleteButton … この型が内部で持つ値
-・28 行目: フィールド _toGenerateButton … この型が内部で持つ値
-・29 行目: フィールド _nextBar … この型が内部で持つ値
-・30 〜 37 行目: フィールド _progress … この型が内部で持つ値
-・39 行目: フィールド _cancellation … この型が内部で持つ値
-・40 行目: フィールド _running … この型が内部で持つ値
-・41 行目: フィールド _summary … この型が内部で持つ値
-・42 行目: フィールド _scanGrid … この型が内部で持つ値
-・43 行目: フィールド _projectGrid … この型が内部で持つ値
-・44 行目: フィールド _scanRows … この型が内部で持つ値
-・45 行目: フィールド _projectRows … この型が内部で持つ値
-・47 行目: フィールド _analysis … この型が内部で持つ値
-・49 〜 75 行目: コンストラクター RegisterView … この型を new したときに 1 回だけ動く初期化処理
-・77 行目: メソッド OnActivated … 何かが起きたときに呼ばれる処理（イベントの受け口）
-・79 行目: メソッド OnNavigatedTo … 何かが起きたときに呼ばれる処理（イベントの受け口）
-・81 〜 99 行目: メソッド BuildLayout … 組み立てて作る処理
-・101 〜 163 行目: メソッド BuildInputPanel … 組み立てて作る処理
-・165 〜 171 行目: メソッド BuildScanPanel … 組み立てて作る処理
-・173 〜 190 行目: メソッド BuildProjectPanel … 組み立てて作る処理
-・192 〜 210 行目: メソッド BuildScanGrid … 組み立てて作る処理
-・212 〜 234 行目: メソッド BuildProjectGrid … 組み立てて作る処理
-・236 〜 258 行目: メソッド Browse … この型が提供する処理
-・260 〜 272 行目: メソッド BuildOptions … 組み立てて作る処理
-・274 〜 275 行目: メソッド Split … この型が提供する処理
-・277 〜 344 行目: メソッド ScanAsync … 順にたどって集める処理
-・346 〜 389 行目: メソッド RegisterAsync … この型が提供する処理
-・392 〜 415 行目: メソッド OpenBulkRegister … 一括登録の画面を開く。
-・418 〜 430 行目: メソッド GoToGenerate … 一覧で選んでいるプロジェクトを持って「④ 手順書を作る」へ移る。
-・433 〜 445 行目: メソッド SelectProject … 一覧の中から指定 ID の行を選ぶ。
-・448 〜 459 行目: メソッド UpdateNextStep … 「次にやること」の帯を、いまの選択に合わせて書き換える。
-・462 〜 479 行目: メソッド SetRunning … 処理中は操作を止め、動いていることが分かるようにする。
-・481 〜 502 行目: メソッド LoadProjectList … 読み込む処理
-・504 〜 531 行目: メソッド DeleteSelected … 削除する処理
-・533 〜 555 行目: クラス ScanRow … 順にたどって集める処理
-・535 〜 545 行目: コンストラクター ScanRow … 順にたどって集める処理
-・547 行目: プロパティ TeachOrder … この型が持つ値の出し入れ口
-・548 行目: プロパティ Path … この型が持つ値の出し入れ口
-・549 行目: プロパティ Role … この型が持つ値の出し入れ口
-・550 行目: プロパティ Layer … この型が持つ値の出し入れ口
-・551 行目: プロパティ IsGenerated … その状態に当てはまるかどうかを true / false で表す値
-・552 行目: プロパティ Generated … この型が持つ値の出し入れ口
-・553 行目: プロパティ Lines … この型が持つ値の出し入れ口
-・554 行目: プロパティ Summary … この型が持つ値の出し入れ口
-・557 〜 577 行目: クラス ProjectRow … クラス
-・559 〜 568 行目: コンストラクター ProjectRow … この型を new したときに 1 回だけ動く初期化処理
-・570 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
-・571 行目: プロパティ Name … この型が持つ値の出し入れ口
-・572 行目: プロパティ Kind … この型が持つ値の出し入れ口
-・573 行目: プロパティ Files … この型が持つ値の出し入れ口
-・574 行目: プロパティ Lines … この型が持つ値の出し入れ口
-・575 行目: プロパティ ScannedAt … この型が持つ値の出し入れ口
-・576 行目: プロパティ RootPath … この型が持つ値の出し入れ口
+・28 行目: フィールド _resetButton … この型が内部で持つ値
+・29 行目: フィールド _toGenerateButton … この型が内部で持つ値
+・30 行目: フィールド _nextBar … この型が内部で持つ値
+・31 〜 38 行目: フィールド _progress … この型が内部で持つ値
+・40 行目: フィールド _cancellation … この型が内部で持つ値
+・41 行目: フィールド _running … この型が内部で持つ値
+・42 行目: フィールド _summary … この型が内部で持つ値
+・43 行目: フィールド _scanGrid … この型が内部で持つ値
+・44 行目: フィールド _projectGrid … この型が内部で持つ値
+・45 行目: フィールド _scanRows … この型が内部で持つ値
+・46 行目: フィールド _projectRows … この型が内部で持つ値
+・48 行目: フィールド _analysis … この型が内部で持つ値
+・50 〜 77 行目: コンストラクター RegisterView … この型を new したときに 1 回だけ動く初期化処理
+・79 行目: メソッド OnActivated … 何かが起きたときに呼ばれる処理（イベントの受け口）
+・81 行目: メソッド OnNavigatedTo … 何かが起きたときに呼ばれる処理（イベントの受け口）
+・83 〜 101 行目: メソッド BuildLayout … 組み立てて作る処理
+・103 〜 165 行目: メソッド BuildInputPanel … 組み立てて作る処理
+・167 〜 173 行目: メソッド BuildScanPanel … 組み立てて作る処理
+・175 〜 194 行目: メソッド BuildProjectPanel … 組み立てて作る処理
+・196 〜 214 行目: メソッド BuildScanGrid … 組み立てて作る処理
+・216 〜 238 行目: メソッド BuildProjectGrid … 組み立てて作る処理
+・240 〜 262 行目: メソッド Browse … この型が提供する処理
+・264 〜 276 行目: メソッド BuildOptions … 組み立てて作る処理
+・278 〜 279 行目: メソッド Split … この型が提供する処理
+・281 〜 348 行目: メソッド ScanAsync … 順にたどって集める処理
+・350 〜 393 行目: メソッド RegisterAsync … この型が提供する処理
+・396 〜 419 行目: メソッド OpenBulkRegister … 一括登録の画面を開く。
+・422 〜 434 行目: メソッド GoToGenerate … 一覧で選んでいるプロジェクトを持って「④ 手順書を作る」へ移る。
+・437 〜 449 行目: メソッド SelectProject … 一覧の中から指定 ID の行を選ぶ。
+・452 〜 463 行目: メソッド UpdateNextStep … 「次にやること」の帯を、いまの選択に合わせて書き換える。
+・466 〜 484 行目: メソッド SetRunning … 処理中は操作を止め、動いていることが分かるようにする。
+・486 〜 507 行目: メソッド LoadProjectList … 読み込む処理
+・509 〜 536 行目: メソッド DeleteSelected … 削除する処理
+・539 行目: メソッド RequestReset … ［ツール］メニューから全消去を頼まれたとき。
+・542 〜 599 行目: メソッド ResetDatabase … 登録したソースと手順書をまとめて消して、初期状態へ戻す。
+・601 〜 623 行目: クラス ScanRow … 順にたどって集める処理
+・603 〜 613 行目: コンストラクター ScanRow … 順にたどって集める処理
+・615 行目: プロパティ TeachOrder … この型が持つ値の出し入れ口
+・616 行目: プロパティ Path … この型が持つ値の出し入れ口
+・617 行目: プロパティ Role … この型が持つ値の出し入れ口
+・618 行目: プロパティ Layer … この型が持つ値の出し入れ口
+・619 行目: プロパティ IsGenerated … その状態に当てはまるかどうかを true / false で表す値
+・620 行目: プロパティ Generated … この型が持つ値の出し入れ口
+・621 行目: プロパティ Lines … この型が持つ値の出し入れ口
+・622 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・625 〜 645 行目: クラス ProjectRow … クラス
+・627 〜 636 行目: コンストラクター ProjectRow … この型を new したときに 1 回だけ動く初期化処理
+・638 行目: プロパティ ProjectId … この型が持つ値の出し入れ口
+・639 行目: プロパティ Name … この型が持つ値の出し入れ口
+・640 行目: プロパティ Kind … この型が持つ値の出し入れ口
+・641 行目: プロパティ Files … この型が持つ値の出し入れ口
+・642 行目: プロパティ Lines … この型が持つ値の出し入れ口
+・643 行目: プロパティ ScannedAt … この型が持つ値の出し入れ口
+・644 行目: プロパティ RootPath … この型が持つ値の出し入れ口
 
 ■ このファイルに出てくる C# の書き方
 ・Task　… 「あとで終わる処理」を表す型。Task<T> は結果が T 型になる。await すると終わるまで待つ。
@@ -26751,27 +30917,29 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 
 ■ このファイルが使っている、自分で作った型
 ・BulkRegisterForm（src\SourceTutor.App\Forms\BulkRegisterForm.cs）
+・ResetDatabaseForm（src\SourceTutor.App\Forms\ResetDatabaseForm.cs）
 ・UiTheme（src\SourceTutor.App\UiTheme.cs）
 ・ViewBase（src\SourceTutor.App\Views\ViewBase.cs）
 ・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
 ・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
 ・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
 ・AppServices（src\SourceTutor.Core\Services\AppServices.cs）
+・ResetResult（src\SourceTutor.Core\Services\MaintenanceService.cs）
 これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
 
 **確認**
 
 - [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
 - [ ] 宣言されている型: RegisterView、ScanRow、ProjectRow。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: BulkRegisterForm
+- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: BulkRegisterForm、ResetDatabaseForm
 
 **つまずきやすい点**
 
-- 579 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 647 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 83　src\SourceTutor.App\Views\SourceBrowserView.cs を作る
+### 手順 90　src\SourceTutor.App\Views\SourceBrowserView.cs を作る
 
 **ねらい**　クラス SourceBrowserView、クラス FileRow — ②登録したソースを見る。 ファイル一覧・本文・構造（クラスとメンバー）を並べて、何が入っているかを確認する。
 
@@ -27266,7 +31434,7 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 
 ## 第 12 章　画面（フォーム）を作る
 
-### 手順 84　この章で作るファイル（2 件）
+### 手順 91　この章で作るファイル（3 件）
 
 **ねらい**　ユーザーが触る画面を作る。ここまで作れば動きが目で見える。
 
@@ -27274,9 +31442,11 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 　　クラス BulkRegisterForm、クラス CandidateRow — 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
 ・src\SourceTutor.App\Forms\MainForm.cs
 　　クラス MainForm — メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
+・src\SourceTutor.App\Forms\ResetDatabaseForm.cs
+　　クラス ResetDatabaseForm — 「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。
 
 
-### 手順 85　src\SourceTutor.App\Forms\BulkRegisterForm.cs を作る
+### 手順 92　src\SourceTutor.App\Forms\BulkRegisterForm.cs を作る
 
 **ねらい**　クラス BulkRegisterForm、クラス CandidateRow — 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
 
@@ -27284,13 +31454,13 @@ namespace SourceTutor.App.Views … このファイルの型は、すべてこ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った AppServices.cs、UiTheme.cs、BulkModels.cs を使います。
-逆に、このファイルは RegisterView.cs、Program.cs から使われます。
+逆に、このファイルは Program.cs、RegisterView.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: フォーム (Windows フォーム)　（[C#] > [Windows Forms] > [フォーム (Windows フォーム)]）
 置き場所: src\SourceTutor.App\Forms
 ファイル名: BulkRegisterForm.cs
-行数: 648 行
+行数: 649 行
 
 **Visual Studio での操作**
 
@@ -27384,6 +31554,7 @@ internal sealed class BulkRegisterForm : Form
         Size = new Size(1200, 780);
         Font = UiTheme.BaseFont;
         BackColor = UiTheme.Surface;
+        UiTheme.ApplyAppIcon(this);
         ShowInTaskbar = standalone;
         MinimizeBox = standalone;
 
@@ -27976,7 +32147,7 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 　目的: 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
 　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
 　継承・実装: Form　… Form を継承しているので、これ 1 つが 1 つのウィンドウになる
-　場所: 13 行目 〜 647 行目
+　場所: 13 行目 〜 648 行目
 　メンバー: クラス 1 件、コンストラクター 1 件、メソッド 14 件、プロパティ 3 件、フィールド 22 件
 　　- フィールド _services（15 行目）… この型が内部で持つ値
 　　- フィールド _rootFolder（17 行目）… この型が内部で持つ値
@@ -28001,47 +32172,47 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 　　- フィールド _cancellation（61 行目）… この型が内部で持つ値
 　　- フィールド _running（62 行目）… この型が内部で持つ値
 　　- コンストラクター BulkRegisterForm（67 行目）… この画面だけを単独で開くか（--bulk 起動）。true ならタスクバーに出し、最小化もできるようにする。
-　　- プロパティ RegisteredAny（124 行目）… この画面で 1 件でも登録できたか（呼び出し元の一覧更新に使う）。
-　　- プロパティ ProceedToGenerate（127 行目）… 閉じたあと、呼び出し元に「④ 手順書を作る」へ移ってほしいか。
-　　- プロパティ TargetProjectId（130 行目）… ④ で最初に選んでおくプロジェクト（登録できた最後の 1 件、または登録済みだった 1 件）。
-　　- メソッド BuildLayout（132 行目）… 組み立てて作る処理
-　　- メソッド BuildSearchPanel（153 行目）… 組み立てて作る処理
-　　- メソッド BuildGridPanel（221 行目）… 組み立てて作る処理
-　　- メソッド BuildActionPanel（229 行目）… 組み立てて作る処理
-　　- メソッド BuildProgressPanel（245 行目）… 組み立てて作る処理
-　　- メソッド BuildGrid（259 行目）… 組み立てて作る処理
-　　- メソッド SetAllSelected（324 行目）… この型が提供する処理
-　　- メソッド UpdateRegisterButton（335 行目）… 既存の値を書き換える処理
-　　- メソッド SearchAsync（342 行目）… この型が提供する処理
-　　- メソッド RegisterAsync（401 行目）… この型が提供する処理
-　　- メソッド ResolveTargetProjectId（535 行目）… ④ で最初に選んでおくプロジェクトを決める。 登録できた最後の 1 件を優先し、すべて登録済みだった場合は同じフォルダーの既存プロジェクトを探す。
-　　- メソッド Describe（566 行目）… 説明用の文字列を返す処理
-　　- メソッド SetRunning（578 行目）… この型が提供する処理
-　　- メソッド AppendLog（606 行目）… この型が提供する処理
-　　- クラス CandidateRow（615 行目）… 一覧に出す 1 行。
+　　- プロパティ RegisteredAny（125 行目）… この画面で 1 件でも登録できたか（呼び出し元の一覧更新に使う）。
+　　- プロパティ ProceedToGenerate（128 行目）… 閉じたあと、呼び出し元に「④ 手順書を作る」へ移ってほしいか。
+　　- プロパティ TargetProjectId（131 行目）… ④ で最初に選んでおくプロジェクト（登録できた最後の 1 件、または登録済みだった 1 件）。
+　　- メソッド BuildLayout（133 行目）… 組み立てて作る処理
+　　- メソッド BuildSearchPanel（154 行目）… 組み立てて作る処理
+　　- メソッド BuildGridPanel（222 行目）… 組み立てて作る処理
+　　- メソッド BuildActionPanel（230 行目）… 組み立てて作る処理
+　　- メソッド BuildProgressPanel（246 行目）… 組み立てて作る処理
+　　- メソッド BuildGrid（260 行目）… 組み立てて作る処理
+　　- メソッド SetAllSelected（325 行目）… この型が提供する処理
+　　- メソッド UpdateRegisterButton（336 行目）… 既存の値を書き換える処理
+　　- メソッド SearchAsync（343 行目）… この型が提供する処理
+　　- メソッド RegisterAsync（402 行目）… この型が提供する処理
+　　- メソッド ResolveTargetProjectId（536 行目）… ④ で最初に選んでおくプロジェクトを決める。 登録できた最後の 1 件を優先し、すべて登録済みだった場合は同じフォルダーの既存プロジェクトを探す。
+　　- メソッド Describe（567 行目）… 説明用の文字列を返す処理
+　　- メソッド SetRunning（579 行目）… この型が提供する処理
+　　- メソッド AppendLog（607 行目）… この型が提供する処理
+　　- クラス CandidateRow（616 行目）… 一覧に出す 1 行。
 
 ● クラス CandidateRow
 　目的: 一覧に出す 1 行。
 　修飾子: private sealed　… そのクラスの中だけで使える／これ以上継承させない
-　場所: 615 行目 〜 646 行目
+　場所: 616 行目 〜 647 行目
 　メンバー: コンストラクター 1 件、メソッド 1 件、プロパティ 11 件
-　　- コンストラクター CandidateRow（617 行目）… この型を new したときに 1 回だけ動く初期化処理
-　　- プロパティ Candidate（623 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Selected（625 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Name（626 行目）… この型が持つ値の出し入れ口
-　　- プロパティ RelativePath（627 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Marker（628 行目）… この型が持つ値の出し入れ口
-　　- プロパティ FileCount（629 行目）… この型が持つ値の出し入れ口
-　　- プロパティ AlreadyRegistered（630 行目）… この型が持つ値の出し入れ口
-　　- プロパティ RegisteredText（631 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Result（632 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Done（633 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Failed（634 行目）… この型が持つ値の出し入れ口
-　　- メソッド Apply（636 行目）… 設定を反映する処理
+　　- コンストラクター CandidateRow（618 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ Candidate（624 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Selected（626 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Name（627 行目）… この型が持つ値の出し入れ口
+　　- プロパティ RelativePath（628 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Marker（629 行目）… この型が持つ値の出し入れ口
+　　- プロパティ FileCount（630 行目）… この型が持つ値の出し入れ口
+　　- プロパティ AlreadyRegistered（631 行目）… この型が持つ値の出し入れ口
+　　- プロパティ RegisteredText（632 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Result（633 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Done（634 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Failed（635 行目）… この型が持つ値の出し入れ口
+　　- メソッド Apply（637 行目）… 設定を反映する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 4 行目あたり: using の並び。使う道具を宣言している部分です。
-・13 〜 647 行目: クラス BulkRegisterForm … 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
+・13 〜 648 行目: クラス BulkRegisterForm … 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
 ・15 行目: フィールド _services … この型が内部で持つ値
 ・17 行目: フィールド _rootFolder … この型が内部で持つ値
 ・18 行目: フィールド _depth … この型が内部で持つ値
@@ -28064,38 +32235,38 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 ・59 行目: フィールド _logLines … この型が内部で持つ値
 ・61 行目: フィールド _cancellation … この型が内部で持つ値
 ・62 行目: フィールド _running … この型が内部で持つ値
-・67 〜 121 行目: コンストラクター BulkRegisterForm … この画面だけを単独で開くか（--bulk 起動）。true ならタスクバーに出し、最小化もできるようにする。
-・124 行目: プロパティ RegisteredAny … この画面で 1 件でも登録できたか（呼び出し元の一覧更新に使う）。
-・127 行目: プロパティ ProceedToGenerate … 閉じたあと、呼び出し元に「④ 手順書を作る」へ移ってほしいか。
-・130 行目: プロパティ TargetProjectId … ④ で最初に選んでおくプロジェクト（登録できた最後の 1 件、または登録済みだった 1 件）。
-・132 〜 151 行目: メソッド BuildLayout … 組み立てて作る処理
-・153 〜 219 行目: メソッド BuildSearchPanel … 組み立てて作る処理
-・221 〜 227 行目: メソッド BuildGridPanel … 組み立てて作る処理
-・229 〜 243 行目: メソッド BuildActionPanel … 組み立てて作る処理
-・245 〜 257 行目: メソッド BuildProgressPanel … 組み立てて作る処理
-・259 〜 322 行目: メソッド BuildGrid … 組み立てて作る処理
-・324 〜 333 行目: メソッド SetAllSelected … この型が提供する処理
-・335 〜 340 行目: メソッド UpdateRegisterButton … 既存の値を書き換える処理
-・342 〜 399 行目: メソッド SearchAsync … この型が提供する処理
-・401 〜 529 行目: メソッド RegisterAsync … この型が提供する処理
-・535 〜 564 行目: メソッド ResolveTargetProjectId … ④ で最初に選んでおくプロジェクトを決める。 登録できた最後の 1 件を優先し、すべて登録済みだった場合は同じフォルダーの既存プロジェクトを探す。
-・566 〜 576 行目: メソッド Describe … 説明用の文字列を返す処理
-・578 〜 604 行目: メソッド SetRunning … この型が提供する処理
-・606 〜 612 行目: メソッド AppendLog … この型が提供する処理
-・615 〜 646 行目: クラス CandidateRow … 一覧に出す 1 行。
-・617 〜 621 行目: コンストラクター CandidateRow … この型を new したときに 1 回だけ動く初期化処理
-・623 行目: プロパティ Candidate … この型が持つ値の出し入れ口
-・625 行目: プロパティ Selected … この型が持つ値の出し入れ口
-・626 行目: プロパティ Name … この型が持つ値の出し入れ口
-・627 行目: プロパティ RelativePath … この型が持つ値の出し入れ口
-・628 行目: プロパティ Marker … この型が持つ値の出し入れ口
-・629 行目: プロパティ FileCount … この型が持つ値の出し入れ口
-・630 行目: プロパティ AlreadyRegistered … この型が持つ値の出し入れ口
-・631 行目: プロパティ RegisteredText … この型が持つ値の出し入れ口
-・632 行目: プロパティ Result … この型が持つ値の出し入れ口
-・633 行目: プロパティ Done … この型が持つ値の出し入れ口
-・634 行目: プロパティ Failed … この型が持つ値の出し入れ口
-・636 〜 645 行目: メソッド Apply … 設定を反映する処理
+・67 〜 122 行目: コンストラクター BulkRegisterForm … この画面だけを単独で開くか（--bulk 起動）。true ならタスクバーに出し、最小化もできるようにする。
+・125 行目: プロパティ RegisteredAny … この画面で 1 件でも登録できたか（呼び出し元の一覧更新に使う）。
+・128 行目: プロパティ ProceedToGenerate … 閉じたあと、呼び出し元に「④ 手順書を作る」へ移ってほしいか。
+・131 行目: プロパティ TargetProjectId … ④ で最初に選んでおくプロジェクト（登録できた最後の 1 件、または登録済みだった 1 件）。
+・133 〜 152 行目: メソッド BuildLayout … 組み立てて作る処理
+・154 〜 220 行目: メソッド BuildSearchPanel … 組み立てて作る処理
+・222 〜 228 行目: メソッド BuildGridPanel … 組み立てて作る処理
+・230 〜 244 行目: メソッド BuildActionPanel … 組み立てて作る処理
+・246 〜 258 行目: メソッド BuildProgressPanel … 組み立てて作る処理
+・260 〜 323 行目: メソッド BuildGrid … 組み立てて作る処理
+・325 〜 334 行目: メソッド SetAllSelected … この型が提供する処理
+・336 〜 341 行目: メソッド UpdateRegisterButton … 既存の値を書き換える処理
+・343 〜 400 行目: メソッド SearchAsync … この型が提供する処理
+・402 〜 530 行目: メソッド RegisterAsync … この型が提供する処理
+・536 〜 565 行目: メソッド ResolveTargetProjectId … ④ で最初に選んでおくプロジェクトを決める。 登録できた最後の 1 件を優先し、すべて登録済みだった場合は同じフォルダーの既存プロジェクトを探す。
+・567 〜 577 行目: メソッド Describe … 説明用の文字列を返す処理
+・579 〜 605 行目: メソッド SetRunning … この型が提供する処理
+・607 〜 613 行目: メソッド AppendLog … この型が提供する処理
+・616 〜 647 行目: クラス CandidateRow … 一覧に出す 1 行。
+・618 〜 622 行目: コンストラクター CandidateRow … この型を new したときに 1 回だけ動く初期化処理
+・624 行目: プロパティ Candidate … この型が持つ値の出し入れ口
+・626 行目: プロパティ Selected … この型が持つ値の出し入れ口
+・627 行目: プロパティ Name … この型が持つ値の出し入れ口
+・628 行目: プロパティ RelativePath … この型が持つ値の出し入れ口
+・629 行目: プロパティ Marker … この型が持つ値の出し入れ口
+・630 行目: プロパティ FileCount … この型が持つ値の出し入れ口
+・631 行目: プロパティ AlreadyRegistered … この型が持つ値の出し入れ口
+・632 行目: プロパティ RegisteredText … この型が持つ値の出し入れ口
+・633 行目: プロパティ Result … この型が持つ値の出し入れ口
+・634 行目: プロパティ Done … この型が持つ値の出し入れ口
+・635 行目: プロパティ Failed … この型が持つ値の出し入れ口
+・637 〜 646 行目: メソッド Apply … 設定を反映する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -28136,11 +32307,11 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 
 **つまずきやすい点**
 
-- 648 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 649 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 86　src\SourceTutor.App\Forms\MainForm.cs を作る
+### 手順 93　src\SourceTutor.App\Forms\MainForm.cs を作る
 
 **ねらい**　クラス MainForm — メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
 
@@ -28154,7 +32325,7 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 テンプレート: フォーム (Windows フォーム)　（[C#] > [Windows Forms] > [フォーム (Windows フォーム)]）
 置き場所: src\SourceTutor.App\Forms
 ファイル名: MainForm.cs
-行数: 197 行
+行数: 297 行
 
 **Visual Studio での操作**
 
@@ -28191,6 +32362,31 @@ internal sealed class MainForm : Form
     private readonly ToolStripStatusLabel _statusLabel = new() { Spring = true, TextAlign = ContentAlignment.MiddleLeft };
     private readonly ToolStripStatusLabel _connectionLabel = new();
 
+    /// <summary>
+    /// どのタブにいても見える「最新の仕様を取り込む」帯。
+    /// 定義の更新（⑦）は ①→④→⑥ の流れから外れているため、
+    /// 画面の上端に常設して、いつでも押せる場所に置いている。
+    /// </summary>
+    private readonly Panel _definitionBar = new()
+    {
+        Dock = DockStyle.Top,
+        Height = 44,
+        BackColor = UiTheme.AccentLight,
+        Padding = new Padding(12, 6, 12, 6),
+    };
+
+    private readonly Label _definitionLabel = new()
+    {
+        AutoSize = false,
+        Dock = DockStyle.Fill,
+        TextAlign = ContentAlignment.MiddleLeft,
+        Font = UiTheme.BaseFont,
+        ForeColor = UiTheme.Accent,
+    };
+
+    private readonly Button _definitionButton =
+        UiTheme.PrimaryButton("⑦ 最新の仕様を公式から取り込む", 240);
+
     public MainForm(AppServices services)
     {
         _services = services;
@@ -28201,20 +32397,33 @@ internal sealed class MainForm : Form
         Size = new Size(1500, 950);
         Font = UiTheme.BaseFont;
         BackColor = UiTheme.Surface;
+        UiTheme.ApplyAppIcon(this);
 
         BuildMenu();
         BuildTabs();
+        BuildDefinitionBar();
 
         _status.Items.Add(_statusLabel);
         _status.Items.Add(_connectionLabel);
         _connectionLabel.Text = "接続先: " + _services.Database.DescribeTarget();
         Controls.Add(_tabs);
+        Controls.Add(_definitionBar);
         Controls.Add(_status);
+
+        // ドッキングは「インデックスの大きいものから外側へ」並ぶ。
+        // 0 番にすると最後に配置されるので、メニューバーの下・タブの上に入る
+        Controls.SetChildIndex(_definitionBar, 0);
 
         _tabs.SelectedIndexChanged += (_, _) => ActivateCurrent();
         _state.TabRequested += (_, tab) => ShowTab(tab);
-        Shown += (_, _) => ActivateCurrent();
-        SetStatus("進め方: ① 登録 → ④ 手順書を作る → ⑥ 書き出し。各タブの下にある青いボタンで次へ進めます。");
+        _state.DefinitionsChanged += (_, _) => RefreshDefinitionBar();
+        Shown += (_, _) =>
+        {
+            ActivateCurrent();
+            RefreshDefinitionBar();
+        };
+        SetStatus("進め方: ① 登録 → ④ 手順書を作る → ⑥ 書き出し。各タブの下にある青いボタンで次へ進めます。"
+                  + "　最新の仕様の取り込みは、画面上の［⑦ 最新の仕様を公式から取り込む］から。");
     }
 
     private void BuildMenu()
@@ -28225,6 +32434,10 @@ internal sealed class MainForm : Form
         file.DropDownItems.Add("終了(&X)", null, (_, _) => Close());
 
         var tools = new ToolStripMenuItem("ツール(&T)");
+        tools.DropDownItems.Add("最新の仕様を公式から取り込む(&U)　⑦", null, (_, _) => ShowTab(AppTab.Definitions));
+        tools.DropDownItems.Add(new ToolStripSeparator());
+        tools.DropDownItems.Add("登録データをすべて消して初期状態に戻す(&R)…", null, (_, _) => ResetDatabase());
+        tools.DropDownItems.Add(new ToolStripSeparator());
         tools.DropDownItems.Add("接続の確認(&C)", null, (_, _) => CheckConnection());
         tools.DropDownItems.Add("データベースの場所を表示(&D)", null, (_, _) =>
             MessageBox.Show(this,
@@ -28248,6 +32461,50 @@ internal sealed class MainForm : Form
         menu.Items.Add(help);
         MainMenuStrip = menu;
         Controls.Add(menu);
+    }
+
+    /// <summary>画面の上端に常設する「最新の仕様を取り込む」帯を組み立てる。</summary>
+    private void BuildDefinitionBar()
+    {
+        _definitionButton.Dock = DockStyle.Right;
+        _definitionButton.Margin = new Padding(0);
+        _definitionButton.Click += (_, _) => ShowTab(AppTab.Definitions);
+
+        var spacer = new Panel { Dock = DockStyle.Right, Width = 8 };
+
+        _definitionLabel.Text = "C# / ASP.NET Core / JavaScript などの最新の仕様を、公式ドキュメントから取り込めます。";
+
+        _definitionBar.Controls.Add(_definitionLabel);
+        _definitionBar.Controls.Add(spacer);
+        _definitionBar.Controls.Add(_definitionButton);
+
+        var line = new Panel { Dock = DockStyle.Bottom, Height = 1, BackColor = UiTheme.Border };
+        _definitionBar.Controls.Add(line);
+    }
+
+    /// <summary>帯に出す「いまの定義の件数と最終取得日時」を読み直す。</summary>
+    private void RefreshDefinitionBar()
+    {
+        try
+        {
+            var keywords = _services.Definitions.GetKeywords().Count;
+            var features = _services.Definitions.GetFeatures().Count;
+            var lastFetched = _services.Definitions.GetSources()
+                .Where(s => s.LastFetchedAt is not null)
+                .Select(s => s.LastFetchedAt!.Value)
+                .DefaultIfEmpty()
+                .Max();
+
+            _definitionLabel.Text = keywords == 0 && features == 0
+                ? "最新の仕様（C# / ASP.NET Core / JavaScript など）を公式から取り込めます。まだ一度も取り込んでいません。"
+                : $"いまの定義: 語 {keywords} 件 / 機能 {features} 件"
+                  + (lastFetched == default ? string.Empty : $"　最終取得: {lastFetched:yyyy-MM-dd HH:mm}")
+                  + "　… 公式の更新を取り込むときは右のボタンから。";
+        }
+        catch (Exception ex)
+        {
+            _definitionLabel.Text = "定義の件数を読み取れませんでした: " + ex.Message;
+        }
     }
 
     private void BuildTabs()
@@ -28314,6 +32571,20 @@ internal sealed class MainForm : Form
 
     private void SetStatus(string message) => _statusLabel.Text = message;
 
+    /// <summary>
+    /// ［ツール］メニューからの全消去。
+    /// 実際の処理は ① タブが持っているので、そこへ移動してから同じボタンを押させる。
+    /// 消したあとの画面（読み込み結果・一覧）も一緒に片付ける必要があるため。
+    /// </summary>
+    private void ResetDatabase()
+    {
+        ShowTab(AppTab.Register);
+        if (_tabs.TabPages[(int)AppTab.Register].Tag is RegisterView view)
+        {
+            view.RequestReset();
+        }
+    }
+
     private void CheckConnection()
     {
         if (_services.Database.TryConnect(out var message))
@@ -28354,7 +32625,7 @@ internal sealed class MainForm : Form
             "　Markdown / HTML / テキストで保存します。HTML は進捗チェックが付きます。",
             string.Empty,
             "⑦ 定義の更新",
-            "　C# / JavaScript / Node.js / React / Vue の定義を、それぞれの公式から取り込みます。",
+            "　C# / ASP.NET Core / JavaScript / Node.js / React / Vue の定義を、それぞれの公式から取り込みます。",
             "　［公式から取得して差分を確認］→ 内容を見てから［差分を反映する］の 2 段階です。");
 
         MessageBox.Show(this, text, "使い方", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -28390,46 +32661,59 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 　目的: メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
 　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
 　継承・実装: Form　… Form を継承しているので、これ 1 つが 1 つのウィンドウになる
-　場所: 12 行目 〜 196 行目
-　メンバー: コンストラクター 1 件、メソッド 9 件、フィールド 6 件
+　場所: 12 行目 〜 296 行目
+　メンバー: コンストラクター 1 件、メソッド 12 件、フィールド 9 件
 　　- フィールド _services（14 行目）… この型が内部で持つ値
 　　- フィールド _state（15 行目）… この型が内部で持つ値
 　　- フィールド _tabs（16 行目）… この型が内部で持つ値
 　　- フィールド _status（17 行目）… この型が内部で持つ値
 　　- フィールド _statusLabel（18 行目）… この型が内部で持つ値
 　　- フィールド _connectionLabel（19 行目）… この型が内部で持つ値
-　　- コンストラクター MainForm（21 行目）… プログラムの入口。ここから実行が始まる
-　　- メソッド BuildMenu（47 行目）… 組み立てて作る処理
-　　- メソッド BuildTabs（80 行目）… 組み立てて作る処理
-　　- メソッド AddTab（91 行目）… 追加する処理
-　　- メソッド ShowTab（104 行目）… 「次へ進む」ボタンからタブを切り替える。 同じタブが選ばれている場合は SelectedIndexChanged が起きないので、明示的に読み直す。
-　　- メソッド ActivateCurrent（127 行目）… この型が提供する処理
-　　- メソッド SetStatus（142 行目）… この型が提供する処理
-　　- メソッド CheckConnection（144 行目）… 確認する処理
-　　- メソッド ShowUsage（157 行目）… 画面に表示する処理
-　　- メソッド ShowShortcuts（190 行目）… 画面に表示する処理
+　　- フィールド _definitionBar（26 行目）… どのタブにいても見える「最新の仕様を取り込む」帯。 定義の更新（⑦）は ①→④→⑥ の流れから外れているため、 画面の上端に常設して、いつでも押せる場所に置いている。
+　　- フィールド _definitionLabel（34 行目）… この型が内部で持つ値
+　　- フィールド _definitionButton（43 行目）… この型が内部で持つ値
+　　- コンストラクター MainForm（46 行目）… プログラムの入口。ここから実行が始まる
+　　- メソッド BuildMenu（85 行目）… 組み立てて作る処理
+　　- メソッド BuildDefinitionBar（123 行目）… 画面の上端に常設する「最新の仕様を取り込む」帯を組み立てる。
+　　- メソッド RefreshDefinitionBar（142 行目）… 帯に出す「いまの定義の件数と最終取得日時」を読み直す。
+　　- メソッド BuildTabs（166 行目）… 組み立てて作る処理
+　　- メソッド AddTab（177 行目）… 追加する処理
+　　- メソッド ShowTab（190 行目）… 「次へ進む」ボタンからタブを切り替える。 同じタブが選ばれている場合は SelectedIndexChanged が起きないので、明示的に読み直す。
+　　- メソッド ActivateCurrent（213 行目）… この型が提供する処理
+　　- メソッド SetStatus（228 行目）… この型が提供する処理
+　　- メソッド ResetDatabase（235 行目）… ［ツール］メニューからの全消去。 実際の処理は ① タブが持っているので、そこへ移動してから同じボタンを押させる。 消したあとの画面（読み込み結果・一覧）も一緒に片付ける必要があるため。
+　　- メソッド CheckConnection（244 行目）… 確認する処理
+　　- メソッド ShowUsage（257 行目）… 画面に表示する処理
+　　- メソッド ShowShortcuts（290 行目）… 画面に表示する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 5 行目あたり: using の並び。使う道具を宣言している部分です。
-・12 〜 196 行目: クラス MainForm … メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
+・12 〜 296 行目: クラス MainForm … メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
 ・14 行目: フィールド _services … この型が内部で持つ値
 ・15 行目: フィールド _state … この型が内部で持つ値
 ・16 行目: フィールド _tabs … この型が内部で持つ値
 ・17 行目: フィールド _status … この型が内部で持つ値
 ・18 行目: フィールド _statusLabel … この型が内部で持つ値
 ・19 行目: フィールド _connectionLabel … この型が内部で持つ値
-・21 〜 45 行目: コンストラクター MainForm … プログラムの入口。ここから実行が始まる
-・47 〜 78 行目: メソッド BuildMenu … 組み立てて作る処理
-・80 〜 89 行目: メソッド BuildTabs … 組み立てて作る処理
-・91 〜 98 行目: メソッド AddTab … 追加する処理
-・104 〜 125 行目: メソッド ShowTab … 「次へ進む」ボタンからタブを切り替える。 同じタブが選ばれている場合は SelectedIndexChanged が起きないので、明示的に読み直す。
-・127 〜 140 行目: メソッド ActivateCurrent … この型が提供する処理
-・142 行目: メソッド SetStatus … この型が提供する処理
-・144 〜 155 行目: メソッド CheckConnection … 確認する処理
-・157 〜 188 行目: メソッド ShowUsage … 画面に表示する処理
-・190 〜 195 行目: メソッド ShowShortcuts … 画面に表示する処理
+・26 〜 32 行目: フィールド _definitionBar … どのタブにいても見える「最新の仕様を取り込む」帯。 定義の更新（⑦）は ①→④→⑥ の流れから外れているため、 画面の上端に常設して、いつでも押せる場所に置いている。
+・34 〜 41 行目: フィールド _definitionLabel … この型が内部で持つ値
+・43 〜 44 行目: フィールド _definitionButton … この型が内部で持つ値
+・46 〜 83 行目: コンストラクター MainForm … プログラムの入口。ここから実行が始まる
+・85 〜 120 行目: メソッド BuildMenu … 組み立てて作る処理
+・123 〜 139 行目: メソッド BuildDefinitionBar … 画面の上端に常設する「最新の仕様を取り込む」帯を組み立てる。
+・142 〜 164 行目: メソッド RefreshDefinitionBar … 帯に出す「いまの定義の件数と最終取得日時」を読み直す。
+・166 〜 175 行目: メソッド BuildTabs … 組み立てて作る処理
+・177 〜 184 行目: メソッド AddTab … 追加する処理
+・190 〜 211 行目: メソッド ShowTab … 「次へ進む」ボタンからタブを切り替える。 同じタブが選ばれている場合は SelectedIndexChanged が起きないので、明示的に読み直す。
+・213 〜 226 行目: メソッド ActivateCurrent … この型が提供する処理
+・228 行目: メソッド SetStatus … この型が提供する処理
+・235 〜 242 行目: メソッド ResetDatabase … ［ツール］メニューからの全消去。 実際の処理は ① タブが持っているので、そこへ移動してから同じボタンを押させる。 消したあとの画面（読み込み結果・一覧）も一緒に片付ける必要があるため。
+・244 〜 255 行目: メソッド CheckConnection … 確認する処理
+・257 〜 288 行目: メソッド ShowUsage … 画面に表示する処理
+・290 〜 295 行目: メソッド ShowShortcuts … 画面に表示する処理
 
 ■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
 ・コントロール　… ボタンやテキストボックスなど画面部品のこと。フォームの Controls に追加すると表示される。
@@ -28468,9 +32752,237 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
+### 手順 94　src\SourceTutor.App\Forms\ResetDatabaseForm.cs を作る
+
+**ねらい**　クラス ResetDatabaseForm — 「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。
+
+**対象ファイル**　`src\SourceTutor.App\Forms\ResetDatabaseForm.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った UiTheme.cs、MaintenanceService.cs を使います。
+逆に、このファイルは RegisterView.cs から使われます。
+
+■ 追加のしかた
+テンプレート: フォーム (Windows フォーム)　（[C#] > [Windows Forms] > [フォーム (Windows フォーム)]）
+置き場所: src\SourceTutor.App\Forms
+ファイル名: ResetDatabaseForm.cs
+行数: 129 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.App の Forms フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [Windows Forms] > [フォーム (Windows フォーム)] を選ぶ。
+3. [名前] に ResetDatabaseForm.cs と入力して [追加] を押す。
+4. 追加すると、同じ名前の .Designer.cs と .resx も一緒に作られる。これは Visual Studio が自動で作るファイルなので、自分で追加しなくてよい。
+5. デザイナー画面（灰色の四角）が開くので、いったん閉じる。ソリューション エクスプローラーで ResetDatabaseForm.cs を右クリックし、[コードの表示]（F7）でコードを開く。
+    ※ このプロジェクトは画面をデザイナーではなくコードだけで組んでいる（元のソースに .Designer.cs が無い）。そのため、一緒に作られた ResetDatabaseForm.Designer.cs と ResetDatabaseForm.resx は右クリック > [削除] で消し、[C#] > [コード] > [クラス] で追加したのと同じ状態にしてよい。
+6. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cs / .Designer.cs / .resx の 3 ファイルが同時に作られる。
+
+**入力するコード**
+
+```csharp
+using System.Text;
+using SourceTutor.Core.Services;
+
+namespace SourceTutor.App.Forms;
+
+/// <summary>
+/// 「登録したデータを全部消して初期状態に戻す」ときの確認画面。
+///
+/// 元に戻せない操作なので、
+///   ・いま何件入っているか
+///   ・何が消えて、何が残るか
+/// を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている
+/// （取り直すには通信と時間がかかるため、既定は「残す」）。
+/// </summary>
+internal sealed class ResetDatabaseForm : Form
+{
+    private readonly CheckBox _includeDefinitions = new()
+    {
+        AutoSize = true,
+        Font = UiTheme.BaseFont,
+    };
+
+    private readonly CheckBox _understand = new()
+    {
+        Text = "元に戻せないことを理解しました（バックアップは取りません）",
+        AutoSize = true,
+        Font = UiTheme.BoldFont,
+        ForeColor = UiTheme.WarnFore,
+    };
+
+    private readonly Button _run = UiTheme.PrimaryButton("すべて消して初期状態に戻す", 230);
+    private readonly Button _cancel = UiTheme.SecondaryButton("キャンセル", 120);
+
+    public ResetDatabaseForm(DatabaseContents contents)
+    {
+        Text = "登録データの全消去";
+        StartPosition = FormStartPosition.CenterParent;
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MinimizeBox = false;
+        MaximizeBox = false;
+        ClientSize = new Size(660, 480);
+        Font = UiTheme.BaseFont;
+        BackColor = UiTheme.Surface;
+        UiTheme.ApplyAppIcon(this);
+
+        _includeDefinitions.Text =
+            $"⑦ で公式から取り込んだ定義も消す（語 {contents.Keywords} 件 / 機能 {contents.Features} 件）";
+
+        var root = new TableLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            ColumnCount = 1,
+            RowCount = 5,
+            Padding = new Padding(16),
+        };
+        root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+        root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+
+        root.Controls.Add(UiTheme.Heading("データベースを最初の状態に戻します"), 0, 0);
+
+        var detail = UiTheme.ReadOnlyBox(multiline: true);
+        detail.Dock = DockStyle.Fill;
+        detail.Text = BuildDetail(contents);
+        // 開いた直後に本文が全選択されて青く見えないように、入力の順番から外す
+        detail.TabStop = false;
+        root.Controls.Add(detail, 0, 1);
+
+        root.Controls.Add(_includeDefinitions, 0, 2);
+        root.Controls.Add(_understand, 0, 3);
+
+        var buttons = new FlowLayoutPanel
+        {
+            Dock = DockStyle.Fill,
+            FlowDirection = FlowDirection.RightToLeft,
+            AutoSize = true,
+            Padding = new Padding(0, 8, 0, 0),
+        };
+        buttons.Controls.Add(_run);
+        buttons.Controls.Add(_cancel);
+        root.Controls.Add(buttons, 0, 4);
+
+        Controls.Add(root);
+
+        _run.Enabled = false;
+        _understand.CheckedChanged += (_, _) => _run.Enabled = _understand.Checked;
+        _run.Click += (_, _) => { DialogResult = DialogResult.OK; Close(); };
+        _cancel.Click += (_, _) => { DialogResult = DialogResult.Cancel; Close(); };
+        AcceptButton = _cancel;
+        CancelButton = _cancel;
+        Shown += (_, _) => _understand.Focus();
+    }
+
+    /// <summary>⑦ で取り込んだ定義も消すか。</summary>
+    public bool IncludeDefinitions => _includeDefinitions.Checked;
+
+    private static string BuildDetail(DatabaseContents contents)
+    {
+        var text = new StringBuilder();
+        text.AppendLine("■ 消えるもの（① で登録したソースと、④ で作った手順書）");
+        text.AppendLine($"　・登録プロジェクト　　　{contents.Projects,7:N0} 件");
+        text.AppendLine($"　・ソースファイル　　　　{contents.Files,7:N0} 件");
+        text.AppendLine($"　・解析した構造（型など）{contents.Elements,7:N0} 件");
+        text.AppendLine($"　・手順書　　　　　　　　{contents.Tutorials,7:N0} 冊");
+        text.AppendLine($"　・手順　　　　　　　　　{contents.Steps,7:N0} 件");
+        text.AppendLine($"　・読み込みログ　　　　　{contents.ScanLogs,7:N0} 件");
+        text.AppendLine();
+        text.AppendLine("■ 残るもの（マスタ。setup-database.ps1 を実行した直後と同じ状態）");
+        text.AppendLine("　・スキャン条件などの設定");
+        text.AppendLine("　・項目テンプレート（どのテンプレートで追加するか）");
+        text.AppendLine("　・用語集の辞書");
+        text.AppendLine("　・⑦ の取得元（どの公式ドキュメントから取り込むか）");
+        text.AppendLine();
+        text.AppendLine("■ 選べるもの");
+        text.AppendLine($"　・⑦ で取り込んだ定義（語 {contents.Keywords:N0} 件 / 機能 {contents.Features:N0} 件）");
+        text.AppendLine("　　下のチェックを入れると、これも消します。");
+        text.AppendLine("　　消した場合は、⑦ の［公式から取得して差分を確認］→［差分を反映する］で入れ直せます");
+        text.AppendLine("　　（通信が必要で、17 か所の取得に 1 分ほどかかります）。");
+        text.AppendLine();
+        text.AppendLine("■ 注意");
+        text.AppendLine("　この操作は元に戻せません。バックアップは取りません。");
+        text.AppendLine("　すでに書き出した Markdown / HTML のファイルは消えません（DB の中だけを消します）。");
+        text.AppendLine("　ID の採番も 1 からに戻ります。");
+        return text.ToString();
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+src\SourceTutor.App\Forms\ResetDatabaseForm.cs は「画面（フォーム）」にあたる画面（フォーム）です。 クラス ResetDatabaseForm を 1 つ宣言しています。 役割は「「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using System.Text;　… 文字コードと StringBuilder（文字列の組み立て）
+・using SourceTutor.Core.Services;　… このソリューションの中の Services 関連の型
+
+■ 名前空間
+namespace SourceTutor.App.Forms … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス ResetDatabaseForm
+　目的: 「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。
+　修飾子: internal sealed　… 同じプロジェクトの中だけで使える／これ以上継承させない
+　継承・実装: Form　… Form を継承しているので、これ 1 つが 1 つのウィンドウになる
+　場所: 15 行目 〜 128 行目
+　メンバー: コンストラクター 1 件、メソッド 1 件、プロパティ 1 件、フィールド 4 件
+　　- フィールド _includeDefinitions（17 行目）… この型が内部で持つ値
+　　- フィールド _understand（23 行目）… この型が内部で持つ値
+　　- フィールド _run（31 行目）… この型が内部で持つ値
+　　- フィールド _cancel（32 行目）… この型が内部で持つ値
+　　- コンストラクター ResetDatabaseForm（34 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- プロパティ IncludeDefinitions（97 行目）… ⑦ で取り込んだ定義も消すか。
+　　- メソッド BuildDetail（99 行目）… 組み立てて作る処理
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・15 〜 128 行目: クラス ResetDatabaseForm … 「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。
+・17 〜 21 行目: フィールド _includeDefinitions … この型が内部で持つ値
+・23 〜 29 行目: フィールド _understand … この型が内部で持つ値
+・31 行目: フィールド _run … この型が内部で持つ値
+・32 行目: フィールド _cancel … この型が内部で持つ値
+・34 〜 94 行目: コンストラクター ResetDatabaseForm … この型を new したときに 1 回だけ動く初期化処理
+・97 行目: プロパティ IncludeDefinitions … ⑦ で取り込んだ定義も消すか。
+・99 〜 127 行目: メソッド BuildDetail … 組み立てて作る処理
+
+■ このファイルに出てくる C# の書き方
+・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
+・コントロール　… ボタンやテキストボックスなど画面部品のこと。フォームの Controls に追加すると表示される。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・UiTheme（src\SourceTutor.App\UiTheme.cs）
+・DatabaseContents（src\SourceTutor.Core\Services\MaintenanceService.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: ResetDatabaseForm。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
 ## 第 13 章　起動処理を作る
 
-### 手順 87　この章で作るファイル（1 件）
+### 手順 95　この章で作るファイル（1 件）
 
 **ねらい**　アプリの起動処理を書いて、最初に開く画面を決める。
 
@@ -28478,7 +32990,7 @@ namespace SourceTutor.App.Forms … このファイルの型は、すべてこ�
 　　クラス Program — アプリの入口。設定を読み、DB に繋がることを確かめてからメイン画面を開く。
 
 
-### 手順 88　src\SourceTutor.App\Program.cs を作る
+### 手順 96　src\SourceTutor.App\Program.cs を作る
 
 **ねらい**　クラス Program — アプリの入口。設定を読み、DB に繋がることを確かめてからメイン画面を開く。
 
@@ -28629,7 +33141,7 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 
 ## 第 14 章　単体テストを書く
 
-### 手順 89　この章で作るファイル（21 件）
+### 手順 97　この章で作るファイル（28 件）
 
 **ねらい**　作った処理が期待どおり動くことを、自動で確認できるようにする。
 
@@ -28637,10 +33149,20 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 　　クラス TestData — テストで使う小さなソリューション（メモリ上）。 「ライブラリ + WinForms アプリ + テスト + SQL」という、この道具が想定する典型構成を再現する。
 ・tests\SourceTutor.Tests\AnalysisTests.cs
 　　クラス DependencyAnalyzerTests、クラス SolutionAnalyzerTests
+・tests\SourceTutor.Tests\AspNetTestData.cs
+　　クラス AspNetTestData — ASP.NET Core（Razor Pages）のテスト用ソース。
+・tests\SourceTutor.Tests\AspNetAnalysisTests.cs
+　　クラス AspNetAnalysisTests — ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。
+・tests\SourceTutor.Tests\AspNetDefinitionTests.cs
+　　クラス AspNetDefinitionTests — ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。 記事の構成が変わったときに 0 件になることも、ここで担保する。
+・tests\SourceTutor.Tests\AspNetTutorialTests.cs
+　　クラス AspNetTutorialTests — ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。
 ・tests\SourceTutor.Tests\DatabaseFixture.cs
 　　クラス DatabaseFixture、クラス DatabaseCollection — テスト用データベース SourceTutorDb_Test を、db フォルダーのスクリプトから作る。 本番用の SourceTutorDb には触れない（名前を置き換えて実行する）。 SQL Server に接続できない環境ではテストを飛ばせるよう、IsAvailable を見てから使う。
 ・tests\SourceTutor.Tests\BulkRegistrationTests.cs
 　　クラス BulkCandidateTests、クラス BulkRegistrationTests — 一括登録の候補探索（データベース不要な部分）。
+・tests\SourceTutor.Tests\ChapterAssignmentTests.cs
+　　クラス ChapterAssignmentTests — フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、 ファイルが内容に合った章へ振り分けられることを確かめる。
 ・tests\SourceTutor.Tests\ClassifierTests.cs
 　　クラス FileClassifierTests、クラス ItemTemplateResolverTests
 ・tests\SourceTutor.Tests\CodeMaskerTests.cs
@@ -28665,8 +33187,12 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 　　クラス JsCodeMaskerTests、クラス JavaScriptParserTests、クラス PackageJsonParserTests
 ・tests\SourceTutor.Tests\JsDefinitionTests.cs
 　　クラス JsDefinitionTests — JavaScript 側の公式ドキュメント（MDN / TC39 / Node.js / React / Vue）の解析。 記事の構成が変わったときに気付けるよう、実際の書式をそのまま縮めたものを入力にしている。
+・tests\SourceTutor.Tests\MaintenanceTests.cs
+　　クラス MaintenanceTests
 ・tests\SourceTutor.Tests\ParserFileTests.cs
 　　クラス ProjectFileParserTests、クラス TestDataTemplates、クラス SqlScriptParserTests
+・tests\SourceTutor.Tests\RazorParserTests.cs
+　　クラス RazorParserTests — .cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。
 ・tests\SourceTutor.Tests\RepositoryTests.cs
 　　クラス RepositoryTests、クラス ServiceTests、クラス AppConfigStub ほか 1 件
 ・tests\SourceTutor.Tests\SelfScanTests.cs
@@ -28677,7 +33203,7 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 　　クラス TutorialBuilderTests
 
 
-### 手順 90　tests\SourceTutor.Tests\TestData.cs を作る
+### 手順 98　tests\SourceTutor.Tests\TestData.cs を作る
 
 **ねらい**　クラス TestData — テストで使う小さなソリューション（メモリ上）。 「ライブラリ + WinForms アプリ + テスト + SQL」という、この道具が想定する典型構成を再現する。
 
@@ -28685,7 +33211,7 @@ namespace SourceTutor.App … このファイルの型は、すべてこの名�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った ScanModels.cs、SourceModels.cs、SolutionAnalyzer.cs、FileClassifier.cs、CodeMasker.cs、SourceScanner.cs を使います。
-逆に、このファイルは AnalysisTests.cs、ClassifierTests.cs、CSharpParserTests.cs、DefinitionTests.cs、ExplainerDetailTests.cs、ExporterTests.cs ほか 5 件 から使われます。
+逆に、このファイルは AnalysisTests.cs、AspNetAnalysisTests.cs、AspNetTutorialTests.cs、ClassifierTests.cs、CSharpParserTests.cs、DefinitionTests.cs ほか 8 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -29130,7 +33656,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 91　tests\SourceTutor.Tests\AnalysisTests.cs を作る
+### 手順 99　tests\SourceTutor.Tests\AnalysisTests.cs を作る
 
 **ねらい**　クラス DependencyAnalyzerTests、クラス SolutionAnalyzerTests
 
@@ -29440,7 +33966,1145 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 92　tests\SourceTutor.Tests\DatabaseFixture.cs を作る
+### 手順 100　tests\SourceTutor.Tests\AspNetTestData.cs を作る
+
+**ねらい**　クラス AspNetTestData — ASP.NET Core（Razor Pages）のテスト用ソース。
+
+**対象ファイル**　`tests\SourceTutor.Tests\AspNetTestData.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは AspNetAnalysisTests.cs、AspNetDefinitionTests.cs、DefinitionTests.cs、RazorParserTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: AspNetTestData.cs
+行数: 237 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetTestData.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+namespace SourceTutor.Tests;
+
+/// <summary>ASP.NET Core（Razor Pages）のテスト用ソース。</summary>
+public static class AspNetTestData
+{
+    public const string WebProject = """
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SampleWeb</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.0" />
+  </ItemGroup>
+</Project>
+""";
+
+    public const string LaunchSettings = """
+{
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5190",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
+""";
+
+    public const string ProgramContent = """
+using SampleWeb.Infrastructure;
+
+var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddRazorPages();
+builder.Services.AddScoped<SlipService>();
+
+var app = builder.Build();
+app.UseStaticFiles();
+app.UseRouting();
+app.UseAuthentication();
+app.UseAuthorization();
+app.MapRazorPages();
+app.Run();
+""";
+
+    /// <summary>一覧ページ。@page / @model / @inject / セクション / タグヘルパーを一通り含む。</summary>
+    public const string SlipListPage = """
+@page
+@model SampleWeb.Pages.Expense.SlipListModel
+@inject SampleWeb.Infrastructure.SlipService Slips
+@{
+    ViewData["Title"] = "伝票一覧";
+}
+@* ここはコメント。@page と書いてあっても指示ではない *@
+<h1>@Model.Title</h1>
+<form method="post" asp-page="./SlipList">
+    <label asp-for="Keyword">検索</label>
+    <input asp-for="Keyword" />
+    <button type="submit" asp-page-handler="Search">検索</button>
+</form>
+<partial name="_Grid" />
+@section Scripts {
+    <script src="~/js/site.js"></script>
+}
+""";
+
+    public const string SlipListPageModel = """
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace SampleWeb.Pages.Expense;
+
+/// <summary>伝票一覧の処理。</summary>
+public class SlipListModel : PageModel
+{
+    public string Title { get; set; } = "伝票一覧";
+
+    [BindProperty]
+    public string? Keyword { get; set; }
+
+    public void OnGet()
+    {
+    }
+
+    public IActionResult OnPostSearch()
+    {
+        return Page();
+    }
+}
+""";
+
+    public const string LayoutPage = """
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <main>@RenderBody()</main>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+""";
+
+    public const string ViewImports = """
+@using SampleWeb
+@namespace SampleWeb.Pages
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+""";
+
+    public const string SlipService = """
+namespace SampleWeb.Infrastructure;
+
+/// <summary>伝票の読み書きをまとめたサービス。</summary>
+public sealed class SlipService
+{
+    public IEnumerable<string> List() => new[] { "A", "B" };
+}
+""";
+
+    public const string SiteCss = """
+body { font-family: system-ui; }
+""";
+
+    public const string SiteJs = """
+document.addEventListener('DOMContentLoaded', () => { console.log('ready'); });
+""";
+
+    /* ---------------- ⑦ 定義の更新に使う、公式ドキュメントの抜粋 ---------------- */
+
+    public const string RazorDoc = """
+---
+title: Razor syntax reference for ASP.NET Core
+ms.date: 10/10/2024
+---
+# Razor syntax reference
+
+## Razor code blocks
+
+Razor code blocks start with `@` and are enclosed by `{}`.
+
+## Directives
+
+Razor directives are represented by implicit expressions with reserved keywords following the `@` symbol.
+
+### `@attribute`
+
+The `@attribute` directive adds the given attribute to the class of the generated page or view.
+
+### `@model`
+
+*This scenario only applies to MVC views and Razor Pages (.cshtml).*
+
+The `@model` directive specifies the type of the model passed to a page or view.
+
+### `@page`
+
+The `@page` directive has different effects depending on the type of the file where it appears.
+
+## Directive attributes
+
+### `@bind`
+
+*This scenario only applies to Razor components (.razor).*
+
+Data binding in components is accomplished with the `@bind` attribute.
+
+## Templated Razor delegates
+
+Not a directive.
+""";
+
+    public const string TagHelperDoc = """
+## Built-in ASP.NET Core Tag Helpers
+
+**[Anchor](xref:mvc/views/tag-helpers/builtin-th/anchor-tag-helper)**
+
+**[Form](xref:mvc/views/working-with-forms#the-form-tag-helper)**
+
+**[Partial](xref:mvc/views/tag-helpers/builtin-th/partial-tag-helper)**
+""";
+
+    public const string MiddlewareDoc = """
+# ASP.NET Core Middleware
+
+## Middleware order
+
+Some text with a table that is not the built-in list.
+
+Middleware | Description
+--- | ---
+[Something](xref:x) | Not the built-in table.
+
+## Built-in middleware
+
+The latest release of ASP.NET Core includes the following middleware.
+
+Middleware | Description | UI stack | Order
+--- | --- | --- | ---
+[Antiforgery](xref:security/anti-request-forgery) | Provides anti-request-forgery support. | All | After authentication and authorization.
+[Static Files](xref:fundamentals/static-files) | Provides support for serving static files. | All | Terminal if a request matches a file.
+[Endpoint Routing.](xref:fundamentals/routing) | Routes requests. | All | Before endpoints.
+
+## Additional resources
+
+Nothing here.
+""";
+
+    public const string ReleasesJson = """
+{
+  "releases-index": [
+    {
+      "channel-version": "10.0",
+      "latest-release": "10.0.12",
+      "latest-release-date": "2026-09-08",
+      "support-phase": "active",
+      "release-type": "lts",
+      "eol-date": "2028-11-14"
+    },
+    {
+      "channel-version": "7.0",
+      "latest-release": "7.0.20",
+      "latest-release-date": "2024-05-28",
+      "support-phase": "eol",
+      "release-type": "sts",
+      "eol-date": "2024-05-14"
+    }
+  ]
+}
+""";
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\AspNetTestData.cs は「単体テスト」にあたるテストコードです。 クラス AspNetTestData を 1 つ宣言しています。 役割は「ASP.NET Core（Razor Pages）のテスト用ソース。」です。
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetTestData
+　目的: ASP.NET Core（Razor Pages）のテスト用ソース。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 4 行目 〜 236 行目
+　メンバー: フィールド 14 件
+　　- フィールド WebProject（6 行目）… この型が内部で持つ値
+　　- フィールド LaunchSettings（19 行目）… この型が内部で持つ値
+　　- フィールド ProgramContent（34 行目）… この型が内部で持つ値
+　　- フィールド SlipListPage（51 行目）… 一覧ページ。@page / @model / @inject / セクション / タグヘルパーを一通り含む。
+　　- フィールド SlipListPageModel（71 行目）… この型が内部で持つ値
+　　- フィールド LayoutPage（96 行目）… この型が内部で持つ値
+　　- フィールド ViewImports（110 行目）… この型が内部で持つ値
+　　- フィールド SlipService（116 行目）… この型が内部で持つ値
+　　- フィールド SiteCss（126 行目）… この型が内部で持つ値
+　　- フィールド SiteJs（130 行目）… この型が内部で持つ値
+　　- フィールド RazorDoc（136 行目）… この型が内部で持つ値
+　　- フィールド TagHelperDoc（178 行目）… この型が内部で持つ値
+　　- フィールド MiddlewareDoc（188 行目）… この型が内部で持つ値
+　　- フィールド ReleasesJson（214 行目）… この型が内部で持つ値
+
+■ 行ごとの読み進め方
+・4 〜 236 行目: クラス AspNetTestData … ASP.NET Core（Razor Pages）のテスト用ソース。
+・6 〜 17 行目: フィールド WebProject … この型が内部で持つ値
+・19 〜 32 行目: フィールド LaunchSettings … この型が内部で持つ値
+・34 〜 48 行目: フィールド ProgramContent … この型が内部で持つ値
+・51 〜 69 行目: フィールド SlipListPage … 一覧ページ。@page / @model / @inject / セクション / タグヘルパーを一通り含む。
+・71 〜 94 行目: フィールド SlipListPageModel … この型が内部で持つ値
+・96 〜 108 行目: フィールド LayoutPage … この型が内部で持つ値
+・110 〜 114 行目: フィールド ViewImports … この型が内部で持つ値
+・116 〜 124 行目: フィールド SlipService … この型が内部で持つ値
+・126 〜 128 行目: フィールド SiteCss … この型が内部で持つ値
+・130 〜 132 行目: フィールド SiteJs … この型が内部で持つ値
+・136 〜 176 行目: フィールド RazorDoc … この型が内部で持つ値
+・178 〜 186 行目: フィールド TagHelperDoc … この型が内部で持つ値
+・188 〜 212 行目: フィールド MiddlewareDoc … この型が内部で持つ値
+・214 〜 235 行目: フィールド ReleasesJson … この型が内部で持つ値
+
+■ このファイルに出てくる C# の書き方
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetTestData。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 101　tests\SourceTutor.Tests\AspNetAnalysisTests.cs を作る
+
+**ねらい**　クラス AspNetAnalysisTests — ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。
+
+**対象ファイル**　`tests\SourceTutor.Tests\AspNetAnalysisTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った ScanModels.cs、SourceModels.cs、FileClassifier.cs、AspNetTestData.cs、SolutionAnalyzer.cs、Enums.cs、TestData.cs を使います。
+逆に、このファイルは AspNetTutorialTests.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: AspNetAnalysisTests.cs
+行数: 211 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetAnalysisTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Tests;
+
+/// <summary>ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。</summary>
+public class AspNetAnalysisTests
+{
+    /// <summary>Razor Pages のプロジェクトを 1 つ組み立てる。</summary>
+    internal static ScanResult BuildWebScan()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\SampleWeb" };
+        void Add(string path, string content)
+        {
+            var extension = Path.GetExtension(path);
+            scan.Files.Add(new SourceFileRecord
+            {
+                RelativePath = path,
+                FileName = Path.GetFileName(path),
+                Extension = extension,
+                Language = FileClassifier.DetectLanguage(extension),
+                Content = content,
+                LineCount = content.Count(c => c == '\n') + 1,
+                ByteSize = content.Length,
+            });
+        }
+
+        Add("SampleWeb.csproj", AspNetTestData.WebProject);
+        Add("Program.cs", AspNetTestData.ProgramContent);
+        Add("appsettings.json", "{ \"ConnectionStrings\": { \"Main\": \"Server=.\\\\SQLEXPRESS\" } }");
+        Add("Properties\\launchSettings.json", AspNetTestData.LaunchSettings);
+        Add("Pages\\Expense\\SlipList.cshtml", AspNetTestData.SlipListPage);
+        Add("Pages\\Expense\\SlipList.cshtml.cs", AspNetTestData.SlipListPageModel);
+        Add("Pages\\Shared\\_Layout.cshtml", AspNetTestData.LayoutPage);
+        Add("Pages\\_ViewImports.cshtml", AspNetTestData.ViewImports);
+        Add("Infrastructure\\SlipService.cs", AspNetTestData.SlipService);
+        Add("wwwroot\\css\\site.css", AspNetTestData.SiteCss);
+        Add("wwwroot\\js\\site.js", AspNetTestData.SiteJs);
+        Add("keys\\key-1b6b1e9a-9f5d-4a1d-8f1d-0f3f9b7a0f00.xml", "<key id=\"1b6b\"></key>");
+        return scan;
+    }
+
+    internal static AnalysisResult Analyze(IReadOnlyList<GlossaryEntry>? glossary = null) =>
+        new SolutionAnalyzer(glossary).Analyze(BuildWebScan());
+
+    [Fact]
+    public void RazorPagesのWebアプリだと判定する()
+    {
+        var analysis = Analyze();
+
+        Assert.Equal(StackKind.DotNet, analysis.Stack);
+        Assert.Equal(AspNetStyle.RazorPages, analysis.AspNet);
+        Assert.True(analysis.IsAspNet);
+        Assert.Contains("ASP.NET Core Web アプリ（Razor Pages）", analysis.DetectedKind);
+        Assert.DoesNotContain("コンソール アプリ", analysis.DetectedKind);
+    }
+
+    [Fact]
+    public void プロジェクトのテンプレート名がASPNETCoreになる()
+    {
+        var analysis = Analyze();
+        var project = Assert.Single(analysis.WebProjects);
+
+        Assert.True(project.IsWebProject);
+        Assert.Equal("ASP.NET Core Web アプリ (Razor Pages)", project.TemplateName);
+    }
+
+    [Fact]
+    public void Razorのファイルに役割と層を割り当てる()
+    {
+        var analysis = Analyze();
+
+        var page = analysis.FindByPath("Pages\\Expense\\SlipList.cshtml")!;
+        Assert.Equal(LanguageKind.Razor, page.Language);
+        Assert.Equal(FileRole.RazorPage, page.Role);
+        Assert.Equal(CodeLayer.UiForm, page.Layer);
+
+        var model = analysis.FindByPath("Pages\\Expense\\SlipList.cshtml.cs")!;
+        Assert.Equal(FileRole.RazorPageModel, model.Role);
+        Assert.Equal(CodeLayer.UiForm, model.Layer);
+
+        var layout = analysis.FindByPath("Pages\\Shared\\_Layout.cshtml")!;
+        Assert.Equal(FileRole.RazorLayout, layout.Role);
+        Assert.Equal(CodeLayer.UiSupport, layout.Layer);
+
+        var imports = analysis.FindByPath("Pages\\_ViewImports.cshtml")!;
+        Assert.Equal(FileRole.RazorLayout, imports.Role);
+    }
+
+    [Fact]
+    public void wwwrootのファイルは静的ファイルとして扱う()
+    {
+        var analysis = Analyze();
+
+        var css = analysis.FindByPath("wwwroot\\css\\site.css")!;
+        Assert.Equal(FileRole.StaticWebAsset, css.Role);
+        Assert.Equal(CodeLayer.UiSupport, css.Layer);
+
+        // wwwroot の JavaScript を「npm のモジュール」と判定すると Node.js の章が付いてしまう
+        var js = analysis.FindByPath("wwwroot\\js\\site.js")!;
+        Assert.Equal(FileRole.StaticWebAsset, js.Role);
+        Assert.Equal(StackKind.DotNet, analysis.Stack);
+    }
+
+    [Fact]
+    public void データ保護の鍵は自動生成として扱う()
+    {
+        var analysis = Analyze();
+        var key = analysis.FindByPath("keys\\key-1b6b1e9a-9f5d-4a1d-8f1d-0f3f9b7a0f00.xml")!;
+
+        Assert.True(key.IsIdeGenerated);
+        Assert.Equal(FileRole.BuildGenerated, key.Role);
+        Assert.Contains("データ保護", key.IdeReason);
+    }
+
+    [Fact]
+    public void 画面の土台になるクラスは画面側の層にする()
+    {
+        // Infrastructure フォルダーでも、Web アプリでは「データベース接続」ではなく画面の土台
+        var analysis = Analyze();
+        var service = analysis.FindByPath("Infrastructure\\SlipService.cs")!;
+
+        Assert.Equal(CodeLayer.UiSupport, service.Layer);
+    }
+
+    [Fact]
+    public void 画面とその処理を依存としてつなぐ()
+    {
+        var analysis = Analyze();
+
+        var pageToModel = analysis.Dependencies.FirstOrDefault(d =>
+            d.FromPath == "Pages\\Expense\\SlipList.cshtml"
+            && d.ToPath == "Pages\\Expense\\SlipList.cshtml.cs");
+        Assert.NotNull(pageToModel);
+
+        // @inject で受け取るサービスも依存になる
+        var injected = analysis.Dependencies.FirstOrDefault(d =>
+            d.FromPath == "Pages\\Expense\\SlipList.cshtml"
+            && d.ToPath == "Infrastructure\\SlipService.cs");
+        Assert.NotNull(injected);
+    }
+
+    [Fact]
+    public void ページの要約にルートとモデルを出す()
+    {
+        var analysis = Analyze();
+        var page = analysis.FindByPath("Pages\\Expense\\SlipList.cshtml")!;
+
+        Assert.Contains("Razor ページ", page.Summary);
+        Assert.Contains("SlipListModel", page.Summary);
+        Assert.Contains("Scripts", page.Summary);
+    }
+
+    [Fact]
+    public void MVCの構成はMVCとして判定する()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\Mvc" };
+        void Add(string path, string content, LanguageKind? language = null)
+        {
+            var extension = Path.GetExtension(path);
+            scan.Files.Add(new SourceFileRecord
+            {
+                RelativePath = path,
+                FileName = Path.GetFileName(path),
+                Extension = extension,
+                Language = language ?? FileClassifier.DetectLanguage(extension),
+                Content = content,
+            });
+        }
+
+        Add("Mvc.csproj", AspNetTestData.WebProject);
+        Add("Controllers\\HomeController.cs",
+            "using Microsoft.AspNetCore.Mvc;\npublic class HomeController : Controller\n{\n    public IActionResult Index() => View();\n}\n");
+        Add("Views\\Home\\Index.cshtml", "@{ ViewData[\"Title\"] = \"Home\"; }\n<h1>Home</h1>\n");
+        Add("Views\\Shared\\_Layout.cshtml", AspNetTestData.LayoutPage);
+
+        var analysis = new SolutionAnalyzer().Analyze(scan);
+
+        Assert.Equal(AspNetStyle.Mvc, analysis.AspNet);
+        Assert.Equal(FileRole.MvcController, analysis.FindByPath("Controllers\\HomeController.cs")!.Role);
+        Assert.Contains("MVC", analysis.DetectedKind);
+    }
+
+    [Fact]
+    public void ASPNETでないプロジェクトはこれまでどおり判定する()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\App" };
+        scan.Files.Add(new SourceFileRecord
+        {
+            RelativePath = "App.csproj",
+            FileName = "App.csproj",
+            Extension = ".csproj",
+            Language = LanguageKind.MsBuild,
+            Content = TestData.AppProjectContent,
+        });
+        scan.Files.Add(new SourceFileRecord
+        {
+            RelativePath = "Program.cs",
+            FileName = "Program.cs",
+            Extension = ".cs",
+            Language = LanguageKind.CSharp,
+            Content = TestData.ProgramContent,
+        });
+
+        var analysis = new SolutionAnalyzer().Analyze(scan);
+
+        Assert.False(analysis.IsAspNet);
+        Assert.Equal(AspNetStyle.None, analysis.AspNet);
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\AspNetAnalysisTests.cs は「単体テスト」にあたるテストコードです。 クラス AspNetAnalysisTests を 1 つ宣言しています。 役割は「ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetAnalysisTests
+　目的: ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。
+　修飾子: public　… どこからでも使える
+　場所: 7 行目 〜 210 行目
+　メンバー: メソッド 2 件
+　　- メソッド BuildWebScan（10 行目）… Razor Pages のプロジェクトを 1 つ組み立てる。
+　　- メソッド Analyze（43 行目）… 解析する処理
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・7 〜 210 行目: クラス AspNetAnalysisTests … ASP.NET Core（Razor Pages）のソースツリーを、役割・層・依存・種別まで判定できるかを確かめる。
+・10 〜 41 行目: メソッド BuildWebScan … Razor Pages のプロジェクトを 1 つ組み立てる。
+・43 〜 44 行目: メソッド Analyze … 解析する処理
+
+■ このファイルに出てくる C# の書き方
+・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・wwwroot　… そのままブラウザーへ配られるファイルを置くフォルダー。CSS・JavaScript・画像を入れる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
+・SolutionAnalyzer（src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs）
+・StackKind（src\SourceTutor.Core\Models\Enums.cs）
+・ScanResult（src\SourceTutor.Core\Models\ScanModels.cs）
+・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
+・AspNetTestData（tests\SourceTutor.Tests\AspNetTestData.cs）
+・TestData（tests\SourceTutor.Tests\TestData.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetAnalysisTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 102　tests\SourceTutor.Tests\AspNetDefinitionTests.cs を作る
+
+**ねらい**　クラス AspNetDefinitionTests — ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。 記事の構成が変わったときに 0 件になることも、ここで担保する。
+
+**対象ファイル**　`tests\SourceTutor.Tests\AspNetDefinitionTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った AspNetDocsParser.cs、AspNetTestData.cs、LanguageModels.cs、RazorParser.cs を使います。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: AspNetDefinitionTests.cs
+行数: 155 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetDefinitionTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Definitions;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Tests;
+
+/// <summary>
+/// ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。
+/// 記事の構成が変わったときに 0 件になることも、ここで担保する。
+/// </summary>
+public class AspNetDefinitionTests
+{
+    [Fact]
+    public void Razorのディレクティブを取り出す()
+    {
+        var keywords = AspNetDocsParser.ParseRazorDirectives(AspNetTestData.RazorDoc, "aspnet-razor");
+
+        Assert.Contains(keywords, k => k.Keyword == "@page");
+        Assert.Contains(keywords, k => k.Keyword == "@model");
+        Assert.Contains(keywords, k => k.Keyword == "@bind");
+        Assert.All(keywords, k => Assert.Equal(DefinitionTech.AspNet, k.Tech));
+        Assert.All(keywords, k => Assert.Equal(KeywordCategory.Directive, k.Category));
+    }
+
+    [Fact]
+    public void ディレクティブ以外の見出しは拾わない()
+    {
+        var keywords = AspNetDocsParser.ParseRazorDirectives(AspNetTestData.RazorDoc, "aspnet-razor");
+
+        // 「## Razor code blocks」「## Templated Razor delegates」の節は対象外
+        Assert.DoesNotContain(keywords, k => k.Keyword.Contains("Templated", StringComparison.Ordinal));
+        Assert.DoesNotContain(keywords, k => k.Keyword.Contains("code blocks", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void ディレクティブ属性とBlazor専用を区別する()
+    {
+        var keywords = AspNetDocsParser.ParseRazorDirectives(AspNetTestData.RazorDoc, "aspnet-razor");
+
+        var bind = keywords.First(k => k.Keyword == "@bind");
+        Assert.Contains("ディレクティブ属性", bind.Detail);
+        Assert.Contains("Blazor", bind.Detail);
+
+        var page = keywords.First(k => k.Keyword == "@page");
+        Assert.StartsWith("ディレクティブ:", page.Detail);
+        Assert.DoesNotContain("Blazor", page.Detail);
+    }
+
+    [Fact]
+    public void 説明にコード断片を混ぜない()
+    {
+        var keywords = AspNetDocsParser.ParseRazorDirectives(AspNetTestData.RazorDoc, "aspnet-razor");
+        var model = keywords.First(k => k.Keyword == "@model");
+
+        Assert.Contains("specifies the type of the model", model.Detail);
+        Assert.DoesNotContain("only applies", model.Detail);
+    }
+
+    [Fact]
+    public void タグヘルパーの一覧を取り出す()
+    {
+        var keywords = AspNetDocsParser.ParseTagHelpers(AspNetTestData.TagHelperDoc, "aspnet-taghelpers");
+
+        Assert.Equal(3, keywords.Count);
+        Assert.Contains(keywords, k => k.Keyword == "Anchor" && k.Detail!.Contains("<a>"));
+        Assert.Contains(keywords, k => k.Keyword == "Partial");
+        Assert.All(keywords, k => Assert.Equal(KeywordCategory.TagHelper, k.Category));
+    }
+
+    [Fact]
+    public void タグヘルパー名から対応するタグを決める()
+    {
+        Assert.Equal("a", AspNetDocsParser.TargetTagOf("Anchor"));
+        Assert.Equal("img", AspNetDocsParser.TargetTagOf("Image"));
+        Assert.Equal("distributed-cache", AspNetDocsParser.TargetTagOf("Distributed Cache"));
+        Assert.Equal("form", AspNetDocsParser.TargetTagOf("Form"));
+    }
+
+    [Fact]
+    public void 組み込みミドルウェアの表だけを読む()
+    {
+        var keywords = AspNetDocsParser.ParseMiddleware(AspNetTestData.MiddlewareDoc, "aspnet-middleware");
+
+        Assert.Contains(keywords, k => k.Keyword == "Antiforgery");
+        Assert.Contains(keywords, k => k.Keyword == "Static Files");
+        // 「## Middleware order」節の表は対象外
+        Assert.DoesNotContain(keywords, k => k.Keyword == "Something");
+    }
+
+    [Fact]
+    public void ミドルウェア名の末尾の句点を落とす()
+    {
+        var keywords = AspNetDocsParser.ParseMiddleware(AspNetTestData.MiddlewareDoc, "aspnet-middleware");
+
+        Assert.Contains(keywords, k => k.Keyword == "Endpoint Routing");
+        Assert.DoesNotContain(keywords, k => k.Keyword.EndsWith('.'));
+    }
+
+    [Fact]
+    public void ミドルウェアの説明に置く位置を入れる()
+    {
+        var keywords = AspNetDocsParser.ParseMiddleware(AspNetTestData.MiddlewareDoc, "aspnet-middleware");
+        var antiforgery = keywords.First(k => k.Keyword == "Antiforgery");
+
+        Assert.Contains("置く位置", antiforgery.Detail);
+    }
+
+    [Fact]
+    public void 版とサポート期限を取り出す()
+    {
+        var features = AspNetDocsParser.ParseReleases(AspNetTestData.ReleasesJson, "aspnet-releases");
+
+        Assert.Equal(2, features.Count);
+        var current = features.First(f => f.Version == "10.0");
+        Assert.Contains("サポート中", current.Description);
+        Assert.Contains("LTS", current.Description);
+        Assert.Contains("2028-11-14", current.Description);
+        Assert.Equal(DefinitionTech.AspNet, current.Tech);
+
+        var old = features.First(f => f.Version == "7.0");
+        Assert.Contains("サポート終了", old.Description);
+    }
+
+    [Fact]
+    public void 構成が変わったら0件にする()
+    {
+        // 見出しの構成が変わった（Directives 節が無い）ときは 0 件 → 呼び出し側が「失敗」として扱う
+        Assert.Empty(AspNetDocsParser.ParseRazorDirectives("# Razor\n\n## Something else\n\n### `@page`\n", "k"));
+        Assert.Empty(AspNetDocsParser.ParseTagHelpers("## Built-in\n\n- Anchor\n", "k"));
+        Assert.Empty(AspNetDocsParser.ParseMiddleware("# Middleware\n\n## Other\n\nA | B\n--- | ---\nX | Y\n", "k"));
+        Assert.Empty(AspNetDocsParser.ParseReleases("{ \"releases\": [] }", "k"));
+        Assert.Empty(AspNetDocsParser.ParseReleases("{ 壊れた", "k"));
+    }
+
+    [Fact]
+    public void 差分の名前に技術の名前を付ける()
+    {
+        // 「C# 12 …」と決め打ちにすると、ASP.NET Core の版が C# の版に見えてしまう
+        var feature = AspNetDocsParser.ParseReleases(AspNetTestData.ReleasesJson, "aspnet-releases")
+            .First(f => f.Version == "10.0");
+
+        Assert.Equal("ASP.NET Core", feature.TechLabel);
+        Assert.StartsWith("ASP.NET Core", feature.FeatureName);
+    }
+
+    [Fact]
+    public void 解析器が知らない書き方を見分ける()
+    {
+        var keywords = AspNetDocsParser.ParseRazorDirectives(AspNetTestData.RazorDoc, "aspnet-razor");
+
+        Assert.All(keywords, k => Assert.True(RazorParser.IsKnownDirective(k.Keyword), k.Keyword));
+        Assert.False(RazorParser.IsKnownDirective("@brandnew"));
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\AspNetDefinitionTests.cs は「単体テスト」にあたるテストコードです。 クラス AspNetDefinitionTests を 1 つ宣言しています。 役割は「ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。 記事の構成が変わったときに 0 件になることも、ここで担保する。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Definitions;　… このソリューションの中の Definitions 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetDefinitionTests
+　目的: ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。 記事の構成が変わったときに 0 件になることも、ここで担保する。
+　修飾子: public　… どこからでも使える
+　場所: 11 行目 〜 154 行目
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・11 〜 154 行目: クラス AspNetDefinitionTests … ASP.NET Core 公式ドキュメント（原典）の解析を確かめる。 記事の構成が変わったときに 0 件になることも、ここで担保する。
+
+■ このファイルに出てくる C# の書き方
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・RazorParser（src\SourceTutor.Core\Analysis\RazorParser.cs）
+・AspNetDocsParser（src\SourceTutor.Core\Definitions\AspNetDocsParser.cs）
+・DefinitionTech（src\SourceTutor.Core\Models\LanguageModels.cs）
+・AspNetTestData（tests\SourceTutor.Tests\AspNetTestData.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetDefinitionTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 103　tests\SourceTutor.Tests\AspNetTutorialTests.cs を作る
+
+**ねらい**　クラス AspNetTutorialTests — ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。
+
+**対象ファイル**　`tests\SourceTutor.Tests\AspNetTutorialTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った TutorialModels.cs、AspNetAnalysisTests.cs、TutorialBuilder.AspNet.cs、AspNetGuide.cs、Enums.cs、TestData.cs、LanguageModels.cs を使います。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: AspNetTutorialTests.cs
+行数: 182 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AspNetTutorialTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Generation;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Tests;
+
+/// <summary>ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。</summary>
+public class AspNetTutorialTests
+{
+    private static TutorialDocument Build()
+    {
+        var analysis = AspNetAnalysisTests.Analyze();
+        return new TutorialBuilder().Build(analysis);
+    }
+
+    private static TutorialStep Find(TutorialDocument document, string titlePart) =>
+        document.Steps.First(s => s.Title.Contains(titlePart, StringComparison.Ordinal));
+
+    [Fact]
+    public void 環境の章にWeb開発のワークロードが入る()
+    {
+        var document = Build();
+        var step = Find(document, AspNetGuide.WorkloadName);
+
+        Assert.Equal(StepKind.Environment, step.Kind);
+        Assert.Contains(step.IdeOperations, o => o.Contains("ワークロード", StringComparison.Ordinal));
+        Assert.Contains("dev-certs", string.Join('\n', step.IdeOperations));
+    }
+
+    [Fact]
+    public void プロジェクト作成でASPNETCoreのテンプレートを選ばせる()
+    {
+        var document = Build();
+        var step = Find(document, "プロジェクト SampleWeb を作る");
+
+        Assert.Contains("ASP.NET Core Web アプリ (Razor Pages)", step.Title);
+        var operations = string.Join('\n', step.IdeOperations);
+        Assert.Contains("[認証の種類]", operations);
+        Assert.Contains("HTTPS", operations);
+    }
+
+    [Fact]
+    public void 画面の章がRazorページになる()
+    {
+        var document = Build();
+
+        Assert.Contains(document.Steps, s => s.ChapterTitle.Contains("画面（Razor ページ）を作る", StringComparison.Ordinal));
+        Assert.Contains(document.Steps, s => s.ChapterTitle.Contains("画面の土台（レイアウト・静的ファイル）", StringComparison.Ordinal));
+        Assert.DoesNotContain(document.Steps, s => s.ChapterTitle.Contains("画面（フォーム）", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void 画面とその処理を続けて作らせる()
+    {
+        var document = Build();
+        var page = Find(document, "SlipList.cshtml を作る");
+        var model = Find(document, "SlipList.cshtml.cs を作る");
+
+        // .cshtml の直後に .cshtml.cs が来る
+        Assert.Equal(page.StepNo + 1, model.StepNo);
+        Assert.Contains("2 つが同時に作られる", string.Join('\n', page.IdeOperations));
+        Assert.Contains("次の手順で続けて書きます", page.Body);
+        Assert.Contains("Razor ページ - 空", string.Join('\n', page.IdeOperations));
+    }
+
+    [Fact]
+    public void 画面の解説にモデルとタグヘルパーを書く()
+    {
+        var document = Build();
+        var page = Find(document, "SlipList.cshtml を作る");
+
+        Assert.Contains("@page", page.Explanation);
+        Assert.Contains("Model という名前で使います", page.Explanation);
+        Assert.Contains("asp-for", page.Explanation);
+        Assert.Contains("セクション", page.Explanation);
+    }
+
+    [Fact]
+    public void ページの処理の解説にハンドラーの決まりを書く()
+    {
+        var document = Build();
+        var model = Find(document, "SlipList.cshtml.cs を作る");
+
+        Assert.Contains("OnGet", model.Explanation);
+        Assert.Contains("BindProperty", model.Explanation);
+    }
+
+    [Fact]
+    public void 実行章はブラウザーで確かめる形にする()
+    {
+        var document = Build();
+        var run = Find(document, "実行する（F5）");
+
+        Assert.Contains("実行してブラウザーで確かめる", run.ChapterTitle);
+        Assert.Contains("Kestrel", run.Body);
+        // launchSettings.json から読み取った URL を出す
+        Assert.Contains("http://localhost:5190", run.Body);
+        Assert.Contains("http://localhost:5190", string.Join('\n', run.IdeOperations));
+        Assert.Contains(run.CheckPoints, c => c.Contains("Now listening on", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public void ページごとのURLを一覧にする()
+    {
+        var document = Build();
+        var verify = Find(document, "画面ごとの動作確認");
+
+        Assert.Contains("http://localhost:5190/Expense/SlipList", verify.Body);
+    }
+
+    [Fact]
+    public void Webアプリのつまずきを載せる()
+    {
+        var document = Build();
+        var issues = Find(document, "うまく動かないときの調べ方");
+
+        Assert.Contains("404", issues.Body);
+        Assert.Contains("UseStaticFiles", issues.Body);
+        Assert.Contains("Unable to resolve service", issues.Body);
+    }
+
+    [Fact]
+    public void 自動生成の章にWebアプリの分を足す()
+    {
+        var document = Build();
+        var step = Find(document, "何が自動で作られるのか");
+
+        Assert.Contains("launchSettings.json", step.Body);
+        Assert.Contains("wwwroot\\lib", step.Body);
+    }
+
+    [Fact]
+    public void 静的ファイルはwwwrootへ置く案内にする()
+    {
+        var document = Build();
+        var css = Find(document, "wwwroot\\css\\site.css を作る");
+
+        var operations = string.Join('\n', css.IdeOperations);
+        Assert.Contains("wwwroot", operations);
+        Assert.DoesNotContain("npm", operations);
+    }
+
+    [Fact]
+    public void 用語集にASPNETCoreの語が出る()
+    {
+        // 用語集の章は、用語マスタがあるときに出る
+        var analysis = AspNetAnalysisTests.Analyze(TestData.BuildGlossary());
+        var keywords = new List<LanguageKeyword>
+        {
+            new()
+            {
+                Keyword = "@page", Category = KeywordCategory.Directive, Tech = DefinitionTech.AspNet,
+                Detail = "ディレクティブ", DocUrl = "https://learn.microsoft.com/",
+            },
+            new()
+            {
+                Keyword = "Form", Category = KeywordCategory.TagHelper, Tech = DefinitionTech.AspNet,
+                Detail = "タグヘルパー", DocUrl = "https://learn.microsoft.com/",
+            },
+            new()
+            {
+                Keyword = "Static Files", Category = KeywordCategory.Middleware, Tech = DefinitionTech.AspNet,
+                Detail = "ミドルウェア", DocUrl = "https://learn.microsoft.com/",
+            },
+            new()
+            {
+                Keyword = "Response Compression", Category = KeywordCategory.Middleware, Tech = DefinitionTech.AspNet,
+                Detail = "使っていないミドルウェア", DocUrl = "https://learn.microsoft.com/",
+            },
+        };
+
+        var document = new TutorialBuilder(languageKeywords: keywords).Build(analysis);
+        var step = document.Steps.First(s => s.Title.Contains("キーワード・API", StringComparison.Ordinal));
+
+        Assert.Contains("@page", step.Body);
+        Assert.Contains("Form", step.Body);
+        Assert.Contains("Static Files", step.Body);
+        // Program.cs に出てこないミドルウェアは載せない
+        Assert.DoesNotContain("Response Compression", step.Body);
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\AspNetTutorialTests.cs は「単体テスト」にあたるテストコードです。 クラス AspNetTutorialTests を 1 つ宣言しています。 役割は「ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Generation;　… このソリューションの中の Generation 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス AspNetTutorialTests
+　目的: ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。
+　修飾子: public　… どこからでも使える
+　場所: 8 行目 〜 181 行目
+　メンバー: メソッド 2 件
+　　- メソッド Build（10 行目）… 組み立てて作る処理
+　　- メソッド Find（16 行目）… 条件に合うものを探す処理
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・8 〜 181 行目: クラス AspNetTutorialTests … ASP.NET Core の手順書が、Web アプリ向けの章・操作・確認になっているかを確かめる。
+・10 〜 14 行目: メソッド Build … 組み立てて作る処理
+・16 〜 17 行目: メソッド Find … 条件に合うものを探す処理
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・wwwroot　… そのままブラウザーへ配られるファイルを置くフォルダー。CSS・JavaScript・画像を入れる。
+・DOM　… ブラウザーが読み込んだ HTML を、操作できる形（木構造）にしたもの。React や Vue は、この書き換えを肩代わりしてくれる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・AspNetGuide（src\SourceTutor.Core\Generation\AspNetGuide.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
+・StepKind（src\SourceTutor.Core\Models\Enums.cs）
+・LanguageKeyword（src\SourceTutor.Core\Models\LanguageModels.cs）
+・TutorialDocument（src\SourceTutor.Core\Models\TutorialModels.cs）
+・AspNetAnalysisTests（tests\SourceTutor.Tests\AspNetAnalysisTests.cs）
+・TestData（tests\SourceTutor.Tests\TestData.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: AspNetTutorialTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 104　tests\SourceTutor.Tests\DatabaseFixture.cs を作る
 
 **ねらい**　クラス DatabaseFixture、クラス DatabaseCollection — テスト用データベース SourceTutorDb_Test を、db フォルダーのスクリプトから作る。 本番用の SourceTutorDb には触れない（名前を置き換えて実行する）。 SQL Server に接続できない環境ではテストを飛ばせるよう、IsAvailable を見てから使う。
 
@@ -29448,7 +35112,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った SqlDatabase.cs を使います。
-逆に、このファイルは BulkRegistrationTests.cs、DefinitionTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
+逆に、このファイルは BulkRegistrationTests.cs、DefinitionTests.cs、MaintenanceTests.cs、RepositoryTests.cs、SelfScanTests.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -29654,7 +35318,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 93　tests\SourceTutor.Tests\BulkRegistrationTests.cs を作る
+### 手順 105　tests\SourceTutor.Tests\BulkRegistrationTests.cs を作る
 
 **ねらい**　クラス BulkCandidateTests、クラス BulkRegistrationTests — 一括登録の候補探索（データベース不要な部分）。
 
@@ -30174,7 +35838,265 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 94　tests\SourceTutor.Tests\ClassifierTests.cs を作る
+### 手順 106　tests\SourceTutor.Tests\ChapterAssignmentTests.cs を作る
+
+**ねらい**　クラス ChapterAssignmentTests — フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、 ファイルが内容に合った章へ振り分けられることを確かめる。
+
+**対象ファイル**　`tests\SourceTutor.Tests\ChapterAssignmentTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った CodeMasker.cs、CSharpParser.cs、Enums.cs、FileClassifier.cs、ScanModels.cs、SolutionAnalyzer.cs、SourceModels.cs、SourceScanner.cs を使います。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: ChapterAssignmentTests.cs
+行数: 170 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に ChapterAssignmentTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Tests;
+
+/// <summary>
+/// フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、
+/// ファイルが内容に合った章へ振り分けられることを確かめる。
+/// </summary>
+public class ChapterAssignmentTests
+{
+    private const string InterpolatedHoleSource = """
+        namespace Engine;
+
+        public sealed class StatementResult
+        {
+            public int RowCount = -1;
+            public string Verb;
+            public string Feedback => $"{RowCount} row{(RowCount == 1 ? "" : "s")} {Verb}.";
+        }
+
+        public sealed partial class Executor
+        {
+            public void Run() { }
+        }
+        """;
+
+    [Fact]
+    public void 補間文字列の穴の中の文字列を閉じ引用符と誤認しない()
+    {
+        var masked = CodeMasker.MaskCSharp(InterpolatedHoleSource);
+        Assert.Equal(masked.Count(c => c == '{'), masked.Count(c => c == '}'));
+        Assert.DoesNotContain("row", masked);
+        Assert.Contains("public void Run()", masked);
+    }
+
+    [Fact]
+    public void 補間文字列があっても起動ファイルと誤判定しない()
+    {
+        var syntax = CSharpParser.Parse(InterpolatedHoleSource);
+        Assert.False(syntax.HasEntryPoint);
+        Assert.Contains("StatementResult", syntax.DeclaredTypeNames);
+        Assert.Contains("Executor", syntax.DeclaredTypeNames);
+    }
+
+    [Theory]
+    [InlineData("var a = $@\"C:\\{name}\\\"\"x\"\"\"; class B { }")]
+    [InlineData("var a = @$\"{x} \"\"q\"\" {{lit}}\"; class B { }")]
+    [InlineData("var a = $\"{{ {(ok ? $\"{n}\" : \"-\")} }}\"; class B { }")]
+    [InlineData("var a = $$\"\"\"{ \"x\": {{v}} }\"\"\"; class B { }")]
+    public void いろいろな補間文字列の後ろのコードが残る(string source)
+    {
+        var masked = CodeMasker.MaskCSharp(source);
+        Assert.EndsWith("class B { }", masked);
+        Assert.Equal(1, masked.Count(c => c == '{'));
+    }
+
+    [Fact]
+    public void 名前の途中にDatabaseを含むだけの型はデータベース接続にしない()
+    {
+        var syntax = CSharpParser.Parse("""
+            namespace Engine;
+            public abstract class Statement { public string Sql; }
+            public sealed class AlterDatabaseStmt : Statement { public string Action; }
+            public sealed class CreateTableStmt : Statement { public string Name; }
+            """);
+        Assert.Equal(CodeLayer.Model, FileClassifier.DetectLayer(@"src\Engine\Ast.cs", FileRole.Source, syntax));
+    }
+
+    [Theory]
+    [InlineData("Parser.cs", "public sealed partial class Parser { void A() { } }", CodeLayer.Service)]
+    [InlineData("Parser.Query.cs", "public sealed partial class Parser { void A() { } }", CodeLayer.Service)]
+    [InlineData("SqlPlusFormatter.cs",
+        "public sealed class SqlPlusSettings { public int X; } public static class SqlPlusFormatter { static void A() { } }",
+        CodeLayer.Service)]
+    [InlineData("ProgressStore.cs", "sealed class ProgressStore { public void Save() { } public void Load() { } }",
+        CodeLayer.Repository)]
+    [InlineData("DateFmt.cs", "public static class DateFmt { public static string F() { return null; } }",
+        CodeLayer.Utility)]
+    [InlineData("OracleException.cs",
+        "public class OracleException : Exception { public int Code { get; } } public static class Ora { public static void E() { } }",
+        CodeLayer.Utility)]
+    [InlineData("Vec.cs",
+        "public readonly record struct Vec3(double X); public readonly record struct Vec2(double X); public static class Polygon2 { public static void A() { } }",
+        CodeLayer.Model)]
+    [InlineData("Ui.cs", "internal static class Ui { public static void A() { } }", CodeLayer.UiSupport)]
+    public void 主役の型の名前と形から層を決める(string fileName, string body, CodeLayer expected)
+    {
+        var syntax = CSharpParser.Parse("namespace Engine;\n" + body);
+        Assert.Equal(expected, FileClassifier.DetectLayer(@"src\Engine\" + fileName, FileRole.Source, syntax));
+    }
+
+    [Fact]
+    public void メソッドが多いクラスは名前で分からなくても処理の流れにする()
+    {
+        var methods = string.Concat(Enumerable.Range(1, 8).Select(i => $"public void M{i}() {{ }} "));
+        var syntax = CSharpParser.Parse("namespace Engine;\npublic sealed class Plsql { " + methods + "}");
+        Assert.Equal(CodeLayer.Service, FileClassifier.DetectLayer(@"src\Engine\Plsql.cs", FileRole.Source, syntax));
+    }
+
+    [Fact]
+    public void 定数だけのstaticクラスとインターフェースはモデルにしない()
+    {
+        var text = CSharpParser.Parse("namespace App;\ninternal static class ReferenceText { public const string Body = \"x\"; }");
+        Assert.NotEqual(CodeLayer.Model, FileClassifier.DetectLayer(@"src\App\ReferenceText.cs", FileRole.Source, text));
+
+        var engine = CSharpParser.Parse("namespace Core;\npublic interface IOcrEngine { string Name { get; } }");
+        Assert.Equal(CodeLayer.Service, FileClassifier.DetectLayer(@"src\Core\IOcrEngine.cs", FileRole.Source, engine));
+    }
+
+    [Fact]
+    public void partialで分けた画面のファイルは本体と同じ章になり_画面プロジェクトの残りは画面の土台になる()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\Sim" };
+        Add(scan, @"src\Sim.App\Sim.App.csproj", "<Project Sdk=\"Microsoft.NET.Sdk\"></Project>");
+        Add(scan, @"src\Sim.App\MainForm.cs",
+            "namespace Sim.App;\npublic sealed partial class MainForm : Form { public MainForm() { } }");
+        Add(scan, @"src\Sim.App\MainForm.Actions.cs",
+            "namespace Sim.App;\npublic sealed partial class MainForm { void OnRun() { } }");
+        Add(scan, @"src\Sim.App\Tour.cs", "namespace Sim.App;\ninternal static class Tour { public static void Run() { } }");
+        Add(scan, @"src\Sim.Engine\Sim.Engine.csproj", "<Project Sdk=\"Microsoft.NET.Sdk\"></Project>");
+        Add(scan, @"src\Sim.Engine\Tour2.cs", "namespace Sim.Engine;\ninternal static class Tour2 { public static void Run() { } }");
+
+        var analysis = new SolutionAnalyzer().Analyze(scan, "Sim");
+        CodeLayer LayerOf(string path) => analysis.Files.Single(f => f.RelativePath == path).Layer;
+
+        Assert.Equal(CodeLayer.UiForm, LayerOf(@"src\Sim.App\MainForm.cs"));
+        Assert.Equal(CodeLayer.UiForm, LayerOf(@"src\Sim.App\MainForm.Actions.cs"));
+        Assert.Equal(CodeLayer.UiSupport, LayerOf(@"src\Sim.App\Tour.cs"));
+        // 画面を持たないプロジェクトの残りは「その他」のまま
+        Assert.Equal(CodeLayer.Other, LayerOf(@"src\Sim.Engine\Tour2.cs"));
+    }
+
+    [Fact]
+    public void Web版はPages配下の残りだけを画面の土台に寄せる()
+    {
+        var scan = new ScanResult { RootPath = @"C:\work\Web" };
+        Add(scan, @"Web.App\Web.App.csproj", "<Project Sdk=\"Microsoft.NET.Sdk.Web\"></Project>");
+        Add(scan, @"Web.App\Pages\Index.cshtml", "@page\n@model IndexModel\n<h1>Hello</h1>");
+        Add(scan, @"Web.App\Pages\Index.cshtml.cs",
+            "namespace Web.App.Pages;\npublic class IndexModel : PageModel { public void OnGet() { } }");
+        Add(scan, @"Web.App\Pages\Procurement\RowAttrs.cs",
+            "namespace Web.App.Pages;\npublic static class RowAttrs { public static string For(int s) { return null; } }");
+        Add(scan, @"Web.App\Misc.cs", "namespace Web.App;\ninternal static class Misc { public static void Run() { } }");
+
+        var analysis = new SolutionAnalyzer().Analyze(scan, "Web");
+        CodeLayer LayerOf(string path) => analysis.Files.Single(f => f.RelativePath == path).Layer;
+
+        Assert.Equal(CodeLayer.UiSupport, LayerOf(@"Web.App\Pages\Procurement\RowAttrs.cs"));
+        // Pages の外の残りは画面と関係ないことがあるので「その他」のまま
+        Assert.Equal(CodeLayer.Other, LayerOf(@"Web.App\Misc.cs"));
+    }
+
+    private static void Add(ScanResult scan, string relativePath, string content)
+    {
+        var extension = Path.GetExtension(relativePath).ToLowerInvariant();
+        scan.Files.Add(new SourceFileRecord
+        {
+            RelativePath = relativePath,
+            FileName = Path.GetFileName(relativePath),
+            Extension = extension,
+            Language = FileClassifier.DetectLanguage(extension),
+            Content = content,
+            LineCount = CodeMasker.SplitLines(content).Length,
+            ByteSize = content.Length,
+            Sha256 = SourceScanner.ComputeSha256(content),
+        });
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\ChapterAssignmentTests.cs は「単体テスト」にあたるテストコードです。 クラス ChapterAssignmentTests を 1 つ宣言しています。 役割は「フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、 ファイルが内容に合った章へ振り分けられることを確かめる。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス ChapterAssignmentTests
+　目的: フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、 ファイルが内容に合った章へ振り分けられることを確かめる。
+　修飾子: public　… どこからでも使える
+　場所: 10 行目 〜 169 行目
+　メンバー: メソッド 1 件、フィールド 1 件
+　　- フィールド InterpolatedHoleSource（12 行目）… この型が内部で持つ値
+　　- メソッド Add（154 行目）… 追加する処理
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・10 〜 169 行目: クラス ChapterAssignmentTests … フォルダー名が層を表していないソース（1 つのクラス ライブラリにエンジン一式が入っているもの）でも、 ファイルが内容に合った章へ振り分けられることを確かめる。
+・12 〜 26 行目: フィールド InterpolatedHoleSource … この型が内部で持つ値
+・154 〜 168 行目: メソッド Add … 追加する処理
+
+■ このファイルに出てくる C# の書き方
+・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・CodeMasker（src\SourceTutor.Core\Analysis\CodeMasker.cs）
+・CSharpParser（src\SourceTutor.Core\Analysis\CSharpParser.cs）
+・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
+・SolutionAnalyzer（src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs）
+・SourceScanner（src\SourceTutor.Core\Analysis\SourceScanner.cs）
+・CodeLayer（src\SourceTutor.Core\Models\Enums.cs）
+・ScanResult（src\SourceTutor.Core\Models\ScanModels.cs）
+・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: ChapterAssignmentTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 107　tests\SourceTutor.Tests\ClassifierTests.cs を作る
 
 **ねらい**　クラス FileClassifierTests、クラス ItemTemplateResolverTests
 
@@ -30506,7 +36428,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 95　tests\SourceTutor.Tests\CodeMaskerTests.cs を作る
+### 手順 108　tests\SourceTutor.Tests\CodeMaskerTests.cs を作る
 
 **ねらい**　クラス CodeMaskerTests
 
@@ -30685,7 +36607,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 96　tests\SourceTutor.Tests\CSharpParserTests.cs を作る
+### 手順 109　tests\SourceTutor.Tests\CSharpParserTests.cs を作る
 
 **ねらい**　クラス CSharpParserTests
 
@@ -31045,7 +36967,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 97　tests\SourceTutor.Tests\DefinitionFixtures.cs を作る
+### 手順 110　tests\SourceTutor.Tests\DefinitionFixtures.cs を作る
 
 **ねらい**　クラス DefinitionFixtures — Microsoft 公式ドキュメントの実物から切り出した抜粋。 通信に頼らずに解析を確かめるため、実際の書式をそのまま残している。
 
@@ -31208,7 +37130,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 98　tests\SourceTutor.Tests\JavaScriptTestData.cs を作る
+### 手順 111　tests\SourceTutor.Tests\JavaScriptTestData.cs を作る
 
 **ねらい**　クラス JavaScriptTestData — JavaScript / TypeScript / Vue のテスト用ソース。
 
@@ -31681,20 +37603,20 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 99　tests\SourceTutor.Tests\DefinitionTests.cs を作る
+### 手順 112　tests\SourceTutor.Tests\DefinitionTests.cs を作る
 
 **ねらい**　クラス MicrosoftDocsParserTests、クラス FakeDownloader、クラス LanguageDefinitionServiceTests
 
 **対象ファイル**　`tests\SourceTutor.Tests\DefinitionTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った MicrosoftDocsParser.cs、DefinitionFixtures.cs、LanguageModels.cs、CSharpParser.cs、DefinitionDownloader.cs、DatabaseFixture.cs、JavaScriptTestData.cs、LanguageDefinitionService.cs、LanguageDefinitionRepository.cs、MasterRepository.cs、TutorialService.cs、ProjectRepository.cs、TutorialRepository.cs、TestData.cs を使います。
+このファイルは、すでに作った MicrosoftDocsParser.cs、DefinitionFixtures.cs、LanguageModels.cs、CSharpParser.cs、DefinitionDownloader.cs、DatabaseFixture.cs、JavaScriptTestData.cs、AspNetTestData.cs、LanguageDefinitionService.cs、LanguageDefinitionRepository.cs、MasterRepository.cs、TutorialService.cs、ProjectRepository.cs、TutorialRepository.cs、TestData.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: tests\SourceTutor.Tests
 ファイル名: DefinitionTests.cs
-行数: 512 行
+行数: 538 行
 
 **Visual Studio での操作**
 
@@ -31959,6 +37881,20 @@ public class LanguageDefinitionServiceTests
     private const string VueComponentUrl =
         "https://raw.githubusercontent.com/vuejs/docs/main/src/api/built-in-components.md";
 
+    /* ASP.NET Core 側の取得元 */
+
+    private const string AspNetRazorUrl =
+        "https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/mvc/views/razor.md";
+
+    private const string AspNetTagHelperUrl =
+        "https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/includes/built-in-TH.md";
+
+    private const string AspNetMiddlewareUrl =
+        "https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/main/aspnetcore/fundamentals/middleware/index.md";
+
+    private const string AspNetReleaseUrl =
+        "https://raw.githubusercontent.com/dotnet/core/main/release-notes/releases-index.json";
+
     private static Dictionary<string, string> Documents(string? keywordsOverride = null) => new()
     {
         [KeywordUrl] = keywordsOverride ?? DefinitionFixtures.KeywordsMarkdown,
@@ -31976,6 +37912,12 @@ public class LanguageDefinitionServiceTests
         [VueLifecycleUrl] = JavaScriptTestData.VueLifecyclePage,
         [VueDirectiveUrl] = JavaScriptTestData.VueDirectivesPage,
         [VueComponentUrl] = JavaScriptTestData.VueComponentsPage,
+
+        // ASP.NET Core（Razor の書き方・タグヘルパー・ミドルウェア・版）
+        [AspNetRazorUrl] = AspNetTestData.RazorDoc,
+        [AspNetTagHelperUrl] = AspNetTestData.TagHelperDoc,
+        [AspNetMiddlewareUrl] = AspNetTestData.MiddlewareDoc,
+        [AspNetReleaseUrl] = AspNetTestData.ReleasesJson,
     };
 
     private LanguageDefinitionService CreateService(IDefinitionDownloader downloader)
@@ -32026,8 +37968,14 @@ public class LanguageDefinitionServiceTests
         Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.Node && k.Keyword == "node:fs");
         Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.React && k.Keyword == "useState");
         Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.Vue && k.Keyword == "v-if");
+        Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.AspNet && k.Keyword == "@page");
+        Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.AspNet
+                                            && k.Category == KeywordCategory.TagHelper);
+        Assert.Contains(plan.Keywords, k => k.Tech == DefinitionTech.AspNet
+                                            && k.Category == KeywordCategory.Middleware);
         Assert.Contains(plan.Features, f => f.Tech == DefinitionTech.JavaScript && f.Version == "ES2026");
         Assert.Contains(plan.Features, f => f.Tech == DefinitionTech.Node && f.Version == "Node 24");
+        Assert.Contains(plan.Features, f => f.Tech == DefinitionTech.AspNet && f.Version == "10.0");
 
         // 同じ綴りでも技術が違えば別の定義として扱う
         var classKeywords = plan.Keywords.Where(k => k.Keyword == "class").ToList();
@@ -32256,8 +38204,8 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 
 ● クラス LanguageDefinitionServiceTests
 　修飾子: public　… どこからでも使える
-　場所: 200 行目 〜 511 行目
-　メンバー: コンストラクター 1 件、メソッド 4 件、フィールド 14 件
+　場所: 200 行目 〜 537 行目
+　メンバー: コンストラクター 1 件、メソッド 4 件、フィールド 18 件
 　　- フィールド _fixture（203 行目）… この型が内部で持つ値
 　　- コンストラクター LanguageDefinitionServiceTests（205 行目）… この型を new したときに 1 回だけ動く初期化処理
 　　- メソッド SkipIfUnavailable（210 行目）… この型が提供する処理
@@ -32274,9 +38222,13 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 　　- フィールド VueLifecycleUrl（243 行目）… この型が内部で持つ値
 　　- フィールド VueDirectiveUrl（246 行目）… この型が内部で持つ値
 　　- フィールド VueComponentUrl（249 行目）… この型が内部で持つ値
-　　- メソッド Documents（252 行目）… この型が提供する処理
-　　- メソッド CreateService（271 行目）… 新しく作る処理
-　　- メソッド ClearDefinitions（278 行目）… この型が提供する処理
+　　- フィールド AspNetRazorUrl（254 行目）… この型が内部で持つ値
+　　- フィールド AspNetTagHelperUrl（257 行目）… この型が内部で持つ値
+　　- フィールド AspNetMiddlewareUrl（260 行目）… この型が内部で持つ値
+　　- フィールド AspNetReleaseUrl（263 行目）… この型が内部で持つ値
+　　- メソッド Documents（266 行目）… この型が提供する処理
+　　- メソッド CreateService（291 行目）… 新しく作る処理
+　　- メソッド ClearDefinitions（298 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 5 行目あたり: using の並び。使う道具を宣言している部分です。
@@ -32287,7 +38239,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・180 〜 184 行目: コンストラクター FakeDownloader … この型を new したときに 1 回だけ動く初期化処理
 ・186 行目: プロパティ RequestedUrls … この型が持つ値の出し入れ口
 ・188 〜 197 行目: メソッド DownloadAsync … この型が提供する処理
-・200 〜 511 行目: クラス LanguageDefinitionServiceTests … クラス
+・200 〜 537 行目: クラス LanguageDefinitionServiceTests … クラス
 ・203 行目: フィールド _fixture … この型が内部で持つ値
 ・205 〜 208 行目: コンストラクター LanguageDefinitionServiceTests … この型を new したときに 1 回だけ動く初期化処理
 ・210 〜 212 行目: メソッド SkipIfUnavailable … この型が提供する処理
@@ -32304,9 +38256,13 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・243 〜 244 行目: フィールド VueLifecycleUrl … この型が内部で持つ値
 ・246 〜 247 行目: フィールド VueDirectiveUrl … この型が内部で持つ値
 ・249 〜 250 行目: フィールド VueComponentUrl … この型が内部で持つ値
-・252 〜 269 行目: メソッド Documents … この型が提供する処理
-・271 〜 276 行目: メソッド CreateService … 新しく作る処理
-・278 〜 285 行目: メソッド ClearDefinitions … この型が提供する処理
+・254 〜 255 行目: フィールド AspNetRazorUrl … この型が内部で持つ値
+・257 〜 258 行目: フィールド AspNetTagHelperUrl … この型が内部で持つ値
+・260 〜 261 行目: フィールド AspNetMiddlewareUrl … この型が内部で持つ値
+・263 〜 264 行目: フィールド AspNetReleaseUrl … この型が内部で持つ値
+・266 〜 289 行目: メソッド Documents … この型が提供する処理
+・291 〜 296 行目: メソッド CreateService … 新しく作る処理
+・298 〜 305 行目: メソッド ClearDefinitions … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -32340,6 +38296,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・TutorialRepository（src\SourceTutor.Core\Repositories\TutorialRepository.cs）
 ・LanguageDefinitionService（src\SourceTutor.Core\Services\LanguageDefinitionService.cs）
 ・TutorialService（src\SourceTutor.Core\Services\TutorialService.cs）
+・AspNetTestData（tests\SourceTutor.Tests\AspNetTestData.cs）
 ・DatabaseFixture（tests\SourceTutor.Tests\DatabaseFixture.cs）
 ・DefinitionFixtures（tests\SourceTutor.Tests\DefinitionFixtures.cs）
 ・JavaScriptTestData（tests\SourceTutor.Tests\JavaScriptTestData.cs）
@@ -32354,18 +38311,18 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 
 **つまずきやすい点**
 
-- 512 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 538 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 100　tests\SourceTutor.Tests\ExplainerDetailTests.cs を作る
+### 手順 113　tests\SourceTutor.Tests\ExplainerDetailTests.cs を作る
 
 **ねらい**　クラス ExplainerDetailTests
 
 **対象ファイル**　`tests\SourceTutor.Tests\ExplainerDetailTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った CodeExplainer.cs、SourceModels.cs、Enums.cs、TestData.cs、SolutionAnalyzer.cs、TutorialBuilder.cs、FileClassifier.cs、VisualStudioGuide.cs を使います。
+このファイルは、すでに作った CodeExplainer.AspNet.cs、SourceModels.cs、Enums.cs、TestData.cs、SolutionAnalyzer.cs、TutorialBuilder.AspNet.cs、FileClassifier.cs、VisualStudioGuide.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -32532,8 +38489,8 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ■ このファイルが使っている、自分で作った型
 ・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
 ・SolutionAnalyzer（src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・VisualStudioGuide（src\SourceTutor.Core\Generation\VisualStudioGuide.cs）
 ・CodeElementKind（src\SourceTutor.Core\Models\Enums.cs）
 ・CodeElementNode（src\SourceTutor.Core\Models\SourceModels.cs）
@@ -32551,14 +38508,14 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 101　tests\SourceTutor.Tests\ExporterTests.cs を作る
+### 手順 114　tests\SourceTutor.Tests\ExporterTests.cs を作る
 
 **ねらい**　クラス ExporterTests
 
 **対象ファイル**　`tests\SourceTutor.Tests\ExporterTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った TutorialModels.cs、TestData.cs、TutorialBuilder.cs、ItemTemplateResolver.cs、CodeExplainer.cs、MarkdownExporter.cs、SourceModels.cs、HtmlExporter.cs、TextExporter.cs、TutorialService.cs を使います。
+このファイルは、すでに作った TutorialModels.cs、TestData.cs、TutorialBuilder.AspNet.cs、ItemTemplateResolver.cs、CodeExplainer.AspNet.cs、MarkdownExporter.cs、SourceModels.cs、HtmlExporter.cs、TextExporter.cs、TutorialService.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -32797,9 +38754,9 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・HtmlExporter（src\SourceTutor.Core\Export\HtmlExporter.cs）
 ・MarkdownExporter（src\SourceTutor.Core\Export\MarkdownExporter.cs）
 ・TextExporter（src\SourceTutor.Core\Export\TextExporter.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・ItemTemplateResolver（src\SourceTutor.Core\Generation\ItemTemplateResolver.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・GlossaryEntry（src\SourceTutor.Core\Models\SourceModels.cs）
 ・TutorialDocument（src\SourceTutor.Core\Models\TutorialModels.cs）
 ・ExportFormat（src\SourceTutor.Core\Services\TutorialService.cs）
@@ -32817,14 +38774,14 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 102　tests\SourceTutor.Tests\GenerationTests.cs を作る
+### 手順 115　tests\SourceTutor.Tests\GenerationTests.cs を作る
 
 **ねらい**　クラス CodeExplainerTests、クラス VisualStudioGuideTests
 
 **対象ファイル**　`tests\SourceTutor.Tests\GenerationTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った CodeExplainer.cs、ScanModels.cs、TestData.cs、TutorialModels.cs、SourceModels.cs、Enums.cs、VisualStudioGuide.cs、ProjectFileParser.cs を使います。
+このファイルは、すでに作った CodeExplainer.AspNet.cs、ScanModels.cs、TestData.cs、TutorialModels.cs、SourceModels.cs、Enums.cs、VisualStudioGuide.cs、ProjectFileParser.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -33216,6 +39173,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ■ このファイルに出てくる C# の書き方
 ・Windows フォーム　… 画面（ウィンドウ）を作るための昔からある仕組み。Form クラスを継承して 1 画面を表す。
 ・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・appsettings.json　… 接続文字列などの設定を書くファイル。開発中は appsettings.Development.json の値が優先される。
 ・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
 ・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
 ・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
@@ -33227,7 +39185,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 
 ■ このファイルが使っている、自分で作った型
 ・ProjectFileParser（src\SourceTutor.Core\Analysis\ProjectFileParser.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・VisualStudioGuide（src\SourceTutor.Core\Generation\VisualStudioGuide.cs）
 ・CodeElementKind（src\SourceTutor.Core\Models\Enums.cs）
 ・AnalysisResult（src\SourceTutor.Core\Models\ScanModels.cs）
@@ -33247,14 +39205,14 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 103　tests\SourceTutor.Tests\JavaScriptAnalysisTests.cs を作る
+### 手順 116　tests\SourceTutor.Tests\JavaScriptAnalysisTests.cs を作る
 
 **ねらい**　クラス JavaScriptAnalysisTests、クラス JavaScriptTutorialTests — JavaScript のソースツリーを、役割・層・依存・スタックまで判定できるかを確かめる。
 
 **対象ファイル**　`tests\SourceTutor.Tests\JavaScriptAnalysisTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った ScanModels.cs、SourceModels.cs、FileClassifier.cs、JavaScriptTestData.cs、SolutionAnalyzer.cs、Enums.cs、TestData.cs、DependencyAnalyzer.cs、TutorialBuilder.cs、TutorialModels.cs を使います。
+このファイルは、すでに作った ScanModels.cs、SourceModels.cs、FileClassifier.cs、JavaScriptTestData.cs、SolutionAnalyzer.cs、Enums.cs、TestData.cs、DependencyAnalyzer.cs、TutorialBuilder.AspNet.cs、TutorialModels.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -33790,7 +39748,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・DependencyAnalyzer（src\SourceTutor.Core\Analysis\DependencyAnalyzer.cs）
 ・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
 ・SolutionAnalyzer（src\SourceTutor.Core\Analysis\SolutionAnalyzer.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・StackKind（src\SourceTutor.Core\Models\Enums.cs）
 ・ScanResult（src\SourceTutor.Core\Models\ScanModels.cs）
 ・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
@@ -33811,7 +39769,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 104　tests\SourceTutor.Tests\JavaScriptParserTests.cs を作る
+### 手順 117　tests\SourceTutor.Tests\JavaScriptParserTests.cs を作る
 
 **ねらい**　クラス JsCodeMaskerTests、クラス JavaScriptParserTests、クラス PackageJsonParserTests
 
@@ -34256,7 +40214,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 105　tests\SourceTutor.Tests\JsDefinitionTests.cs を作る
+### 手順 118　tests\SourceTutor.Tests\JsDefinitionTests.cs を作る
 
 **ねらい**　クラス JsDefinitionTests — JavaScript 側の公式ドキュメント（MDN / TC39 / Node.js / React / Vue）の解析。 記事の構成が変わったときに気付けるよう、実際の書式をそのまま縮めたものを入力にしている。
 
@@ -34532,7 +40490,272 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 106　tests\SourceTutor.Tests\ParserFileTests.cs を作る
+### 手順 119　tests\SourceTutor.Tests\MaintenanceTests.cs を作る
+
+**ねらい**　クラス MaintenanceTests
+
+**対象ファイル**　`tests\SourceTutor.Tests\MaintenanceTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った DatabaseFixture.cs、MaintenanceService.cs、ProjectRepository.cs、MasterRepository.cs、LanguageDefinitionRepository.cs、TestData.cs、LanguageModels.cs を使います。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: MaintenanceTests.cs
+行数: 164 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に MaintenanceTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Models;
+using SourceTutor.Core.Repositories;
+using SourceTutor.Core.Services;
+
+namespace SourceTutor.Tests;
+
+/// <summary>
+/// 「登録したデータを全部消して初期状態に戻す」処理を確かめる。
+/// 消しすぎ（マスタまで消える）も、消し足りない（ID が続きから採番される）も困るので、
+/// 残るもの・消えるものを 1 つずつ見る。
+/// </summary>
+[Collection("database")]
+public class MaintenanceTests
+{
+    private readonly DatabaseFixture _fixture;
+
+    public MaintenanceTests(DatabaseFixture fixture)
+    {
+        _fixture = fixture;
+    }
+
+    private void SkipIfUnavailable() =>
+        Assert.True(_fixture.IsAvailable,
+            $"SQL Server の SQLEXPRESS インスタンスに接続できません。{_fixture.SkipReason}");
+
+    private MaintenanceService Maintenance => new(_fixture.Database!);
+    private ProjectRepository Projects => new(_fixture.Database!);
+    private MasterRepository Master => new(_fixture.Database!);
+    private LanguageDefinitionRepository Definitions => new(_fixture.Database!);
+
+    private int RegisterSample(string name) => Projects.Save(TestData.BuildAnalysis(), name, "全消去のテスト");
+
+    /// <summary>⑦ で取り込んだ定義があるように見せる。</summary>
+    private void SeedDefinition()
+    {
+        Definitions.Replace(
+            new List<string> { "csharp-keywords" },
+            new List<LanguageKeyword>
+            {
+                new()
+                {
+                    Keyword = "abstract", Category = KeywordCategory.Reserved, Tech = DefinitionTech.CSharp,
+                    SourceKey = "csharp-keywords", Detail = "予約語",
+                },
+            },
+            new List<LanguageFeature>());
+    }
+
+    [Fact]
+    public void いま入っている件数を数える()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        RegisterSample("件数の確認");
+
+        var contents = Maintenance.GetContents();
+
+        Assert.True(contents.Projects >= 1);
+        Assert.True(contents.Files >= 1);
+        Assert.False(contents.IsEmpty);
+        Assert.True(contents.RegisteredTotal > 0);
+    }
+
+    [Fact]
+    public void 登録と手順書を全部消して初期状態に戻す()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        RegisterSample("全消去の対象");
+
+        var result = Maintenance.ResetAll();
+
+        Assert.True(result.Projects >= 1);
+        Assert.False(result.DefinitionsCleared);
+
+        var after = Maintenance.GetContents();
+        Assert.Equal(0, after.Projects);
+        Assert.Equal(0, after.Files);
+        Assert.Equal(0, after.Elements);
+        Assert.Equal(0, after.Tutorials);
+        Assert.Equal(0, after.Steps);
+        Assert.Equal(0, after.ScanLogs);
+    }
+
+    [Fact]
+    public void マスタは消さない()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        RegisterSample("マスタ保護の確認");
+
+        Maintenance.ResetAll(includeDefinitions: true);
+
+        // 設定・項目テンプレート・用語集・取得元は、初期状態にも入っているもの
+        Assert.NotEmpty(Master.GetSettings());
+        Assert.NotEmpty(Master.GetItemTemplates());
+        Assert.NotEmpty(Master.GetGlossary());
+        Assert.NotEmpty(Definitions.GetSources());
+    }
+
+    [Fact]
+    public void 既定では取り込んだ定義を残す()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        SeedDefinition();
+        RegisterSample("定義を残す確認");
+
+        Maintenance.ResetAll(includeDefinitions: false);
+
+        Assert.NotEmpty(Definitions.GetKeywords());
+        Assert.Equal(0, Maintenance.GetContents().Projects);
+    }
+
+    [Fact]
+    public void 指定すれば取り込んだ定義も消す()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        SeedDefinition();
+
+        var result = Maintenance.ResetAll(includeDefinitions: true);
+
+        Assert.True(result.DefinitionsCleared);
+        Assert.Empty(Definitions.GetKeywords());
+        Assert.Empty(Definitions.GetFeatures());
+
+        // 取得元は残るが、「いつ取れたか」の記録は消える
+        var sources = Definitions.GetSources();
+        Assert.NotEmpty(sources);
+        Assert.All(sources, s => Assert.Null(s.LastFetchedAt));
+    }
+
+    [Fact]
+    public void 消したあとは採番が1に戻る()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        RegisterSample("採番の確認 1");
+        RegisterSample("採番の確認 2");
+
+        Maintenance.ResetAll();
+        var newId = RegisterSample("採番の確認 3");
+
+        Assert.Equal(1, newId);
+        _fixture.CleanTransactionalData();
+    }
+
+    [Fact]
+    public void 空のときは何も起きない()
+    {
+        SkipIfUnavailable();
+        _fixture.CleanTransactionalData();
+        Maintenance.ResetAll(includeDefinitions: true);
+
+        var contents = Maintenance.GetContents();
+        Assert.True(contents.IsEmpty);
+
+        // 2 回続けて実行しても落ちない
+        var result = Maintenance.ResetAll(includeDefinitions: true);
+        Assert.Equal(0, result.Projects);
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\MaintenanceTests.cs は「単体テスト」にあたるテストコードです。 クラス MaintenanceTests を 1 つ宣言しています。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+・using SourceTutor.Core.Repositories;　… このソリューションの中の Repositories 関連の型
+・using SourceTutor.Core.Services;　… このソリューションの中の Services 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス MaintenanceTests
+　修飾子: public　… どこからでも使える
+　場所: 12 行目 〜 163 行目
+　メンバー: コンストラクター 1 件、メソッド 3 件、プロパティ 4 件、フィールド 1 件
+　　- フィールド _fixture（15 行目）… この型が内部で持つ値
+　　- コンストラクター MaintenanceTests（17 行目）… この型を new したときに 1 回だけ動く初期化処理
+　　- メソッド SkipIfUnavailable（22 行目）… この型が提供する処理
+　　- プロパティ Maintenance（26 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Projects（27 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Master（28 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Definitions（29 行目）… この型が持つ値の出し入れ口
+　　- メソッド RegisterSample（31 行目）… この型が提供する処理
+　　- メソッド SeedDefinition（34 行目）… ⑦ で取り込んだ定義があるように見せる。
+
+■ 行ごとの読み進め方
+・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
+・12 〜 163 行目: クラス MaintenanceTests … クラス
+・15 行目: フィールド _fixture … この型が内部で持つ値
+・17 〜 20 行目: コンストラクター MaintenanceTests … この型を new したときに 1 回だけ動く初期化処理
+・22 〜 24 行目: メソッド SkipIfUnavailable … この型が提供する処理
+・26 行目: プロパティ Maintenance … この型が持つ値の出し入れ口
+・27 行目: プロパティ Projects … この型が持つ値の出し入れ口
+・28 行目: プロパティ Master … この型が持つ値の出し入れ口
+・29 行目: プロパティ Definitions … この型が持つ値の出し入れ口
+・31 行目: メソッド RegisterSample … この型が提供する処理
+・34 〜 47 行目: メソッド SeedDefinition … ⑦ で取り込んだ定義があるように見せる。
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・LanguageKeyword（src\SourceTutor.Core\Models\LanguageModels.cs）
+・LanguageDefinitionRepository（src\SourceTutor.Core\Repositories\LanguageDefinitionRepository.cs）
+・MasterRepository（src\SourceTutor.Core\Repositories\MasterRepository.cs）
+・ProjectRepository（src\SourceTutor.Core\Repositories\ProjectRepository.cs）
+・MaintenanceService（src\SourceTutor.Core\Services\MaintenanceService.cs）
+・DatabaseFixture（tests\SourceTutor.Tests\DatabaseFixture.cs）
+・TestData（tests\SourceTutor.Tests\TestData.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: MaintenanceTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 120　tests\SourceTutor.Tests\ParserFileTests.cs を作る
 
 **ねらい**　クラス ProjectFileParserTests、クラス TestDataTemplates、クラス SqlScriptParserTests
 
@@ -34825,14 +41048,220 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 107　tests\SourceTutor.Tests\RepositoryTests.cs を作る
+### 手順 121　tests\SourceTutor.Tests\RazorParserTests.cs を作る
+
+**ねらい**　クラス RazorParserTests — .cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。
+
+**対象ファイル**　`tests\SourceTutor.Tests\RazorParserTests.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った RazorParser.cs、AspNetTestData.cs、Enums.cs、FileClassifier.cs、LaunchSettingsParser.cs を使います。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: tests\SourceTutor.Tests
+ファイル名: RazorParserTests.cs
+行数: 126 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で SourceTutor.Tests（プロジェクト名） を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に RazorParserTests.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+using SourceTutor.Core.Analysis;
+using SourceTutor.Core.Models;
+
+namespace SourceTutor.Tests;
+
+/// <summary>.cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。</summary>
+public class RazorParserTests
+{
+    [Fact]
+    public void ページのディレクティブを取り出す()
+    {
+        var summary = RazorParser.Parse(AspNetTestData.SlipListPage);
+
+        Assert.True(summary.IsPage);
+        Assert.Equal("SampleWeb.Pages.Expense.SlipListModel", summary.ModelType);
+        Assert.Contains("SampleWeb.Infrastructure.SlipService Slips", summary.Injects);
+        Assert.Contains("Scripts", summary.Sections);
+        Assert.True(summary.HasCodeBlock);
+    }
+
+    [Fact]
+    public void コメントの中の指示は拾わない()
+    {
+        // @* … *@ の中に @page と書かれていても、ディレクティブは 1 回だけ
+        var summary = RazorParser.Parse(AspNetTestData.SlipListPage);
+
+        Assert.Equal(1, summary.Directives.Count(d => d.Name == "page"));
+    }
+
+    [Fact]
+    public void タグヘルパーを集める()
+    {
+        var summary = RazorParser.Parse(AspNetTestData.SlipListPage);
+
+        Assert.Contains("asp-for", summary.TagHelpers);
+        Assert.Contains("asp-page", summary.TagHelpers);
+        Assert.Contains("asp-page-handler", summary.TagHelpers);
+        Assert.Contains("<partial>", summary.TagHelpers);
+    }
+
+    [Fact]
+    public void ページのURLを明示しているときはそれを使う()
+    {
+        var summary = RazorParser.Parse("@page \"/slips/{id:int}\"\n@model Foo\n<h1>x</h1>\n");
+
+        Assert.True(summary.IsPage);
+        Assert.Equal("/slips/{id:int}", summary.PageRoute);
+    }
+
+    [Fact]
+    public void ViewImportsの指定を読み取る()
+    {
+        var summary = RazorParser.Parse(AspNetTestData.ViewImports);
+
+        Assert.False(summary.IsPage);
+        Assert.Contains("SampleWeb", summary.Usings);
+        Assert.Equal("SampleWeb.Pages", summary.Namespace);
+        Assert.Contains(summary.Directives, d => d.Name == "addTagHelper");
+    }
+
+    [Fact]
+    public void 式や制御構文はディレクティブにしない()
+    {
+        var summary = RazorParser.Parse("""
+@page
+<ul>
+@foreach (var row in Model.Rows)
+{
+    <li>@row.Name</li>
+}
+</ul>
+""");
+
+        Assert.Single(summary.Directives);
+        Assert.Equal("page", summary.Directives[0].Name);
+    }
+
+    [Fact]
+    public void セクションの終わりの行を求める()
+    {
+        var summary = RazorParser.Parse(AspNetTestData.SlipListPage);
+        var section = Assert.Single(summary.Elements, e => e.Kind == CodeElementKind.RazorSection);
+
+        Assert.Equal("Scripts", section.Name);
+        Assert.True(section.EndLine > section.StartLine);
+    }
+
+    [Fact]
+    public void 修飾子つきのディレクティブも把握済みとして扱う()
+    {
+        Assert.True(RazorParser.IsKnownDirective("@page"));
+        Assert.True(RazorParser.IsKnownDirective("@bind:culture"));
+        Assert.True(RazorParser.IsKnownDirective("@on{EVENT}:preventDefault"));
+        Assert.False(RazorParser.IsKnownDirective("@brandnewdirective"));
+    }
+
+    [Fact]
+    public void 拡張子から言語を見分ける()
+    {
+        Assert.Equal(LanguageKind.Razor, FileClassifier.DetectLanguage(".cshtml"));
+        Assert.Equal(LanguageKind.Razor, FileClassifier.DetectLanguage(".razor"));
+        Assert.Equal(LanguageKind.Html, FileClassifier.DetectLanguage(".html"));
+        Assert.Equal("cshtml", FileClassifier.ToFenceLanguage(LanguageKind.Razor));
+    }
+
+    [Fact]
+    public void launchSettingsから起動URLを読む()
+    {
+        var profiles = LaunchSettingsParser.Parse(AspNetTestData.LaunchSettings);
+        var profile = Assert.Single(profiles);
+
+        Assert.Equal("http", profile.Name);
+        Assert.Equal("http://localhost:5190", profile.FirstUrl);
+        Assert.Equal("Development", profile.Environment);
+        Assert.True(profile.LaunchBrowser);
+        Assert.True(LaunchSettingsParser.IsLaunchSettings("Properties\\launchSettings.json"));
+    }
+
+    [Fact]
+    public void 壊れたlaunchSettingsでも落ちない()
+    {
+        Assert.Empty(LaunchSettingsParser.Parse("{ \"profiles\": "));
+        Assert.Empty(LaunchSettingsParser.Parse(null));
+    }
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+tests\SourceTutor.Tests\RazorParserTests.cs は「単体テスト」にあたるテストコードです。 クラス RazorParserTests を 1 つ宣言しています。 役割は「.cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using SourceTutor.Core.Analysis;　… このソリューションの中の Analysis 関連の型
+・using SourceTutor.Core.Models;　… このソリューションの中の Models 関連の型
+
+■ 名前空間
+namespace SourceTutor.Tests … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス RazorParserTests
+　目的: .cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。
+　修飾子: public　… どこからでも使える
+　場所: 7 行目 〜 125 行目
+
+■ 行ごとの読み進め方
+・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
+・7 〜 125 行目: クラス RazorParserTests … .cshtml の読み取り（ディレクティブ・セクション・タグヘルパー・コメント）を確かめる。
+
+■ このファイルに出てくる C# の書き方
+・単体テスト　… メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
+・launchSettings.json　… F5 で実行したときの待ち受け URL・環境変数・ブラウザーを開くかどうかを書いたファイル。開発機だけの設定で、発行物には含まれない。
+・ルーティング　… URL に応じて表示する画面を切り替える仕組み。ページ全体を読み込み直さずに切り替わる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・FileClassifier（src\SourceTutor.Core\Analysis\FileClassifier.cs）
+・LaunchSettingsParser（src\SourceTutor.Core\Analysis\LaunchSettingsParser.cs）
+・RazorParser（src\SourceTutor.Core\Analysis\RazorParser.cs）
+・CodeElementKind（src\SourceTutor.Core\Models\Enums.cs）
+・AspNetTestData（tests\SourceTutor.Tests\AspNetTestData.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: RazorParserTests。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 122　tests\SourceTutor.Tests\RepositoryTests.cs を作る
 
 **ねらい**　クラス RepositoryTests、クラス ServiceTests、クラス AppConfigStub ほか 1 件
 
 **対象ファイル**　`tests\SourceTutor.Tests\RepositoryTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った DatabaseFixture.cs、ProjectRepository.cs、TutorialRepository.cs、MasterRepository.cs、TestData.cs、Enums.cs、TutorialBuilder.cs、ItemTemplateResolver.cs、CodeExplainer.cs、JavaScriptTestData.cs、TutorialModels.cs、AppServices.cs、TutorialService.cs、AppConfig.cs、SqlDatabase.cs を使います。
+このファイルは、すでに作った DatabaseFixture.cs、ProjectRepository.cs、TutorialRepository.cs、MasterRepository.cs、TestData.cs、Enums.cs、TutorialBuilder.AspNet.cs、ItemTemplateResolver.cs、CodeExplainer.AspNet.cs、JavaScriptTestData.cs、TutorialModels.cs、AppServices.cs、TutorialService.cs、AppConfig.cs、SqlDatabase.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -35524,9 +41953,9 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ■ このファイルが使っている、自分で作った型
 ・AppConfig（src\SourceTutor.Core\Data\AppConfig.cs）
 ・SqlDatabase（src\SourceTutor.Core\Data\SqlDatabase.cs）
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・ItemTemplateResolver（src\SourceTutor.Core\Generation\ItemTemplateResolver.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・FileRole（src\SourceTutor.Core\Models\Enums.cs）
 ・TutorialStep（src\SourceTutor.Core\Models\TutorialModels.cs）
 ・MasterRepository（src\SourceTutor.Core\Repositories\MasterRepository.cs）
@@ -35551,7 +41980,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 108　tests\SourceTutor.Tests\SelfScanTests.cs を作る
+### 手順 123　tests\SourceTutor.Tests\SelfScanTests.cs を作る
 
 **ねらい**　クラス SelfScanTests
 
@@ -35821,7 +42250,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 109　tests\SourceTutor.Tests\SourceScannerTests.cs を作る
+### 手順 124　tests\SourceTutor.Tests\SourceScannerTests.cs を作る
 
 **ねらい**　クラス SourceScannerTests
 
@@ -36116,14 +42545,14 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 110　tests\SourceTutor.Tests\TutorialBuilderTests.cs を作る
+### 手順 125　tests\SourceTutor.Tests\TutorialBuilderTests.cs を作る
 
 **ねらい**　クラス TutorialBuilderTests
 
 **対象ファイル**　`tests\SourceTutor.Tests\TutorialBuilderTests.cs`
 
 ■ なぜ、この順番で作るのか
-このファイルは、すでに作った TutorialModels.cs、TestData.cs、TutorialBuilder.cs、ItemTemplateResolver.cs、CodeExplainer.cs、Enums.cs、SourceModels.cs を使います。
+このファイルは、すでに作った TutorialModels.cs、TestData.cs、TutorialBuilder.AspNet.cs、ItemTemplateResolver.cs、CodeExplainer.AspNet.cs、Enums.cs、SourceModels.cs を使います。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -36544,9 +42973,9 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 ・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
 
 ■ このファイルが使っている、自分で作った型
-・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.cs）
+・CodeExplainer（src\SourceTutor.Core\Generation\CodeExplainer.AspNet.cs）
 ・ItemTemplateResolver（src\SourceTutor.Core\Generation\ItemTemplateResolver.cs）
-・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.cs）
+・TutorialBuilder（src\SourceTutor.Core\Generation\TutorialBuilder.AspNet.cs）
 ・StepKind（src\SourceTutor.Core\Models\Enums.cs）
 ・SourceFileRecord（src\SourceTutor.Core\Models\SourceModels.cs）
 ・TutorialDocument（src\SourceTutor.Core\Models\TutorialModels.cs）
@@ -36566,7 +42995,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 
 ## 第 15 章　補助スクリプトを用意する
 
-### 手順 111　この章で作るファイル（4 件）
+### 手順 126　この章で作るファイル（4 件）
 
 **ねらい**　残りのファイルを用意する。
 
@@ -36580,7 +43009,7 @@ namespace SourceTutor.Tests … このファイルの型は、すべてこの名
 　　スクリプト
 
 
-### 手順 112　build\capture-screens.ps1 を作る
+### 手順 127　build\capture-screens.ps1 を作る
 
 **ねらい**　スクリプト
 
@@ -36754,7 +43183,7 @@ Get-ChildItem $OutputDirectory -Filter *.png | ForEach-Object { Write-Host ("  {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 113　build\create-shortcut.ps1 を作る
+### 手順 128　build\create-shortcut.ps1 を作る
 
 **ねらい**　スクリプト
 
@@ -36864,7 +43293,7 @@ Write-Host 'データベースがまだの場合は、先に build\setup-databas
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 114　build\run-app.ps1 を作る
+### 手順 129　build\run-app.ps1 を作る
 
 **ねらい**　スクリプト
 
@@ -36945,7 +43374,7 @@ Start-Process -FilePath $exe
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 115　build\setup-database.ps1 を作る
+### 手順 130　build\setup-database.ps1 を作る
 
 **ねらい**　スクリプト
 
@@ -37082,7 +43511,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 
 ## 第 16 章　ビルドで自動生成されるファイル（作らなくてよいもの）
 
-### 手順 116　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
+### 手順 131　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　「自分で書くファイル」と「勝手に増えるファイル」を区別できるようにする。
 
@@ -37122,7 +43551,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 
 ## 第 17 章　ビルドする
 
-### 手順 117　ソリューション全体をビルドする
+### 手順 132　ソリューション全体をビルドする
 
 **ねらい**　書いたコードが、実行できる形になるかを確かめる。
 
@@ -37145,7 +43574,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 - [ ] bin フォルダーに .exe（または .dll）ができている。
 
 
-### 手順 118　ビルドエラーが出たときの読み方
+### 手順 133　ビルドエラーが出たときの読み方
 
 **ねらい**　エラーメッセージから原因を特定できるようにする。
 
@@ -37186,7 +43615,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 
 ## 第 18 章　実行して動きを確かめる
 
-### 手順 119　接続文字列を確認する
+### 手順 134　接続文字列を確認する
 
 **ねらい**　アプリがデータベースを見つけられるようにする。ここを間違えると起動直後にエラーになる。
 
@@ -37207,7 +43636,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 - JSON の中の \ は 2 つ重ねる。Server=.\\SQLEXPRESS と書く。
 
 
-### 手順 120　実行する（F5）
+### 手順 135　実行する（F5）
 
 **ねらい**　完成したアプリを起動する。
 
@@ -37224,7 +43653,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 - [ ] アプリのウィンドウが表示される（コンソールアプリの場合は黒い画面に出力が出る）。
 
 
-### 手順 121　画面ごとの動作確認（2 画面）
+### 手順 136　画面ごとの動作確認（3 画面）
 
 **ねらい**　作った画面が、想定どおりに出るかを 1 つずつ確かめる。
 
@@ -37234,13 +43663,15 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 　　クラス BulkRegisterForm、クラス CandidateRow — 一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。
 ・MainForm（src\SourceTutor.App\Forms\MainForm.cs）
 　　クラス MainForm — メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。
+・ResetDatabaseForm（src\SourceTutor.App\Forms\ResetDatabaseForm.cs）
+　　クラス ResetDatabaseForm — 「登録したデータを全部消して初期状態に戻す」ときの確認画面。 元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには通信と時間がかかるため、既定は「残す」）。
 
 **確認**
 
 - [ ] それぞれの画面が開き、ボタンを押してもエラーダイアログが出ない。
 
 
-### 手順 122　実行できないときの確認
+### 手順 137　実行できないときの確認
 
 **ねらい**　起動しない・落ちるときの切り分け。
 
@@ -37275,11 +43706,11 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 
 ## 第 19 章　単体テストを動かす
 
-### 手順 123　テストをまとめて実行する
+### 手順 138　テストをまとめて実行する
 
 **ねらい**　作ったクラスが期待どおり動くかを、自動で確認する。
 
-テストプロジェクト SourceTutor.Tests には、テストコードが 21 ファイル入っています。
+テストプロジェクト SourceTutor.Tests には、テストコードが 28 ファイル入っています。
 テストは「入力 → 実行 → 期待値と比較（Assert）」の 3 段で書きます。
 手で画面を触って確認する代わりに、コードで確認するので、直したときの壊れ方に早く気づけます。
 
@@ -37303,7 +43734,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 
 ## 第 20 章　用語集
 
-### 手順 124　このソースで使っている C# のキーワード・API（77 語）
+### 手順 139　このソースで使っている C# のキーワード・API（77 語）
 
 **ねらい**　コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。
 
@@ -37396,7 +43827,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 - [ ] 知らない語があれば、URL を開いて公式の説明を読む。
 
 
-### 手順 125　VS操作（5 語）
+### 手順 140　VS操作（5 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37416,7 +43847,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 　1 つの成果物（exe や dll）を作る単位。拡張子は .csproj で、対象の .NET バージョンや使う外部部品（NuGet）が書かれている。
 
 
-### 手順 126　言語文法（25 語）
+### 手順 141　言語文法（25 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37496,7 +43927,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 　時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
 
 
-### 手順 127　.NET（10 語）
+### 手順 142　.NET（10 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37531,7 +43962,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 　メソッド単位で期待どおり動くかを自動確認するコード。xUnit では [Fact] を付けたメソッドが 1 件のテストになる。
 
 
-### 手順 128　SQL（5 語）
+### 手順 143　SQL（5 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37551,7 +43982,7 @@ Write-Host '完了しました。src\SourceTutor.App を起動してください
 　別の表の主キーを指す列。FOREIGN KEY で指定すると、存在しない値が入らなくなる。
 
 
-### 手順 129　設計（3 語）
+### 手順 144　設計（3 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 

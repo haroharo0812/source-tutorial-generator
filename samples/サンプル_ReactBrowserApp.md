@@ -2,8 +2,8 @@
 
 > Visual Studio Code + Node.js / React のブラウザーアプリ + Vite
 
-- 生成日時: 2026-09-24 21:53
-- 章: 14 章 / 手順: 123 件
+- 生成日時: 2026-09-29 17:02
+- 章: 14 章 / 手順: 130 件
 
 ---
 
@@ -26,126 +26,133 @@
 - **第 4 章　フォルダーを作る**
     - 手順 12　workflow-kikan-web の中にフォルダーを作る（5 件）
 - **第 5 章　共通で使う道具を作る**
-    - 手順 13　この章で作るファイル（6 件）
+    - 手順 13　この章で作るファイル（8 件）
     - 手順 14　src\lib\bi-metrics.js を作る
     - 手順 15　src\lib\csv.js を作る
     - 手順 16　src\lib\db-stat-view.js を作る
     - 手順 17　src\lib\format.js を作る
-    - 手順 18　src\lib\report-output.js を作る
-    - 手順 19　src\lib\useAsync.js を作る
+    - 手順 18　src\lib\opening-view.js を作る
+    - 手順 19　src\lib\report-output.js を作る
+    - 手順 20　src\lib\spa-view.js を作る
+    - 手順 21　src\lib\useAsync.js を作る
 - **第 6 章　そのほかのファイルを作る**
-    - 手順 20　この章で作るファイル（1 件）
-    - 手順 21　src\features.js を作る
-- **第 7 章　API を呼ぶ部分・サーバーの処理を作る**
     - 手順 22　この章で作るファイル（1 件）
-    - 手順 23　src\api\client.js を作る
+    - 手順 23　src\features.js を作る
+- **第 7 章　API を呼ぶ部分・サーバーの処理を作る**
+    - 手順 24　この章で作るファイル（1 件）
+    - 手順 25　src\api\client.js を作る
 - **第 8 章　画面部品とスタイルを作る**
-    - 手順 24　この章で作るファイル（16 件）
-    - 手順 25　src\api\session.jsx を作る
-    - 手順 26　src\components\ui.jsx を作る
-    - 手順 27　src\components\BiLayoutDialog.jsx を作る
-    - 手順 28　src\components\Chart.jsx を作る
-    - 手順 29　src\components\DrillDown.jsx を作る
-    - 手順 30　src\components\EbAccountEditor.jsx を作る
-    - 手順 31　src\components\EbCandidatePicker.jsx を作る
-    - 手順 32　src\components\ExpenseDetail.jsx を作る
-    - 手順 33　src\components\GeneralDetail.jsx を作る
-    - 手順 34　src\components\JournalEditor.jsx を作る
-    - 手順 35　src\components\LineEditor.jsx を作る
-    - 手順 36　src\components\MetricChart.jsx を作る
-    - 手順 37　src\components\PeriodPicker.jsx を作る
-    - 手順 38　src\components\ReportLayoutEditor.jsx を作る
-    - 手順 39　src\components\ReportOutput.jsx を作る
-    - 手順 40　src\styles.css を作る
+    - 手順 26　この章で作るファイル（16 件）
+    - 手順 27　src\api\session.jsx を作る
+    - 手順 28　src\components\ui.jsx を作る
+    - 手順 29　src\components\BiLayoutDialog.jsx を作る
+    - 手順 30　src\components\Chart.jsx を作る
+    - 手順 31　src\components\DrillDown.jsx を作る
+    - 手順 32　src\components\EbAccountEditor.jsx を作る
+    - 手順 33　src\components\EbCandidatePicker.jsx を作る
+    - 手順 34　src\components\ExpenseDetail.jsx を作る
+    - 手順 35　src\components\GeneralDetail.jsx を作る
+    - 手順 36　src\components\JournalEditor.jsx を作る
+    - 手順 37　src\components\LineEditor.jsx を作る
+    - 手順 38　src\components\MetricChart.jsx を作る
+    - 手順 39　src\components\PeriodPicker.jsx を作る
+    - 手順 40　src\components\ReportLayoutEditor.jsx を作る
+    - 手順 41　src\components\ReportOutput.jsx を作る
+    - 手順 42　src\styles.css を作る
 - **第 9 章　画面（ビュー）を作る**
-    - 手順 41　この章で作るファイル（67 件）
-    - 手順 42　src\views\LoginView.jsx を作る
-    - 手順 43　src\App.jsx を作る
-    - 手順 44　src\views\AcceptanceView.jsx を作る
-    - 手順 45　src\views\ApprovalView.jsx を作る
-    - 手順 46　src\views\AssignmentView.jsx を作る
-    - 手順 47　src\views\AuditView.jsx を作る
-    - 手順 48　src\views\BiDashboardView.jsx を作る
-    - 手順 49　src\views\BiExportView.jsx を作る
-    - 手順 50　src\views\BoardView.jsx を作る
-    - 手順 51　src\views\BudgetView.jsx を作る
-    - 手順 52　src\views\ClosingView.jsx を作る
-    - 手順 53　src\views\ClusterMonitorView.jsx を作る
-    - 手順 54　src\views\ConsolidationView.jsx を作る
-    - 手順 55　src\views\ConsolWorksheetView.jsx を作る
-    - 手順 56　src\views\DashboardView.jsx を作る
-    - 手順 57　src\views\DbLoadView.jsx を作る
-    - 手順 58　src\views\DbUsageView.jsx を作る
-    - 手順 59　src\views\DetailSearchView.jsx を作る
-    - 手順 60　src\views\DueScheduleView.jsx を作る
-    - 手順 61　src\views\EbFormatView.jsx を作る
-    - 手順 62　src\views\EbImportView.jsx を作る
-    - 手順 63　src\views\EdiView.jsx を作る
-    - 手順 64　src\views\EmployeeView.jsx を作る
-    - 手順 65　src\views\EstimateView.jsx を作る
-    - 手順 66　src\views\ExpenseEditView.jsx を作る
-    - 手順 67　src\views\ExpenseListView.jsx を作る
-    - 手順 68　src\views\ExpenseReportView.jsx を作る
-    - 手順 69　src\views\GeneralEditView.jsx を作る
-    - 手順 70　src\views\GeneralListView.jsx を作る
-    - 手順 71　src\views\GroupBiView.jsx を作る
-    - 手順 72　src\views\GroupCompanyView.jsx を作る
-    - 手順 73　src\views\GroupTaxView.jsx を作る
-    - 手順 74　src\views\InventoryView.jsx を作る
-    - 手順 75　src\views\InvoiceView.jsx を作る
-    - 手順 76　src\views\JournalizeView.jsx を作る
-    - 手順 77　src\views\JournalView.jsx を作る
-    - 手順 78　src\views\KeishinView.jsx を作る
-    - 手順 79　src\views\LedgerView.jsx を作る
-    - 手順 80　src\views\LotView.jsx を作る
-    - 手順 81　src\views\ManagementView.jsx を作る
-    - 手順 82　src\views\MasterView.jsx を作る
-    - 手順 83　src\views\MrpView.jsx を作る
-    - 手順 84　src\views\NoteView.jsx を作る
-    - 手順 85　src\views\PayableView.jsx を作る
-    - 手順 86　src\views\PayrollView.jsx を作る
-    - 手順 87　src\views\ProcessView.jsx を作る
-    - 手順 88　src\views\ProductionPlanView.jsx を作る
-    - 手順 89　src\views\ProductView.jsx を作る
-    - 手順 90　src\views\ProjectCostView.jsx を作る
-    - 手順 91　src\views\ProjectLaborView.jsx を作る
-    - 手順 92　src\views\ProjectProgressView.jsx を作る
-    - 手順 93　src\views\ProjectView.jsx を作る
-    - 手順 94　src\views\PurchaseOrderView.jsx を作る
-    - 手順 95　src\views\QuotationView.jsx を作る
-    - 手順 96　src\views\ReceiptView.jsx を作る
-    - 手順 97　src\views\ReportLayoutView.jsx を作る
-    - 手順 98　src\views\SalesProfitView.jsx を作る
-    - 手順 99　src\views\SalesQuotationView.jsx を作る
-    - 手順 100　src\views\StatementView.jsx を作る
-    - 手順 101　src\views\SubcontractView.jsx を作る
-    - 手順 102　src\views\TaskView.jsx を作る
-    - 手順 103　src\views\TaxReturnView.jsx を作る
-    - 手順 104　src\views\TrialBalanceView.jsx を作る
-    - 手順 105　src\views\VarianceView.jsx を作る
-    - 手順 106　src\views\VoucherView.jsx を作る
-    - 手順 107　src\views\WithholdingView.jsx を作る
-    - 手順 108　src\views\WorkcenterLoadView.jsx を作る
+    - 手順 43　この章で作るファイル（72 件）
+    - 手順 44　src\views\LoginView.jsx を作る
+    - 手順 45　src\App.jsx を作る
+    - 手順 46　src\views\AcceptanceView.jsx を作る
+    - 手順 47　src\views\ApprovalView.jsx を作る
+    - 手順 48　src\views\AssignmentView.jsx を作る
+    - 手順 49　src\views\AuditView.jsx を作る
+    - 手順 50　src\views\BiDashboardView.jsx を作る
+    - 手順 51　src\views\BiExportView.jsx を作る
+    - 手順 52　src\views\BoardView.jsx を作る
+    - 手順 53　src\views\BudgetView.jsx を作る
+    - 手順 54　src\views\ClosingView.jsx を作る
+    - 手順 55　src\views\ClusterMonitorView.jsx を作る
+    - 手順 56　src\views\ConsolidationView.jsx を作る
+    - 手順 57　src\views\ConsolWorksheetView.jsx を作る
+    - 手順 58　src\views\DashboardView.jsx を作る
+    - 手順 59　src\views\DbLoadView.jsx を作る
+    - 手順 60　src\views\DbUsageView.jsx を作る
+    - 手順 61　src\views\DemoDataView.jsx を作る
+    - 手順 62　src\views\DetailSearchView.jsx を作る
+    - 手順 63　src\views\DueScheduleView.jsx を作る
+    - 手順 64　src\views\EbFormatView.jsx を作る
+    - 手順 65　src\views\EbImportView.jsx を作る
+    - 手順 66　src\views\EdiView.jsx を作る
+    - 手順 67　src\views\EmployeeView.jsx を作る
+    - 手順 68　src\views\EstimateView.jsx を作る
+    - 手順 69　src\views\ExpenseEditView.jsx を作る
+    - 手順 70　src\views\ExpenseListView.jsx を作る
+    - 手順 71　src\views\ExpenseReportView.jsx を作る
+    - 手順 72　src\views\GeneralEditView.jsx を作る
+    - 手順 73　src\views\GeneralListView.jsx を作る
+    - 手順 74　src\views\GroupBiView.jsx を作る
+    - 手順 75　src\views\GroupCompanyView.jsx を作る
+    - 手順 76　src\views\GroupTaxView.jsx を作る
+    - 手順 77　src\views\InventoryView.jsx を作る
+    - 手順 78　src\views\InvoiceView.jsx を作る
+    - 手順 79　src\views\JournalizeView.jsx を作る
+    - 手順 80　src\views\JournalView.jsx を作る
+    - 手順 81　src\views\KeishinView.jsx を作る
+    - 手順 82　src\views\LedgerView.jsx を作る
+    - 手順 83　src\views\LotView.jsx を作る
+    - 手順 84　src\views\ManagementView.jsx を作る
+    - 手順 85　src\views\MasterView.jsx を作る
+    - 手順 86　src\views\MrpView.jsx を作る
+    - 手順 87　src\views\NoteView.jsx を作る
+    - 手順 88　src\views\OpeningView.jsx を作る
+    - 手順 89　src\views\PayableView.jsx を作る
+    - 手順 90　src\views\PayrollView.jsx を作る
+    - 手順 91　src\views\ProcessView.jsx を作る
+    - 手順 92　src\views\ProductionPlanView.jsx を作る
+    - 手順 93　src\views\ProductView.jsx を作る
+    - 手順 94　src\views\ProjectCostView.jsx を作る
+    - 手順 95　src\views\ProjectLaborView.jsx を作る
+    - 手順 96　src\views\ProjectProgressView.jsx を作る
+    - 手順 97　src\views\ProjectView.jsx を作る
+    - 手順 98　src\views\PurchaseOrderView.jsx を作る
+    - 手順 99　src\views\QuotationView.jsx を作る
+    - 手順 100　src\views\ReceiptView.jsx を作る
+    - 手順 101　src\views\ReportLayoutView.jsx を作る
+    - 手順 102　src\views\SalesPlanView.jsx を作る
+    - 手順 103　src\views\SalesProfitView.jsx を作る
+    - 手順 104　src\views\SalesQuotationView.jsx を作る
+    - 手順 105　src\views\SellThroughView.jsx を作る
+    - 手順 106　src\views\StatementView.jsx を作る
+    - 手順 107　src\views\StoreView.jsx を作る
+    - 手順 108　src\views\SubcontractView.jsx を作る
+    - 手順 109　src\views\TaskView.jsx を作る
+    - 手順 110　src\views\TaxReturnView.jsx を作る
+    - 手順 111　src\views\TrialBalanceView.jsx を作る
+    - 手順 112　src\views\VarianceView.jsx を作る
+    - 手順 113　src\views\VoucherView.jsx を作る
+    - 手順 114　src\views\WithholdingView.jsx を作る
+    - 手順 115　src\views\WorkcenterLoadView.jsx を作る
 - **第 10 章　入口（HTML と起動スクリプト）を作る**
-    - 手順 109　この章で作るファイル（2 件）
-    - 手順 110　index.html を作る
-    - 手順 111　src\main.jsx を作る
+    - 手順 116　この章で作るファイル（2 件）
+    - 手順 117　index.html を作る
+    - 手順 118　src\main.jsx を作る
 - **第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）**
-    - 手順 112　何が自動で作られるのかを知る 〔自動生成〕
-    - 手順 113　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
+    - 手順 119　何が自動で作られるのかを知る 〔自動生成〕
+    - 手順 120　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
 - **第 12 章　ビルドする（npm run build）**
-    - 手順 114　本番用のファイルを作る
+    - 手順 121　本番用のファイルを作る
 - **第 13 章　実行して動きを確かめる**
-    - 手順 115　開発サーバーを起動する
-    - 手順 116　うまく動かないときの調べ方
+    - 手順 122　開発サーバーを起動する
+    - 手順 123　うまく動かないときの調べ方
 - **第 14 章　用語集**
-    - 手順 117　このソースで使っている JavaScript のキーワード・API（51 語）
-    - 手順 118　言語文法（18 語）
-    - 手順 119　.NET（3 語）
-    - 手順 120　設計（1 語）
-    - 手順 121　JS操作（1 語）
-    - 手順 122　React/Vue（5 語）
-    - 手順 123　ブラウザー（3 語）
+    - 手順 124　このソースで使っている JavaScript のキーワード・API（51 語）
+    - 手順 125　言語文法（18 語）
+    - 手順 126　.NET（3 語）
+    - 手順 127　設計（1 語）
+    - 手順 128　JS操作（1 語）
+    - 手順 129　React/Vue（5 語）
+    - 手順 130　ブラウザー（3 語）
 
 ---
 
@@ -160,13 +167,13 @@
 
 ■ 規模
 ・プロジェクト: 1 個
-・自分で書くファイル: 95 個（28,349 行）
+・自分で書くファイル: 102 個（30,587 行）
 ・自動生成されるファイル: 1 個（手で作らない）
 ・宣言する型（クラスなど）: 1 個
 
 ■ プロジェクトの構成
 ● workflow-kikan-web　（React（Vite） / ）
-　ファイル 96 個 / NuGet 5 件
+　ファイル 103 個 / NuGet 5 件
 
 ■ 作る順番の考え方
 下の層（他から使われるもの）から上の層（使う側）へ向かって作ります。
@@ -174,11 +181,11 @@
 
 　 1. プロジェクト設定　（1 ファイル）
 　 2. 設定ファイル　（1 ファイル）
-　 3. 共通の道具　（6 ファイル）
+　 3. 共通の道具　（8 ファイル）
 　 4. その他　（1 ファイル）
 　 5. 処理の流れ　（1 ファイル）
 　 6. 画面の部品・土台　（16 ファイル）
-　 7. 画面（フォーム）　（67 ファイル）
+　 7. 画面（フォーム）　（72 ファイル）
 　 8. 起動処理　（2 ファイル）
 
 
@@ -186,22 +193,22 @@
 
 **ねらい**　どの順番で進めるかを確認する。上から順に進めれば、作った時点で必ず動く状態になる。
 
-全部で 14 章 / 123 手順です。
+全部で 14 章 / 130 手順です。
 
 第 1 章　この手順書で作るもの　（手順 1 〜 3 / 3 手順）
 第 2 章　開発環境を用意する（Node.js）　（手順 4 〜 6 / 3 手順）
 第 3 章　プロジェクトを作る（npm）　（手順 7 〜 11 / 5 手順）
 第 4 章　フォルダーを作る　（手順 12 〜 12 / 1 手順）
-第 5 章　共通で使う道具を作る　（手順 13 〜 19 / 7 手順）
-第 6 章　そのほかのファイルを作る　（手順 20 〜 21 / 2 手順）
-第 7 章　API を呼ぶ部分・サーバーの処理を作る　（手順 22 〜 23 / 2 手順）
-第 8 章　画面部品とスタイルを作る　（手順 24 〜 40 / 17 手順）
-第 9 章　画面（ビュー）を作る　（手順 41 〜 108 / 68 手順）
-第 10 章　入口（HTML と起動スクリプト）を作る　（手順 109 〜 111 / 3 手順）
-第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 112 〜 113 / 2 手順）
-第 12 章　ビルドする（npm run build）　（手順 114 〜 114 / 1 手順）
-第 13 章　実行して動きを確かめる　（手順 115 〜 116 / 2 手順）
-第 14 章　用語集　（手順 117 〜 123 / 7 手順）
+第 5 章　共通で使う道具を作る　（手順 13 〜 21 / 9 手順）
+第 6 章　そのほかのファイルを作る　（手順 22 〜 23 / 2 手順）
+第 7 章　API を呼ぶ部分・サーバーの処理を作る　（手順 24 〜 25 / 2 手順）
+第 8 章　画面部品とスタイルを作る　（手順 26 〜 42 / 17 手順）
+第 9 章　画面（ビュー）を作る　（手順 43 〜 115 / 73 手順）
+第 10 章　入口（HTML と起動スクリプト）を作る　（手順 116 〜 118 / 3 手順）
+第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 119 〜 120 / 2 手順）
+第 12 章　ビルドする（npm run build）　（手順 121 〜 121 / 1 手順）
+第 13 章　実行して動きを確かめる　（手順 122 〜 123 / 2 手順）
+第 14 章　用語集　（手順 124 〜 130 / 7 手順）
 
 ※ 章はこの順に進める前提で書いています。飛ばすと、参照先が無くてビルドできない状態になります。
 
@@ -553,11 +560,11 @@ export default defineConfig({
 
 作るフォルダーと、そこに入るものの役割は次のとおりです。
 
-・src　… その他／画面の部品・土台／画面（フォーム）／起動処理（4 ファイル）
+・src　… 画面（フォーム）／その他／起動処理／画面の部品・土台（4 ファイル）
 ・src\api　… 処理の流れ／画面の部品・土台（2 ファイル）
 ・src\components　… 画面の部品・土台（14 ファイル）
-・src\lib　… 共通の道具（6 ファイル）
-・src\views　… 画面（フォーム）（66 ファイル）
+・src\lib　… 共通の道具（8 ファイル）
+・src\views　… 画面（フォーム）（71 ファイル）
 
 **ターミナル / エディターでの操作**
 
@@ -589,7 +596,7 @@ export default defineConfig({
 
 ## 第 5 章　共通で使う道具を作る
 
-### 手順 13　この章で作るファイル（6 件）
+### 手順 13　この章で作るファイル（8 件）
 
 **ねらい**　どこからでも使う小さな処理を先に用意する。
 
@@ -601,8 +608,12 @@ export default defineConfig({
 　　関数 sizeText、関数 deltaText、関数 warningText ほか 2 件
 ・src\lib\format.js
 　　関数 money、関数 money0、関数 qty ほか 9 件
+・src\lib\opening-view.js
+　　関数 linesOf、関数 savePathOf、関数 blankLine ほか 3 件
 ・src\lib\report-output.js
 　　関数 toNumber、関数 formatValue、関数 arrange ほか 10 件
+・src\lib\spa-view.js
+　　関数 sellThroughText、関数 marginText、関数 judgeText ほか 5 件
 ・src\lib\useAsync.js
 　　カスタムフック useAsync、カスタムフック useAction
 
@@ -807,7 +818,7 @@ export function buildMetric(card, d) {
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは DrillDown.jsx、AcceptanceView.jsx、AssignmentView.jsx、AuditView.jsx、BiDashboardView.jsx、BudgetView.jsx ほか 43 件 から使われます。
+逆に、このファイルは DrillDown.jsx、AcceptanceView.jsx、AssignmentView.jsx、AuditView.jsx、BiDashboardView.jsx、BudgetView.jsx ほか 47 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -1042,7 +1053,7 @@ function dayOf(value) {
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは ui.jsx、Chart.jsx、DrillDown.jsx、EbCandidatePicker.jsx、ExpenseDetail.jsx、GeneralDetail.jsx ほか 64 件 から使われます。
+逆に、このファイルは Chart.jsx、DrillDown.jsx、EbCandidatePicker.jsx、ExpenseDetail.jsx、GeneralDetail.jsx、JournalEditor.jsx ほか 64 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -1209,7 +1220,196 @@ export function statusTone(status) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 18　src\lib\report-output.js を作る
+### 手順 18　src\lib\opening-view.js を作る
+
+**ねらい**　関数 linesOf、関数 savePathOf、関数 blankLine ほか 3 件
+
+**対象ファイル**　`src\lib\opening-view.js`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは OpeningView.jsx から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\lib
+ファイル名: opening-view.js
+行数: 128 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\lib フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に opening-view.js と入力して Enter。
+3. .js はそのままブラウザーや Node.js が読める JavaScript のファイル。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+
+**入力するコード**
+
+```javascript
+/**
+ * 導入残高の画面が使う、画面だけの計算。
+ *
+ * .jsx はテスト (node --test) から読み込めないので、
+ * 素の JavaScript として確かめたいものはここに置く。
+ */
+
+/** タブの並び。C# 版 (WinForms / Razor) と揃える。 */
+export const OPENING_TABS = [
+  { key: 'ACCOUNT', label: '科目残高' },
+  { key: 'AR', label: '売掛金' },
+  { key: 'AP', label: '買掛金' },
+  { key: 'STOCK', label: '在庫' },
+  { key: 'NOTE', label: '手形・でんさい' },
+  { key: 'PROJECT', label: '工事' },
+  { key: 'LOT', label: '製造ロット' },
+];
+
+/** タブごとの明細を、まとめて読んだ結果から取り出す。 */
+export function linesOf(detail, tab) {
+  if (!detail) return [];
+  switch (tab) {
+    case 'ACCOUNT': return detail.accounts ?? [];
+    case 'AR': return detail.receivables ?? [];
+    case 'AP': return detail.payables ?? [];
+    case 'STOCK': return detail.stocks ?? [];
+    case 'NOTE': return detail.notes ?? [];
+    case 'PROJECT': return detail.projects ?? [];
+    case 'LOT': return detail.lots ?? [];
+    default: return [];
+  }
+}
+
+/** タブごとの保存先 (PUT の末尾)。 */
+export function savePathOf(tab) {
+  switch (tab) {
+    case 'ACCOUNT': return 'accounts';
+    case 'AR': return 'receivables';
+    case 'AP': return 'payables';
+    case 'STOCK': return 'stocks';
+    case 'NOTE': return 'notes';
+    case 'PROJECT': return 'projects';
+    case 'LOT': return 'lots';
+    default: return null;
+  }
+}
+
+/** タブごとの空行。新しい行を足すときの初期値。 */
+export function blankLine(tab, batch) {
+  switch (tab) {
+    case 'ACCOUNT':
+      return { accountCode: '', deptCode: '', debitAmount: 0, creditAmount: 0, remarks: '' };
+    case 'AR':
+      return {
+        partnerCode: '', accountCode: '1140', deptCode: '',
+        documentNo: '', documentDate: null, dueDate: null, amount: 0, remarks: '',
+      };
+    case 'AP':
+      return {
+        partnerCode: '', accountCode: '2110', deptCode: '',
+        documentNo: '', documentDate: null, dueDate: null, amount: 0, remarks: '',
+      };
+    case 'STOCK':
+      return {
+        productCode: '', stockState: 'FINISHED', storeCode: '', accountCode: '1350', deptCode: '',
+        quantity: 0, unitCost: 0, amount: 0, remarks: '',
+      };
+    case 'NOTE':
+      return {
+        noteDirection: 'RECEIVE', noteType: 'PROMISSORY', noteNo: '', partnerCode: '',
+        accountCode: '1145', deptCode: '', issueDate: null,
+        dueDate: batch?.openingDate ?? null, bankName: '', amount: 0, remarks: '',
+      };
+    case 'PROJECT':
+      return {
+        projectCode: '', projectName: '', partnerCode: '', constTypeCode: '', deptCode: '',
+        startDate: null, endDate: null, contractAmount: 0, budgetAmount: 0,
+        costToDate: 0, progressAmount: 0, billedAmount: 0, accountCode: '1310', remarks: '',
+      };
+    case 'LOT':
+      return {
+        lotNo: '', productCode: '', deptCode: '', plannedQty: 0, completedQty: 0,
+        materialCost: 0, laborCost: 0, overheadCost: 0, startDate: null,
+        accountCode: '1330', remarks: '',
+      };
+    default:
+      return {};
+  }
+}
+
+/** 仕掛ロットの原価の合計。入力しながら見せる。 */
+export function lotTotal(line) {
+  return Number(line?.materialCost ?? 0) + Number(line?.laborCost ?? 0) + Number(line?.overheadCost ?? 0);
+}
+
+/**
+ * 工事の 4 つの数字から、読みかたを 1 行添える。
+ * 原価の進みが出来高の進みより大きいと、このままなら赤字になる。
+ */
+export function projectJudge(line) {
+  if (!line) return { text: '', warn: false };
+
+  const contract = Number(line.contractAmount ?? 0);
+  const budget = Number(line.budgetAmount ?? 0);
+  const costRate = budget ? Math.round((Number(line.costToDate ?? 0) * 1000) / budget) / 10 : 0;
+  const progressRate = contract ? Math.round((Number(line.progressAmount ?? 0) * 1000) / contract) / 10 : 0;
+  const unbilled = Number(line.progressAmount ?? 0) - Number(line.billedAmount ?? 0);
+  const warn = budget > 0 && contract > 0 && costRate > progressRate + 10;
+
+  let text = warn
+    ? `原価 ${costRate.toFixed(1)}% > 出来高 ${progressRate.toFixed(1)}%`
+    : `原価 ${costRate.toFixed(1)}% / 出来高 ${progressRate.toFixed(1)}%`;
+
+  if (unbilled > 0) text += ` / 未請求 ${unbilled.toLocaleString('ja-JP')}`;
+
+  return { text, warn, costRate, progressRate, unbilled };
+}
+
+/** 検算の結果を 1 行で説明する。 */
+export function checkSummary(check) {
+  if (!check) return '';
+
+  const base = check.summary ?? '';
+  return check.tolerance > 0
+    ? `${base} (許容差 ${Number(check.tolerance).toLocaleString('ja-JP')} 円)`
+    : base;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+処理をまとめたモジュールです。export した関数を、ほかのファイルから import して使います。
+
+■ このファイルが公開するもの（export）
+　OPENING_TABS、linesOf、savePathOf、blankLine、lotTotal、projectJudge、checkSummary
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 OPENING_TABS（9〜17 行）　export
+・関数 linesOf（20〜32 行）　export
+・関数 savePathOf（35〜46 行）　export
+・関数 blankLine（49〜89 行）　export
+・関数 lotTotal（92〜94 行）　export
+・関数 projectJudge（100〜117 行）　export
+・関数 checkSummary（120〜127 行）　export
+
+■ このファイルに出てくる書き方
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 19　src\lib\report-output.js を作る
 
 **ねらい**　関数 toNumber、関数 formatValue、関数 arrange ほか 10 件
 
@@ -1584,7 +1784,166 @@ export function esc(s) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 19　src\lib\useAsync.js を作る
+### 手順 20　src\lib\spa-view.js を作る
+
+**ねらい**　関数 sellThroughText、関数 marginText、関数 judgeText ほか 5 件
+
+**対象ファイル**　`src\lib\spa-view.js`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+逆に、このファイルは SalesPlanView.jsx、SellThroughView.jsx、StoreView.jsx から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\lib
+ファイル名: spa-view.js
+行数: 95 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\lib フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に spa-view.js と入力して Enter。
+3. .js はそのままブラウザーや Node.js が読める JavaScript のファイル。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+
+**入力するコード**
+
+```javascript
+/**
+ * 製造小売 (SPA) の画面が使う、画面だけの計算。
+ *
+ * .jsx はテスト (node --test) から読み込めないので、
+ * 素の JavaScript として確かめたいものはここに置く。
+ */
+
+/** 消化率の表示。まだ店に入れていないものは「—」。 */
+export function sellThroughText(row) {
+  if (!row || !(row.receivedQty > 0)) return '—';
+  return `${Number(row.sellThroughRate ?? 0).toFixed(1)}%`;
+}
+
+/** 粗利率の表示。売上が 0 のときは「—」。 */
+export function marginText(row) {
+  if (!row || !(row.salesAmount > 0)) return '—';
+  return `${Number(row.grossMarginRate ?? 0).toFixed(1)}%`;
+}
+
+/**
+ * 数字の読みかたを一言で添える。
+ * 並んだ数字だけでは、次に何をすればよいかが伝わらない。
+ */
+export function judgeText(row, warnPercent) {
+  if (!row) return '';
+  if (!(row.receivedQty > 0)) return 'まだ店に入れていません';
+  if (row.sellThroughRate >= 90) return 'ほぼ売り切り。次は増やせます';
+  if (row.sellThroughRate < warnPercent) {
+    return `売れ残り ${Number(row.remainQty ?? 0).toLocaleString('ja-JP')} 点。次の計画で減らす候補`;
+  }
+  if (row.grossMarginRate < 10 && row.salesAmount > 0) return '粗利が薄いので売価か原価を見直し';
+  return '';
+}
+
+/** 消化率が基準を下回っているか。 */
+export function isSlow(row, warnPercent) {
+  return !!row && row.receivedQty > 0 && row.sellThroughRate < warnPercent;
+}
+
+/**
+ * 店舗在庫を動かす種類ごとに、要る入力だけを返す。
+ * 使わない欄を出したまま「空で」にすると、必ず誤入力が出る。
+ */
+export function moveFields(moveType) {
+  switch (moveType) {
+    case 'SHIP':
+      return { from: false, to: true, toLabel: '出荷先の店舗', qtyLabel: '出荷数' };
+    case 'TRANSFER':
+      return {
+        from: true, to: true,
+        fromLabel: '移動元の店舗', toLabel: '移動先の店舗', qtyLabel: '移動数',
+      };
+    case 'RETURN':
+      return { from: true, to: false, fromLabel: '返品する店舗', qtyLabel: '返品数' };
+    case 'ADJUST':
+      // 棚卸は「増減」ではなく「数えた結果」を入れる。
+      // 差をとるのはシステムの仕事で、人にさせると符号を間違える
+      return { from: true, to: false, fromLabel: '店舗', qtyLabel: '数えた数' };
+    default:
+      return { from: false, to: false, qtyLabel: '数量' };
+  }
+}
+
+/** 対象月 (yyyy-MM) として使える形か。 */
+export function isValidMonth(month) {
+  const m = /^(\d{4})-(\d{2})$/.exec(String(month ?? '').trim());
+  if (!m) return false;
+  const value = Number(m[2]);
+  return value >= 1 && value <= 12;
+}
+
+/**
+ * 全店ぶんの行を、店舗ごとに均等へ割り振る。
+ * 端数は 1 店目に寄せる。実務では店ごとに重みを付けるが、まずは均等から直すほうが早い。
+ */
+export function splitToStores(quantity, storeCodes) {
+  const total = Number(quantity ?? 0);
+  if (!(total > 0) || storeCodes.length === 0) return [];
+
+  const each = Math.floor(total / storeCodes.length);
+  const rest = total - each * storeCodes.length;
+
+  return storeCodes
+    .map((storeCode, i) => ({ storeCode, quantity: each + (i === 0 ? rest : 0) }))
+    .filter((x) => x.quantity > 0);
+}
+
+/** 生産計画への展開が押せるか。押せないときは理由を返す。 */
+export function releaseBlockReason(plan) {
+  if (!plan) return '計画を選んでください。';
+  if (plan.status !== 'FIXED') return 'この計画はまだ確定していません。確定してから展開してください。';
+  if (plan.isReleased) return `この計画は既に生産計画 ${plan.productionPlanNo} へ展開済みです。`;
+  return null;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+処理をまとめたモジュールです。export した関数を、ほかのファイルから import して使います。
+
+■ このファイルが公開するもの（export）
+　sellThroughText、marginText、judgeText、isSlow、moveFields、isValidMonth、splitToStores、releaseBlockReason
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・関数 sellThroughText（9〜12 行）　export
+・関数 marginText（15〜18 行）　export
+・関数 judgeText（24〜33 行）　export
+・関数 isSlow（36〜38 行）　export
+・関数 moveFields（44〜62 行）　export
+・関数 isValidMonth（65〜70 行）　export
+・関数 splitToStores（76〜86 行）　export
+・関数 releaseBlockReason（89〜94 行）　export
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 21　src\lib\useAsync.js を作る
 
 **ねらい**　カスタムフック useAsync、カスタムフック useAction
 
@@ -1592,7 +1951,7 @@ export function esc(s) {
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、JournalEditor.jsx、PeriodPicker.jsx、ReportLayoutEditor.jsx ほか 64 件 から使われます。
+逆に、このファイルは DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、JournalEditor.jsx、PeriodPicker.jsx、ReportLayoutEditor.jsx ほか 69 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -1726,7 +2085,7 @@ export function useAction(onDone) {
 
 ## 第 6 章　そのほかのファイルを作る
 
-### 手順 20　この章で作るファイル（1 件）
+### 手順 22　この章で作るファイル（1 件）
 
 **ねらい**　残りのファイルを用意する。
 
@@ -1734,21 +2093,21 @@ export function useAction(onDone) {
 　　関数 P、関数 pathOf
 
 
-### 手順 21　src\features.js を作る
+### 手順 23　src\features.js を作る
 
 **ねらい**　関数 P、関数 pathOf
 
 **対象ファイル**　`src\features.js`
 
 ■ なぜ、この順番で作るのか
-まだ作っていない DashboardView.jsx、BoardView.jsx、ExpenseListView.jsx、ExpenseEditView.jsx、GeneralListView.jsx、GeneralEditView.jsx、TaskView.jsx、ApprovalView.jsx、QuotationView.jsx、PurchaseOrderView.jsx、EdiView.jsx、ProductView.jsx、SalesQuotationView.jsx、InvoiceView.jsx、ReceiptView.jsx、EbImportView.jsx、EbFormatView.jsx、SalesProfitView.jsx、ProjectView.jsx、ProjectLaborView.jsx、ProjectProgressView.jsx、ProjectCostView.jsx、EstimateView.jsx、KeishinView.jsx、AcceptanceView.jsx、JournalizeView.jsx、VoucherView.jsx、JournalView.jsx、PayableView.jsx、NoteView.jsx、DueScheduleView.jsx、LotView.jsx、InventoryView.jsx、ProcessView.jsx、ProductionPlanView.jsx、MrpView.jsx、WorkcenterLoadView.jsx、SubcontractView.jsx、EmployeeView.jsx、PayrollView.jsx、WithholdingView.jsx、AssignmentView.jsx、TrialBalanceView.jsx、LedgerView.jsx、StatementView.jsx、ExpenseReportView.jsx、DetailSearchView.jsx、ReportLayoutView.jsx、BudgetView.jsx、VarianceView.jsx、ManagementView.jsx、BiDashboardView.jsx、BiExportView.jsx、ClosingView.jsx、TaxReturnView.jsx、GroupCompanyView.jsx、ConsolidationView.jsx、ConsolWorksheetView.jsx、GroupBiView.jsx、GroupTaxView.jsx、ClusterMonitorView.jsx、DbLoadView.jsx、DbUsageView.jsx、MasterView.jsx、AuditView.jsx も使うため、ここではビルドが通りません（後の手順で解消します）。
+まだ作っていない DashboardView.jsx、BoardView.jsx、ExpenseListView.jsx、ExpenseEditView.jsx、GeneralListView.jsx、GeneralEditView.jsx、TaskView.jsx、ApprovalView.jsx、QuotationView.jsx、PurchaseOrderView.jsx、EdiView.jsx、ProductView.jsx、SalesQuotationView.jsx、InvoiceView.jsx、ReceiptView.jsx、EbImportView.jsx、EbFormatView.jsx、SalesProfitView.jsx、ProjectView.jsx、ProjectLaborView.jsx、ProjectProgressView.jsx、ProjectCostView.jsx、EstimateView.jsx、KeishinView.jsx、AcceptanceView.jsx、JournalizeView.jsx、VoucherView.jsx、JournalView.jsx、PayableView.jsx、OpeningView.jsx、NoteView.jsx、DueScheduleView.jsx、LotView.jsx、InventoryView.jsx、ProcessView.jsx、ProductionPlanView.jsx、MrpView.jsx、WorkcenterLoadView.jsx、SubcontractView.jsx、EmployeeView.jsx、PayrollView.jsx、WithholdingView.jsx、AssignmentView.jsx、TrialBalanceView.jsx、LedgerView.jsx、StatementView.jsx、ExpenseReportView.jsx、DetailSearchView.jsx、ReportLayoutView.jsx、BudgetView.jsx、VarianceView.jsx、ManagementView.jsx、BiDashboardView.jsx、BiExportView.jsx、ClosingView.jsx、TaxReturnView.jsx、GroupCompanyView.jsx、ConsolidationView.jsx、ConsolWorksheetView.jsx、GroupBiView.jsx、GroupTaxView.jsx、StoreView.jsx、SalesPlanView.jsx、SellThroughView.jsx、ClusterMonitorView.jsx、DbLoadView.jsx、DbUsageView.jsx、DemoDataView.jsx、MasterView.jsx、AuditView.jsx も使うため、ここではビルドが通りません（後の手順で解消します）。
 逆に、このファイルは App.jsx から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
 置き場所: src
 ファイル名: features.js
-行数: 114 行
+行数: 121 行
 
 **ターミナル / エディターでの操作**
 
@@ -1817,6 +2176,7 @@ export const featureRoutes = {
   'acc.voucher': { path: '/accounting/voucher', view: P(() => import('./views/VoucherView.jsx')) },
   'acc.journal': { path: '/accounting/journal', view: P(() => import('./views/JournalView.jsx')) },
   'acc.payable': { path: '/accounting/payable', view: P(() => import('./views/PayableView.jsx')) },
+  'acc.opening': { path: '/accounting/opening', view: P(() => import('./views/OpeningView.jsx')) },
   'fin.note': { path: '/finance/note', view: P(() => import('./views/NoteView.jsx')) },
   'fin.duesched': { path: '/finance/due', view: P(() => import('./views/DueScheduleView.jsx')) },
 
@@ -1861,10 +2221,16 @@ export const featureRoutes = {
   'consol.bi': { path: '/group/bi', view: P(() => import('./views/GroupBiView.jsx')) },
   'consol.tax': { path: '/group/tax', view: P(() => import('./views/GroupTaxView.jsx')) },
 
+  /*--- 製造小売 (SPA) ---*/
+  'spa.store': { path: '/spa/stores', view: P(() => import('./views/StoreView.jsx')) },
+  'spa.salesplan': { path: '/spa/sales-plan', view: P(() => import('./views/SalesPlanView.jsx')) },
+  'spa.sellthrough': { path: '/spa/sell-through', view: P(() => import('./views/SellThroughView.jsx')) },
+
   /*--- システム ---*/
   'cluster.monitor': { path: '/system/cluster', view: P(() => import('./views/ClusterMonitorView.jsx')) },
   'sys.dbload': { path: '/system/db-load', view: P(() => import('./views/DbLoadView.jsx')) },
   'sys.dbusage': { path: '/system/db-usage', view: P(() => import('./views/DbUsageView.jsx')) },
+  'sys.demodata': { path: '/system/demo-data', view: P(() => import('./views/DemoDataView.jsx')) },
   'master': { path: '/system/master', view: P(() => import('./views/MasterView.jsx')) },
   'audit': { path: '/system/audit', view: P(() => import('./views/AuditView.jsx')) },
 };
@@ -1921,7 +2287,7 @@ export function pathOf(featureKey) {
 　　同じプロジェクトの src\views\SalesProfitView.jsx（画面（ビュー））。
 ・import './views/ProjectView.jsx'
 　　同じプロジェクトの src\views\ProjectView.jsx（画面（ビュー））。
-・ほか 46 件
+・ほか 51 件
 
 ■ このファイルが公開するもの（export）
 　featureRoutes、pathOf
@@ -1929,8 +2295,8 @@ export function pathOf(featureKey) {
 
 ■ 定義している中身
 ・関数 P（11〜11 行）
-・変数 featureRoutes（13〜108 行）　export
-・関数 pathOf（111〜113 行）　export
+・変数 featureRoutes（13〜115 行）　export
+・関数 pathOf（118〜120 行）　export
 
 ■ このファイルに出てくる書き方
 ・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
@@ -1951,7 +2317,7 @@ export function pathOf(featureKey) {
 
 ## 第 7 章　API を呼ぶ部分・サーバーの処理を作る
 
-### 手順 22　この章で作るファイル（1 件）
+### 手順 24　この章で作るファイル（1 件）
 
 **ねらい**　複数の部品を呼び分けて、業務としての 1 つの処理を組み立てる。
 
@@ -1959,7 +2325,7 @@ export function pathOf(featureKey) {
 　　クラス ApiError、関数 request、関数 qs
 
 
-### 手順 23　src\api\client.js を作る
+### 手順 25　src\api\client.js を作る
 
 **ねらい**　クラス ApiError、関数 request、関数 qs
 
@@ -1967,7 +2333,7 @@ export function pathOf(featureKey) {
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは session.jsx、BiLayoutDialog.jsx、DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、JournalEditor.jsx ほか 68 件 から使われます。
+逆に、このファイルは session.jsx、BiLayoutDialog.jsx、DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、JournalEditor.jsx ほか 73 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -2098,7 +2464,7 @@ export function qs(params) {
 
 ## 第 8 章　画面部品とスタイルを作る
 
-### 手順 24　この章で作るファイル（16 件）
+### 手順 26　この章で作るファイル（16 件）
 
 **ねらい**　画面で共通に使う部品・見た目の設定を作る。
 
@@ -2136,7 +2502,7 @@ export function qs(params) {
 　　スタイルシート
 
 
-### 手順 25　src\api\session.jsx を作る
+### 手順 27　src\api\session.jsx を作る
 
 **ねらい**　画面部品 SessionProvider — useState、useEffect、useCallback を使用
 
@@ -2144,7 +2510,7 @@ export function qs(params) {
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った client.js を使います。
-逆に、このファイルは BiLayoutDialog.jsx、ReportOutput.jsx、LoginView.jsx、App.jsx、BiExportView.jsx、BoardView.jsx ほか 36 件 から使われます。
+逆に、このファイルは App.jsx、BiLayoutDialog.jsx、ReportOutput.jsx、BiExportView.jsx、BoardView.jsx、BudgetView.jsx ほか 36 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -2290,7 +2656,7 @@ export function useSession() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 26　src\components\ui.jsx を作る
+### 手順 28　src\components\ui.jsx を作る
 
 **ねらい**　画面部品 PageHead、Card、Toolbar ほか 13 件 — useEffect、useState を使用
 
@@ -2298,7 +2664,7 @@ export function useSession() {
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った format.js を使います。
-逆に、このファイルは BiLayoutDialog.jsx、DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、ExpenseDetail.jsx、GeneralDetail.jsx ほか 71 件 から使われます。
+逆に、このファイルは App.jsx、BiLayoutDialog.jsx、DrillDown.jsx、EbAccountEditor.jsx、EbCandidatePicker.jsx、ExpenseDetail.jsx ほか 76 件 から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -2756,7 +3122,7 @@ export function ReasonModal({ title, message, required = true, confirmLabel = '�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 27　src\components\BiLayoutDialog.jsx を作る
+### 手順 29　src\components\BiLayoutDialog.jsx を作る
 
 **ねらい**　画面部品 BiLayoutDialog — useSession、useState、useEffect を使用
 
@@ -3178,7 +3544,7 @@ function clone(layout) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 28　src\components\Chart.jsx を作る
+### 手順 30　src\components\Chart.jsx を作る
 
 **ねらい**　画面部品 BarChart、PieChart、Legend
 
@@ -3480,7 +3846,7 @@ export { COLORS };
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 29　src\components\DrillDown.jsx を作る
+### 手順 31　src\components\DrillDown.jsx を作る
 
 **ねらい**　画面部品 DrillDown — useState、useAsync を使用
 
@@ -3690,7 +4056,7 @@ export function DrillDown({
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 30　src\components\EbAccountEditor.jsx を作る
+### 手順 32　src\components\EbAccountEditor.jsx を作る
 
 **ねらい**　画面部品 EbAccountEditor — useState、useAsync、useEffect を使用
 
@@ -3884,7 +4250,7 @@ export default function EbAccountEditor({ account, onClose, onSaved }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 31　src\components\EbCandidatePicker.jsx を作る
+### 手順 33　src\components\EbCandidatePicker.jsx を作る
 
 **ねらい**　画面部品 EbCandidatePicker — useState、useAsync を使用
 
@@ -4088,7 +4454,7 @@ export default function EbCandidatePicker({ line, onClose, onConfirm }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 32　src\components\ExpenseDetail.jsx を作る
+### 手順 34　src\components\ExpenseDetail.jsx を作る
 
 **ねらい**　画面部品 ExpenseDetail
 
@@ -4269,7 +4635,7 @@ export function ExpenseDetail({ request, compact = false }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 33　src\components\GeneralDetail.jsx を作る
+### 手順 35　src\components\GeneralDetail.jsx を作る
 
 **ねらい**　画面部品 GeneralDetail
 
@@ -4420,7 +4786,7 @@ export function GeneralDetail({ request }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 34　src\components\JournalEditor.jsx を作る
+### 手順 36　src\components\JournalEditor.jsx を作る
 
 **ねらい**　画面部品 JournalEditor — useState、useAsync、useAction を使用
 
@@ -4732,7 +5098,7 @@ const cell = {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 35　src\components\LineEditor.jsx を作る
+### 手順 37　src\components\LineEditor.jsx を作る
 
 **ねらい**　画面部品 LineEditor、Cell
 
@@ -4958,7 +5324,7 @@ function Cell({ def, value, readOnly, onChange, taxes, accounts, departments }) 
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 36　src\components\MetricChart.jsx を作る
+### 手順 38　src\components\MetricChart.jsx を作る
 
 **ねらい**　画面部品 MetricChart、MetricBars、MetricHBar ほか 3 件
 
@@ -4966,7 +5332,7 @@ function Cell({ def, value, readOnly, onChange, taxes, accounts, departments }) 
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った format.js を使います。
-逆に、このファイルは BiDashboardView.jsx、DbLoadView.jsx、DbUsageView.jsx から使われます。
+逆に、このファイルは BiDashboardView.jsx、DbLoadView.jsx、DbUsageView.jsx、SellThroughView.jsx から使われます。
 
 ■ 追加のしかた
 エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
@@ -5400,7 +5766,7 @@ function Legend({ series }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 37　src\components\PeriodPicker.jsx を作る
+### 手順 39　src\components\PeriodPicker.jsx を作る
 
 **ねらい**　画面部品 PeriodPicker — usePeriodFilter、useState、useAsync を使用
 
@@ -5547,7 +5913,7 @@ export function PeriodPicker({ filter, single = false }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 38　src\components\ReportLayoutEditor.jsx を作る
+### 手順 40　src\components\ReportLayoutEditor.jsx を作る
 
 **ねらい**　画面部品 ReportLayoutEditor — useAsync、useState、useEffect を使用
 
@@ -6034,7 +6400,7 @@ function clone(layout) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 39　src\components\ReportOutput.jsx を作る
+### 手順 41　src\components\ReportOutput.jsx を作る
 
 **ねらい**　画面部品 ReportOutputButtons — useSession、useState を使用
 
@@ -6225,7 +6591,7 @@ export function ReportOutputButtons({
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 40　src\styles.css を作る
+### 手順 42　src\styles.css を作る
 
 **ねらい**　スタイルシート
 
@@ -6715,7 +7081,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 
 ## 第 9 章　画面（ビュー）を作る
 
-### 手順 41　この章で作るファイル（67 件）
+### 手順 43　この章で作るファイル（72 件）
 
 **ねらい**　ユーザーが触る画面を作る。ここまで作れば動きが目で見える。
 
@@ -6753,6 +7119,8 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　画面部品 DbLoadView — useState、useAsync、useAction を使用
 ・src\views\DbUsageView.jsx
 　　画面部品 DbUsageView、Growth — useState、useAsync、useAction を使用
+・src\views\DemoDataView.jsx
+　　画面部品 DemoDataView、DemoClearModal — useState、useAction、useAsync を使用
 ・src\views\DetailSearchView.jsx
 　　画面部品 DetailSearchView — useState、useAsync を使用
 ・src\views\DueScheduleView.jsx
@@ -6805,6 +7173,8 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　画面部品 MrpView — useSession、useState、useAsync を使用
 ・src\views\NoteView.jsx
 　　画面部品 NoteView、NoteDialog — useState、useAsync、useAction を使用
+・src\views\OpeningView.jsx
+　　画面部品 OpeningView、LineTable、OpeningCreateModal — useState、useAction、useAsync を使用
 ・src\views\PayableView.jsx
 　　画面部品 PayableView、PayableTab、CreatePaymentModal ほか 2 件 — useSession、useState、useAsync を使用
 ・src\views\PayrollView.jsx
@@ -6831,12 +7201,18 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　画面部品 ReceiptView、ReceiptModal — useSession、useState、useAsync を使用
 ・src\views\ReportLayoutView.jsx
 　　画面部品 ReportLayoutView — useSession を使用
+・src\views\SalesPlanView.jsx
+　　画面部品 SalesPlanView、SalesPlanEditModal — useState、useAction、useAsync を使用
 ・src\views\SalesProfitView.jsx
 　　画面部品 SalesProfitView — useState、useAsync を使用
 ・src\views\SalesQuotationView.jsx
 　　画面部品 SalesQuotationView、QuoteModal — useSession、useState、useAsync を使用
+・src\views\SellThroughView.jsx
+　　画面部品 SellThroughView、StoreSaleModal、ProductCostModal — useState、useAction、useAsync を使用
 ・src\views\StatementView.jsx
 　　画面部品 StatementView — usePeriodFilter、useState、useAsync を使用
+・src\views\StoreView.jsx
+　　画面部品 StoreView、StoreEditModal、StoreMoveModal — useState、useAction、useAsync を使用
 ・src\views\SubcontractView.jsx
 　　画面部品 SubcontractView、SubcontractModal、ReceiveModal — useState、useAsync、useAction を使用
 ・src\views\TaskView.jsx
@@ -6855,7 +7231,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　画面部品 WorkcenterLoadView、LoadTab、WorkcenterTab ほか 1 件 — useState、useAsync、useAction を使用
 
 
-### 手順 42　src\views\LoginView.jsx を作る
+### 手順 44　src\views\LoginView.jsx を作る
 
 **ねらい**　画面部品 LoginView — useSession、useState、useEffect を使用
 
@@ -7145,7 +7521,7 @@ export default function LoginView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 43　src\App.jsx を作る
+### 手順 45　src\App.jsx を作る
 
 **ねらい**　画面部品 App、Root、Shell ほか 3 件 — useSession、useState、useNavigate を使用
 
@@ -7391,7 +7767,7 @@ function NotAllowed({ home }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 44　src\views\AcceptanceView.jsx を作る
+### 手順 46　src\views\AcceptanceView.jsx を作る
 
 **ねらい**　画面部品 AcceptanceView、IssueModal、AcceptanceModal ほか 1 件 — useState、useAsync、useAction を使用
 
@@ -7889,7 +8265,7 @@ function ReceiveModal({ acceptance, onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 45　src\views\ApprovalView.jsx を作る
+### 手順 47　src\views\ApprovalView.jsx を作る
 
 **ねらい**　画面部品 ApprovalView、Inbox — useState、useAsync、useAction を使用
 
@@ -8126,7 +8502,7 @@ function Inbox({ kind, state }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 46　src\views\AssignmentView.jsx を作る
+### 手順 48　src\views\AssignmentView.jsx を作る
 
 **ねらい**　画面部品 AssignmentView、ListTab、AssignmentModal ほか 1 件 — useState、useAsync、useAction を使用
 
@@ -8721,7 +9097,7 @@ function WorkloadTab() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 47　src\views\AuditView.jsx を作る
+### 手順 49　src\views\AuditView.jsx を作る
 
 **ねらい**　画面部品 AuditView — useState、useAsync を使用
 
@@ -8901,7 +9277,7 @@ function monthAgo() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 48　src\views\BiDashboardView.jsx を作る
+### 手順 50　src\views\BiDashboardView.jsx を作る
 
 **ねらい**　画面部品 BiDashboardView — usePeriodFilter、useState、useAsync を使用
 
@@ -9228,7 +9604,7 @@ function sumRate(trend) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 49　src\views\BiExportView.jsx を作る
+### 手順 51　src\views\BiExportView.jsx を作る
 
 **ねらい**　画面部品 BiExportView — useSession、useState、useAsync を使用
 
@@ -9519,7 +9895,7 @@ const preStyle = {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 50　src\views\BoardView.jsx を作る
+### 手順 52　src\views\BoardView.jsx を作る
 
 **ねらい**　画面部品 BoardView、ReadModal、EditModal — useSession、useState、useAsync を使用
 
@@ -10108,7 +10484,7 @@ function EditModal({ bulletin, onClose, onSaved }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 51　src\views\BudgetView.jsx を作る
+### 手順 53　src\views\BudgetView.jsx を作る
 
 **ねらい**　画面部品 BudgetView、BudgetModal、SpreadButton ほか 1 件 — useSession、useState、useAsync を使用
 
@@ -10749,7 +11125,7 @@ function sum(months) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 52　src\views\ClosingView.jsx を作る
+### 手順 54　src\views\ClosingView.jsx を作る
 
 **ねらい**　画面部品 ClosingView、MonthlyTab、YearTab ほか 1 件 — useSession、useState、useAsync を使用
 
@@ -11183,7 +11559,7 @@ function OpeningTab({ fiscalYear, canEdit }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 53　src\views\ClusterMonitorView.jsx を作る
+### 手順 55　src\views\ClusterMonitorView.jsx を作る
 
 **ねらい**　画面部品 ClusterMonitorView — useSession、useState、useAsync を使用
 
@@ -11649,7 +12025,7 @@ export default function ClusterMonitorView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 54　src\views\ConsolidationView.jsx を作る
+### 手順 56　src\views\ConsolidationView.jsx を作る
 
 **ねらい**　画面部品 ConsolidationView、CompaniesTab、IntercoTab ほか 3 件 — useSession、useState、useAsync を使用
 
@@ -12498,7 +12874,7 @@ function CreateModal({ value, onChange, onClose, onCreated }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 55　src\views\ConsolWorksheetView.jsx を作る
+### 手順 57　src\views\ConsolWorksheetView.jsx を作る
 
 **ねらい**　画面部品 ConsolWorksheetView、WorksheetTab、StatementTab — useState、useAsync を使用
 
@@ -12860,7 +13236,7 @@ const num = { textAlign: 'right', fontFamily: 'var(--mono)' };
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 56　src\views\DashboardView.jsx を作る
+### 手順 58　src\views\DashboardView.jsx を作る
 
 **ねらい**　画面部品 DashboardView — useSession、useNavigate、useAsync を使用
 
@@ -13057,7 +13433,7 @@ export default function DashboardView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 57　src\views\DbLoadView.jsx を作る
+### 手順 59　src\views\DbLoadView.jsx を作る
 
 **ねらい**　画面部品 DbLoadView — useState、useAsync、useAction を使用
 
@@ -13391,7 +13767,7 @@ export default function DbLoadView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 58　src\views\DbUsageView.jsx を作る
+### 手順 60　src\views\DbUsageView.jsx を作る
 
 **ねらい**　画面部品 DbUsageView、Growth — useState、useAsync、useAction を使用
 
@@ -13827,7 +14203,353 @@ function round1(v) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 59　src\views\DetailSearchView.jsx を作る
+### 手順 61　src\views\DemoDataView.jsx を作る
+
+**ねらい**　画面部品 DemoDataView、DemoClearModal — useState、useAction、useAsync を使用
+
+**対象ファイル**　`src\views\DemoDataView.jsx`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js、useAsync.js、ui.jsx を使います。
+逆に、このファイルは features.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: DemoDataView.jsx
+行数: 263 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に DemoDataView.jsx と入力して Enter。
+3. .jsx は「JavaScript の中に HTML のようなタグ（JSX）を書けるファイル」。React の画面部品に使う。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+    ※ [名前] に拡張子 .jsx まで含めて入力する。
+
+**入力するコード**
+
+```jsx
+/**
+ * デモデータ切替。
+ *
+ * できることは 2 つ。
+ *   ・建設業 29 業種から選んで、その業種のデモに入れ替える
+ *   ・伝票データを全部消して、本番として使い始める状態にする
+ *
+ * 消す操作は取り返しがつかないので、
+ *   1. 何がどれだけ消えるかを先に一覧で見せる
+ *   2. 決められた語を入力させる
+ * の 2 段にしてある。確認のダイアログだけでは、押し慣れた人ほど素通りする。
+ *
+ * マスタ (科目・部門・取引先・商品・利用者) は消さない。
+ * 消してしまうと、次にデモを入れることも本番を始めることもできなくなる。
+ */
+
+import { useState } from 'react';
+import { api } from '../api/client.js';
+import { useAsync, useAction } from '../lib/useAsync.js';
+import {
+  Card, DataGrid, ErrorText, Loading, Modal, OkBox,
+  PageHead, Stat, StatRow, TextInput, Toolbar, WarnBox,
+} from '../components/ui.jsx';
+
+export default function DemoDataView() {
+  const [selected, setSelected] = useState('');
+  const [note, setNote] = useState('');
+  const [clearing, setClearing] = useState(false);
+  const [message, setMessage] = useState('');
+  const [tick, setTick] = useState(0);
+
+  const reload = () => setTick((v) => v + 1);
+  const { busy, error, run } = useAction(reload);
+
+  const state = useAsync(() => api.get('/api/demo-data/state'), [tick]);
+  const types = useAsync(() => api.get('/api/demo-data/construction-types'), [tick]);
+  const history = useAsync(() => api.get('/api/demo-data/history'), [tick]);
+
+  if (state.loading && !state.data) return <Loading />;
+  if (state.error) return <ErrorText>{state.error}</ErrorText>;
+
+  const s = state.data;
+  const typeRows = (types.data ?? []).map((t) => ({
+    ...t,
+    projectCount: t.projects.length,
+    sample: t.projects.slice(0, 2).map((p) => p.name).join(' / '),
+    masterText: t.hasMaster ? 'あり' : 'なし',
+  }));
+
+  const counts = (s?.counts ?? []).filter((c) => c.rowCount > 0);
+  const current = typeRows.find((t) => t.constTypeCode === (selected || s?.constTypeCode));
+
+  const describe = (result, title) => {
+    let text = `${title}\n削除 ${result.deletedRows.toLocaleString('ja-JP')} 行`
+      + ` / 投入 ${result.insertedRows.toLocaleString('ja-JP')} 行`;
+    if (result.created?.length) text += `\n\n作ったもの\n${result.created.slice(0, 10).join('\n')}`;
+    if (result.warnings?.length) text += `\n\n注意\n${result.warnings.slice(0, 10).join('\n')}`;
+    return text;
+  };
+
+  const applyConstruction = () => run(async () => {
+    const result = await api.post('/api/demo-data/construction', {
+      constTypeCode: current.constTypeCode, note: note.trim() || null,
+    });
+    setMessage(describe(result, `「${result.constTypeName}」のデモに入れ替えました。`));
+    setNote('');
+  }, {
+    confirmMessage: `デモデータを「${current?.constTypeName}」に入れ替えます。\n\n`
+      + `・いま入っている伝票データ ${(s?.transactionRows ?? 0).toLocaleString('ja-JP')} 行を消します\n`
+      + `・${current?.constTypeName} の工事 ${current?.projectCount} 件と実行予算・原価・出来高を作ります\n\n`
+      + '元に戻すことはできません。よろしいですか。',
+  });
+
+  const clear = (confirmation, clearAuditLog) => run(async () => {
+    const result = await api.post('/api/demo-data/clear', {
+      confirmation, note: note.trim() || null, clearAuditLog,
+    });
+    setMessage(describe(result, '伝票データを消しました。本番として使い始められます。'));
+    setClearing(false);
+    setNote('');
+  });
+
+  return (
+    <>
+      <PageHead
+        title="デモデータ切替"
+        description={'建設業 29 業種から選んでデモを入れ替えます。'
+          + 'データ無し (本番開始) への切替もここで行います。マスタは消しません。'}
+      />
+
+      <StatRow>
+        <Stat label="いまのデモ" value={s?.label ?? ''} format="text" />
+        <Stat label="伝票データ" value={s?.transactionRows ?? 0} format="qty" unit="行" />
+        <Stat label="対象の表" value={counts.length} format="qty" unit="表" />
+        <Stat label="選べる業種" value={typeRows.length} format="qty" unit="業種" />
+      </StatRow>
+
+      <Toolbar note="切り替えると、いま入っている伝票データは消えます。元に戻すことはできません。">
+        <TextInput label="メモ" value={note} onChange={setNote} placeholder="切替の理由 (記録に残ります)" />
+        <button
+          type="button" className="btn primary"
+          disabled={busy || !current || !current.hasMaster}
+          onClick={applyConstruction}
+        >
+          この業種のデモにする
+        </button>
+        <button type="button" className="btn danger" disabled={busy} onClick={() => setClearing(true)}>
+          データ無しにする
+        </button>
+        <button type="button" className="btn" onClick={reload}>最新にする</button>
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+      {message && <OkBox title="切り替えました"><span style={{ whiteSpace: 'pre-wrap' }}>{message}</span></OkBox>}
+
+      {s?.isEmpty && (
+        <WarnBox title="伝票データはありません">
+          本番として使い始められる状態です。使い始める前の残高は「導入残高登録」で入れてください。
+        </WarnBox>
+      )}
+
+      <div className="tile-row" style={{ alignItems: 'stretch' }}>
+        <Card title="建設業 29 業種 (建設業法の許可業種)" style={{ flex: 3, minWidth: 560 }}>
+          <DataGrid
+            rows={typeRows}
+            rowKey={(t) => t.constTypeCode}
+            selectedKey={current?.constTypeCode}
+            onSelect={(t) => setSelected(t.constTypeCode)}
+            maxHeight="44vh"
+            empty="業種がありません。"
+            columns={[
+              { key: 'constTypeCode', header: '業種', width: 60 },
+              { key: 'constTypeName', header: '業種名', width: 200 },
+              { key: 'projectCount', header: '工事', width: 60, align: 'num', format: 'qty' },
+              { key: 'totalContract', header: '受注金額の合計', width: 140, align: 'num', format: 'money' },
+              { key: 'sample', header: '作る工事の例', width: 300, wrap: true },
+              {
+                key: 'masterText',
+                header: 'マスタ',
+                width: 80,
+                render: (t) => <span className={t.hasMaster ? '' : 'minus'}>{t.masterText}</span>,
+              },
+            ]}
+          />
+        </Card>
+
+        <Card title="いま入っている伝票データ" style={{ flex: 2, minWidth: 420 }}>
+          <DataGrid
+            rows={counts}
+            rowKey={(c) => c.tableName}
+            maxHeight="44vh"
+            empty="伝票データはありません。"
+            columns={[
+              { key: 'featureName', header: '機能', width: 200 },
+              { key: 'tableName', header: 'テーブル', width: 180 },
+              { key: 'rowCount', header: '行数', width: 100, align: 'num', format: 'qty' },
+            ]}
+          />
+          <p className="sub" style={{ marginTop: 6 }}>切り替えると、ここに出ている行が消えます。</p>
+        </Card>
+      </div>
+
+      <Card title="切り替えた記録">
+        <DataGrid
+          rows={history.data ?? []}
+          rowKey={(h) => h.historyId}
+          maxHeight="26vh"
+          empty="まだ切り替えていません。"
+          columns={[
+            { key: 'appliedAt', header: '日時', width: 140, format: 'datetime' },
+            {
+              key: 'actionName',
+              header: '操作',
+              width: 70,
+              render: (h) => <span className={h.action === 'CLEAR' ? 'minus' : ''}>{h.actionName}</span>,
+            },
+            { key: 'modeName', header: '内容', width: 160 },
+            { key: 'constTypeName', header: '業種', width: 170 },
+            { key: 'deletedRows', header: '削除', width: 100, align: 'num', format: 'qty' },
+            { key: 'insertedRows', header: '投入', width: 100, align: 'num', format: 'qty' },
+            { key: 'note', header: 'メモ', width: 240 },
+            { key: 'appliedByName', header: '実施者', width: 110 },
+          ]}
+        />
+      </Card>
+
+      {clearing && (
+        <DemoClearModal
+          state={s}
+          counts={counts}
+          busy={busy}
+          onRun={clear}
+          onClose={() => setClearing(false)}
+        />
+      )}
+    </>
+  );
+}
+
+/**
+ * 伝票データを消す前の確認。
+ * 決められた語を入力させる。「はい / いいえ」だけだと、押し慣れた人ほど中身を読まずに押す。
+ */
+function DemoClearModal({ state, counts, busy, onRun, onClose }) {
+  const [input, setInput] = useState('');
+  const [clearAuditLog, setClearAuditLog] = useState(false);
+  const keyword = state?.clearKeyword ?? '削除';
+
+  return (
+    <Modal
+      title="伝票データを消す"
+      width={760}
+      onClose={onClose}
+      footer={(
+        <>
+          <span className="spacer" />
+          <button
+            type="button" className="btn danger"
+            disabled={busy || input.trim() !== keyword}
+            onClick={() => onRun(input.trim(), clearAuditLog)}
+          >
+            消す
+          </button>
+          <button type="button" className="btn" onClick={onClose}>やめる</button>
+        </>
+      )}
+    >
+      <p className="minus bold">
+        伝票データ {(state?.transactionRows ?? 0).toLocaleString('ja-JP')} 行を消します。元に戻すことはできません。
+        <br />
+        続ける場合は、下の欄に「{keyword}」と入力してください。
+      </p>
+
+      <div className="form-grid">
+        <TextInput label="確認" value={input} onChange={setInput} />
+        <label className="check">
+          <input
+            type="checkbox" checked={clearAuditLog}
+            onChange={(e) => setClearAuditLog(e.target.checked)}
+          />
+          監査ログも消す (通常は残します)
+        </label>
+      </div>
+
+      <DataGrid
+        rows={counts}
+        rowKey={(c) => c.tableName}
+        maxHeight="34vh"
+        empty="消えるものはありません。"
+        columns={[
+          { key: 'featureName', header: '機能', width: 200 },
+          { key: 'tableName', header: 'テーブル', width: 190 },
+          { key: 'rowCount', header: '消える行数', width: 110, align: 'num', format: 'qty' },
+        ]}
+      />
+
+      <p className="sub" style={{ marginTop: 8 }}>
+        マスタ (科目・部門・取引先・商品・利用者) と、監査ログ・データベース使用状況の記録は残します。
+      </p>
+    </Modal>
+  );
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useState } from 'react'
+　　npm で入れたパッケージ。画面を部品（コンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+・import { useAsync, useAction } from '../lib/useAsync.js'
+　　同じプロジェクトの src\lib\useAsync.js（JavaScript モジュール）。
+・import { Card, DataGrid, ErrorText, Loading, Modal, OkBox, PageHead, Stat, StatRow, TextInput, Toolbar, WarnBox } from '../components/ui.jsx'
+　　同じプロジェクトの src\components\ui.jsx（画面部品（コンポーネント））。
+
+■ このファイルが公開するもの（export）
+　DemoDataView、default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・画面部品 DemoDataView（25〜198 行）　export default
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 DemoClearModal（204〜262 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+
+■ 使っている React のフック
+・useState　… 画面の中で変わる値を持つ。値を変えると、その部品だけ描き直される。
+・useAction　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSX を返す　… 括弧で囲んで JSX（HTML のような書き方）をそのまま返している。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 画面部品の名前は大文字で始める。小文字で始めると HTML のタグ扱いになり、画面に何も出ない。
+- useState で持っている値は、直接書き換えず必ず set… の関数で入れ替える。配列は [...list, 追加] のように新しい配列を作る（push だけだと画面が更新されない）。
+- JSX では class ではなく className、for ではなく htmlFor と書く。一覧を map で描くときは、各要素に key を付ける。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 62　src\views\DetailSearchView.jsx を作る
 
 **ねらい**　画面部品 DetailSearchView — useState、useAsync を使用
 
@@ -14200,7 +14922,7 @@ export default function DetailSearchView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 60　src\views\DueScheduleView.jsx を作る
+### 手順 63　src\views\DueScheduleView.jsx を作る
 
 **ねらい**　画面部品 DueScheduleView — useState、useAsync を使用
 
@@ -14575,7 +15297,7 @@ function addDaysStr(dateStr, days) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 61　src\views\EbFormatView.jsx を作る
+### 手順 64　src\views\EbFormatView.jsx を作る
 
 **ねらい**　画面部品 EbFormatView — useAsync、useState、useEffect を使用
 
@@ -15099,7 +15821,7 @@ function clone(format) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 62　src\views\EbImportView.jsx を作る
+### 手順 65　src\views\EbImportView.jsx を作る
 
 **ねらい**　画面部品 EbImportView — useState、useRef、useAsync を使用
 
@@ -15631,7 +16353,7 @@ export default function EbImportView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 63　src\views\EdiView.jsx を作る
+### 手順 66　src\views\EdiView.jsx を作る
 
 **ねらい**　画面部品 EdiView、InterfaceTab、InterfaceModal ほか 2 件 — useSession、useState、useAsync を使用
 
@@ -16299,7 +17021,7 @@ function emptyDef(user) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 64　src\views\EmployeeView.jsx を作る
+### 手順 67　src\views\EmployeeView.jsx を作る
 
 **ねらい**　画面部品 EmployeeView、EmployeeModal、FixedPayTab ほか 1 件 — useSession、useState、useAsync を使用
 
@@ -16914,7 +17636,7 @@ function HistoryTab({ employee, positions, lookups }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 65　src\views\EstimateView.jsx を作る
+### 手順 68　src\views\EstimateView.jsx を作る
 
 **ねらい**　画面部品 EstimateView、EstimateTab、EstimateModal ほか 2 件 — useState、useAsync、useAction を使用
 
@@ -17600,7 +18322,7 @@ function CompositeTab({ composites }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 66　src\views\ExpenseEditView.jsx を作る
+### 手順 69　src\views\ExpenseEditView.jsx を作る
 
 **ねらい**　画面部品 ExpenseEditView — useSession、useNavigate、useSearchParams を使用
 
@@ -18041,7 +18763,7 @@ function pickTax(l) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 67　src\views\ExpenseListView.jsx を作る
+### 手順 70　src\views\ExpenseListView.jsx を作る
 
 **ねらい**　画面部品 ExpenseListView — useSession、useNavigate、useState を使用
 
@@ -18359,7 +19081,7 @@ export default function ExpenseListView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 68　src\views\ExpenseReportView.jsx を作る
+### 手順 71　src\views\ExpenseReportView.jsx を作る
 
 **ねらい**　画面部品 ExpenseReportView、SummaryTable — useState、useAsync を使用
 
@@ -18575,7 +19297,7 @@ function SummaryTable({ rows, total, headKey }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 69　src\views\GeneralEditView.jsx を作る
+### 手順 72　src\views\GeneralEditView.jsx を作る
 
 **ねらい**　画面部品 GeneralEditView、FieldInput — useSession、useNavigate、useSearchParams を使用
 
@@ -18882,7 +19604,7 @@ function FieldInput({ field, value, onChange, disabled }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 70　src\views\GeneralListView.jsx を作る
+### 手順 73　src\views\GeneralListView.jsx を作る
 
 **ねらい**　画面部品 GeneralListView — useSession、useNavigate、useState を使用
 
@@ -19154,7 +19876,7 @@ export default function GeneralListView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 71　src\views\GroupBiView.jsx を作る
+### 手順 74　src\views\GroupBiView.jsx を作る
 
 **ねらい**　画面部品 GroupBiView — usePeriodFilter、useState、useAsync を使用
 
@@ -19453,7 +20175,7 @@ export default function GroupBiView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 72　src\views\GroupCompanyView.jsx を作る
+### 手順 75　src\views\GroupCompanyView.jsx を作る
 
 **ねらい**　画面部品 GroupCompanyView、CompanyTab、CompanyModal ほか 2 件 — useSession、useState、useAsync を使用
 
@@ -20063,7 +20785,7 @@ function ConfigTab() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 73　src\views\GroupTaxView.jsx を作る
+### 手順 76　src\views\GroupTaxView.jsx を作る
 
 **ねらい**　画面部品 GroupTaxView — usePeriodFilter、useState、useAsync を使用
 
@@ -20334,7 +21056,7 @@ const numStyle = { textAlign: 'right', fontFamily: 'var(--mono)', width: 180 };
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 74　src\views\InventoryView.jsx を作る
+### 手順 77　src\views\InventoryView.jsx を作る
 
 **ねらい**　画面部品 InventoryView、StockTab、MoveModal ほか 1 件 — useState、useSession、useAsync を使用
 
@@ -20741,7 +21463,7 @@ function MoveTab() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 75　src\views\InvoiceView.jsx を作る
+### 手順 78　src\views\InvoiceView.jsx を作る
 
 **ねらい**　画面部品 InvoiceView、InvoiceModal — useSession、useState、useAsync を使用
 
@@ -21266,7 +21988,7 @@ function emptyLine(lookups, deptCode) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 76　src\views\JournalizeView.jsx を作る
+### 手順 79　src\views\JournalizeView.jsx を作る
 
 **ねらい**　画面部品 JournalizeView — useSession、useState、useAsync を使用
 
@@ -21539,7 +22261,7 @@ export default function JournalizeView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 77　src\views\JournalView.jsx を作る
+### 手順 80　src\views\JournalView.jsx を作る
 
 **ねらい**　画面部品 JournalView、JournalDetail — useSession、useState、useAsync を使用
 
@@ -21982,7 +22704,7 @@ function newJournal() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 78　src\views\KeishinView.jsx を作る
+### 手順 81　src\views\KeishinView.jsx を作る
 
 **ねらい**　画面部品 KeishinView、KeishinTab、CreateModal ほか 6 件 — useState、useAsync、useAction を使用
 
@@ -22849,7 +23571,7 @@ function HistoryTab({ masters }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 79　src\views\LedgerView.jsx を作る
+### 手順 82　src\views\LedgerView.jsx を作る
 
 **ねらい**　画面部品 LedgerView — useSearchParams、usePeriodFilter、useState を使用
 
@@ -23150,7 +23872,7 @@ export default function LedgerView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 80　src\views\LotView.jsx を作る
+### 手順 83　src\views\LotView.jsx を作る
 
 **ねらい**　画面部品 LotView、BuildModal、LotModal ほか 2 件 — useSession、useState、useAsync を使用
 
@@ -23747,7 +24469,7 @@ function CompleteModal({ lot, onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 81　src\views\ManagementView.jsx を作る
+### 手順 84　src\views\ManagementView.jsx を作る
 
 **ねらい**　画面部品 ManagementView、BreakEvenCard、Segment — usePeriodFilter、useState、useAsync を使用
 
@@ -24103,7 +24825,7 @@ function Segment({ label, value, width, color }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 82　src\views\MasterView.jsx を作る
+### 手順 85　src\views\MasterView.jsx を作る
 
 **ねらい**　画面部品 MasterView、AccountTab、AccountEditor ほか 14 件 — useSession、useState、useAsync を使用
 
@@ -25261,7 +25983,7 @@ function ConfigTab({ canEdit }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 83　src\views\MrpView.jsx を作る
+### 手順 86　src\views\MrpView.jsx を作る
 
 **ねらい**　画面部品 MrpView — useSession、useState、useAsync を使用
 
@@ -25543,7 +26265,7 @@ export default function MrpView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 84　src\views\NoteView.jsx を作る
+### 手順 87　src\views\NoteView.jsx を作る
 
 **ねらい**　画面部品 NoteView、NoteDialog — useState、useAsync、useAction を使用
 
@@ -26157,7 +26879,568 @@ function NoteDialog({ mode, note, options, partners, bankAccounts, onClose, onDo
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 85　src\views\PayableView.jsx を作る
+### 手順 88　src\views\OpeningView.jsx を作る
+
+**ねらい**　画面部品 OpeningView、LineTable、OpeningCreateModal — useState、useAction、useAsync を使用
+
+**対象ファイル**　`src\views\OpeningView.jsx`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js、useAsync.js、csv.js、opening-view.js、ui.jsx を使います。
+逆に、このファイルは features.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: OpeningView.jsx
+行数: 464 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に OpeningView.jsx と入力して Enter。
+3. .jsx は「JavaScript の中に HTML のようなタグ（JSX）を書けるファイル」。React の画面部品に使う。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+    ※ [名前] に拡張子 .jsx まで含めて入力する。
+
+**入力するコード**
+
+```jsx
+/**
+ * 導入残高登録。
+ *
+ * 前のシステムから移ってくるとき、使い始める日の朝の残高を入れる。
+ * 科目 × 部門の残高だけでは足りないので、その下に補助明細を置く。
+ *
+ *   売掛金 1,000 万円 ── 誰にいくら請求中なのか
+ *   在庫   500 万円   ── 何がいくつあるのか
+ *   手形   300 万円   ── いつ期日が来るのか
+ *   工事              ── 受注・実行予算・累計原価・出来高の 4 つ
+ *   製造ロット        ── 材料費・労務費・経費の内訳
+ *
+ * 入れ終わったら検算で、科目残高と補助明細の合計が一致しているかを見る。
+ * 合わないまま確定すると、移行後に原因を探すことになる。
+ */
+
+import { useEffect, useMemo, useState } from 'react';
+import { api } from '../api/client.js';
+import { useAsync, useAction } from '../lib/useAsync.js';
+import { downloadCsv } from '../lib/csv.js';
+import {
+  OPENING_TABS, blankLine, checkSummary, linesOf, lotTotal, projectJudge, savePathOf,
+} from '../lib/opening-view.js';
+import {
+  Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput,
+  PageHead, ReasonModal, Select, Stat, StatRow, StatusBadge, Tabs, TextInput, Toolbar,
+} from '../components/ui.jsx';
+
+const STOCK_STATES = [
+  { value: 'MATERIAL', label: '材料' }, { value: 'WIP', label: '仕掛品' },
+  { value: 'SEMI', label: '半製品' }, { value: 'FINISHED', label: '製品' },
+];
+
+const NOTE_DIRECTIONS = [{ value: 'RECEIVE', label: '受取' }, { value: 'PAY', label: '支払' }];
+
+const NOTE_TYPES = [
+  { value: 'PROMISSORY', label: '約束手形' },
+  { value: 'CHECK', label: '小切手' },
+  { value: 'DENSAI', label: '電子記録債権' },
+];
+
+export default function OpeningView() {
+  const [selected, setSelected] = useState(null);
+  const [tab, setTab] = useState('ACCOUNT');
+  const [creating, setCreating] = useState(false);
+  const [unfixing, setUnfixing] = useState(false);
+  const [lines, setLines] = useState([]);
+  const [tick, setTick] = useState(0);
+
+  const reload = () => setTick((v) => v + 1);
+  const { busy, error, run } = useAction(reload);
+
+  const batches = useAsync(() => api.get('/api/opening'), [tick]);
+  const masters = useAsync(() => api.get('/api/master/lookups'), []);
+  const products = useAsync(() => api.get('/api/sales/products'), []);
+  const stores = useAsync(() => api.get('/api/spa/stores'), []);
+  const constTypes = useAsync(() => api.get('/api/demo-data/construction-types'), []);
+
+  const batchRows = batches.data ?? [];
+  const current = useMemo(
+    () => batchRows.find((b) => b.openingId === selected) ?? batchRows[0] ?? null,
+    [batchRows, selected]);
+
+  const detail = useAsync(
+    () => (current ? api.get(`/api/opening/${current.openingId}`) : Promise.resolve(null)),
+    [current?.openingId, tick]);
+
+  const check = useAsync(
+    () => (current ? api.get(`/api/opening/${current.openingId}/check`) : Promise.resolve(null)),
+    [current?.openingId, tick]);
+
+  // タブや登録を切り替えたら、その表の行を入力用に取り直す
+  useEffect(() => {
+    setLines(linesOf(detail.data, tab).map((l) => ({ ...l })));
+  }, [detail.data, tab]);
+
+  if (batches.loading && !batches.data) return <Loading />;
+  if (batches.error) return <ErrorText>{batches.error}</ErrorText>;
+
+  const editable = current?.isEditable === true;
+  const d = detail.data;
+  const c = check.data;
+
+  const accounts = masters.data?.accounts ?? [];
+  const departments = masters.data?.departments ?? [];
+  const partners = masters.data?.partners ?? [];
+
+  const opt = (list, code, name) => list.map((x) => ({ value: x[code], label: `${x[code]} ${x[name]}` }));
+
+  const createBatch = (value) => run(async () => {
+    const created = await api.post('/api/opening', value);
+    setSelected(created.openingId);
+    setCreating(false);
+  });
+
+  const saveLines = () => run(async () => {
+    const path = savePathOf(tab);
+    await api.put(`/api/opening/${current.openingId}/${path}`, { lines });
+  });
+
+  const fix = () => run(async () => {
+    const result = await api.post(`/api/opening/${current.openingId}/fix`, {});
+    window.alert(`確定しました。\n${result.summary}`);
+  }, {
+    confirmMessage: '確定します。\n\n'
+      + '・その年度の期首残高として試算表に出ます\n'
+      + '・在庫の明細を在庫数量に反映します\n\nよろしいですか。',
+  });
+
+  const unfix = (reason) => run(async () => {
+    await api.post(`/api/opening/${current.openingId}/unfix`, { reason });
+    setUnfixing(false);
+  });
+
+  const remove = () => run(
+    () => api.del(`/api/opening/${current.openingId}`),
+    { confirmMessage: 'この導入残高を削除しますか。明細もすべて消えます。' });
+
+  const exportCsv = () => downloadCsv('導入残高_検算', c?.rows ?? [], [
+    { header: '区分', key: 'sectionName' },
+    { header: '科目', key: 'accountName' },
+    { header: '科目残高', key: 'accountAmount' },
+    { header: '補助明細の合計', key: 'detailAmount' },
+    { header: '明細数', key: 'detailCount' },
+    { header: '差', key: 'diff' },
+    { header: '判定', value: (r) => (r.isMatched ? '一致' : '不一致') },
+  ]);
+
+  const setLine = (index, key, v) =>
+    setLines((rows) => rows.map((l, i) => (i === index ? { ...l, [key]: v } : l)));
+
+  const addLine = () => setLines((rows) => [...rows, blankLine(tab, current)]);
+  const removeLine = (index) => setLines((rows) => rows.filter((_, i) => i !== index));
+
+  return (
+    <>
+      <PageHead
+        title="導入残高登録"
+        description={'使い始める前の残高を入れます。科目 × 部門の残高と、'
+          + '売掛・買掛・在庫・手形・工事・仕掛の補助明細を突き合わせてから確定してください。'}
+      />
+
+      <StatRow>
+        <Stat label="借方" value={c?.totalDebit ?? 0} />
+        <Stat label="貸方" value={c?.totalCredit ?? 0} />
+        <Stat label="貸借の差" value={c?.balanceDiff ?? 0} />
+        <Stat label="明細" value={d?.totalLineCount ?? 0} format="qty" unit="行" />
+        <Stat label="合わない区分" value={c?.mismatched?.length ?? 0} format="qty" unit="件" />
+      </StatRow>
+
+      <Toolbar note={checkSummary(c)}>
+        <button type="button" className="btn primary" onClick={() => setCreating(true)}>新規作成</button>
+        <button type="button" className="btn" disabled={!current || busy || !c?.canFix} onClick={fix}>確定</button>
+        <button
+          type="button" className="btn"
+          disabled={!current || editable}
+          onClick={() => setUnfixing(true)}
+        >
+          確定を取消
+        </button>
+        <button type="button" className="btn danger" disabled={!current || busy || !editable} onClick={remove}>
+          削除
+        </button>
+        <button type="button" className="btn" onClick={exportCsv}>検算を CSV 出力</button>
+        <button type="button" className="btn" onClick={reload}>最新にする</button>
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+
+      <Card title="導入残高">
+        <DataGrid
+          rows={batchRows}
+          rowKey={(b) => b.openingId}
+          selectedKey={current?.openingId}
+          onSelect={(b) => setSelected(b.openingId)}
+          maxHeight="20vh"
+          empty="導入残高はまだありません。[新規作成] から始めてください。"
+          columns={[
+            { key: 'openingNo', header: '登録番号', width: 130 },
+            { key: 'title', header: '名称', width: 230 },
+            { key: 'fiscalYear', header: '年度', width: 70, align: 'num' },
+            { key: 'openingDate', header: '基準日', width: 100, format: 'date' },
+            {
+              key: 'statusName',
+              header: '状態',
+              width: 90,
+              render: (b) => <StatusBadge status={b.status} label={b.statusName} />,
+            },
+            { key: 'fixedAt', header: '確定日時', width: 140, format: 'datetime' },
+            { key: 'createdByName', header: '作成者', width: 110 },
+          ]}
+        />
+      </Card>
+
+      {current && (
+        <Card title="明細">
+          <Tabs
+            tabs={OPENING_TABS.map((t) => ({
+              key: t.key,
+              label: `${t.label} (${linesOf(d, t.key).length})`,
+            }))}
+            active={tab}
+            onChange={setTab}
+          />
+
+          {!editable && <p className="sub">確定した導入残高は変更できません。</p>}
+
+          <LineTable
+            tab={tab}
+            lines={lines}
+            editable={editable}
+            onChange={setLine}
+            onRemove={removeLine}
+            accountOptions={opt(accounts, 'accountCode', 'accountName')}
+            deptOptions={opt(departments, 'deptCode', 'deptName')}
+            partnerOptions={opt(partners, 'partnerCode', 'partnerName')}
+            productOptions={opt(products.data ?? [], 'productCode', 'productName')}
+            storeOptions={opt(stores.data ?? [], 'storeCode', 'storeName')}
+            constTypeOptions={(constTypes.data ?? []).map((t) => ({
+              value: t.constTypeCode, label: `${t.constTypeCode} ${t.constTypeName}`,
+            }))}
+          />
+
+          <div className="toolbar" style={{ marginTop: 8 }}>
+            <button type="button" className="btn" disabled={!editable} onClick={addLine}>行を追加</button>
+            <span className="spacer" />
+            <button type="button" className="btn primary" disabled={!editable || busy} onClick={saveLines}>
+              この表を保存
+            </button>
+          </div>
+
+          <p className="sub">{hintOf(tab)}</p>
+        </Card>
+      )}
+
+      {current && (
+        <Card title="検算 (科目残高と補助明細の突き合わせ)">
+          <DataGrid
+            rows={c?.rows ?? []}
+            rowKey={(r) => `${r.section}|${r.accountCode}`}
+            maxHeight="26vh"
+            empty="補助明細がまだありません。"
+            columns={[
+              { key: 'sectionName', header: '区分', width: 140 },
+              { key: 'accountName', header: '科目', width: 190 },
+              { key: 'accountAmount', header: '科目残高', width: 140, align: 'num', format: 'money' },
+              { key: 'detailAmount', header: '補助明細の合計', width: 150, align: 'num', format: 'money' },
+              { key: 'detailCount', header: '明細数', width: 80, align: 'num', format: 'qty' },
+              { key: 'diff', header: '差', width: 140, align: 'num', format: 'money' },
+              {
+                key: 'isMatched',
+                header: '判定',
+                width: 90,
+                render: (r) => <span className={r.isMatched ? '' : 'minus'}>{r.isMatched ? '一致' : '不一致'}</span>,
+              },
+            ]}
+          />
+          <p className={c?.canFix ? 'ok' : 'minus'} style={{ marginTop: 6 }}>{checkSummary(c)}</p>
+        </Card>
+      )}
+
+      {creating && <OpeningCreateModal busy={busy} onRun={createBatch} onClose={() => setCreating(false)} />}
+
+      {unfixing && (
+        <ReasonModal
+          title="確定の取消"
+          message={'期首残高は消しますが、在庫への反映は戻しません。\n'
+            + '使い始めたあとの入出庫が乗っているため、戻すと帳簿と現物が合わなくなります。'}
+          onConfirm={unfix}
+          onClose={() => setUnfixing(false)}
+        />
+      )}
+    </>
+  );
+}
+
+function hintOf(tab) {
+  switch (tab) {
+    case 'ACCOUNT': return '借方と貸方は、どちらか一方だけに入れてください。';
+    case 'AR':
+    case 'AP': return '前のシステムでの番号を入れておくと、移行後の入金消込で突き合わせられます。';
+    case 'STOCK': return '金額を空にすると、数量 × 単価で埋めます。置き場所を選ぶと、その店舗の在庫として確定時に反映します。';
+    case 'NOTE': return '期日は資金繰り表が読みます。基準日より前の期日は入れられません (決済済みか不渡りのはずです)。';
+    case 'PROJECT': return '受注・実行予算・累計原価・出来高の 4 つが揃って、移行後の原価管理と出来高査定が動きます。';
+    default: return '材料費・労務費・経費の内訳が無いと、完成したときの原価が作れません。';
+  }
+}
+
+/** タブごとの入力表。行の数が多くなるので、1 行ずつダイアログを開かせない。 */
+function LineTable({
+  tab, lines, editable, onChange, onRemove,
+  accountOptions, deptOptions, partnerOptions, productOptions, storeOptions, constTypeOptions,
+}) {
+  const sel = (i, key, options, allowEmpty = false) => (
+    <select
+      className="w-full" value={lines[i][key] ?? ''} disabled={!editable}
+      onChange={(e) => onChange(i, key, e.target.value)}
+    >
+      {allowEmpty && <option value="">(指定しない)</option>}
+      {options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+    </select>
+  );
+
+  const txt = (i, key, maxLength = 200) => (
+    <input
+      value={lines[i][key] ?? ''} maxLength={maxLength} disabled={!editable}
+      onChange={(e) => onChange(i, key, e.target.value)}
+    />
+  );
+
+  const day = (i, key) => (
+    <input
+      type="date" value={lines[i][key] ?? ''} disabled={!editable}
+      onChange={(e) => onChange(i, key, e.target.value || null)}
+    />
+  );
+
+  const money = (i, key) => (
+    <input
+      className="num" value={lines[i][key] ?? 0} disabled={!editable}
+      onChange={(e) => onChange(i, key, Number(e.target.value) || 0)}
+    />
+  );
+
+  const remove = (i) => (
+    <button type="button" className="btn small" disabled={!editable} onClick={() => onRemove(i)}>削除</button>
+  );
+
+  const layouts = {
+    ACCOUNT: {
+      headers: ['科目', '部門', '借方', '貸方', '備考', ''],
+      widths: [230, 190, 130, 130, 240, 60],
+      cells: (i) => [sel(i, 'accountCode', accountOptions), sel(i, 'deptCode', deptOptions),
+        money(i, 'debitAmount'), money(i, 'creditAmount'), txt(i, 'remarks'), remove(i)],
+    },
+    AR: {
+      headers: ['取引先', '科目', '部門', '請求番号', '請求日', '期日', '金額', '備考', ''],
+      widths: [190, 180, 160, 130, 130, 130, 130, 180, 60],
+      cells: (i) => [sel(i, 'partnerCode', partnerOptions), sel(i, 'accountCode', accountOptions),
+        sel(i, 'deptCode', deptOptions), txt(i, 'documentNo', 40), day(i, 'documentDate'),
+        day(i, 'dueDate'), money(i, 'amount'), txt(i, 'remarks'), remove(i)],
+    },
+    AP: {
+      headers: ['取引先', '科目', '部門', '仕入番号', '仕入日', '期日', '金額', '備考', ''],
+      widths: [190, 180, 160, 130, 130, 130, 130, 180, 60],
+      cells: (i) => [sel(i, 'partnerCode', partnerOptions), sel(i, 'accountCode', accountOptions),
+        sel(i, 'deptCode', deptOptions), txt(i, 'documentNo', 40), day(i, 'documentDate'),
+        day(i, 'dueDate'), money(i, 'amount'), txt(i, 'remarks'), remove(i)],
+    },
+    STOCK: {
+      headers: ['品目', '状態', '置き場所', '科目', '部門', '数量', '単価', '金額', ''],
+      widths: [230, 110, 160, 160, 150, 100, 110, 130, 60],
+      cells: (i) => [sel(i, 'productCode', productOptions), sel(i, 'stockState', STOCK_STATES),
+        sel(i, 'storeCode', storeOptions, true), sel(i, 'accountCode', accountOptions),
+        sel(i, 'deptCode', deptOptions), money(i, 'quantity'), money(i, 'unitCost'),
+        money(i, 'amount'), remove(i)],
+    },
+    NOTE: {
+      headers: ['受取/支払', '種類', '証書番号', '取引先', '科目', '部門', '振出日', '期日', '銀行', '金額', ''],
+      widths: [100, 130, 140, 180, 170, 150, 130, 130, 140, 130, 60],
+      cells: (i) => [sel(i, 'noteDirection', NOTE_DIRECTIONS), sel(i, 'noteType', NOTE_TYPES),
+        txt(i, 'noteNo', 40), sel(i, 'partnerCode', partnerOptions), sel(i, 'accountCode', accountOptions),
+        sel(i, 'deptCode', deptOptions), day(i, 'issueDate'), day(i, 'dueDate'),
+        txt(i, 'bankName', 80), money(i, 'amount'), remove(i)],
+    },
+    PROJECT: {
+      headers: ['工事コード', '工事名', '発注者', '業種', '部門', '着工', '完成予定',
+        '受注金額', '実行予算', '累計原価', '計上済出来高', 'うち請求済', '見かた', ''],
+      widths: [130, 210, 170, 170, 150, 130, 130, 140, 140, 140, 150, 140, 200, 60],
+      cells: (i) => [txt(i, 'projectCode', 40), txt(i, 'projectName'),
+        sel(i, 'partnerCode', partnerOptions, true), sel(i, 'constTypeCode', constTypeOptions, true),
+        sel(i, 'deptCode', deptOptions), day(i, 'startDate'), day(i, 'endDate'),
+        money(i, 'contractAmount'), money(i, 'budgetAmount'), money(i, 'costToDate'),
+        money(i, 'progressAmount'), money(i, 'billedAmount'),
+        <span className={projectJudge(lines[i]).warn ? 'minus' : 'sub'}>{projectJudge(lines[i]).text}</span>,
+        remove(i)],
+    },
+    LOT: {
+      headers: ['ロット番号', '品目', '部門', '計画数', '完成数', '材料費', '労務費', '経費', '合計', '着手日', ''],
+      widths: [150, 230, 150, 100, 100, 130, 130, 130, 130, 130, 60],
+      cells: (i) => [txt(i, 'lotNo', 40), sel(i, 'productCode', productOptions),
+        sel(i, 'deptCode', deptOptions), money(i, 'plannedQty'), money(i, 'completedQty'),
+        money(i, 'materialCost'), money(i, 'laborCost'), money(i, 'overheadCost'),
+        <span className="bold">{lotTotal(lines[i]).toLocaleString('ja-JP')}</span>,
+        day(i, 'startDate'), remove(i)],
+    },
+  };
+
+  const layout = layouts[tab] ?? layouts.ACCOUNT;
+
+  return (
+    <div className="gridwrap" style={{ maxHeight: '38vh' }}>
+      <table className="grid">
+        <thead>
+          <tr>
+            {layout.headers.map((h, i) => (
+              // 見出しは並びで区別する
+              // eslint-disable-next-line react/no-array-index-key
+              <th key={i} style={{ width: layout.widths[i] }}>{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {lines.length === 0 ? (
+            <tr><td className="empty" colSpan={layout.headers.length}>[行を追加] から入力してください。</td></tr>
+          ) : lines.map((_, i) => (
+            // 行は並びで区別する。入力中の行に id は無い
+            // eslint-disable-next-line react/no-array-index-key
+            <tr key={i}>
+              {layout.cells(i).map((cell, j) => (
+                // eslint-disable-next-line react/no-array-index-key
+                <td key={j}>{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/**
+ * 導入残高の登録を始める。
+ * 基準日は「使い始める日の前日」。使い始める日そのものを入れると、初日の取引と残高が二重になる。
+ */
+function OpeningCreateModal({ busy, onRun, onClose }) {
+  const now = new Date();
+  const [form, setForm] = useState({
+    title: `${now.getFullYear()} 年度 導入残高`,
+    fiscalYear: now.getFullYear(),
+    openingDate: new Date(Date.UTC(now.getFullYear(), now.getMonth(), 0)).toISOString().slice(0, 10),
+    remarks: '',
+  });
+
+  const set = (key) => (v) => setForm((f) => ({ ...f, [key]: v }));
+
+  return (
+    <Modal
+      title="導入残高の登録"
+      width={640}
+      onClose={onClose}
+      footer={(
+        <>
+          <span className="spacer" />
+          <button type="button" className="btn primary" disabled={busy} onClick={() => onRun(form)}>作成</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <div className="form-grid">
+        <TextInput label="名称" value={form.title} onChange={set('title')} maxLength={120} />
+        <NumberInput label="年度" value={form.fiscalYear} onChange={set('fiscalYear')} />
+        <DateInput label="基準日" value={form.openingDate} onChange={set('openingDate')} />
+        <TextInput label="備考" value={form.remarks} onChange={set('remarks')} maxLength={400} />
+      </div>
+      <p className="sub">
+        基準日は使い始める日の前日にしてください。その日の朝の残高を入れることになります。
+        <br />
+        確定できる導入残高は、1 つの年度につき 1 本だけです。
+      </p>
+    </Modal>
+  );
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useEffect, useMemo, useState } from 'react'
+　　npm で入れたパッケージ。画面を部品（コンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+・import { useAsync, useAction } from '../lib/useAsync.js'
+　　同じプロジェクトの src\lib\useAsync.js（JavaScript モジュール）。
+・import { downloadCsv } from '../lib/csv.js'
+　　同じプロジェクトの src\lib\csv.js（JavaScript モジュール）。
+・import { OPENING_TABS, blankLine, checkSummary, linesOf, lotTotal, projectJudge, savePathOf } from '../lib/opening-view.js'
+　　同じプロジェクトの src\lib\opening-view.js（JavaScript モジュール）。
+・import { Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput, PageHead, ReasonModal, Select, Stat, StatRow, StatusBadge, Tabs, TextInput, Toolbar } from '../components/ui.jsx'
+　　同じプロジェクトの src\components\ui.jsx（画面部品（コンポーネント））。
+
+■ このファイルが公開するもの（export）
+　OpeningView、default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 STOCK_STATES（29〜32 行）
+・変数 NOTE_DIRECTIONS（34〜34 行）
+・変数 NOTE_TYPES（36〜40 行）
+・画面部品 OpeningView（42〜275 行）　export default
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・関数 hintOf（277〜287 行）
+・画面部品 LineTable（290〜420 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 OpeningCreateModal（426〜463 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+
+■ 使っている React のフック
+・useState　… 画面の中で変わる値を持つ。値を変えると、その部品だけ描き直される。
+・useAction　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useMemo　… 計算結果を覚えておき、元の値が変わらない限り計算し直さない。
+・useEffect　… 表示された後・値が変わった後に実行する処理（データの取得、購読の後始末）。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSX を返す　… 括弧で囲んで JSX（HTML のような書き方）をそのまま返している。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 画面部品の名前は大文字で始める。小文字で始めると HTML のタグ扱いになり、画面に何も出ない。
+- useEffect の第 2 引数（依存の配列）を書き忘れると毎回実行され、通信が止まらなくなる。「最初の 1 回だけ」は [] を渡す。
+- useState で持っている値は、直接書き換えず必ず set… の関数で入れ替える。配列は [...list, 追加] のように新しい配列を作る（push だけだと画面が更新されない）。
+- JSX では class ではなく className、for ではなく htmlFor と書く。一覧を map で描くときは、各要素に key を付ける。
+- 464 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 89　src\views\PayableView.jsx を作る
 
 **ねらい**　画面部品 PayableView、PayableTab、CreatePaymentModal ほか 2 件 — useSession、useState、useAsync を使用
 
@@ -26696,7 +27979,7 @@ function PaymentModal({ paymentId, canEdit, onClose, onChanged }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 86　src\views\PayrollView.jsx を作る
+### 手順 90　src\views\PayrollView.jsx を作る
 
 **ねらい**　画面部品 PayrollView、DetailGrid、InputModal ほか 3 件 — useSession、useState、useAsync を使用
 
@@ -27276,7 +28559,7 @@ function CreateModal({ value, onChange, onClose, onCreated }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 87　src\views\ProcessView.jsx を作る
+### 手順 91　src\views\ProcessView.jsx を作る
 
 **ねらい**　画面部品 ProcessView、ProcessTab、ProcessModal ほか 1 件 — useState、useSession、useAsync を使用
 
@@ -27717,7 +29000,7 @@ function RouteTab() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 88　src\views\ProductionPlanView.jsx を作る
+### 手順 92　src\views\ProductionPlanView.jsx を作る
 
 **ねらい**　画面部品 ProductionPlanView、PlanModal — useSession、useState、useAsync を使用
 
@@ -28095,7 +29378,7 @@ function PlanModal({ plan, onClose, onChanged }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 89　src\views\ProductView.jsx を作る
+### 手順 93　src\views\ProductView.jsx を作る
 
 **ねらい**　画面部品 ProductView、ProductModal — useSession、useState、useAsync を使用
 
@@ -28626,7 +29909,7 @@ function ProductModal({ code, initial, isNew, lookups, canEdit, onClose, onChang
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 90　src\views\ProjectCostView.jsx を作る
+### 手順 94　src\views\ProjectCostView.jsx を作る
 
 **ねらい**　画面部品 ProjectCostView、CostTab、AllocationTab ほか 1 件 — useState、useAsync、useSession を使用
 
@@ -29063,7 +30346,7 @@ function AllocationLinesModal({ allocationId, onClose }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 91　src\views\ProjectLaborView.jsx を作る
+### 手順 95　src\views\ProjectLaborView.jsx を作る
 
 **ねらい**　画面部品 ProjectLaborView、LaborModal、TransferModal — useSession、useState、useAsync を使用
 
@@ -29463,7 +30746,7 @@ function TransferModal({ onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 92　src\views\ProjectProgressView.jsx を作る
+### 手順 96　src\views\ProjectProgressView.jsx を作る
 
 **ねらい**　画面部品 ProjectProgressView、ProgressTab、ProgressModal ほか 2 件 — useState、useAsync、useAction を使用
 
@@ -29969,7 +31252,7 @@ function PostRevenueModal({ projects, onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 93　src\views\ProjectView.jsx を作る
+### 手順 97　src\views\ProjectView.jsx を作る
 
 **ねらい**　画面部品 ProjectView、ProjectModal、JvTab ほか 3 件 — useSession、useState、useAsync を使用
 
@@ -30826,7 +32109,7 @@ function CompleteModal({ project, cost, onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 94　src\views\PurchaseOrderView.jsx を作る
+### 手順 98　src\views\PurchaseOrderView.jsx を作る
 
 **ねらい**　画面部品 PurchaseOrderView、OrderModal、ReceiveModal ほか 1 件 — useSession、useState、useAsync を使用
 
@@ -31391,7 +32674,7 @@ function newLine(lookups, deptCode) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 95　src\views\QuotationView.jsx を作る
+### 手順 99　src\views\QuotationView.jsx を作る
 
 **ねらい**　画面部品 QuotationView、QuotationModal、CompareModal — useSession、useState、useAsync を使用
 
@@ -31887,7 +33170,7 @@ function newLine(lookups) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 96　src\views\ReceiptView.jsx を作る
+### 手順 100　src\views\ReceiptView.jsx を作る
 
 **ねらい**　画面部品 ReceiptView、ReceiptModal — useSession、useState、useAsync を使用
 
@@ -32353,7 +33636,7 @@ function ReceiptModal({ receiptId, draft, lookups, canEdit, onClose, onChanged }
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 97　src\views\ReportLayoutView.jsx を作る
+### 手順 101　src\views\ReportLayoutView.jsx を作る
 
 **ねらい**　画面部品 ReportLayoutView — useSession を使用
 
@@ -32447,7 +33730,549 @@ export default function ReportLayoutView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 98　src\views\SalesProfitView.jsx を作る
+### 手順 102　src\views\SalesPlanView.jsx を作る
+
+**ねらい**　画面部品 SalesPlanView、SalesPlanEditModal — useState、useAction、useAsync を使用
+
+**対象ファイル**　`src\views\SalesPlanView.jsx`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js、useAsync.js、csv.js、spa-view.js、ui.jsx を使います。
+逆に、このファイルは features.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: SalesPlanView.jsx
+行数: 451 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に SalesPlanView.jsx と入力して Enter。
+3. .jsx は「JavaScript の中に HTML のようなタグ（JSX）を書けるファイル」。React の画面部品に使う。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+    ※ [名前] に拡張子 .jsx まで含めて入力する。
+
+**入力するコード**
+
+```jsx
+/**
+ * 販売計画。
+ *
+ * 店舗 × 商品 × 月で「いくつ売るつもりか」を立て、
+ * そこからいくつ作ればよいかを出して生産計画へ渡す。
+ *
+ * 計画数をそのまま作ると作りすぎになる。
+ * いま持っている在庫 (本部と店舗の合計) を引き、安全在庫を足したものが正味の所要量になる。
+ * その内訳を出さないと、なぜその数なのかが誰にも分からない。
+ */
+
+import { useMemo, useState } from 'react';
+import { api } from '../api/client.js';
+import { useAsync, useAction } from '../lib/useAsync.js';
+import { downloadCsv } from '../lib/csv.js';
+import { isValidMonth, releaseBlockReason, splitToStores } from '../lib/spa-view.js';
+import {
+  Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput,
+  PageHead, Select, Stat, StatRow, StatusBadge, TextInput, Toolbar,
+} from '../components/ui.jsx';
+
+const monthOf = (iso) => String(iso ?? '').slice(0, 7);
+
+function blankPlan() {
+  const now = new Date();
+  const first = new Date(Date.UTC(now.getFullYear(), now.getMonth(), 1));
+  const to = new Date(Date.UTC(now.getFullYear(), now.getMonth() + 3, 0));
+  return {
+    planId: 0,
+    title: `${now.getFullYear()}年${now.getMonth() + 1}月からの販売計画`,
+    planFrom: first.toISOString().slice(0, 10),
+    planTo: to.toISOString().slice(0, 10),
+    remarks: '',
+    lines: [],
+  };
+}
+
+export default function SalesPlanView() {
+  const [selected, setSelected] = useState(null);
+  const [editing, setEditing] = useState(null);
+  const [releasing, setReleasing] = useState(null);
+  const [tick, setTick] = useState(0);
+
+  const reload = () => setTick((v) => v + 1);
+  const { busy, error, run } = useAction(reload);
+
+  const plans = useAsync(() => api.get('/api/spa/plans'), [tick]);
+  const stores = useAsync(() => api.get('/api/spa/stores'), []);
+  const products = useAsync(() => api.get('/api/sales/products'), []);
+  const departments = useAsync(() => api.get('/api/master/departments'), []);
+
+  const planRows = plans.data ?? [];
+  const current = useMemo(
+    () => planRows.find((p) => p.planId === selected) ?? planRows[0] ?? null,
+    [planRows, selected]);
+
+  const detail = useAsync(
+    () => (current ? api.get(`/api/spa/plans/${current.planId}`) : Promise.resolve(null)),
+    [current?.planId, tick]);
+
+  const net = useAsync(
+    () => (current ? api.get(`/api/spa/plans/${current.planId}/net`) : Promise.resolve(null)),
+    [current?.planId, tick]);
+
+  if (plans.loading && !plans.data) return <Loading />;
+  if (plans.error) return <ErrorText>{plans.error}</ErrorText>;
+
+  const lines = detail.data?.lines ?? [];
+  const netLines = net.data?.lines ?? [];
+  const makeCount = netLines.filter((n) => !n.isCovered).length;
+
+  const openEdit = async (planId) => {
+    if (planId === 0) { setEditing(blankPlan()); return; }
+    const plan = await api.get(`/api/spa/plans/${planId}`);
+    setEditing(plan);
+  };
+
+  const savePlan = (plan) => run(async () => {
+    const body = {
+      title: plan.title, planFrom: plan.planFrom, planTo: plan.planTo,
+      remarks: plan.remarks || null, lines: plan.lines,
+    };
+
+    if (plan.planId > 0) await api.put(`/api/spa/plans/${plan.planId}`, body);
+    else {
+      const created = await api.post('/api/spa/plans', body);
+      setSelected(created.planId);
+    }
+    setEditing(null);
+  });
+
+  const fixPlan = () => run(
+    () => api.post(`/api/spa/plans/${current.planId}/fix`, {}),
+    { confirmMessage: '確定すると明細は変更できません。よろしいですか。' });
+
+  const deletePlan = () => run(
+    () => api.del(`/api/spa/plans/${current.planId}`),
+    { confirmMessage: 'この販売計画を削除しますか。' });
+
+  const release = (deptCode) => run(async () => {
+    const result = await api.post(`/api/spa/plans/${current.planId}/release`, { deptCode });
+    setReleasing(null);
+    window.alert(
+      `生産計画 ${result.productionPlanNo} を作りました。\n`
+      + `作る行 ${result.createdLineCount} 件 / 在庫でまかなえた行 ${result.skippedLineCount} 件\n`
+      + `合計 ${result.totalQty.toLocaleString('ja-JP')} 個\n\n`
+      + '作った生産計画は「生産計画」の画面で確認し、確定してください。');
+  });
+
+  const exportCsv = () => downloadCsv('販売計画', lines, [
+    { header: '行', key: 'lineNo' },
+    { header: '店舗', key: 'storeLabel' },
+    { header: '商品コード', key: 'productCode' },
+    { header: '商品名', key: 'productName' },
+    { header: '対象月', key: 'targetMonth' },
+    { header: '計画数', key: 'planQty' },
+    { header: '計画売価', key: 'planPrice' },
+    { header: '計画金額', key: 'planAmount' },
+    { header: '展開数', key: 'releasedQty' },
+  ]);
+
+  return (
+    <>
+      <PageHead
+        title="販売計画"
+        description={'店舗 × 商品 × 月の販売計画を立てます。'
+          + '[生産計画へ展開] を押すと、在庫を差し引いた正味の所要量で生産計画を作ります。'}
+      />
+
+      <StatRow>
+        <Stat label="計画" value={planRows.length} format="qty" unit="本" />
+        <Stat label="確定" value={planRows.filter((p) => p.status === 'FIXED').length} format="qty" unit="本" />
+        <Stat label="展開済" value={planRows.filter((p) => p.isReleased).length} format="qty" unit="本" />
+        <Stat label="作る行" value={makeCount} format="qty" unit="行" />
+      </StatRow>
+
+      <Toolbar note={net.data ? (net.data.useSafetyStock
+        ? '安全在庫を上乗せしています (設定 SPA_PLAN_USE_SAFETY)。'
+        : '安全在庫は上乗せしていません。') : ''}
+      >
+        <button type="button" className="btn primary" onClick={() => openEdit(0)}>新規作成</button>
+        <button
+          type="button" className="btn"
+          disabled={!current || !current.isEditable}
+          onClick={() => openEdit(current.planId)}
+        >
+          編集
+        </button>
+        <button type="button" className="btn" disabled={!current || busy} onClick={fixPlan}>確定</button>
+        <button
+          type="button" className="btn primary"
+          disabled={!current}
+          onClick={() => setReleasing(departments.data?.[0]?.deptCode ?? '')}
+        >
+          生産計画へ展開
+        </button>
+        <button type="button" className="btn danger" disabled={!current || busy} onClick={deletePlan}>削除</button>
+        <button type="button" className="btn" onClick={exportCsv}>CSV 出力</button>
+        <button type="button" className="btn" onClick={reload}>最新にする</button>
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+
+      <Card title="販売計画">
+        <DataGrid
+          rows={planRows}
+          rowKey={(p) => p.planId}
+          selectedKey={current?.planId}
+          onSelect={(p) => setSelected(p.planId)}
+          onActivate={(p) => p.isEditable && openEdit(p.planId)}
+          maxHeight="26vh"
+          empty="販売計画がまだありません。[新規作成] から始めてください。"
+          columns={[
+            { key: 'planNo', header: '計画番号', width: 130 },
+            { key: 'title', header: '名称', width: 240 },
+            { key: 'planFrom', header: '開始', width: 100, format: 'date' },
+            { key: 'planTo', header: '終了', width: 100, format: 'date' },
+            {
+              key: 'statusName',
+              header: '状態',
+              width: 90,
+              render: (p) => <StatusBadge status={p.status} label={p.statusName} />,
+            },
+            { key: 'productionPlanNo', header: '展開先の生産計画', width: 160 },
+            { key: 'createdByName', header: '作成者', width: 110 },
+          ]}
+        />
+      </Card>
+
+      <div className="tile-row" style={{ alignItems: 'stretch' }}>
+        <Card title={`明細${current ? ` - ${current.planNo}` : ''}`} style={{ flex: 1, minWidth: 520 }}>
+          <DataGrid
+            rows={lines}
+            rowKey={(l) => l.planLineId}
+            maxHeight="34vh"
+            empty="明細がありません。"
+            columns={[
+              { key: 'lineNo', header: '行', width: 50, align: 'num' },
+              { key: 'storeLabel', header: '店舗', width: 140 },
+              { key: 'productName', header: '商品', width: 200 },
+              { key: 'targetMonth', header: '対象月', width: 90 },
+              { key: 'planQty', header: '計画数', width: 90, align: 'num', format: 'qty' },
+              { key: 'planPrice', header: '計画売価', width: 100, align: 'num', format: 'money' },
+              { key: 'planAmount', header: '計画金額', width: 120, align: 'num', format: 'money' },
+              { key: 'releasedQty', header: '展開数', width: 90, align: 'num', format: 'qty' },
+            ]}
+          />
+        </Card>
+
+        <Card title="正味所要量 (この数で生産計画を作ります)" style={{ flex: 1, minWidth: 560 }}>
+          <DataGrid
+            rows={netLines}
+            rowKey={(n) => `${n.productCode}|${n.targetMonth}`}
+            maxHeight="34vh"
+            empty="計算するものがありません。"
+            columns={[
+              { key: 'productName', header: '商品', width: 190 },
+              { key: 'targetMonth', header: '対象月', width: 90 },
+              { key: 'planQty', header: '計画数', width: 90, align: 'num', format: 'qty' },
+              { key: 'warehouseQty', header: '本部在庫', width: 90, align: 'num', format: 'qty' },
+              { key: 'storeQty', header: '店舗在庫', width: 90, align: 'num', format: 'qty' },
+              { key: 'safetyStock', header: '安全在庫', width: 90, align: 'num', format: 'qty' },
+              { key: 'lotSize', header: 'ロット単位', width: 90, align: 'num', format: 'qty' },
+              {
+                key: 'netQty',
+                header: '作る数',
+                width: 90,
+                align: 'num',
+                render: (n) => (
+                  <span className={n.isCovered ? 'sub' : 'bold'}>{n.netQty.toLocaleString('ja-JP')}</span>
+                ),
+              },
+              { key: 'reason', header: '計算の内訳', width: 280, wrap: true },
+            ]}
+          />
+          <p className="sub" style={{ marginTop: 6 }}>
+            作る行 {makeCount} / 全 {netLines.length} 行。在庫でまかなえる行は生産計画に入りません。
+          </p>
+        </Card>
+      </div>
+
+      {editing && (
+        <SalesPlanEditModal
+          value={editing}
+          busy={busy}
+          stores={stores.data ?? []}
+          products={products.data ?? []}
+          onChange={setEditing}
+          onSave={() => savePlan(editing)}
+          onClose={() => setEditing(null)}
+        />
+      )}
+
+      {releasing !== null && current && (
+        <Modal
+          title={`生産計画へ展開 - ${current.planNo} ${current.title}`}
+          width={560}
+          onClose={() => setReleasing(null)}
+          footer={(
+            <>
+              <span className="spacer" />
+              <button
+                type="button" className="btn primary"
+                disabled={busy || !!releaseBlockReason(current)}
+                onClick={() => release(releasing)}
+              >
+                生産計画を作る
+              </button>
+              <button type="button" className="btn" onClick={() => setReleasing(null)}>閉じる</button>
+            </>
+          )}
+        >
+          {releaseBlockReason(current)
+            ? <p className="minus">{releaseBlockReason(current)}</p>
+            : (
+              <p className="sub">
+                作る行 {makeCount} 件 / 合計
+                {' '}{netLines.filter((n) => !n.isCovered).reduce((s, n) => s + n.netQty, 0).toLocaleString('ja-JP')} 個。
+                在庫でまかなえる行は入りません。
+              </p>
+            )}
+          <div className="form-grid">
+            <Select
+              label="作る部門" value={releasing} onChange={setReleasing}
+              options={(departments.data ?? []).map((d) => ({ value: d.deptCode, label: `${d.deptCode} ${d.deptName}` }))}
+            />
+          </div>
+        </Modal>
+      )}
+    </>
+  );
+}
+
+/**
+ * 販売計画の作成と編集。
+ * 店舗 × 商品 × 月の行数は多くなるので、1 行ずつダイアログを開かせると入力にならない。
+ */
+function SalesPlanEditModal({ value, busy, stores, products, onChange, onSave, onClose }) {
+  const set = (key) => (v) => onChange({ ...value, [key]: v });
+
+  const setLine = (index, key, v) => {
+    const lines = value.lines.map((l, i) => (i === index ? { ...l, [key]: v } : l));
+    onChange({ ...value, lines });
+  };
+
+  const addLine = () => onChange({
+    ...value,
+    lines: [...value.lines, {
+      storeCode: '', productCode: products[0]?.productCode ?? '',
+      targetMonth: monthOf(value.planFrom), planQty: 0, planPrice: 0, remarks: '',
+    }],
+  });
+
+  const removeLine = (index) => onChange({
+    ...value, lines: value.lines.filter((_, i) => i !== index),
+  });
+
+  /** 全店ぶんの行を、店舗ごとの行へ均等に割り振る。 */
+  const expandToStores = () => {
+    if (stores.length === 0) { window.alert('先に店舗を登録してください。'); return; }
+
+    const targets = value.lines.filter((l) => !l.storeCode && l.productCode);
+    if (targets.length === 0) {
+      window.alert('全店ぶんの行がありません。店舗を空にした行を作ってから押してください。');
+      return;
+    }
+    if (!window.confirm(`全店ぶんの ${targets.length} 行を、${stores.length} 店舗へ均等に割り振ります。よろしいですか。`)) return;
+
+    const codes = stores.map((s) => s.storeCode);
+    const expanded = [];
+
+    for (const l of value.lines) {
+      if (l.storeCode || !l.productCode) { expanded.push(l); continue; }
+      for (const part of splitToStores(l.planQty, codes)) {
+        expanded.push({ ...l, storeCode: part.storeCode, planQty: part.quantity });
+      }
+    }
+
+    onChange({ ...value, lines: expanded });
+  };
+
+  const totalQty = value.lines.reduce((s, l) => s + Number(l.planQty ?? 0), 0);
+  const totalAmount = value.lines.reduce((s, l) => s + Number(l.planQty ?? 0) * Number(l.planPrice ?? 0), 0);
+  const badMonth = value.lines.some((l) => l.productCode && !isValidMonth(l.targetMonth));
+
+  return (
+    <Modal
+      title={value.planId === 0 ? '販売計画の作成' : `販売計画 - ${value.planNo}`}
+      width={1080}
+      onClose={onClose}
+      footer={(
+        <>
+          <button type="button" className="btn" onClick={addLine}>行を追加</button>
+          <button type="button" className="btn" onClick={expandToStores}>店舗ごとに展開</button>
+          <span className="spacer" />
+          <span className="bold" style={{ marginRight: 12 }}>
+            {totalQty.toLocaleString('ja-JP')} 点 / {totalAmount.toLocaleString('ja-JP')} 円
+          </span>
+          <button type="button" className="btn primary" disabled={busy || badMonth} onClick={onSave}>保存</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <div className="form-grid">
+        <TextInput label="名称" value={value.title} onChange={set('title')} maxLength={120} />
+        <DateInput label="開始" value={value.planFrom} onChange={set('planFrom')} />
+        <DateInput label="終了" value={value.planTo} onChange={set('planTo')} />
+        <TextInput label="備考" value={value.remarks ?? ''} onChange={set('remarks')} maxLength={400} />
+      </div>
+
+      {badMonth && <ErrorText>対象月は yyyy-MM の形で入力してください。</ErrorText>}
+
+      <div className="gridwrap" style={{ maxHeight: '44vh', marginTop: 12 }}>
+        <table className="grid">
+          <thead>
+            <tr>
+              <th style={{ width: 190 }}>店舗 (空なら全店)</th>
+              <th style={{ width: 260 }}>商品</th>
+              <th style={{ width: 120 }}>対象月</th>
+              <th style={{ width: 100 }} className="num">計画数</th>
+              <th style={{ width: 110 }} className="num">計画売価</th>
+              <th style={{ width: 180 }}>備考</th>
+              <th style={{ width: 60 }} />
+            </tr>
+          </thead>
+          <tbody>
+            {value.lines.length === 0 ? (
+              <tr><td className="empty" colSpan={7}>[行を追加] から入力してください。</td></tr>
+            ) : value.lines.map((l, i) => (
+              // 行は並びで区別する。入力中の行に id は無い
+              // eslint-disable-next-line react/no-array-index-key
+              <tr key={i}>
+                <td>
+                  <select
+                    className="w-full" value={l.storeCode ?? ''}
+                    onChange={(e) => setLine(i, 'storeCode', e.target.value)}
+                  >
+                    <option value="">(全店)</option>
+                    {stores.map((s) => (
+                      <option key={s.storeCode} value={s.storeCode}>{s.storeCode} {s.storeName}</option>
+                    ))}
+                  </select>
+                </td>
+                <td>
+                  <select
+                    className="w-full" value={l.productCode ?? ''}
+                    onChange={(e) => setLine(i, 'productCode', e.target.value)}
+                  >
+                    <option value="" />
+                    {products.map((p) => (
+                      <option key={p.productCode} value={p.productCode}>{p.productCode} {p.productName}</option>
+                    ))}
+                  </select>
+                </td>
+                <td>
+                  <input
+                    className={isValidMonth(l.targetMonth) ? '' : 'invalid'}
+                    value={l.targetMonth ?? ''} placeholder="2026-10" maxLength={7}
+                    onChange={(e) => setLine(i, 'targetMonth', e.target.value)}
+                  />
+                </td>
+                <td className="num">
+                  <input
+                    className="num" value={l.planQty ?? 0}
+                    onChange={(e) => setLine(i, 'planQty', Number(e.target.value) || 0)}
+                  />
+                </td>
+                <td className="num">
+                  <input
+                    className="num" value={l.planPrice ?? 0}
+                    onChange={(e) => setLine(i, 'planPrice', Number(e.target.value) || 0)}
+                  />
+                </td>
+                <td>
+                  <input
+                    value={l.remarks ?? ''} maxLength={200}
+                    onChange={(e) => setLine(i, 'remarks', e.target.value)}
+                  />
+                </td>
+                <td>
+                  <button type="button" className="btn small" onClick={() => removeLine(i)}>削除</button>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Modal>
+  );
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useMemo, useState } from 'react'
+　　npm で入れたパッケージ。画面を部品（コンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+・import { useAsync, useAction } from '../lib/useAsync.js'
+　　同じプロジェクトの src\lib\useAsync.js（JavaScript モジュール）。
+・import { downloadCsv } from '../lib/csv.js'
+　　同じプロジェクトの src\lib\csv.js（JavaScript モジュール）。
+・import { isValidMonth, releaseBlockReason, splitToStores } from '../lib/spa-view.js'
+　　同じプロジェクトの src\lib\spa-view.js（JavaScript モジュール）。
+・import { Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput, PageHead, Select, Stat, StatRow, StatusBadge, TextInput, Toolbar } from '../components/ui.jsx'
+　　同じプロジェクトの src\components\ui.jsx（画面部品（コンポーネント））。
+
+■ このファイルが公開するもの（export）
+　SalesPlanView、default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・関数 monthOf（22〜22 行）
+・関数 blankPlan（24〜36 行）
+・画面部品 SalesPlanView（38〜292 行）　export default
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 SalesPlanEditModal（298〜450 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+
+■ 使っている React のフック
+・useState　… 画面の中で変わる値を持つ。値を変えると、その部品だけ描き直される。
+・useAction　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useMemo　… 計算結果を覚えておき、元の値が変わらない限り計算し直さない。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSX を返す　… 括弧で囲んで JSX（HTML のような書き方）をそのまま返している。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 画面部品の名前は大文字で始める。小文字で始めると HTML のタグ扱いになり、画面に何も出ない。
+- useState で持っている値は、直接書き換えず必ず set… の関数で入れ替える。配列は [...list, 追加] のように新しい配列を作る（push だけだと画面が更新されない）。
+- JSX では class ではなく className、for ではなく htmlFor と書く。一覧を map で描くときは、各要素に key を付ける。
+- 451 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 103　src\views\SalesProfitView.jsx を作る
 
 **ねらい**　画面部品 SalesProfitView — useState、useAsync を使用
 
@@ -32688,7 +34513,7 @@ export default function SalesProfitView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 99　src\views\SalesQuotationView.jsx を作る
+### 手順 104　src\views\SalesQuotationView.jsx を作る
 
 **ねらい**　画面部品 SalesQuotationView、QuoteModal — useSession、useState、useAsync を使用
 
@@ -33256,7 +35081,509 @@ function emptyLine(lookups, deptCode) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 100　src\views\StatementView.jsx を作る
+### 手順 105　src\views\SellThroughView.jsx を作る
+
+**ねらい**　画面部品 SellThroughView、StoreSaleModal、ProductCostModal — useState、useAction、useAsync を使用
+
+**対象ファイル**　`src\views\SellThroughView.jsx`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js、useAsync.js、csv.js、spa-view.js、MetricChart.jsx、ui.jsx を使います。
+逆に、このファイルは features.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: SellThroughView.jsx
+行数: 406 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に SellThroughView.jsx と入力して Enter。
+3. .jsx は「JavaScript の中に HTML のようなタグ（JSX）を書けるファイル」。React の画面部品に使う。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+    ※ [名前] に拡張子 .jsx まで含めて入力する。
+
+**入力するコード**
+
+```jsx
+/**
+ * 店舗売上・消化率。
+ *
+ * 店頭で売れたぶんを登録し、店舗別・商品別の売上と粗利、
+ * そして消化率 (店に入れた数のうち、いくつ売れたか) を見る。
+ *
+ * 消化率が低い商品は、作りすぎているか、置く店を間違えている。
+ * どちらも次の販売計画・生産計画で直せる。
+ * 売上と粗利だけ見ていると、在庫として残っているぶんが見えない。
+ *
+ * 製造ロットの原価を商品原価へ引き継ぐ操作もここに置いてある。
+ * 原価が古いままだと、この画面の粗利そのものが間違った数字になるため。
+ */
+
+import { useMemo, useState } from 'react';
+import { api } from '../api/client.js';
+import { useAsync, useAction } from '../lib/useAsync.js';
+import { downloadCsv } from '../lib/csv.js';
+import { judgeText, marginText, sellThroughText } from '../lib/spa-view.js';
+import { MetricChart } from '../components/MetricChart.jsx';
+import {
+  Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput,
+  PageHead, Select, Stat, StatRow, TextInput, Toolbar, WarnBox,
+} from '../components/ui.jsx';
+
+const COST_METHODS = [
+  { value: 'LATEST', label: '直近ロット' },
+  { value: 'AVERAGE', label: '加重平均' },
+];
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+function thisMonth() {
+  const now = new Date();
+  return {
+    from: new Date(Date.UTC(now.getFullYear(), now.getMonth(), 1)).toISOString().slice(0, 10),
+    to: new Date(Date.UTC(now.getFullYear(), now.getMonth() + 1, 0)).toISOString().slice(0, 10),
+  };
+}
+
+export default function SellThroughView() {
+  const period = thisMonth();
+  const [from, setFrom] = useState(period.from);
+  const [to, setTo] = useState(period.to);
+  const [store, setStore] = useState('');
+  const [tick, setTick] = useState(0);
+
+  const [selling, setSelling] = useState(null);
+  const [costOpen, setCostOpen] = useState(false);
+
+  const reload = () => setTick((v) => v + 1);
+  const { busy, error, run } = useAction(reload);
+
+  const stores = useAsync(() => api.get('/api/spa/stores'), []);
+  const products = useAsync(() => api.get('/api/sales/products'), []);
+  const stock = useAsync(() => api.get('/api/spa/stock'), [tick]);
+
+  const result = useAsync(() => {
+    const q = new URLSearchParams({ from, to });
+    if (store) q.set('store', store);
+    return api.get(`/api/spa/sell-through?${q}`);
+  }, [from, to, store, tick]);
+
+  const data = result.data;
+  const warnPercent = data?.warnPercent ?? 60;
+
+  const chart = useMemo(() => {
+    const low = (data?.byProduct ?? [])
+      .filter((r) => r.receivedQty > 0)
+      .sort((a, b) => a.sellThroughRate - b.sellThroughRate)
+      .slice(0, 10);
+
+    if (low.length === 0) return null;
+    return {
+      labels: low.map((r) => r.label),
+      series: [{ name: '消化率 (%)', values: low.map((r) => r.sellThroughRate) }],
+    };
+  }, [data]);
+
+  if (result.loading && !data) return <Loading />;
+  if (result.error) return <ErrorText>{result.error}</ErrorText>;
+
+  const registerSale = (value) => run(async () => {
+    await api.post('/api/spa/sales', {
+      storeCode: value.storeCode,
+      productCode: value.productCode,
+      quantity: Number(value.quantity),
+      salePrice: Number(value.salePrice),
+      moveDate: value.moveDate,
+      description: value.description || null,
+    });
+    setSelling(null);
+  });
+
+  const exportCsv = () => downloadCsv('店舗売上_商品別', data?.byProduct ?? [], [
+    { header: '商品', key: 'label' },
+    { header: '分類', key: 'subLabel' },
+    { header: '投入数', key: 'receivedQty' },
+    { header: '販売数', key: 'soldQty' },
+    { header: '残り', key: 'remainQty' },
+    { header: '消化率', value: (r) => sellThroughText(r) },
+    { header: '売上', key: 'salesAmount' },
+    { header: '原価', key: 'costAmount' },
+    { header: '粗利', key: 'grossProfit' },
+    { header: '粗利率', value: (r) => marginText(r) },
+    { header: '在庫金額', key: 'stockAmount' },
+    { header: '見かた', value: (r) => judgeText(r, warnPercent) },
+  ]);
+
+  const openSale = () => {
+    const first = (stores.data ?? [])[0];
+    const product = (products.data ?? [])[0];
+    setSelling({
+      storeCode: store || first?.storeCode || '',
+      productCode: product?.productCode ?? '',
+      quantity: 1,
+      salePrice: product?.standardPrice ?? 0,
+      moveDate: today(),
+      description: '',
+    });
+  };
+
+  const columns = (labelHeader, subHeader) => [
+    { key: 'label', header: labelHeader, width: 220 },
+    { key: 'subLabel', header: subHeader, width: 120 },
+    { key: 'receivedQty', header: '投入数 (累計)', width: 110, align: 'num', format: 'qty' },
+    { key: 'soldQty', header: '販売数 (累計)', width: 110, align: 'num', format: 'qty' },
+    { key: 'remainQty', header: '残り', width: 90, align: 'num', format: 'qty' },
+    {
+      key: 'sellThroughRate',
+      header: '消化率',
+      width: 80,
+      align: 'num',
+      render: (r) => <span className={r.isWarning ? 'minus' : ''}>{sellThroughText(r)}</span>,
+    },
+    { key: 'salesAmount', header: '売上', width: 120, align: 'num', format: 'money' },
+    { key: 'costAmount', header: '原価', width: 120, align: 'num', format: 'money' },
+    { key: 'grossProfit', header: '粗利', width: 120, align: 'num', format: 'money' },
+    { key: 'grossMarginRate', header: '粗利率', width: 80, align: 'num', render: (r) => marginText(r) },
+    { key: 'stockAmount', header: '在庫金額', width: 120, align: 'num', format: 'money' },
+  ];
+
+  return (
+    <>
+      <PageHead
+        title="店舗売上・消化率"
+        description={'店頭売上を登録し、店舗別・商品別の売上と粗利、'
+          + '消化率 (店に入れた数のうち売れた割合) を見ます。'
+          + '売上・粗利は期間のぶん、投入数・販売数・消化率は期末までの累計です。'}
+      />
+
+      <StatRow>
+        <Stat label="売上" value={data?.totalSales ?? 0} />
+        <Stat label="粗利" value={data?.totalProfit ?? 0} />
+        <Stat label="粗利率" value={data?.totalMarginRate ?? 0} format="percent" />
+        <Stat label="消化率" value={data?.totalSellThrough ?? 0} format="percent" />
+        <Stat label="店舗の在庫" value={data?.totalStock ?? 0} />
+      </StatRow>
+
+      <Toolbar note={`消化率が ${warnPercent}% を下回る行は色を変えています。`}>
+        <DateInput label="期間" value={from} onChange={setFrom} />
+        <DateInput label="〜" value={to} onChange={setTo} />
+        <Select
+          label="店舗" value={store} onChange={setStore} empty="すべて"
+          options={(stores.data ?? []).map((s) => ({ value: s.storeCode, label: `${s.storeCode} ${s.storeName}` }))}
+        />
+        <button
+          type="button" className="btn primary"
+          disabled={(stores.data ?? []).length === 0}
+          onClick={openSale}
+        >
+          店頭売上を登録
+        </button>
+        <button type="button" className="btn" onClick={() => setCostOpen(true)}>製造原価を反映</button>
+        <button type="button" className="btn" onClick={exportCsv}>CSV 出力</button>
+        <button type="button" className="btn" onClick={reload}>最新にする</button>
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+
+      {(data?.slowProducts ?? []).length > 0 && (
+        <WarnBox title={`消化率が ${warnPercent}% を下回る商品が ${data.slowProducts.length} 件あります`}>
+          {data.slowProducts.slice(0, 5).map((r) => `${r.label} ${r.sellThroughRate.toFixed(1)}%`).join(' / ')}
+          <br />
+          作りすぎているか、置く店を間違えています。次の販売計画・生産計画で減らす候補です。
+        </WarnBox>
+      )}
+
+      <div className="tile-row" style={{ alignItems: 'stretch' }}>
+        <Card title="店舗別" style={{ flex: 3, minWidth: 560 }}>
+          <DataGrid
+            rows={[...(data?.byStore ?? [])].sort((a, b) => b.salesAmount - a.salesAmount)}
+            rowKey={(r) => r.key}
+            maxHeight="30vh"
+            empty="この期間の動きがありません。"
+            columns={columns('店舗', 'エリア')}
+          />
+        </Card>
+
+        <Card title="消化率の低い商品" style={{ flex: 2, minWidth: 380 }}>
+          {chart
+            ? <MetricChart kind="HBAR" data={chart} showValues height={240} />
+            : <div className="empty">表示するデータがありません。</div>}
+        </Card>
+      </div>
+
+      <Card title="商品別">
+        <DataGrid
+          rows={[...(data?.byProduct ?? [])].sort((a, b) => b.salesAmount - a.salesAmount)}
+          rowKey={(r) => r.key}
+          maxHeight="38vh"
+          empty="この期間の動きがありません。"
+          columns={[
+            ...columns('商品', '分類'),
+            { key: 'judge', header: '見かた', width: 220, wrap: true, render: (r) => judgeText(r, warnPercent) },
+          ]}
+        />
+      </Card>
+
+      {selling && (
+        <StoreSaleModal
+          value={selling}
+          busy={busy}
+          stores={stores.data ?? []}
+          products={products.data ?? []}
+          stock={stock.data ?? []}
+          onChange={setSelling}
+          onSave={() => registerSale(selling)}
+          onClose={() => setSelling(null)}
+        />
+      )}
+
+      {costOpen && <ProductCostModal onClose={() => { setCostOpen(false); reload(); }} />}
+    </>
+  );
+}
+
+/**
+ * 店頭売上の登録。
+ * 売価は商品マスタの標準売価を初期値にするが、必ず直せるようにしてある。
+ * 値引きして売ることのほうが多く、標準売価のまま記録すると粗利が実際より大きく出る。
+ */
+function StoreSaleModal({ value, busy, stores, products, stock, onChange, onSave, onClose }) {
+  const set = (key) => (v) => onChange({ ...value, [key]: v });
+
+  const current = stock.find((k) => k.storeCode === value.storeCode && k.productCode === value.productCode);
+  const cost = (current?.unitCost ?? 0) * Number(value.quantity ?? 0);
+  const sales = Number(value.salePrice ?? 0) * Number(value.quantity ?? 0);
+
+  const chooseProduct = (code) => {
+    const p = products.find((x) => x.productCode === code);
+    onChange({ ...value, productCode: code, salePrice: p?.standardPrice ?? value.salePrice });
+  };
+
+  return (
+    <Modal
+      title="店頭売上の登録"
+      width={680}
+      onClose={onClose}
+      footer={(
+        <>
+          <span className="spacer" />
+          <button type="button" className="btn primary" disabled={busy} onClick={onSave}>登録</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <div className="form-grid">
+        <Select
+          label="店舗" value={value.storeCode} onChange={set('storeCode')}
+          options={stores.map((s) => ({ value: s.storeCode, label: `${s.storeCode} ${s.storeName}` }))}
+        />
+        <DateInput label="日付" value={value.moveDate} onChange={set('moveDate')} />
+        <Select
+          label="商品" value={value.productCode} onChange={chooseProduct}
+          options={products.map((p) => ({ value: p.productCode, label: `${p.productCode} ${p.productName}` }))}
+        />
+        <NumberInput label="販売数" value={value.quantity} onChange={set('quantity')} />
+        <NumberInput label="売価 (1 点)" value={value.salePrice} onChange={set('salePrice')} />
+        <TextInput label="備考" value={value.description} onChange={set('description')} maxLength={200} />
+      </div>
+
+      <p className="sub">
+        {current
+          ? `この店の在庫 : ${current.quantity.toLocaleString('ja-JP')} (原価 ${current.unitCost.toLocaleString('ja-JP')})`
+          : 'この店の在庫 : 0'}
+      </p>
+      <p className={sales - cost < 0 ? 'minus bold' : 'bold'}>
+        売上 {Math.round(sales).toLocaleString('ja-JP')} − 原価 {Math.round(cost).toLocaleString('ja-JP')}
+        {' '}= 粗利 {Math.round(sales - cost).toLocaleString('ja-JP')} 円
+      </p>
+      <p className="sub">売価は実際に売れた値を入れてください。値引きしたぶんは粗利と消化率にそのまま出ます。</p>
+    </Modal>
+  );
+}
+
+/**
+ * 製造ロットの原価を、商品の標準原価へ引き継ぐ。
+ *
+ * 完成したロットには実際にかかった原価が付いている。
+ * それを商品の原価に反映しないと、店で売ったときの粗利が
+ * いつまでも標準原価のまま計算され、実際とずれ続ける。
+ */
+function ProductCostModal({ onClose }) {
+  const [method, setMethod] = useState('LATEST');
+  const [selected, setSelected] = useState('');
+  const [tick, setTick] = useState(0);
+  const [message, setMessage] = useState('');
+
+  const { busy, error, run } = useAction(() => setTick((v) => v + 1));
+
+  const candidates = useAsync(
+    () => api.get(`/api/spa/cost/candidates?method=${method}`), [method, tick]);
+  const history = useAsync(() => api.get('/api/spa/cost/history'), [tick]);
+
+  const rows = candidates.data?.candidates ?? [];
+
+  const apply = () => run(async () => {
+    const applied = await api.post('/api/spa/cost/apply', { productCode: selected, method });
+    setMessage(`${applied.productName} の標準原価を ${applied.beforeCost} → ${applied.afterCost} に変えました。`);
+  }, { confirmMessage: 'この商品の標準原価を書き換えます。よろしいですか。' });
+
+  const applyAll = () => run(async () => {
+    const result = await api.post('/api/spa/cost/apply-all', { method });
+    setMessage(result.failed.length === 0
+      ? `${result.applied.length} 件の標準原価を反映しました。`
+      : `${result.applied.length} 件を反映しました。反映できなかったもの : `
+        + result.failed.map((f) => `${f.productName} (${f.message})`).join(' / '));
+  }, { confirmMessage: '一覧のすべての標準原価を書き換えます。よろしいですか。' });
+
+  return (
+    <Modal
+      title="製造原価を商品原価へ反映"
+      width={1000}
+      onClose={onClose}
+      footer={(
+        <>
+          <span className="spacer" />
+          <button type="button" className="btn primary" disabled={busy || !selected} onClick={apply}>反映する</button>
+          <button type="button" className="btn" disabled={busy || rows.length === 0} onClick={applyAll}>すべて反映</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <Toolbar note={rows.length === 0
+        ? '引き継ぐものはありません。完成したロットが無いか、既に同じ原価になっています。'
+        : `${rows.length} 件の商品で、いまの標準原価と完成ロットの単価が違います。`}
+      >
+        <Select label="引き継ぎ方" value={method} onChange={setMethod} options={COST_METHODS} />
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+      {message && <p className="ok">{message}</p>}
+
+      <DataGrid
+        rows={rows}
+        rowKey={(c) => c.productCode}
+        selectedKey={selected}
+        onSelect={(c) => setSelected(selected === c.productCode ? '' : c.productCode)}
+        maxHeight="30vh"
+        empty="引き継げる商品がありません。"
+        columns={[
+          { key: 'productCode', header: '商品コード', width: 110 },
+          { key: 'productName', header: '商品名', width: 220 },
+          { key: 'lotCount', header: '完成ロット', width: 90, align: 'num', format: 'qty' },
+          { key: 'completedQty', header: '完成数', width: 90, align: 'num', format: 'qty' },
+          { key: 'standardCost', header: 'いまの原価', width: 110, align: 'num', format: 'qty' },
+          { key: 'newCost', header: '引き継ぎ後', width: 110, align: 'num', format: 'qty' },
+          {
+            key: 'diff',
+            header: '差',
+            width: 110,
+            align: 'num',
+            // 原価が上がる (粗利が減る) 行は目立たせる
+            render: (c) => <span className={c.diff > 0 ? 'minus' : ''}>{c.diff.toLocaleString('ja-JP')}</span>,
+          },
+          { key: 'latestLotNo', header: '直近ロット', width: 130 },
+          { key: 'latestFinishDate', header: '完成日', width: 100, format: 'date' },
+        ]}
+      />
+
+      <h3 style={{ marginTop: 16 }}>これまでの反映</h3>
+      <DataGrid
+        rows={history.data ?? []}
+        rowKey={(h) => h.costId}
+        maxHeight="24vh"
+        empty="まだ反映していません。"
+        columns={[
+          { key: 'appliedAt', header: '反映日時', width: 140, format: 'datetime' },
+          { key: 'productName', header: '商品', width: 220 },
+          { key: 'beforeCost', header: '前の原価', width: 110, align: 'num', format: 'qty' },
+          { key: 'afterCost', header: '後の原価', width: 110, align: 'num', format: 'qty' },
+          { key: 'methodName', header: '引き継ぎ方', width: 110 },
+          { key: 'lotNo', header: 'もとのロット', width: 130 },
+          { key: 'appliedByName', header: '実施者', width: 110 },
+        ]}
+      />
+
+      <p className="sub" style={{ marginTop: 8 }}>
+        直近ロット = いちばん新しいロットの単価をそのまま使う (材料費の動きに追いつく) /
+        加重平均 = 完成したロット全体の平均を使う (1 本の特異なロットに振り回されない)
+      </p>
+    </Modal>
+  );
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useMemo, useState } from 'react'
+　　npm で入れたパッケージ。画面を部品（コンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+・import { useAsync, useAction } from '../lib/useAsync.js'
+　　同じプロジェクトの src\lib\useAsync.js（JavaScript モジュール）。
+・import { downloadCsv } from '../lib/csv.js'
+　　同じプロジェクトの src\lib\csv.js（JavaScript モジュール）。
+・import { judgeText, marginText, sellThroughText } from '../lib/spa-view.js'
+　　同じプロジェクトの src\lib\spa-view.js（JavaScript モジュール）。
+・import { MetricChart } from '../components/MetricChart.jsx'
+　　同じプロジェクトの src\components\MetricChart.jsx（画面部品（コンポーネント））。
+・import { Card, DataGrid, DateInput, ErrorText, Loading, Modal, NumberInput, PageHead, Select, Stat, StatRow, TextInput, Toolbar, WarnBox } from '../components/ui.jsx'
+　　同じプロジェクトの src\components\ui.jsx（画面部品（コンポーネント））。
+
+■ このファイルが公開するもの（export）
+　SellThroughView、default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 COST_METHODS（26〜29 行）
+・関数 today（31〜31 行）
+・関数 thisMonth（33〜39 行）
+・画面部品 SellThroughView（41〜236 行）　export default
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 StoreSaleModal（243〜295 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 ProductCostModal（304〜405 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+
+■ 使っている React のフック
+・useState　… 画面の中で変わる値を持つ。値を変えると、その部品だけ描き直される。
+・useAction　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useMemo　… 計算結果を覚えておき、元の値が変わらない限り計算し直さない。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSX を返す　… 括弧で囲んで JSX（HTML のような書き方）をそのまま返している。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 画面部品の名前は大文字で始める。小文字で始めると HTML のタグ扱いになり、画面に何も出ない。
+- useState で持っている値は、直接書き換えず必ず set… の関数で入れ替える。配列は [...list, 追加] のように新しい配列を作る（push だけだと画面が更新されない）。
+- JSX では class ではなく className、for ではなく htmlFor と書く。一覧を map で描くときは、各要素に key を付ける。
+- 406 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 106　src\views\StatementView.jsx を作る
 
 **ねらい**　画面部品 StatementView — usePeriodFilter、useState、useAsync を使用
 
@@ -33480,7 +35807,526 @@ function rowClass(r) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 101　src\views\SubcontractView.jsx を作る
+### 手順 107　src\views\StoreView.jsx を作る
+
+**ねらい**　画面部品 StoreView、StoreEditModal、StoreMoveModal — useState、useAction、useAsync を使用
+
+**対象ファイル**　`src\views\StoreView.jsx`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った client.js、useAsync.js、csv.js、spa-view.js、ui.jsx を使います。
+逆に、このファイルは features.js から使われます。
+
+■ 追加のしかた
+エディターで新しいファイルを作り、下のコードを貼り付けます（テンプレートはありません）。
+置き場所: src\views
+ファイル名: StoreView.jsx
+行数: 424 行
+
+**ターミナル / エディターでの操作**
+
+1. Visual Studio Code の左のエクスプローラーで src\views フォルダーを右クリックし、[新しいファイル] を選ぶ。
+2. ファイル名に StoreView.jsx と入力して Enter。
+3. .jsx は「JavaScript の中に HTML のようなタグ（JSX）を書けるファイル」。React の画面部品に使う。
+4. 下のコードをそのまま貼り付けて、Ctrl+S で保存する。
+    ※ [名前] に拡張子 .jsx まで含めて入力する。
+
+**入力するコード**
+
+```jsx
+/**
+ * 店舗・店舗在庫。
+ *
+ * 作ったものを自分の店で売る形 (製造小売) のうち、
+ * 店をどこに持っていて、どの店に何がいくつあるかを扱う。
+ *
+ * 本部 (倉庫) の在庫は「在庫管理」が持っている。
+ * ここから出荷すると、本部の在庫が減って店舗の在庫が増える。
+ * 片方だけ動くことが無いよう、出荷は 1 つの処理としてまとめてある。
+ */
+
+import { useMemo, useState } from 'react';
+import { api } from '../api/client.js';
+import { useAsync, useAction } from '../lib/useAsync.js';
+import { downloadCsv } from '../lib/csv.js';
+import { moveFields, sellThroughText } from '../lib/spa-view.js';
+import {
+  Card, CheckBox, DataGrid, DateInput, ErrorText, Field, Loading, Modal, NumberInput,
+  PageHead, Select, Stat, StatRow, TextInput, Toolbar,
+} from '../components/ui.jsx';
+
+const STORE_TYPES = [
+  { value: 'DIRECT', label: '直営' },
+  { value: 'FC', label: 'フランチャイズ' },
+  { value: 'EC', label: 'ネット' },
+  { value: 'OUTLET', label: 'アウトレット' },
+];
+
+const MOVE_TYPES = [
+  { value: 'SHIP', label: '本部から出荷' },
+  { value: 'TRANSFER', label: '店舗間の移動' },
+  { value: 'RETURN', label: '本部へ返品' },
+  { value: 'ADJUST', label: '棚卸調整' },
+];
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+function blankStore() {
+  return {
+    storeCode: '', storeName: '', storeKana: '', storeType: 'DIRECT', deptCode: '',
+    areaName: '', floorSpace: '', openDate: '', closeDate: '', remarks: '',
+    displayOrder: 0, isActive: true,
+  };
+}
+
+export default function StoreView() {
+  const [store, setStore] = useState('');
+  const [keyword, setKeyword] = useState('');
+  const [hideZero, setHideZero] = useState(false);
+  const [tick, setTick] = useState(0);
+
+  const [editing, setEditing] = useState(null);     // 店舗の登録・修正
+  const [moving, setMoving] = useState(null);       // 在庫を動かす
+
+  const reload = () => setTick((v) => v + 1);
+  const { busy, error, run } = useAction(reload);
+
+  const stores = useAsync(() => api.get('/api/spa/stores?all=1'), [tick]);
+  const stock = useAsync(() => api.get('/api/spa/stock'), [tick]);
+  const settings = useAsync(() => api.get('/api/spa/settings'), []);
+  const departments = useAsync(() => api.get('/api/master/departments'), []);
+  const products = useAsync(() => api.get('/api/sales/products'), []);
+
+  const moves = useAsync(() => {
+    const to = today();
+    const from = new Date(Date.now() - 92 * 86400000).toISOString().slice(0, 10);
+    const q = new URLSearchParams({ from, to, max: '300' });
+    if (store) q.set('store', store);
+    return api.get(`/api/spa/moves?${q}`);
+  }, [tick, store]);
+
+  const warnPercent = settings.data?.warnPercent ?? 60;
+  const storeRows = stores.data ?? [];
+  const stockRows = stock.data ?? [];
+
+  const filteredStock = useMemo(() => {
+    const text = keyword.trim().toLowerCase();
+    return stockRows.filter((k) => (
+      (!store || k.storeCode === store)
+      && (text === ''
+        || k.productCode.toLowerCase().includes(text)
+        || (k.productName ?? '').toLowerCase().includes(text))
+      && (!hideZero || k.quantity !== 0)));
+  }, [stockRows, store, keyword, hideZero]);
+
+  const storeSummary = useMemo(() => storeRows.map((s) => {
+    const mine = stockRows.filter((k) => k.storeCode === s.storeCode);
+    return {
+      ...s,
+      itemCount: mine.filter((k) => k.quantity !== 0).length,
+      stockAmount: mine.reduce((sum, k) => sum + k.amount, 0),
+      stateText: !s.isActive ? '無効' : (s.closeDate && s.closeDate < today()) ? '閉店' : '営業中',
+    };
+  }), [storeRows, stockRows]);
+
+  if (stores.loading && !stores.data) return <Loading />;
+  if (stores.error) return <ErrorText>{stores.error}</ErrorText>;
+
+  const saveStore = (value, isNew) => run(async () => {
+    if (isNew) await api.post('/api/spa/stores', { ...value, isNew: true });
+    else await api.put(`/api/spa/stores/${encodeURIComponent(value.storeCode)}`, value);
+    setEditing(null);
+  });
+
+  const deleteStore = (code) => run(async () => {
+    await api.del(`/api/spa/stores/${encodeURIComponent(code)}`);
+    setEditing(null);
+  }, { confirmMessage: 'この店舗を削除しますか。' });
+
+  const doMove = (value) => run(async () => {
+    const body = {
+      storeCode: value.fromStore || value.toStore,
+      fromStoreCode: value.fromStore,
+      toStoreCode: value.toStore,
+      productCode: value.productCode,
+      quantity: Number(value.quantity),
+      actualQuantity: Number(value.quantity),
+      moveDate: value.moveDate,
+      description: value.description || null,
+      reason: value.description || '棚卸',
+    };
+
+    const path = {
+      SHIP: '/api/spa/ship', TRANSFER: '/api/spa/transfer',
+      RETURN: '/api/spa/return', ADJUST: '/api/spa/adjust',
+    }[value.moveType];
+
+    if (value.moveType === 'SHIP') body.storeCode = value.toStore;
+
+    await api.post(path, body);
+    setMoving(null);
+  });
+
+  const exportCsv = () => downloadCsv('店舗在庫', filteredStock, [
+    { header: '店舗', key: 'storeName' },
+    { header: '商品コード', key: 'productCode' },
+    { header: '商品名', key: 'productName' },
+    { header: '在庫', key: 'quantity' },
+    { header: '単価', key: 'unitCost' },
+    { header: '在庫金額', key: 'amount' },
+    { header: '投入数', key: 'receivedQty' },
+    { header: '販売数', key: 'soldQty' },
+    { header: '消化率', value: (k) => sellThroughText(k) },
+    { header: '売上', key: 'salesAmount' },
+    { header: '粗利', key: 'grossProfit' },
+  ]);
+
+  return (
+    <>
+      <PageHead
+        title="店舗・店舗在庫"
+        description={'店舗を登録し、本部から店舗への出荷・店舗間の移動と、店舗ごとの在庫を見ます。'
+          + '出荷すると本部の在庫が減り、その単価のまま店舗の在庫になります。'}
+      />
+
+      <StatRow>
+        <Stat label="店舗" value={storeRows.filter((s) => s.isActive).length} format="qty" unit="店" />
+        <Stat label="在庫金額" value={stockRows.reduce((s, k) => s + k.amount, 0)} />
+        <Stat label="品目" value={stockRows.filter((k) => k.quantity !== 0).length} format="qty" unit="件" />
+        <Stat
+          label="売れ残り (消化率が低い)"
+          value={stockRows.filter((k) => k.receivedQty > 0 && k.sellThroughRate < warnPercent).length}
+          format="qty" unit="件"
+        />
+      </StatRow>
+
+      <Toolbar note={`消化率 = 販売数 ÷ 投入数。${warnPercent}% を下回る行は色を変えています。`}>
+        <Select
+          label="店舗" value={store} onChange={setStore} empty="すべて"
+          options={storeRows.map((s) => ({ value: s.storeCode, label: `${s.storeCode} ${s.storeName}` }))}
+        />
+        <TextInput label="商品" value={keyword} onChange={setKeyword} placeholder="商品コード・商品名" />
+        <CheckBox label="在庫 0 は隠す" checked={hideZero} onChange={setHideZero} />
+        <button type="button" className="btn primary" onClick={() => setEditing({ value: blankStore(), isNew: true })}>
+          店舗を登録
+        </button>
+        {MOVE_TYPES.map((t) => (
+          <button
+            key={t.value} type="button"
+            className={t.value === 'SHIP' ? 'btn primary' : 'btn'}
+            disabled={storeRows.length === 0}
+            onClick={() => setMoving({
+              moveType: t.value, fromStore: store || storeRows[0]?.storeCode || '',
+              toStore: store || storeRows[0]?.storeCode || '',
+              productCode: products.data?.[0]?.productCode ?? '',
+              quantity: 1, moveDate: today(), description: '',
+            })}
+          >
+            {t.label}
+          </button>
+        ))}
+        <button type="button" className="btn" onClick={exportCsv}>CSV 出力</button>
+        <button type="button" className="btn" onClick={reload}>最新にする</button>
+      </Toolbar>
+
+      <ErrorText>{error}</ErrorText>
+
+      <Card title="店舗 (行を押すと、その店の在庫だけになります)">
+        <DataGrid
+          rows={storeSummary}
+          rowKey={(s) => s.storeCode}
+          selectedKey={store}
+          onSelect={(s) => setStore(store === s.storeCode ? '' : s.storeCode)}
+          onActivate={(s) => setEditing({ value: { ...s }, isNew: false })}
+          maxHeight="26vh"
+          empty="店舗がまだありません。[店舗を登録] から始めてください。"
+          columns={[
+            { key: 'storeCode', header: 'コード', width: 80 },
+            { key: 'storeName', header: '店舗名', width: 180 },
+            { key: 'storeTypeName', header: '種類', width: 110 },
+            { key: 'areaName', header: 'エリア', width: 100 },
+            { key: 'deptName', header: '部門', width: 120 },
+            { key: 'floorSpace', header: '売場面積', width: 90, align: 'num', format: 'qty' },
+            { key: 'itemCount', header: '品目', width: 70, align: 'num', format: 'qty' },
+            { key: 'stockAmount', header: '在庫金額', width: 120, align: 'num', format: 'money' },
+            { key: 'openDate', header: '開店', width: 100, format: 'date' },
+            { key: 'closeDate', header: '閉店', width: 100, format: 'date' },
+            { key: 'stateText', header: '状態', width: 80 },
+          ]}
+        />
+        <p className="sub" style={{ marginTop: 6 }}>行をダブルクリックすると、その店舗を修正できます。</p>
+      </Card>
+
+      <Card title={`店舗ごとの在庫 (${filteredStock.length} 件)`}>
+        <DataGrid
+          rows={filteredStock}
+          rowKey={(k) => `${k.storeCode}|${k.productCode}`}
+          maxHeight="38vh"
+          empty="この条件に当てはまる在庫がありません。"
+          columns={[
+            { key: 'storeName', header: '店舗', width: 140 },
+            { key: 'productCode', header: '商品コード', width: 110 },
+            { key: 'productName', header: '商品名', width: 210 },
+            { key: 'categoryName', header: '分類', width: 110 },
+            { key: 'quantity', header: '在庫', width: 90, align: 'num', format: 'qty' },
+            { key: 'unitCost', header: '単価', width: 100, align: 'num', format: 'qty' },
+            { key: 'amount', header: '在庫金額', width: 120, align: 'num', format: 'money' },
+            { key: 'receivedQty', header: '投入数', width: 90, align: 'num', format: 'qty' },
+            { key: 'soldQty', header: '販売数', width: 90, align: 'num', format: 'qty' },
+            {
+              key: 'sellThroughRate',
+              header: '消化率',
+              width: 80,
+              align: 'num',
+              render: (k) => (
+                <span className={k.receivedQty > 0 && k.sellThroughRate < warnPercent ? 'minus' : ''}>
+                  {sellThroughText(k)}
+                </span>
+              ),
+            },
+            { key: 'salesAmount', header: '売上', width: 120, align: 'num', format: 'money' },
+            { key: 'grossProfit', header: '粗利', width: 120, align: 'num', format: 'money' },
+            { key: 'lastSoldAt', header: '最終販売', width: 100, format: 'date' },
+          ]}
+        />
+      </Card>
+
+      <Card title="直近 3 か月の動き">
+        <DataGrid
+          rows={moves.data ?? []}
+          rowKey={(m) => m.moveId}
+          maxHeight="30vh"
+          empty="動きがありません。"
+          columns={[
+            { key: 'moveDate', header: '日付', width: 100, format: 'date' },
+            { key: 'moveTypeName', header: '種類', width: 100 },
+            {
+              key: 'fromStoreName',
+              header: '移動元',
+              width: 130,
+              render: (m) => m.fromStoreName ?? (m.moveType === 'SHIP' ? '本部' : ''),
+            },
+            {
+              key: 'toStoreName',
+              header: '移動先',
+              width: 130,
+              render: (m) => m.toStoreName ?? (m.moveType === 'RETURN' ? '本部' : ''),
+            },
+            { key: 'productName', header: '商品', width: 210 },
+            { key: 'quantity', header: '数量', width: 90, align: 'num', format: 'qty' },
+            { key: 'unitCost', header: '単価', width: 100, align: 'num', format: 'qty' },
+            { key: 'amount', header: '原価', width: 110, align: 'num', format: 'money' },
+            { key: 'saleAmount', header: '売上', width: 110, align: 'num', format: 'money' },
+            { key: 'description', header: '内容', width: 230 },
+            { key: 'createdByName', header: '登録者', width: 100 },
+          ]}
+        />
+      </Card>
+
+      {editing && (
+        <StoreEditModal
+          value={editing.value}
+          isNew={editing.isNew}
+          busy={busy}
+          departments={departments.data ?? []}
+          onSave={(v) => saveStore(v, editing.isNew)}
+          onDelete={() => deleteStore(editing.value.storeCode)}
+          onClose={() => setEditing(null)}
+        />
+      )}
+
+      {moving && (
+        <StoreMoveModal
+          value={moving}
+          busy={busy}
+          stores={storeRows.filter((s) => s.isActive)}
+          products={products.data ?? []}
+          stock={stockRows}
+          onChange={setMoving}
+          onRun={() => doMove(moving)}
+          onClose={() => setMoving(null)}
+        />
+      )}
+    </>
+  );
+}
+
+/**
+ * 店舗の登録と修正。
+ * 閉店した店舗は削除せず、閉店日を入れて残す。
+ * 消してしまうと、その店で売った過去の売上がどこのものか分からなくなる。
+ */
+function StoreEditModal({ value, isNew, busy, departments, onSave, onDelete, onClose }) {
+  const [form, setForm] = useState(value);
+  const set = (key) => (v) => setForm((f) => ({ ...f, [key]: v }));
+
+  return (
+    <Modal
+      title={isNew ? '店舗の登録' : `店舗の修正 - ${form.storeName}`}
+      width={720}
+      onClose={onClose}
+      footer={(
+        <>
+          {!isNew && (
+            <button type="button" className="btn danger" disabled={busy} onClick={onDelete}>削除</button>
+          )}
+          <span className="spacer" />
+          <button type="button" className="btn primary" disabled={busy} onClick={() => onSave(form)}>保存</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <div className="form-grid">
+        <TextInput
+          label="店舗コード" value={form.storeCode} onChange={set('storeCode')}
+          disabled={!isNew} maxLength={20}
+        />
+        <Select label="種類" value={form.storeType} onChange={set('storeType')} options={STORE_TYPES} />
+        <TextInput label="店舗名" value={form.storeName} onChange={set('storeName')} maxLength={80} />
+        <TextInput label="店舗名カナ" value={form.storeKana ?? ''} onChange={set('storeKana')} maxLength={80} />
+        <Select
+          label="部門" value={form.deptCode ?? ''} onChange={set('deptCode')} empty="(指定しない)"
+          options={departments.map((d) => ({ value: d.deptCode, label: `${d.deptCode} ${d.deptName}` }))}
+        />
+        <TextInput label="エリア" value={form.areaName ?? ''} onChange={set('areaName')} maxLength={40} />
+        <NumberInput label="売場面積 (㎡)" value={form.floorSpace ?? ''} onChange={set('floorSpace')} />
+        <NumberInput label="表示順" value={form.displayOrder ?? 0} onChange={set('displayOrder')} />
+        <DateInput label="開店日" value={form.openDate ?? ''} onChange={set('openDate')} />
+        <DateInput label="閉店日" value={form.closeDate ?? ''} onChange={set('closeDate')} />
+        <TextInput label="備考" value={form.remarks ?? ''} onChange={set('remarks')} maxLength={400} />
+        <CheckBox label="使う" checked={form.isActive !== false} onChange={set('isActive')} />
+      </div>
+      <p className="sub">
+        閉店した店舗は削除せず、閉店日を入れて残してください。
+        消すと、その店で売った過去の売上がどこのものか分からなくなります。
+      </p>
+    </Modal>
+  );
+}
+
+/**
+ * 店舗在庫を動かす。
+ * 動かす種類によって要る項目が違うので、選んだ種類に合わせて出し入れする。
+ */
+function StoreMoveModal({ value, busy, stores, products, stock, onChange, onRun, onClose }) {
+  const fields = moveFields(value.moveType);
+  const set = (key) => (v) => onChange({ ...value, [key]: v });
+
+  const storeOptions = stores.map((s) => ({ value: s.storeCode, label: `${s.storeCode} ${s.storeName}` }));
+  const productOptions = products.map((p) => ({ value: p.productCode, label: `${p.productCode} ${p.productName}` }));
+
+  const current = stock.find((k) => k.storeCode === value.fromStore && k.productCode === value.productCode);
+
+  return (
+    <Modal
+      title={`店舗在庫を動かす - ${MOVE_TYPES.find((t) => t.value === value.moveType)?.label ?? ''}`}
+      width={680}
+      onClose={onClose}
+      footer={(
+        <>
+          <span className="spacer" />
+          <button type="button" className="btn primary" disabled={busy} onClick={onRun}>実行</button>
+          <button type="button" className="btn" onClick={onClose}>閉じる</button>
+        </>
+      )}
+    >
+      <div className="form-grid">
+        <Select label="動かす種類" value={value.moveType} onChange={set('moveType')} options={MOVE_TYPES} />
+        <DateInput label="日付" value={value.moveDate} onChange={set('moveDate')} />
+        {fields.from && (
+          <Select label={fields.fromLabel} value={value.fromStore} onChange={set('fromStore')} options={storeOptions} />
+        )}
+        {fields.to && (
+          <Select label={fields.toLabel} value={value.toStore} onChange={set('toStore')} options={storeOptions} />
+        )}
+        <Select label="商品" value={value.productCode} onChange={set('productCode')} options={productOptions} />
+        <NumberInput label={fields.qtyLabel} value={value.quantity} onChange={set('quantity')} />
+        <TextInput label="内容・理由" value={value.description} onChange={set('description')} maxLength={200} />
+      </div>
+
+      {fields.from && (
+        <p className="sub">
+          {current
+            ? `この店の在庫 : ${current.quantity.toLocaleString('ja-JP')} (単価 ${current.unitCost.toLocaleString('ja-JP')})`
+            : 'この店の在庫 : 0'}
+        </p>
+      )}
+      {value.moveType === 'ADJUST' && (
+        <p className="sub">棚卸は増減ではなく、数えた結果を入れてください。差はシステムが出します。</p>
+      )}
+    </Modal>
+  );
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+1 つの画面（ページ）を表すファイルです。画面部品を組み合わせて、その画面の見た目と操作を決めます。
+
+■ 先頭の import（使う道具の読み込み）
+・import { useMemo, useState } from 'react'
+　　npm で入れたパッケージ。画面を部品（コンポーネント）に分けて組み立てるためのライブラリ。
+・import { api } from '../api/client.js'
+　　同じプロジェクトの src\api\client.js（JavaScript モジュール）。
+・import { useAsync, useAction } from '../lib/useAsync.js'
+　　同じプロジェクトの src\lib\useAsync.js（JavaScript モジュール）。
+・import { downloadCsv } from '../lib/csv.js'
+　　同じプロジェクトの src\lib\csv.js（JavaScript モジュール）。
+・import { moveFields, sellThroughText } from '../lib/spa-view.js'
+　　同じプロジェクトの src\lib\spa-view.js（JavaScript モジュール）。
+・import { Card, CheckBox, DataGrid, DateInput, ErrorText, Field, Loading, Modal, NumberInput, PageHead, Select, Stat, StatRow, TextInput, Toolbar } from '../components/ui.jsx'
+　　同じプロジェクトの src\components\ui.jsx（画面部品（コンポーネント））。
+
+■ このファイルが公開するもの（export）
+　StoreView、default
+　他のファイルからは import { 名前 } または import 既定名 で読み込みます。
+
+■ 定義している中身
+・変数 STORE_TYPES（22〜27 行）
+・変数 MOVE_TYPES（29〜34 行）
+・関数 today（36〜36 行）
+・関数 blankStore（38〜44 行）
+・画面部品 StoreView（46〜316 行）　export default
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 StoreEditModal（323〜369 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+・画面部品 StoreMoveModal（375〜423 行）
+　　画面部品。props（引数）を受け取り、表示する内容（JSX）を返します。名前は大文字で始めます。
+
+■ 使っている React のフック
+・useState　… 画面の中で変わる値を持つ。値を変えると、その部品だけ描き直される。
+・useAction　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useAsync　… このアプリで作った自前のフック（use で始まる関数）。中身は定義元のファイルにある。
+・useMemo　… 計算結果を覚えておき、元の値が変わらない限り計算し直さない。
+
+■ このファイルに出てくる書き方
+・アロー関数　… function と書かずに関数を作る短い書き方。(a) => a + 1 のように書く。
+・const　… 後から入れ替えない変数。まず const で書き、入れ替えが要るときだけ let にする。
+・async / await　… 時間のかかる処理を「終わるまで待つ」書き方。await は async を付けた関数の中でだけ使える。
+・スプレッド構文　… 配列やオブジェクトを展開する。{ ...obj, a: 1 } で「元の内容＋書き換え」を作れる。
+・オプショナルチェーン　… 途中が null / undefined でもエラーにせず undefined を返す（a?.b?.c）。
+・null 合体演算子　… 左が null / undefined のときだけ右を使う（a ?? 既定値）。
+・export / import　… ファイルの中身を他のファイルから使えるようにする（ES モジュール）。
+・JSX を返す　… 括弧で囲んで JSX（HTML のような書き方）をそのまま返している。
+・map　… 配列の各要素から新しい配列を作る。一覧表示でよく使う。
+・filter　… 条件に合う要素だけを残す。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。開発サーバーが動いていれば、保存と同時にブラウザーが更新される。
+- [ ] ここまでのファイルだけで、npm run dev がエラーなく動く（画面はまだ途中でよい）。
+
+**つまずきやすい点**
+
+- 画面部品の名前は大文字で始める。小文字で始めると HTML のタグ扱いになり、画面に何も出ない。
+- useState で持っている値は、直接書き換えず必ず set… の関数で入れ替える。配列は [...list, 追加] のように新しい配列を作る（push だけだと画面が更新されない）。
+- JSX では class ではなく className、for ではなく htmlFor と書く。一覧を map で描くときは、各要素に key を付ける。
+- 424 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
+
+
+### 手順 108　src\views\SubcontractView.jsx を作る
 
 **ねらい**　画面部品 SubcontractView、SubcontractModal、ReceiveModal — useState、useAsync、useAction を使用
 
@@ -34021,7 +36867,7 @@ function ReceiveModal({ subcontract, materialCost, onClose, onDone }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 102　src\views\TaskView.jsx を作る
+### 手順 109　src\views\TaskView.jsx を作る
 
 **ねらい**　画面部品 TaskView、ListTab、TaskModal ほか 3 件 — useState、useSession、useAsync を使用
 
@@ -34726,7 +37572,7 @@ function WorkloadTab() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 103　src\views\TaxReturnView.jsx を作る
+### 手順 110　src\views\TaxReturnView.jsx を作る
 
 **ねらい**　画面部品 TaxReturnView、TrialBalanceTab、ConsumptionTab ほか 3 件 — useState、usePeriodFilter、useAsync を使用
 
@@ -35472,7 +38318,7 @@ function LineTable({ lines }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 104　src\views\TrialBalanceView.jsx を作る
+### 手順 111　src\views\TrialBalanceView.jsx を作る
 
 **ねらい**　画面部品 TrialBalanceView — useNavigate、usePeriodFilter、useState を使用
 
@@ -35762,7 +38608,7 @@ export default function TrialBalanceView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 105　src\views\VarianceView.jsx を作る
+### 手順 112　src\views\VarianceView.jsx を作る
 
 **ねらい**　画面部品 VarianceView — usePeriodFilter、useState、useAsync を使用
 
@@ -36013,7 +38859,7 @@ export default function VarianceView() {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 106　src\views\VoucherView.jsx を作る
+### 手順 113　src\views\VoucherView.jsx を作る
 
 **ねらい**　画面部品 EMPTY_ROW、VoucherView、AccountSelect ほか 2 件 — useSession、useAsync、useState を使用
 
@@ -36383,7 +39229,7 @@ const cell = {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 107　src\views\WithholdingView.jsx を作る
+### 手順 114　src\views\WithholdingView.jsx を作る
 
 **ねらい**　画面部品 WithholdingView、SlipModal — useSession、useState、useAsync を使用
 
@@ -36716,7 +39562,7 @@ function SlipModal({ slip, year, onClose }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 108　src\views\WorkcenterLoadView.jsx を作る
+### 手順 115　src\views\WorkcenterLoadView.jsx を作る
 
 **ねらい**　画面部品 WorkcenterLoadView、LoadTab、WorkcenterTab ほか 1 件 — useState、useAsync、useAction を使用
 
@@ -37120,7 +39966,7 @@ function WorkcenterModal({ workcenter, lookups, onClose, onChanged }) {
 
 ## 第 10 章　入口（HTML と起動スクリプト）を作る
 
-### 手順 109　この章で作るファイル（2 件）
+### 手順 116　この章で作るファイル（2 件）
 
 **ねらい**　アプリの起動処理を書いて、最初に開く画面を決める。
 
@@ -37130,7 +39976,7 @@ function WorkcenterModal({ workcenter, lookups, onClose, onChanged }) {
 　　4 件の import をまとめたモジュール
 
 
-### 手順 110　index.html を作る
+### 手順 117　index.html を作る
 
 **ねらい**　HTML（ブラウザーの入口）
 
@@ -37192,7 +40038,7 @@ function WorkcenterModal({ workcenter, lookups, onClose, onChanged }) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（VS Code は既定で UTF-8。右下の表示で確認できる）。
 
 
-### 手順 111　src\main.jsx を作る
+### 手順 118　src\main.jsx を作る
 
 **ねらい**　4 件の import をまとめたモジュール
 
@@ -37257,7 +40103,7 @@ createRoot(document.getElementById('root')).render(
 
 ## 第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）
 
-### 手順 112　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
+### 手順 119　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　「自分で書くファイル」と「勝手に増えるファイル」を区別できるようにする。
 
@@ -37288,7 +40134,7 @@ createRoot(document.getElementById('root')).render(
 - 動きが怪しいときは node_modules を消して npm install からやり直すと直ることがある。
 
 
-### 手順 113　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
+### 手順 120　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　元のソースツリーに入っていた生成物。作成手順は不要。
 
@@ -37298,7 +40144,7 @@ createRoot(document.getElementById('root')).render(
 
 ## 第 12 章　ビルドする（npm run build）
 
-### 手順 114　本番用のファイルを作る
+### 手順 121　本番用のファイルを作る
 
 **ねらい**　書いた複数のファイルを、ブラウザーが読める形に 1 つへまとめる。
 
@@ -37334,7 +40180,7 @@ createRoot(document.getElementById('root')).render(
 
 ## 第 13 章　実行して動きを確かめる
 
-### 手順 115　開発サーバーを起動する
+### 手順 122　開発サーバーを起動する
 
 **ねらい**　ブラウザーで画面を開いて、作ったものを動かす。
 
@@ -37352,7 +40198,7 @@ createRoot(document.getElementById('root')).render(
 - [ ] ブラウザーに画面が出る。
 
 
-### 手順 116　うまく動かないときの調べ方
+### 手順 123　うまく動かないときの調べ方
 
 **ねらい**　どこで止まっているかを自分で切り分けられるようにする。
 
@@ -37377,7 +40223,7 @@ createRoot(document.getElementById('root')).render(
 
 ## 第 14 章　用語集
 
-### 手順 117　このソースで使っている JavaScript のキーワード・API（51 語）
+### 手順 124　このソースで使っている JavaScript のキーワード・API（51 語）
 
 **ねらい**　コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。
 
@@ -37450,7 +40296,7 @@ createRoot(document.getElementById('root')).render(
 - [ ] 知らない語があれば、URL を開いて公式の説明を読む。
 
 
-### 手順 118　言語文法（18 語）
+### 手順 125　言語文法（18 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37509,7 +40355,7 @@ createRoot(document.getElementById('root')).render(
 　時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
 
 
-### 手順 119　.NET（3 語）
+### 手順 126　.NET（3 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37523,7 +40369,7 @@ createRoot(document.getElementById('root')).render(
 　ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
 
 
-### 手順 120　設計（1 語）
+### 手順 127　設計（1 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37531,7 +40377,7 @@ createRoot(document.getElementById('root')).render(
 　必要な相手をコンストラクターで受け取る作り方。テスト時に差し替えられるようになる。
 
 
-### 手順 121　JS操作（1 語）
+### 手順 128　JS操作（1 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37539,7 +40385,7 @@ createRoot(document.getElementById('root')).render(
 　npm run dev で起動する、開発中だけ使うサーバー。ソースを保存するとブラウザーへ即反映する（ホットリロード）。
 
 
-### 手順 122　React/Vue（5 語）
+### 手順 129　React/Vue（5 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -37559,7 +40405,7 @@ createRoot(document.getElementById('root')).render(
 　表示した後に行う処理（通信・購読）。第 2 引数の配列に「何が変わったら実行し直すか」を書く。空配列なら最初の 1 回だけ。
 
 
-### 手順 123　ブラウザー（3 語）
+### 手順 130　ブラウザー（3 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
