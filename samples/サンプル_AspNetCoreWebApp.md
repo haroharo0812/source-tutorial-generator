@@ -2,8 +2,8 @@
 
 > Visual Studio Community 2022（ASP.NET と Web 開発） / ASP.NET Core Web アプリ（Razor Pages）
 
-- 生成日時: 2026-09-25 20:27
-- 章: 14 章 / 手順: 325 件
+- 生成日時: 2026-09-29 12:34
+- 章: 14 章 / 手順: 336 件
 
 ---
 
@@ -24,7 +24,7 @@
     - 手順 10　ExpenseAccounting.Web から ExpenseAccounting.Core を参照できるようにする
     - 手順 11　ExpenseAccounting.Web.csproj の内容を確認する（自動生成ファイル） 〔自動生成〕
 - **第 4 章　フォルダーを作る**
-    - 手順 12　ExpenseAccounting.Web の中にフォルダーを作る（25 件）
+    - 手順 12　ExpenseAccounting.Web の中にフォルダーを作る（26 件）
 - **第 5 章　設定ファイルを作る**
     - 手順 13　この章で作るファイル（2 件）
     - 手順 14　appsettings.json を作る
@@ -34,26 +34,26 @@
     - 手順 17　Pages\Construction\JvMemberRow.cs を作る
     - 手順 18　Pages\Expense\ExpenseLineRow.cs を作る
 - **第 7 章　そのほかのファイルを作る**
-    - 手順 19　この章で作るファイル（3 件）
-    - 手順 20　Pages\Accounting\AccountingUi.cs を作る
-    - 手順 21　Pages\Procurement\RowAttrs.cs を作る
-    - 手順 22　Pages\Reports\SlipLinks.cs を作る
+    - 手順 19　この章で作るファイル（2 件）
+    - 手順 20　Pages\Procurement\RowAttrs.cs を作る
+    - 手順 21　Pages\Reports\SlipLinks.cs を作る
 - **第 8 章　画面の土台（レイアウト・静的ファイル）を作る**
-    - 手順 23　この章で作るファイル（45 件）
-    - 手順 24　Infrastructure\ChartSvg.cs を作る
-    - 手順 25　Infrastructure\KikanSession.cs を作る
-    - 手順 26　Infrastructure\EdiSchedulerService.cs を作る
-    - 手順 27　Infrastructure\Settings.cs を作る
-    - 手順 28　Infrastructure\EntraAuth.cs を作る
-    - 手順 29　Infrastructure\EvidenceBox.cs を作る
-    - 手順 30　Infrastructure\EvidenceUpload.cs を作る
-    - 手順 31　Infrastructure\FeatureRoutes.cs を作る
-    - 手順 32　Infrastructure\GridModel.cs を作る
-    - 手順 33　Infrastructure\ReportExport.cs を作る
-    - 手順 34　Infrastructure\KikanPageModel.cs を作る
-    - 手順 35　Infrastructure\KikanPageFilter.cs を作る
-    - 手順 36　Infrastructure\ReportButtons.cs を作る
-    - 手順 37　Infrastructure\StatusBar.cs を作る
+    - 手順 22　この章で作るファイル（47 件）
+    - 手順 23　Infrastructure\ChartSvg.cs を作る
+    - 手順 24　Infrastructure\KikanSession.cs を作る
+    - 手順 25　Infrastructure\EdiSchedulerService.cs を作る
+    - 手順 26　Infrastructure\Settings.cs を作る
+    - 手順 27　Infrastructure\EntraAuth.cs を作る
+    - 手順 28　Infrastructure\EvidenceBox.cs を作る
+    - 手順 29　Infrastructure\EvidenceUpload.cs を作る
+    - 手順 30　Infrastructure\FeatureRoutes.cs を作る
+    - 手順 31　Infrastructure\GridModel.cs を作る
+    - 手順 32　Infrastructure\ReportExport.cs を作る
+    - 手順 33　Infrastructure\KikanPageModel.cs を作る
+    - 手順 34　Infrastructure\KikanPageFilter.cs を作る
+    - 手順 35　Infrastructure\ReportButtons.cs を作る
+    - 手順 36　Infrastructure\StatusBar.cs を作る
+    - 手順 37　Pages\Accounting\AccountingUi.cs を作る
     - 手順 38　Pages\Accounting\_CheckGrid.cshtml を作る
     - 手順 39　Pages\Accounting\_CodePickerScript.cshtml を作る
     - 手順 40　Pages\Accounting\_DueDetail.cshtml を作る
@@ -80,274 +80,285 @@
     - 手順 61　Pages\Shared\_Layout.cshtml を作る
     - 手順 62　Pages\Shared\_PrintReport.cshtml を作る
     - 手順 63　Pages\Shared\_ReportButtons.cshtml を作る
-    - 手順 64　Pages\System\_ViewImports.cshtml を作る
-    - 手順 65　Pages\_ViewImports.cshtml を作る
-    - 手順 66　Pages\_ViewStart.cshtml を作る
-    - 手順 67　wwwroot\css\site.css を作る
-    - 手順 68　wwwroot\js\site.js を作る
+    - 手順 64　Pages\Spa\_ViewImports.cshtml を作る
+    - 手順 65　Pages\System\_ViewImports.cshtml を作る
+    - 手順 66　Pages\_ViewImports.cshtml を作る
+    - 手順 67　Pages\_ViewStart.cshtml を作る
+    - 手順 68　wwwroot\css\site.css を作る
+    - 手順 69　wwwroot\js\site.js を作る
 - **第 9 章　画面（Razor ページ）を作る**
-    - 手順 69　この章で作るファイル（120 件）
-    - 手順 70　Pages\Accounting\DueSchedule.cshtml を作る
-    - 手順 71　Pages\Accounting\DueSchedule.cshtml.cs を作る
-    - 手順 72　Pages\Accounting\JournalEdit.cshtml を作る
-    - 手順 73　Pages\Accounting\JournalEdit.cshtml.cs を作る
-    - 手順 74　Pages\Accounting\Journalize.cshtml を作る
-    - 手順 75　Pages\Accounting\Journalize.cshtml.cs を作る
-    - 手順 76　Pages\Accounting\JournalPreview.cshtml を作る
-    - 手順 77　Pages\Accounting\JournalPreview.cshtml.cs を作る
-    - 手順 78　Pages\Accounting\Journals.cshtml を作る
-    - 手順 79　Pages\Accounting\Journals.cshtml.cs を作る
-    - 手順 80　Pages\Accounting\NoteAction.cshtml を作る
-    - 手順 81　Pages\Accounting\NoteAction.cshtml.cs を作る
-    - 手順 82　Pages\Accounting\NoteEdit.cshtml を作る
-    - 手順 83　Pages\Accounting\NoteEdit.cshtml.cs を作る
-    - 手順 84　Pages\Accounting\Notes.cshtml を作る
-    - 手順 85　Pages\Accounting\Notes.cshtml.cs を作る
-    - 手順 86　Pages\Accounting\Payables.cshtml を作る
-    - 手順 87　Pages\Accounting\Payables.cshtml.cs を作る
-    - 手順 88　Pages\Accounting\Voucher.cshtml を作る
-    - 手順 89　Pages\Accounting\Voucher.cshtml.cs を作る
-    - 手順 90　Pages\Admin\Audit.cshtml を作る
-    - 手順 91　Pages\Admin\Audit.cshtml.cs を作る
-    - 手順 92　Pages\Admin\Master.cshtml を作る
-    - 手順 93　Pages\Admin\Master.cshtml.cs を作る
-    - 手順 94　Pages\Admin\MasterEdit.cshtml を作る
-    - 手順 95　Pages\Admin\MasterEdit.cshtml.cs を作る
-    - 手順 96　Pages\Approval\Index.cshtml を作る
-    - 手順 97　Pages\Approval\Index.cshtml.cs を作る
-    - 手順 98　Pages\Bi\BudgetEdit.cshtml を作る
-    - 手順 99　Pages\Bi\BudgetEdit.cshtml.cs を作る
-    - 手順 100　Pages\Bi\Budgets.cshtml を作る
-    - 手順 101　Pages\Bi\Budgets.cshtml.cs を作る
-    - 手順 102　Pages\Bi\Dashboard.cshtml を作る
-    - 手順 103　Pages\Bi\Dashboard.cshtml.cs を作る
-    - 手順 104　Pages\Bi\DashboardLayout.cshtml を作る
-    - 手順 105　Pages\Bi\DashboardLayout.cshtml.cs を作る
-    - 手順 106　Pages\Bi\Export.cshtml を作る
-    - 手順 107　Pages\Bi\Export.cshtml.cs を作る
-    - 手順 108　Pages\Bi\Management.cshtml を作る
-    - 手順 109　Pages\Bi\Management.cshtml.cs を作る
-    - 手順 110　Pages\Bi\Variance.cshtml を作る
-    - 手順 111　Pages\Bi\Variance.cshtml.cs を作る
-    - 手順 112　Pages\Board\Edit.cshtml を作る
-    - 手順 113　Pages\Board\Edit.cshtml.cs を作る
-    - 手順 114　Pages\Board\Index.cshtml を作る
-    - 手順 115　Pages\Board\Index.cshtml.cs を作る
-    - 手順 116　Pages\Board\Readers.cshtml を作る
-    - 手順 117　Pages\Board\Readers.cshtml.cs を作る
-    - 手順 118　Pages\ChangePassword.cshtml を作る
-    - 手順 119　Pages\ChangePassword.cshtml.cs を作る
-    - 手順 120　Pages\Closing\Index.cshtml を作る
-    - 手順 121　Pages\Closing\Index.cshtml.cs を作る
-    - 手順 122　Pages\Closing\TaxReturn.cshtml を作る
-    - 手順 123　Pages\Closing\TaxReturn.cshtml.cs を作る
-    - 手順 124　Pages\Construction\Acceptance.cshtml を作る
-    - 手順 125　Pages\Construction\Acceptance.cshtml.cs を作る
-    - 手順 126　Pages\Construction\Cost.cshtml を作る
-    - 手順 127　Pages\Construction\Cost.cshtml.cs を作る
-    - 手順 128　Pages\Construction\EngineerEdit.cshtml を作る
-    - 手順 129　Pages\Construction\EngineerEdit.cshtml.cs を作る
-    - 手順 130　Pages\Construction\EstimateEdit.cshtml を作る
-    - 手順 131　Pages\Construction\EstimateEdit.cshtml.cs を作る
-    - 手順 132　Pages\Construction\Estimates.cshtml を作る
-    - 手順 133　Pages\Construction\Estimates.cshtml.cs を作る
-    - 手順 134　Pages\Construction\Keishin.cshtml を作る
-    - 手順 135　Pages\Construction\Keishin.cshtml.cs を作る
-    - 手順 136　Pages\Construction\Labor.cshtml を作る
-    - 手順 137　Pages\Construction\Labor.cshtml.cs を作る
-    - 手順 138　Pages\Construction\Progress.cshtml を作る
-    - 手順 139　Pages\Construction\Progress.cshtml.cs を作る
-    - 手順 140　Pages\Construction\ProgressEdit.cshtml を作る
-    - 手順 141　Pages\Construction\ProgressEdit.cshtml.cs を作る
-    - 手順 142　Pages\Construction\ProjectBudget.cshtml を作る
-    - 手順 143　Pages\Construction\ProjectBudget.cshtml.cs を作る
-    - 手順 144　Pages\Construction\ProjectEdit.cshtml を作る
-    - 手順 145　Pages\Construction\ProjectEdit.cshtml.cs を作る
-    - 手順 146　Pages\Construction\Projects.cshtml を作る
-    - 手順 147　Pages\Construction\Projects.cshtml.cs を作る
-    - 手順 148　Pages\Dashboard.cshtml を作る
-    - 手順 149　Pages\Dashboard.cshtml.cs を作る
-    - 手順 150　Pages\Denied.cshtml を作る
-    - 手順 151　Pages\Denied.cshtml.cs を作る
-    - 手順 152　Pages\EntraLink.cshtml を作る
-    - 手順 153　Pages\EntraLink.cshtml.cs を作る
-    - 手順 154　Pages\Error.cshtml を作る
-    - 手順 155　Pages\Error.cshtml.cs を作る
-    - 手順 156　Pages\Evidence.cshtml を作る
-    - 手順 157　Pages\Evidence.cshtml.cs を作る
-    - 手順 158　Pages\Expense\Detail.cshtml を作る
-    - 手順 159　Pages\Expense\Detail.cshtml.cs を作る
-    - 手順 160　Pages\Expense\Edit.cshtml を作る
-    - 手順 161　Pages\Expense\Edit.cshtml.cs を作る
-    - 手順 162　Pages\Expense\Index.cshtml を作る
-    - 手順 163　Pages\Expense\Index.cshtml.cs を作る
-    - 手順 164　Pages\General\Detail.cshtml を作る
-    - 手順 165　Pages\General\Detail.cshtml.cs を作る
-    - 手順 166　Pages\General\Edit.cshtml を作る
-    - 手順 167　Pages\General\Edit.cshtml.cs を作る
-    - 手順 168　Pages\General\Index.cshtml を作る
-    - 手順 169　Pages\General\Index.cshtml.cs を作る
-    - 手順 170　Pages\General\New.cshtml を作る
-    - 手順 171　Pages\General\New.cshtml.cs を作る
-    - 手順 172　Pages\Group\Bi.cshtml を作る
-    - 手順 173　Pages\Group\Bi.cshtml.cs を作る
-    - 手順 174　Pages\Group\Companies.cshtml を作る
-    - 手順 175　Pages\Group\Companies.cshtml.cs を作る
-    - 手順 176　Pages\Group\CompanyEdit.cshtml を作る
-    - 手順 177　Pages\Group\CompanyEdit.cshtml.cs を作る
-    - 手順 178　Pages\Group\Consolidation.cshtml を作る
-    - 手順 179　Pages\Group\Consolidation.cshtml.cs を作る
-    - 手順 180　Pages\Group\Elimination.cshtml を作る
-    - 手順 181　Pages\Group\Elimination.cshtml.cs を作る
-    - 手順 182　Pages\Group\Tax.cshtml を作る
-    - 手順 183　Pages\Group\Tax.cshtml.cs を作る
-    - 手順 184　Pages\Group\Worksheet.cshtml を作る
-    - 手順 185　Pages\Group\Worksheet.cshtml.cs を作る
-    - 手順 186　Pages\Hr\AssignmentEdit.cshtml を作る
-    - 手順 187　Pages\Hr\AssignmentEdit.cshtml.cs を作る
-    - 手順 188　Pages\Hr\Assignments.cshtml を作る
-    - 手順 189　Pages\Hr\Assignments.cshtml.cs を作る
-    - 手順 190　Pages\Hr\EmployeeEdit.cshtml を作る
-    - 手順 191　Pages\Hr\EmployeeEdit.cshtml.cs を作る
-    - 手順 192　Pages\Hr\EmployeeHistory.cshtml を作る
-    - 手順 193　Pages\Hr\EmployeeHistory.cshtml.cs を作る
-    - 手順 194　Pages\Hr\Employees.cshtml を作る
-    - 手順 195　Pages\Hr\Employees.cshtml.cs を作る
-    - 手順 196　Pages\Hr\Payroll.cshtml を作る
-    - 手順 197　Pages\Hr\Payroll.cshtml.cs を作る
-    - 手順 198　Pages\Hr\PayrollInput.cshtml を作る
-    - 手順 199　Pages\Hr\PayrollInput.cshtml.cs を作る
-    - 手順 200　Pages\Hr\PaySlip.cshtml を作る
-    - 手順 201　Pages\Hr\PaySlip.cshtml.cs を作る
-    - 手順 202　Pages\Hr\Withholding.cshtml を作る
-    - 手順 203　Pages\Hr\Withholding.cshtml.cs を作る
-    - 手順 204　Pages\Hr\WithholdingSlip.cshtml を作る
-    - 手順 205　Pages\Hr\WithholdingSlip.cshtml.cs を作る
-    - 手順 206　Pages\Login.cshtml を作る
-    - 手順 207　Pages\Login.cshtml.cs を作る
-    - 手順 208　Pages\Logout.cshtml を作る
-    - 手順 209　Pages\Logout.cshtml.cs を作る
-    - 手順 210　Pages\Manufacturing\Inventory.cshtml を作る
-    - 手順 211　Pages\Manufacturing\Inventory.cshtml.cs を作る
-    - 手順 212　Pages\Manufacturing\Load.cshtml を作る
-    - 手順 213　Pages\Manufacturing\Load.cshtml.cs を作る
-    - 手順 214　Pages\Manufacturing\LotEdit.cshtml を作る
-    - 手順 215　Pages\Manufacturing\LotEdit.cshtml.cs を作る
-    - 手順 216　Pages\Manufacturing\Lots.cshtml を作る
-    - 手順 217　Pages\Manufacturing\Lots.cshtml.cs を作る
-    - 手順 218　Pages\Manufacturing\Mrp.cshtml を作る
-    - 手順 219　Pages\Manufacturing\Mrp.cshtml.cs を作る
-    - 手順 220　Pages\Manufacturing\Plan.cshtml を作る
-    - 手順 221　Pages\Manufacturing\Plan.cshtml.cs を作る
-    - 手順 222　Pages\Manufacturing\PlanEdit.cshtml を作る
-    - 手順 223　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
-    - 手順 224　Pages\Manufacturing\ProcessEdit.cshtml を作る
-    - 手順 225　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
-    - 手順 226　Pages\Manufacturing\Processes.cshtml を作る
-    - 手順 227　Pages\Manufacturing\Processes.cshtml.cs を作る
-    - 手順 228　Pages\Manufacturing\Subcontract.cshtml を作る
-    - 手順 229　Pages\Manufacturing\Subcontract.cshtml.cs を作る
-    - 手順 230　Pages\Manufacturing\SubcontractEdit.cshtml を作る
-    - 手順 231　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
-    - 手順 232　Pages\Manufacturing\SubcontractReceive.cshtml を作る
-    - 手順 233　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
-    - 手順 234　Pages\Procurement\Edi.cshtml を作る
-    - 手順 235　Pages\Procurement\Edi.cshtml.cs を作る
-    - 手順 236　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
-    - 手順 237　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
-    - 手順 238　Pages\Procurement\EdiJob.cshtml を作る
-    - 手順 239　Pages\Procurement\EdiJob.cshtml.cs を作る
-    - 手順 240　Pages\Procurement\OrderEdit.cshtml を作る
-    - 手順 241　Pages\Procurement\OrderEdit.cshtml.cs を作る
-    - 手順 242　Pages\Procurement\Orders.cshtml を作る
-    - 手順 243　Pages\Procurement\Orders.cshtml.cs を作る
-    - 手順 244　Pages\Procurement\QuotationEdit.cshtml を作る
-    - 手順 245　Pages\Procurement\QuotationEdit.cshtml.cs を作る
-    - 手順 246　Pages\Procurement\Quotations.cshtml を作る
-    - 手順 247　Pages\Procurement\Quotations.cshtml.cs を作る
-    - 手順 248　Pages\Procurement\Receive.cshtml を作る
-    - 手順 249　Pages\Procurement\Receive.cshtml.cs を作る
-    - 手順 250　Pages\Reports\DetailDrill.cshtml を作る
-    - 手順 251　Pages\Reports\DetailDrill.cshtml.cs を作る
-    - 手順 252　Pages\Reports\DetailSearch.cshtml を作る
-    - 手順 253　Pages\Reports\DetailSearch.cshtml.cs を作る
-    - 手順 254　Pages\Reports\ExpenseSummary.cshtml を作る
-    - 手順 255　Pages\Reports\ExpenseSummary.cshtml.cs を作る
-    - 手順 256　Pages\Reports\Layout.cshtml を作る
-    - 手順 257　Pages\Reports\Layout.cshtml.cs を作る
-    - 手順 258　Pages\Reports\LayoutEdit.cshtml を作る
-    - 手順 259　Pages\Reports\LayoutEdit.cshtml.cs を作る
-    - 手順 260　Pages\Reports\Ledger.cshtml を作る
-    - 手順 261　Pages\Reports\Ledger.cshtml.cs を作る
-    - 手順 262　Pages\Reports\Statement.cshtml を作る
-    - 手順 263　Pages\Reports\Statement.cshtml.cs を作る
-    - 手順 264　Pages\Reports\TrialBalance.cshtml を作る
-    - 手順 265　Pages\Reports\TrialBalance.cshtml.cs を作る
-    - 手順 266　Pages\Sales\EbAccountEdit.cshtml を作る
-    - 手順 267　Pages\Sales\EbAccountEdit.cshtml.cs を作る
-    - 手順 268　Pages\Sales\EbCandidate.cshtml を作る
-    - 手順 269　Pages\Sales\EbCandidate.cshtml.cs を作る
-    - 手順 270　Pages\Sales\EbFormat.cshtml を作る
-    - 手順 271　Pages\Sales\EbFormat.cshtml.cs を作る
-    - 手順 272　Pages\Sales\EbFormatEdit.cshtml を作る
-    - 手順 273　Pages\Sales\EbFormatEdit.cshtml.cs を作る
-    - 手順 274　Pages\Sales\EbImport.cshtml を作る
-    - 手順 275　Pages\Sales\EbImport.cshtml.cs を作る
-    - 手順 276　Pages\Sales\InvoiceEdit.cshtml を作る
-    - 手順 277　Pages\Sales\InvoiceEdit.cshtml.cs を作る
-    - 手順 278　Pages\Sales\InvoiceIssue.cshtml を作る
-    - 手順 279　Pages\Sales\InvoiceIssue.cshtml.cs を作る
-    - 手順 280　Pages\Sales\Invoices.cshtml を作る
-    - 手順 281　Pages\Sales\Invoices.cshtml.cs を作る
-    - 手順 282　Pages\Sales\ProductEdit.cshtml を作る
-    - 手順 283　Pages\Sales\ProductEdit.cshtml.cs を作る
-    - 手順 284　Pages\Sales\Products.cshtml を作る
-    - 手順 285　Pages\Sales\Products.cshtml.cs を作る
-    - 手順 286　Pages\Sales\Profit.cshtml を作る
-    - 手順 287　Pages\Sales\Profit.cshtml.cs を作る
-    - 手順 288　Pages\Sales\QuotationEdit.cshtml を作る
-    - 手順 289　Pages\Sales\QuotationEdit.cshtml.cs を作る
-    - 手順 290　Pages\Sales\Quotations.cshtml を作る
-    - 手順 291　Pages\Sales\Quotations.cshtml.cs を作る
-    - 手順 292　Pages\Sales\ReceiptEdit.cshtml を作る
-    - 手順 293　Pages\Sales\ReceiptEdit.cshtml.cs を作る
-    - 手順 294　Pages\Sales\Receipts.cshtml を作る
-    - 手順 295　Pages\Sales\Receipts.cshtml.cs を作る
-    - 手順 296　Pages\System\Cluster.cshtml を作る
-    - 手順 297　Pages\System\Cluster.cshtml.cs を作る
-    - 手順 298　Pages\System\DbLoad.cshtml を作る
-    - 手順 299　Pages\System\DbLoad.cshtml.cs を作る
-    - 手順 300　Pages\System\DbUsage.cshtml を作る
-    - 手順 301　Pages\System\DbUsage.cshtml.cs を作る
-    - 手順 302　Pages\Tasks\Assign.cshtml を作る
-    - 手順 303　Pages\Tasks\Assign.cshtml.cs を作る
-    - 手順 304　Pages\Tasks\Edit.cshtml を作る
-    - 手順 305　Pages\Tasks\Edit.cshtml.cs を作る
-    - 手順 306　Pages\Tasks\Index.cshtml を作る
-    - 手順 307　Pages\Tasks\Index.cshtml.cs を作る
-    - 手順 308　Pages\Tasks\Progress.cshtml を作る
-    - 手順 309　Pages\Tasks\Progress.cshtml.cs を作る
+    - 手順 70　この章で作るファイル（125 件）
+    - 手順 71　Pages\Accounting\DueSchedule.cshtml を作る
+    - 手順 72　Pages\Accounting\DueSchedule.cshtml.cs を作る
+    - 手順 73　Pages\Accounting\JournalEdit.cshtml を作る
+    - 手順 74　Pages\Accounting\JournalEdit.cshtml.cs を作る
+    - 手順 75　Pages\Accounting\Journalize.cshtml を作る
+    - 手順 76　Pages\Accounting\Journalize.cshtml.cs を作る
+    - 手順 77　Pages\Accounting\JournalPreview.cshtml を作る
+    - 手順 78　Pages\Accounting\JournalPreview.cshtml.cs を作る
+    - 手順 79　Pages\Accounting\Journals.cshtml を作る
+    - 手順 80　Pages\Accounting\Journals.cshtml.cs を作る
+    - 手順 81　Pages\Accounting\NoteAction.cshtml を作る
+    - 手順 82　Pages\Accounting\NoteAction.cshtml.cs を作る
+    - 手順 83　Pages\Accounting\NoteEdit.cshtml を作る
+    - 手順 84　Pages\Accounting\NoteEdit.cshtml.cs を作る
+    - 手順 85　Pages\Accounting\Notes.cshtml を作る
+    - 手順 86　Pages\Accounting\Notes.cshtml.cs を作る
+    - 手順 87　Pages\Accounting\Opening.cshtml を作る
+    - 手順 88　Pages\Accounting\Opening.cshtml.cs を作る
+    - 手順 89　Pages\Accounting\Payables.cshtml を作る
+    - 手順 90　Pages\Accounting\Payables.cshtml.cs を作る
+    - 手順 91　Pages\Accounting\Voucher.cshtml を作る
+    - 手順 92　Pages\Accounting\Voucher.cshtml.cs を作る
+    - 手順 93　Pages\Admin\Audit.cshtml を作る
+    - 手順 94　Pages\Admin\Audit.cshtml.cs を作る
+    - 手順 95　Pages\Admin\Master.cshtml を作る
+    - 手順 96　Pages\Admin\Master.cshtml.cs を作る
+    - 手順 97　Pages\Admin\MasterEdit.cshtml を作る
+    - 手順 98　Pages\Admin\MasterEdit.cshtml.cs を作る
+    - 手順 99　Pages\Approval\Index.cshtml を作る
+    - 手順 100　Pages\Approval\Index.cshtml.cs を作る
+    - 手順 101　Pages\Bi\BudgetEdit.cshtml を作る
+    - 手順 102　Pages\Bi\BudgetEdit.cshtml.cs を作る
+    - 手順 103　Pages\Bi\Budgets.cshtml を作る
+    - 手順 104　Pages\Bi\Budgets.cshtml.cs を作る
+    - 手順 105　Pages\Bi\Dashboard.cshtml を作る
+    - 手順 106　Pages\Bi\Dashboard.cshtml.cs を作る
+    - 手順 107　Pages\Bi\DashboardLayout.cshtml を作る
+    - 手順 108　Pages\Bi\DashboardLayout.cshtml.cs を作る
+    - 手順 109　Pages\Bi\Export.cshtml を作る
+    - 手順 110　Pages\Bi\Export.cshtml.cs を作る
+    - 手順 111　Pages\Bi\Management.cshtml を作る
+    - 手順 112　Pages\Bi\Management.cshtml.cs を作る
+    - 手順 113　Pages\Bi\Variance.cshtml を作る
+    - 手順 114　Pages\Bi\Variance.cshtml.cs を作る
+    - 手順 115　Pages\Board\Edit.cshtml を作る
+    - 手順 116　Pages\Board\Edit.cshtml.cs を作る
+    - 手順 117　Pages\Board\Index.cshtml を作る
+    - 手順 118　Pages\Board\Index.cshtml.cs を作る
+    - 手順 119　Pages\Board\Readers.cshtml を作る
+    - 手順 120　Pages\Board\Readers.cshtml.cs を作る
+    - 手順 121　Pages\ChangePassword.cshtml を作る
+    - 手順 122　Pages\ChangePassword.cshtml.cs を作る
+    - 手順 123　Pages\Closing\Index.cshtml を作る
+    - 手順 124　Pages\Closing\Index.cshtml.cs を作る
+    - 手順 125　Pages\Closing\TaxReturn.cshtml を作る
+    - 手順 126　Pages\Closing\TaxReturn.cshtml.cs を作る
+    - 手順 127　Pages\Construction\Acceptance.cshtml を作る
+    - 手順 128　Pages\Construction\Acceptance.cshtml.cs を作る
+    - 手順 129　Pages\Construction\Cost.cshtml を作る
+    - 手順 130　Pages\Construction\Cost.cshtml.cs を作る
+    - 手順 131　Pages\Construction\EngineerEdit.cshtml を作る
+    - 手順 132　Pages\Construction\EngineerEdit.cshtml.cs を作る
+    - 手順 133　Pages\Construction\EstimateEdit.cshtml を作る
+    - 手順 134　Pages\Construction\EstimateEdit.cshtml.cs を作る
+    - 手順 135　Pages\Construction\Estimates.cshtml を作る
+    - 手順 136　Pages\Construction\Estimates.cshtml.cs を作る
+    - 手順 137　Pages\Construction\Keishin.cshtml を作る
+    - 手順 138　Pages\Construction\Keishin.cshtml.cs を作る
+    - 手順 139　Pages\Construction\Labor.cshtml を作る
+    - 手順 140　Pages\Construction\Labor.cshtml.cs を作る
+    - 手順 141　Pages\Construction\Progress.cshtml を作る
+    - 手順 142　Pages\Construction\Progress.cshtml.cs を作る
+    - 手順 143　Pages\Construction\ProgressEdit.cshtml を作る
+    - 手順 144　Pages\Construction\ProgressEdit.cshtml.cs を作る
+    - 手順 145　Pages\Construction\ProjectBudget.cshtml を作る
+    - 手順 146　Pages\Construction\ProjectBudget.cshtml.cs を作る
+    - 手順 147　Pages\Construction\ProjectEdit.cshtml を作る
+    - 手順 148　Pages\Construction\ProjectEdit.cshtml.cs を作る
+    - 手順 149　Pages\Construction\Projects.cshtml を作る
+    - 手順 150　Pages\Construction\Projects.cshtml.cs を作る
+    - 手順 151　Pages\Dashboard.cshtml を作る
+    - 手順 152　Pages\Dashboard.cshtml.cs を作る
+    - 手順 153　Pages\Denied.cshtml を作る
+    - 手順 154　Pages\Denied.cshtml.cs を作る
+    - 手順 155　Pages\EntraLink.cshtml を作る
+    - 手順 156　Pages\EntraLink.cshtml.cs を作る
+    - 手順 157　Pages\Error.cshtml を作る
+    - 手順 158　Pages\Error.cshtml.cs を作る
+    - 手順 159　Pages\Evidence.cshtml を作る
+    - 手順 160　Pages\Evidence.cshtml.cs を作る
+    - 手順 161　Pages\Expense\Detail.cshtml を作る
+    - 手順 162　Pages\Expense\Detail.cshtml.cs を作る
+    - 手順 163　Pages\Expense\Edit.cshtml を作る
+    - 手順 164　Pages\Expense\Edit.cshtml.cs を作る
+    - 手順 165　Pages\Expense\Index.cshtml を作る
+    - 手順 166　Pages\Expense\Index.cshtml.cs を作る
+    - 手順 167　Pages\General\Detail.cshtml を作る
+    - 手順 168　Pages\General\Detail.cshtml.cs を作る
+    - 手順 169　Pages\General\Edit.cshtml を作る
+    - 手順 170　Pages\General\Edit.cshtml.cs を作る
+    - 手順 171　Pages\General\Index.cshtml を作る
+    - 手順 172　Pages\General\Index.cshtml.cs を作る
+    - 手順 173　Pages\General\New.cshtml を作る
+    - 手順 174　Pages\General\New.cshtml.cs を作る
+    - 手順 175　Pages\Group\Bi.cshtml を作る
+    - 手順 176　Pages\Group\Bi.cshtml.cs を作る
+    - 手順 177　Pages\Group\Companies.cshtml を作る
+    - 手順 178　Pages\Group\Companies.cshtml.cs を作る
+    - 手順 179　Pages\Group\CompanyEdit.cshtml を作る
+    - 手順 180　Pages\Group\CompanyEdit.cshtml.cs を作る
+    - 手順 181　Pages\Group\Consolidation.cshtml を作る
+    - 手順 182　Pages\Group\Consolidation.cshtml.cs を作る
+    - 手順 183　Pages\Group\Elimination.cshtml を作る
+    - 手順 184　Pages\Group\Elimination.cshtml.cs を作る
+    - 手順 185　Pages\Group\Tax.cshtml を作る
+    - 手順 186　Pages\Group\Tax.cshtml.cs を作る
+    - 手順 187　Pages\Group\Worksheet.cshtml を作る
+    - 手順 188　Pages\Group\Worksheet.cshtml.cs を作る
+    - 手順 189　Pages\Hr\AssignmentEdit.cshtml を作る
+    - 手順 190　Pages\Hr\AssignmentEdit.cshtml.cs を作る
+    - 手順 191　Pages\Hr\Assignments.cshtml を作る
+    - 手順 192　Pages\Hr\Assignments.cshtml.cs を作る
+    - 手順 193　Pages\Hr\EmployeeEdit.cshtml を作る
+    - 手順 194　Pages\Hr\EmployeeEdit.cshtml.cs を作る
+    - 手順 195　Pages\Hr\EmployeeHistory.cshtml を作る
+    - 手順 196　Pages\Hr\EmployeeHistory.cshtml.cs を作る
+    - 手順 197　Pages\Hr\Employees.cshtml を作る
+    - 手順 198　Pages\Hr\Employees.cshtml.cs を作る
+    - 手順 199　Pages\Hr\Payroll.cshtml を作る
+    - 手順 200　Pages\Hr\Payroll.cshtml.cs を作る
+    - 手順 201　Pages\Hr\PayrollInput.cshtml を作る
+    - 手順 202　Pages\Hr\PayrollInput.cshtml.cs を作る
+    - 手順 203　Pages\Hr\PaySlip.cshtml を作る
+    - 手順 204　Pages\Hr\PaySlip.cshtml.cs を作る
+    - 手順 205　Pages\Hr\Withholding.cshtml を作る
+    - 手順 206　Pages\Hr\Withholding.cshtml.cs を作る
+    - 手順 207　Pages\Hr\WithholdingSlip.cshtml を作る
+    - 手順 208　Pages\Hr\WithholdingSlip.cshtml.cs を作る
+    - 手順 209　Pages\Login.cshtml を作る
+    - 手順 210　Pages\Login.cshtml.cs を作る
+    - 手順 211　Pages\Logout.cshtml を作る
+    - 手順 212　Pages\Logout.cshtml.cs を作る
+    - 手順 213　Pages\Manufacturing\Inventory.cshtml を作る
+    - 手順 214　Pages\Manufacturing\Inventory.cshtml.cs を作る
+    - 手順 215　Pages\Manufacturing\Load.cshtml を作る
+    - 手順 216　Pages\Manufacturing\Load.cshtml.cs を作る
+    - 手順 217　Pages\Manufacturing\LotEdit.cshtml を作る
+    - 手順 218　Pages\Manufacturing\LotEdit.cshtml.cs を作る
+    - 手順 219　Pages\Manufacturing\Lots.cshtml を作る
+    - 手順 220　Pages\Manufacturing\Lots.cshtml.cs を作る
+    - 手順 221　Pages\Manufacturing\Mrp.cshtml を作る
+    - 手順 222　Pages\Manufacturing\Mrp.cshtml.cs を作る
+    - 手順 223　Pages\Manufacturing\Plan.cshtml を作る
+    - 手順 224　Pages\Manufacturing\Plan.cshtml.cs を作る
+    - 手順 225　Pages\Manufacturing\PlanEdit.cshtml を作る
+    - 手順 226　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
+    - 手順 227　Pages\Manufacturing\ProcessEdit.cshtml を作る
+    - 手順 228　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
+    - 手順 229　Pages\Manufacturing\Processes.cshtml を作る
+    - 手順 230　Pages\Manufacturing\Processes.cshtml.cs を作る
+    - 手順 231　Pages\Manufacturing\Subcontract.cshtml を作る
+    - 手順 232　Pages\Manufacturing\Subcontract.cshtml.cs を作る
+    - 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml を作る
+    - 手順 234　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
+    - 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml を作る
+    - 手順 236　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
+    - 手順 237　Pages\Procurement\Edi.cshtml を作る
+    - 手順 238　Pages\Procurement\Edi.cshtml.cs を作る
+    - 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
+    - 手順 240　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
+    - 手順 241　Pages\Procurement\EdiJob.cshtml を作る
+    - 手順 242　Pages\Procurement\EdiJob.cshtml.cs を作る
+    - 手順 243　Pages\Procurement\OrderEdit.cshtml を作る
+    - 手順 244　Pages\Procurement\OrderEdit.cshtml.cs を作る
+    - 手順 245　Pages\Procurement\Orders.cshtml を作る
+    - 手順 246　Pages\Procurement\Orders.cshtml.cs を作る
+    - 手順 247　Pages\Procurement\QuotationEdit.cshtml を作る
+    - 手順 248　Pages\Procurement\QuotationEdit.cshtml.cs を作る
+    - 手順 249　Pages\Procurement\Quotations.cshtml を作る
+    - 手順 250　Pages\Procurement\Quotations.cshtml.cs を作る
+    - 手順 251　Pages\Procurement\Receive.cshtml を作る
+    - 手順 252　Pages\Procurement\Receive.cshtml.cs を作る
+    - 手順 253　Pages\Reports\DetailDrill.cshtml を作る
+    - 手順 254　Pages\Reports\DetailDrill.cshtml.cs を作る
+    - 手順 255　Pages\Reports\DetailSearch.cshtml を作る
+    - 手順 256　Pages\Reports\DetailSearch.cshtml.cs を作る
+    - 手順 257　Pages\Reports\ExpenseSummary.cshtml を作る
+    - 手順 258　Pages\Reports\ExpenseSummary.cshtml.cs を作る
+    - 手順 259　Pages\Reports\Layout.cshtml を作る
+    - 手順 260　Pages\Reports\Layout.cshtml.cs を作る
+    - 手順 261　Pages\Reports\LayoutEdit.cshtml を作る
+    - 手順 262　Pages\Reports\LayoutEdit.cshtml.cs を作る
+    - 手順 263　Pages\Reports\Ledger.cshtml を作る
+    - 手順 264　Pages\Reports\Ledger.cshtml.cs を作る
+    - 手順 265　Pages\Reports\Statement.cshtml を作る
+    - 手順 266　Pages\Reports\Statement.cshtml.cs を作る
+    - 手順 267　Pages\Reports\TrialBalance.cshtml を作る
+    - 手順 268　Pages\Reports\TrialBalance.cshtml.cs を作る
+    - 手順 269　Pages\Sales\EbAccountEdit.cshtml を作る
+    - 手順 270　Pages\Sales\EbAccountEdit.cshtml.cs を作る
+    - 手順 271　Pages\Sales\EbCandidate.cshtml を作る
+    - 手順 272　Pages\Sales\EbCandidate.cshtml.cs を作る
+    - 手順 273　Pages\Sales\EbFormat.cshtml を作る
+    - 手順 274　Pages\Sales\EbFormat.cshtml.cs を作る
+    - 手順 275　Pages\Sales\EbFormatEdit.cshtml を作る
+    - 手順 276　Pages\Sales\EbFormatEdit.cshtml.cs を作る
+    - 手順 277　Pages\Sales\EbImport.cshtml を作る
+    - 手順 278　Pages\Sales\EbImport.cshtml.cs を作る
+    - 手順 279　Pages\Sales\InvoiceEdit.cshtml を作る
+    - 手順 280　Pages\Sales\InvoiceEdit.cshtml.cs を作る
+    - 手順 281　Pages\Sales\InvoiceIssue.cshtml を作る
+    - 手順 282　Pages\Sales\InvoiceIssue.cshtml.cs を作る
+    - 手順 283　Pages\Sales\Invoices.cshtml を作る
+    - 手順 284　Pages\Sales\Invoices.cshtml.cs を作る
+    - 手順 285　Pages\Sales\ProductEdit.cshtml を作る
+    - 手順 286　Pages\Sales\ProductEdit.cshtml.cs を作る
+    - 手順 287　Pages\Sales\Products.cshtml を作る
+    - 手順 288　Pages\Sales\Products.cshtml.cs を作る
+    - 手順 289　Pages\Sales\Profit.cshtml を作る
+    - 手順 290　Pages\Sales\Profit.cshtml.cs を作る
+    - 手順 291　Pages\Sales\QuotationEdit.cshtml を作る
+    - 手順 292　Pages\Sales\QuotationEdit.cshtml.cs を作る
+    - 手順 293　Pages\Sales\Quotations.cshtml を作る
+    - 手順 294　Pages\Sales\Quotations.cshtml.cs を作る
+    - 手順 295　Pages\Sales\ReceiptEdit.cshtml を作る
+    - 手順 296　Pages\Sales\ReceiptEdit.cshtml.cs を作る
+    - 手順 297　Pages\Sales\Receipts.cshtml を作る
+    - 手順 298　Pages\Sales\Receipts.cshtml.cs を作る
+    - 手順 299　Pages\Spa\SalesPlan.cshtml を作る
+    - 手順 300　Pages\Spa\SalesPlan.cshtml.cs を作る
+    - 手順 301　Pages\Spa\SellThrough.cshtml を作る
+    - 手順 302　Pages\Spa\SellThrough.cshtml.cs を作る
+    - 手順 303　Pages\Spa\Stores.cshtml を作る
+    - 手順 304　Pages\Spa\Stores.cshtml.cs を作る
+    - 手順 305　Pages\System\Cluster.cshtml を作る
+    - 手順 306　Pages\System\Cluster.cshtml.cs を作る
+    - 手順 307　Pages\System\DbLoad.cshtml を作る
+    - 手順 308　Pages\System\DbLoad.cshtml.cs を作る
+    - 手順 309　Pages\System\DbUsage.cshtml を作る
+    - 手順 310　Pages\System\DbUsage.cshtml.cs を作る
+    - 手順 311　Pages\System\DemoData.cshtml を作る
+    - 手順 312　Pages\System\DemoData.cshtml.cs を作る
+    - 手順 313　Pages\Tasks\Assign.cshtml を作る
+    - 手順 314　Pages\Tasks\Assign.cshtml.cs を作る
+    - 手順 315　Pages\Tasks\Edit.cshtml を作る
+    - 手順 316　Pages\Tasks\Edit.cshtml.cs を作る
+    - 手順 317　Pages\Tasks\Index.cshtml を作る
+    - 手順 318　Pages\Tasks\Index.cshtml.cs を作る
+    - 手順 319　Pages\Tasks\Progress.cshtml を作る
+    - 手順 320　Pages\Tasks\Progress.cshtml.cs を作る
 - **第 10 章　起動処理（Program.cs）を作る**
-    - 手順 310　この章で作るファイル（1 件）
-    - 手順 311　Program.cs を作る
+    - 手順 321　この章で作るファイル（1 件）
+    - 手順 322　Program.cs を作る
 - **第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）**
-    - 手順 312　何が自動で作られるのかを知る 〔自動生成〕
-    - 手順 313　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
+    - 手順 323　何が自動で作られるのかを知る 〔自動生成〕
+    - 手順 324　読み込んだソースに含まれていた自動生成ファイル（1 件） 〔自動生成〕
 - **第 12 章　ビルドする**
-    - 手順 314　ソリューション全体をビルドする
-    - 手順 315　ビルドエラーが出たときの読み方
+    - 手順 325　ソリューション全体をビルドする
+    - 手順 326　ビルドエラーが出たときの読み方
 - **第 13 章　実行してブラウザーで確かめる**
-    - 手順 316　実行する（F5）
-    - 手順 317　画面ごとの動作確認（120 ページ）
-    - 手順 318　うまく動かないときの調べ方
+    - 手順 327　実行する（F5）
+    - 手順 328　画面ごとの動作確認（125 ページ）
+    - 手順 329　うまく動かないときの調べ方
 - **第 14 章　用語集**
-    - 手順 319　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
-    - 手順 320　VS操作（4 語）
-    - 手順 321　言語文法（25 語）
-    - 手順 322　.NET（6 語）
-    - 手順 323　SQL（1 語）
-    - 手順 324　設計（2 語）
-    - 手順 325　ASP.NET（13 語）
+    - 手順 330　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
+    - 手順 331　VS操作（4 語）
+    - 手順 332　言語文法（25 語）
+    - 手順 333　.NET（6 語）
+    - 手順 334　SQL（1 語）
+    - 手順 335　設計（2 語）
+    - 手順 336　ASP.NET（13 語）
 
 ---
 
@@ -362,13 +373,13 @@
 
 ■ 規模
 ・プロジェクト: 1 個
-・自分で書くファイル: 296 個（40,372 行）
+・自分で書くファイル: 311 個（42,948 行）
 ・自動生成されるファイル: 2 個（手で作らない）
-・宣言する型（クラスなど）: 197 個
+・宣言する型（クラスなど）: 202 個
 
 ■ プロジェクトの構成
 ● ExpenseAccounting.Web　（ASP.NET Core Web アプリ (Razor Pages) / net10.0-windows）
-　ファイル 298 個 / NuGet 1 件 / 参照 1 件
+　ファイル 313 個 / NuGet 1 件 / 参照 1 件
 
 ■ 作る順番の考え方
 下の層（他から使われるもの）から上の層（使う側）へ向かって作ります。
@@ -376,18 +387,18 @@
 
 　 1. 設定ファイル　（2 ファイル）
 　 2. データの形（モデル）　（2 ファイル）
-　 3. その他　（3 ファイル）
-　 4. 画面の部品・土台　（45 ファイル）
-　 5. 画面（フォーム）　（240 ファイル）
+　 3. その他　（2 ファイル）
+　 4. 画面の部品・土台　（47 ファイル）
+　 5. 画面（フォーム）　（250 ファイル）
 　 6. 起動処理　（1 ファイル）
-　 7. ドキュメント　（3 ファイル）
+　 7. ドキュメント　（7 ファイル）
 
 
 ### 手順 2　作業の流れ（章の一覧）
 
 **ねらい**　どの順番で進めるかを確認する。上から順に進めれば、作った時点で必ず動く状態になる。
 
-全部で 14 章 / 325 手順です。
+全部で 14 章 / 336 手順です。
 
 第 1 章　この手順書で作るもの　（手順 1 〜 3 / 3 手順）
 第 2 章　開発環境を用意する　（手順 4 〜 6 / 3 手順）
@@ -395,14 +406,14 @@
 第 4 章　フォルダーを作る　（手順 12 〜 12 / 1 手順）
 第 5 章　設定ファイルを作る　（手順 13 〜 15 / 3 手順）
 第 6 章　データの形（モデル）を作る　（手順 16 〜 18 / 3 手順）
-第 7 章　そのほかのファイルを作る　（手順 19 〜 22 / 4 手順）
-第 8 章　画面の土台（レイアウト・静的ファイル）を作る　（手順 23 〜 68 / 46 手順）
-第 9 章　画面（Razor ページ）を作る　（手順 69 〜 309 / 241 手順）
-第 10 章　起動処理（Program.cs）を作る　（手順 310 〜 311 / 2 手順）
-第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 312 〜 313 / 2 手順）
-第 12 章　ビルドする　（手順 314 〜 315 / 2 手順）
-第 13 章　実行してブラウザーで確かめる　（手順 316 〜 318 / 3 手順）
-第 14 章　用語集　（手順 319 〜 325 / 7 手順）
+第 7 章　そのほかのファイルを作る　（手順 19 〜 21 / 3 手順）
+第 8 章　画面の土台（レイアウト・静的ファイル）を作る　（手順 22 〜 69 / 48 手順）
+第 9 章　画面（Razor ページ）を作る　（手順 70 〜 320 / 251 手順）
+第 10 章　起動処理（Program.cs）を作る　（手順 321 〜 322 / 2 手順）
+第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）　（手順 323 〜 324 / 2 手順）
+第 12 章　ビルドする　（手順 325 〜 326 / 2 手順）
+第 13 章　実行してブラウザーで確かめる　（手順 327 〜 329 / 3 手順）
+第 14 章　用語集　（手順 330 〜 336 / 7 手順）
 
 ※ 章はこの順に進める前提で書いています。飛ばすと、参照先が無くてビルドできない状態になります。
 
@@ -542,12 +553,12 @@ Visual Studio のインストーラーで次のワークロードを入れると
 
 ### 手順 8　プロジェクト ExpenseAccounting.Web を作る（ASP.NET Core Web アプリ (Razor Pages)）
 
-**ねらい**　画面から呼び出される処理をまとめたライブラリ（プロジェクト設定・設定ファイル・データの形（モデル）・その他）。単体では動かず、ほかのプロジェクトから参照して使う。
+**ねらい**　画面から呼び出される処理をまとめたライブラリ（設定ファイル・プロジェクト設定・画面の部品・土台・その他）。単体では動かず、ほかのプロジェクトから参照して使う。
 
 **対象ファイル**　`ExpenseAccounting.Web.csproj`
 
 ■ このプロジェクトの役割
-画面から呼び出される処理をまとめたライブラリ（プロジェクト設定・設定ファイル・データの形（モデル）・その他）。単体では動かず、ほかのプロジェクトから参照して使う。
+画面から呼び出される処理をまとめたライブラリ（設定ファイル・プロジェクト設定・画面の部品・土台・その他）。単体では動かず、ほかのプロジェクトから参照して使う。
 
 ■ 選ぶテンプレート
 ASP.NET Core Web アプリ (Razor Pages)　（C#）
@@ -728,7 +739,7 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
 
 ## 第 4 章　フォルダーを作る
 
-### 手順 12　ExpenseAccounting.Web の中にフォルダーを作る（25 件）
+### 手順 12　ExpenseAccounting.Web の中にフォルダーを作る（26 件）
 
 **ねらい**　ファイルを置く場所を先に用意する。フォルダーは名前空間と対応させるのが定石。
 
@@ -736,27 +747,28 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
 
 ・Infrastructure　… 画面の部品・土台（14 ファイル）
 ・keys　… その他（1 ファイル）
-・Pages　… 画面の部品・土台／画面（フォーム）（18 ファイル）
-・Pages\Accounting　… その他／画面の部品・土台／画面（フォーム）（24 ファイル）
+・Pages　… 画面（フォーム）／画面の部品・土台（18 ファイル）
+・Pages\Accounting　… 画面の部品・土台／画面（フォーム）（26 ファイル）
 ・Pages\Admin　… 画面（フォーム）（6 ファイル）
-・Pages\Approval　… 画面の部品・土台／画面（フォーム）（3 ファイル）
-・Pages\Bi　… 画面の部品・土台／画面（フォーム）（15 ファイル）
-・Pages\Board　… 画面の部品・土台／画面（フォーム）（7 ファイル）
+・Pages\Approval　… 画面（フォーム）／画面の部品・土台（3 ファイル）
+・Pages\Bi　… 画面（フォーム）／画面の部品・土台（15 ファイル）
+・Pages\Board　… 画面（フォーム）／画面の部品・土台（7 ファイル）
 ・Pages\Closing　… 画面（フォーム）（4 ファイル）
-・Pages\Construction　… データの形（モデル）／画面の部品・土台／画面（フォーム）（28 ファイル）
-・Pages\Expense　… データの形（モデル）／画面の部品・土台／画面（フォーム）（8 ファイル）
+・Pages\Construction　… 画面（フォーム）／データの形（モデル）／画面の部品・土台（28 ファイル）
+・Pages\Expense　… 画面（フォーム）／データの形（モデル）／画面の部品・土台（8 ファイル）
 ・Pages\General　… 画面（フォーム）（8 ファイル）
 ・Pages\Group　… 画面（フォーム）（14 ファイル）
-・Pages\Hr　… 画面の部品・土台／画面（フォーム）（21 ファイル）
-・Pages\Manufacturing　… 画面の部品・土台／画面（フォーム）（26 ファイル）
-・Pages\Procurement　… その他／画面の部品・土台／画面（フォーム）（21 ファイル）
-・Pages\Reports　… その他／画面の部品・土台／画面（フォーム）（19 ファイル）
-・Pages\Sales　… 画面の部品・土台／画面（フォーム）（31 ファイル）
+・Pages\Hr　… 画面（フォーム）／画面の部品・土台（21 ファイル）
+・Pages\Manufacturing　… 画面（フォーム）／画面の部品・土台（26 ファイル）
+・Pages\Procurement　… 画面（フォーム）／その他／画面の部品・土台（21 ファイル）
+・Pages\Reports　… 画面（フォーム）／画面の部品・土台／その他（19 ファイル）
+・Pages\Sales　… 画面（フォーム）／画面の部品・土台（31 ファイル）
 ・Pages\Shared　… 画面の部品・土台（6 ファイル）
-・Pages\System　… 画面の部品・土台／画面（フォーム）（7 ファイル）
+・Pages\Spa　… 画面（フォーム）／画面の部品・土台（7 ファイル）
+・Pages\System　… 画面（フォーム）／画面の部品・土台（9 ファイル）
 ・Pages\Tasks　… 画面（フォーム）（8 ファイル）
 ・Properties　… 設定ファイル（1 ファイル）
-・receipts\expense\00000017　… ドキュメント（2 ファイル）
+・receipts\expense\00000017　… ドキュメント（6 ファイル）
 ・wwwroot\css　… 画面の部品・土台（1 ファイル）
 ・wwwroot\js　… 画面の部品・土台（1 ファイル）
 
@@ -803,16 +815,18 @@ Visual Studio でプロジェクトを作ると自動で作られ、NuGet の追
 39. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで Pages を作る。
 40. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで Shared を作る。
 41. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで Pages を作る。
-42. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで System を作る。
+42. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで Spa を作る。
 43. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで Pages を作る。
-44. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで Tasks を作る。
-45. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで wwwroot を作る。
-46. 作った wwwroot フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで css を作る。
+44. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで System を作る。
+45. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで Pages を作る。
+46. 作った Pages フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで Tasks を作る。
 47. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで wwwroot を作る。
-48. 作った wwwroot フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで js を作る。
-49. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで receipts を作る。
-50. 作った receipts フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで expense を作る。
-51. 作った expense フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで 00000017 を作る。
+48. 作った wwwroot フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで css を作る。
+49. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで wwwroot を作る。
+50. 作った wwwroot フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで js を作る。
+51. [ソリューション エクスプローラー] で ExpenseAccounting.Web を右クリックし、[追加] > [新しいフォルダー] を選んで receipts を作る。
+52. 作った receipts フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで expense を作る。
+53. 作った expense フォルダーを右クリックし、[追加] > [新しいフォルダー] を選んで 00000017 を作る。
 
 **確認**
 
@@ -1154,213 +1168,17 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 
 ## 第 7 章　そのほかのファイルを作る
 
-### 手順 19　この章で作るファイル（3 件）
+### 手順 19　この章で作るファイル（2 件）
 
 **ねらい**　残りのファイルを用意する。
 
-・Pages\Accounting\AccountingUi.cs
-　　レコード CodeItem、クラス AccountingUi — コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
 ・Pages\Procurement\RowAttrs.cs
 　　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
 ・Pages\Reports\SlipLinks.cs
 　　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
 
 
-### 手順 20　Pages\Accounting\AccountingUi.cs を作る
-
-**ねらい**　レコード CodeItem、クラス AccountingUi — コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
-
-**対象ファイル**　`Pages\Accounting\AccountingUi.cs`
-
-■ なぜ、この順番で作るのか
-まだ作っていない KikanSession.cs も使うため、ここではビルドが通りません（後の手順で解消します）。
-逆に、このファイルは JournalEdit.cshtml.cs、Voucher.cshtml.cs から使われます。
-
-■ 追加のしかた
-テンプレート: クラス　（[C#] > [コード] > [クラス]）
-置き場所: Pages\Accounting
-ファイル名: AccountingUi.cs
-行数: 86 行
-
-**Visual Studio での操作**
-
-1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Accounting フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
-2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
-3. [名前] に AccountingUi.cs と入力して [追加] を押す。
-4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
-5. Ctrl+S で保存する。
-    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
-
-**入力するコード**
-
-```csharp
-namespace ExpenseAccounting.Web.Pages.Accounting;
-
-/// <summary>コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。</summary>
-public sealed record CodeItem(string Code, string Name, string? Kana = null)
-{
-    public string Display => $"{Code}  {Name}";
-
-    /// <summary>datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。</summary>
-    public string Label => string.IsNullOrEmpty(Kana) ? Name : $"{Name} {Kana}";
-
-    public static CodeItem From(Account a) => new(a.AccountCode, a.AccountName, a.AccountKana);
-    public static CodeItem From(Department d) => new(d.DeptCode, d.DeptName);
-    public static CodeItem From(Partner p) => new(p.PartnerCode, p.PartnerName, p.PartnerKana);
-    public static CodeItem From(TaxClass t) => new(t.TaxCode, t.TaxName);
-}
-
-/// <summary>会計の画面で共通に使う小さな処理。</summary>
-public static class AccountingUi
-{
-    /// <summary>
-    /// 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。
-    /// ・コードの完全一致
-    /// ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの
-    /// 決まらなければ null。
-    /// </summary>
-    public static string? Resolve(IReadOnlyList<CodeItem> source, string? text)
-    {
-        var t = text?.Trim() ?? "";
-        if (t.Length == 0) return null;
-
-        /* 「6210  旅費交通費」のように名称まで入っていたら、先頭のコードだけ見る */
-        var sp = t.IndexOf(' ');
-        if (sp > 0 && source.Any(x => string.Equals(x.Code, t[..sp], StringComparison.OrdinalIgnoreCase))) t = t[..sp];
-
-        var exact = source.FirstOrDefault(x => string.Equals(x.Code, t, StringComparison.OrdinalIgnoreCase));
-        if (exact is not null) return exact.Code;
-
-        var matches = Filter(source, t);
-        return matches.Count == 1 ? matches[0].Code : null;
-    }
-
-    /// <summary>候補の絞り込み (WinForms 版 CodePickerBox.Filter)。</summary>
-    public static List<CodeItem> Filter(IReadOnlyList<CodeItem> source, string text)
-    {
-        var t = text.Trim();
-        if (t.Length == 0) return source.ToList();
-
-        if (t.All(char.IsAsciiDigit))
-        {
-            var byCode = source.Where(x => x.Code.StartsWith(t, StringComparison.OrdinalIgnoreCase)).ToList();
-            if (byCode.Count > 0) return byCode;
-        }
-
-        return source.Where(x =>
-            x.Code.StartsWith(t, StringComparison.OrdinalIgnoreCase)
-            || x.Name.Contains(t, StringComparison.OrdinalIgnoreCase)
-            || (x.Kana is not null && x.Kana.Contains(t, StringComparison.OrdinalIgnoreCase))).ToList();
-    }
-
-    /// <summary>計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。</summary>
-    public static (string Text, bool Bad) PeriodInfo(KikanSession s, DateTime date)
-    {
-        var period = s.Master.FindPeriodByDate(date.Date);
-        if (period is null) return ("この日付を含む会計期間が登録されていません。", true);
-        return ($"{period.DisplayName} : {(period.IsClosed ? "締め済み" : "オープン")}", period.IsClosed);
-    }
-
-    /// <summary>種別の選択肢 (WinForms 版の _type と同じ並び)。</summary>
-    public static readonly (string Code, string Name)[] JournalTypes =
-    {
-        (Codes.JnlNormal, "通常仕訳"), (Codes.JnlAdjust, "決算整理"), (Codes.JnlExpense, "経費精算"),
-        (Codes.JnlPayment, "支払"), (Codes.JnlTransfer, "損益振替"), (Codes.JnlCarry, "次期繰越"),
-    };
-
-    public static string NormalizeType(string? code) =>
-        JournalTypes.Any(t => t.Code == code) ? code! : Codes.JnlNormal;
-
-    /// <summary>状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。</summary>
-    public static string StatusCss(string status) => status switch
-    {
-        Codes.JnlPosted => "text-accent",
-        Codes.JnlReversed => "text-danger",
-        _ => "text-warning",
-    };
-}
-```
-
-**コードの解説**
-
-■ このファイルの役割
-Pages\Accounting\AccountingUi.cs は「その他」にあたるソースコードです。 関連する型を 2 件（CodeItem、AccountingUi）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
-
-■ 名前空間
-namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
-
-■ 宣言している型
-● レコード CodeItem
-　目的: コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
-　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 4 行目 〜 15 行目
-　メンバー: メソッド 4 件、プロパティ 2 件
-　　- プロパティ Display（6 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Label（9 行目）… datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。
-　　- メソッド From（11 行目）… 別の形から作る処理
-　　- メソッド From（12 行目）… 別の形から作る処理
-　　- メソッド From（13 行目）… 別の形から作る処理
-　　- メソッド From（14 行目）… 別の形から作る処理
-
-● クラス AccountingUi
-　目的: 会計の画面で共通に使う小さな処理。
-　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 18 行目 〜 85 行目
-　メンバー: メソッド 6 件
-　　- メソッド Resolve（26 行目）… 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。 ・コードの完全一致 ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの 決まらなければ null。
-　　- メソッド Filter（43 行目）… 候補の絞り込み (WinForms 版 CodePickerBox.Filter)。
-　　- メソッド static（61 行目）… 計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。
-　　- メソッド readonly（69 行目）… 種別の選択肢 (WinForms 版の _type と同じ並び)。
-　　- メソッド NormalizeType（75 行目）… この型が提供する処理
-　　- メソッド StatusCss（79 行目）… 状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。
-
-■ 行ごとの読み進め方
-・4 〜 15 行目: レコード CodeItem … コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
-・6 行目: プロパティ Display … この型が持つ値の出し入れ口
-・9 行目: プロパティ Label … datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。
-・11 行目: メソッド From … 別の形から作る処理
-・12 行目: メソッド From … 別の形から作る処理
-・13 行目: メソッド From … 別の形から作る処理
-・14 行目: メソッド From … 別の形から作る処理
-・18 〜 85 行目: クラス AccountingUi … 会計の画面で共通に使う小さな処理。
-・26 〜 40 行目: メソッド Resolve … 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。 ・コードの完全一致 ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの 決まらなければ null。
-・43 〜 58 行目: メソッド Filter … 候補の絞り込み (WinForms 版 CodePickerBox.Filter)。
-・61 〜 66 行目: メソッド static … 計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。
-・69 〜 73 行目: メソッド readonly … 種別の選択肢 (WinForms 版の _type と同じ並び)。
-・75 〜 76 行目: メソッド NormalizeType … この型が提供する処理
-・79 〜 84 行目: メソッド StatusCss … 状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。
-
-■ このファイルに出てくる C# の書き方
-・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
-・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
-・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
-・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
-・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
-・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
-・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
-・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
-・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
-・レコード型　… record で宣言する、値を持ち運ぶことに特化した型。等価比較やコピー（with 式）が自動で用意される。
-・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
-・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
-・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
-
-■ このファイルが使っている、自分で作った型
-・KikanSession（Infrastructure\KikanSession.cs）
-これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
-
-**確認**
-
-- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
-- [ ] 宣言されている型: CodeItem、AccountingUi。ファイル名と主な型の名前が一致していることを確認する。
-- [ ] この時点でビルドすると、次の型がまだ無いためエラーになる（後の手順で作るので問題ない）: KikanSession
-
-**つまずきやすい点**
-
-- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
-
-
-### 手順 21　Pages\Procurement\RowAttrs.cs を作る
+### 手順 20　Pages\Procurement\RowAttrs.cs を作る
 
 **ねらい**　クラス RowAttrs — 一覧で選んだ行に応じて、ボタンの確認文・入力の必須などを差し替えるための値 (_RowAttrs に渡す)。 WinForms 版は行を選んでボタンを押したときに、その行の内容から確認文を組み立てていた (例: 見積の採用は「有効期限切れなら理由必須」「申請に紐づいていれば他の見積は不採用になる」)。 Web 版では行ごとの確認文をあらかじめ用意しておき、行を選んだ時点でボタンの data-* 属性に写す。 ボタン側は data-row-attrs="confirm=del;prompt=adopt" のように「属性名=値のキー」を並べる。 値が null / false のときは属性を外し、true のときは値なしの属性を付ける。
 
@@ -1463,7 +1281,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 22　Pages\Reports\SlipLinks.cs を作る
+### 手順 21　Pages\Reports\SlipLinks.cs を作る
 
 **ねらい**　クラス SlipLinks — 明細検索・ドリルダウンの行から、元の伝票の画面へ移る URL。 伝票の種類ごとに、全画面で決めた「URL の約束」に合わせる。
 
@@ -1572,7 +1390,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 
 ## 第 8 章　画面の土台（レイアウト・静的ファイル）を作る
 
-### 手順 23　この章で作るファイル（45 件）
+### 手順 22　この章で作るファイル（47 件）
 
 **ねらい**　全ページ共通の枠（レイアウト）と、そのまま配られる静的ファイルを用意する。
 
@@ -1604,6 +1422,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　レコード ReportButtons — _ReportButtons に渡すもの。 帳票の種類 (ReportCatalog のキー)。レイアウト画面を開くのに使う。 1 つの画面に表が複数あるとき、どの表か (GetReport の引数になる)。
 ・Infrastructure\StatusBar.cs
 　　クラス StatusBar — 画面下端の状態表示。WinForms 版 MainForm.UpdateStatus と同じ内容。
+・Pages\Accounting\AccountingUi.cs
+　　レコード CodeItem、クラス AccountingUi — コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
 ・Pages\Accounting\_CheckGrid.cshtml
 　　画面の土台（直接 URL では開かない） — モデル GridModel
 ・Pages\Accounting\_CodePickerScript.cshtml
@@ -1656,6 +1476,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　画面の土台（直接 URL では開かない） — モデル PrintModel
 ・Pages\Shared\_ReportButtons.cshtml
 　　画面の土台（直接 URL では開かない） — モデル ReportButtons
+・Pages\Spa\_ViewImports.cshtml
+　　全ページ共通の @using とタグヘルパーの登録
 ・Pages\System\_ViewImports.cshtml
 　　全ページ共通の @using とタグヘルパーの登録
 ・Pages\_ViewImports.cshtml
@@ -1668,7 +1490,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　関数 selectRow、関数 selectedRow、関数 sortBy ほか 10 件
 
 
-### 手順 24　Infrastructure\ChartSvg.cs を作る
+### 手順 23　Infrastructure\ChartSvg.cs を作る
 
 **ねらい**　列挙型 ChartKind、クラス ChartSeries、クラス ChartSvg — グラフの種類。WinForms 版の ChartKind と同じ。
 
@@ -1676,7 +1498,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは Dashboard.cshtml.cs、DashboardLayout.cshtml.cs、Management.cshtml.cs、Variance.cshtml.cs、Bi.cshtml.cs、Load.cshtml.cs ほか 2 件 から使われます。
+逆に、このファイルは Dashboard.cshtml.cs、DashboardLayout.cshtml.cs、Management.cshtml.cs、Variance.cshtml.cs、Bi.cshtml.cs、Load.cshtml.cs ほか 3 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -2110,8 +1932,8 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 ● クラス ChartSvg
 　目的: グラフを SVG で描く。WinForms 版の ChartPanel (GDI+ 自前描画) を、 同じ寸法・同じ規則のまま SVG に置き換えたもの。外部ライブラリは使わない。 ・縦軸の単位は 千・百万・億 を自動で選ぶ ・横棒の値ラベルは棒ごとに桁に合った単位 ・マイナスの横棒は赤 ・円の内訳は右側に並べる
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 46 行目 〜 369 行目
-　メンバー: メソッド 16 件、プロパティ 9 件、フィールド 9 件
+　場所: 46 行目 〜 375 行目
+　メンバー: メソッド 17 件、プロパティ 9 件、フィールド 9 件
 　　- プロパティ Kind（48 行目）… この型が持つ値の出し入れ口
 　　- プロパティ Title（49 行目）… この型が持つ値の出し入れ口
 　　- プロパティ ValueSuffix（50 行目）… この型が持つ値の出し入れ口
@@ -2146,6 +1968,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 　　- メソッド F（362 行目）… この型が提供する処理
 　　- メソッド Esc（363 行目）… この型が提供する処理
 　　- メソッド Text（365 行目）… この型が提供する処理
+　　- メソッド Line（371 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
 ・1 〜 4 行目あたり: using の並び。使う道具を宣言している部分です。
@@ -2156,7 +1979,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 ・30 行目: プロパティ Color … CSS の色 (#174e80 など)。
 ・31 行目: プロパティ Values … この型が持つ値の出し入れ口
 ・34 行目: プロパティ AsLine … 折れ線として描くか。
-・46 〜 369 行目: クラス ChartSvg … グラフを SVG で描く。WinForms 版の ChartPanel (GDI+ 自前描画) を、 同じ寸法・同じ規則のまま SVG に置き換えたもの。外部ライブラリは使わない。 ・縦軸の単位は 千・百万・億 を自動で選ぶ ・横棒の値ラベルは棒ごとに桁に合った単位 ・マイナスの横棒は赤 ・円の内訳は右側に並べる
+・46 〜 375 行目: クラス ChartSvg … グラフを SVG で描く。WinForms 版の ChartPanel (GDI+ 自前描画) を、 同じ寸法・同じ規則のまま SVG に置き換えたもの。外部ライブラリは使わない。 ・縦軸の単位は 千・百万・億 を自動で選ぶ ・横棒の値ラベルは棒ごとに桁に合った単位 ・マイナスの横棒は赤 ・円の内訳は右側に並べる
 ・48 行目: プロパティ Kind … この型が持つ値の出し入れ口
 ・49 行目: プロパティ Title … この型が持つ値の出し入れ口
 ・50 行目: プロパティ ValueSuffix … この型が持つ値の出し入れ口
@@ -2190,7 +2013,8 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 ・359 〜 360 行目: メソッド MeasureText … おおよその文字幅 (全角 1 字 = 文字の大きさ、半角はその 0.55 倍)。
 ・362 行目: メソッド F … この型が提供する処理
 ・363 行目: メソッド Esc … この型が提供する処理
-・365 〜 368 行目: メソッド Text … この型が提供する処理
+・365 〜 369 行目: メソッド Text … この型が提供する処理
+・371 〜 374 行目: メソッド Line … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -2220,7 +2044,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 25　Infrastructure\KikanSession.cs を作る
+### 手順 24　Infrastructure\KikanSession.cs を作る
 
 **ねらい**　クラス KikanSession — 1 回の要求 (リクエスト) の間だけ使う、業務サービスの入れ物。 WinForms 版の Session と同じ組み立てをする。違いは寿命だけで、 WinForms 版は起動中ずっと 1 つを使い回すが、Web 版は要求のたびに Cookie に入っている「会社コード」と「利用者 ID」から作り直す。 こうすると、利用者の無効化・権限の変更が次の要求からすぐ効く。 サービスは会社のデータベースを指す  を受け取るだけの軽い オブジェクトなので、要求ごとに作っても負担にならない。
 
@@ -2228,13 +2052,13 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは AccountingUi.cs、EdiSchedulerService.cs、EntraAuth.cs、EvidenceUpload.cs、ReportExport.cs、KikanPageModel.cs ほか 7 件 から使われます。
+逆に、このファイルは EdiSchedulerService.cs、EntraAuth.cs、EvidenceUpload.cs、KikanPageFilter.cs、KikanPageModel.cs、ReportExport.cs ほか 7 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: Infrastructure
 ファイル名: KikanSession.cs
-行数: 226 行
+行数: 240 行
 
 **Visual Studio での操作**
 
@@ -2359,6 +2183,11 @@ public sealed class KikanSession
         Layouts = new LayoutService(Db, Audit);
         EbImport = new EbImportService(Db, Audit, Master, Invoice, Receipt);
         DbStat = new DbStatService(Db, Audit, Master);
+
+        /*--- 製造小売 (SPA)・導入残高・デモデータの切替 ---*/
+        Spa = new SpaService(Db, Audit);
+        Opening = new OpeningService(Db, Audit);
+        DemoData = new DemoDataService(Db, Audit);
     }
 
     /// <summary>会社を切り替える。接続を差し替えてサービスをすべて作り直す。</summary>
@@ -2437,6 +2266,15 @@ public sealed class KikanSession
     public OrderAcceptanceService Acceptance { get; private set; } = null!;
     public ProductionService Production { get; private set; } = null!;
 
+    /// <summary>製造小売 (SPA)。店舗・店舗在庫・販売計画・消化率。</summary>
+    public SpaService Spa { get; private set; } = null!;
+
+    /// <summary>導入開始前の残高登録。</summary>
+    public OpeningService Opening { get; private set; } = null!;
+
+    /// <summary>デモデータの切替。</summary>
+    public DemoDataService DemoData { get; private set; } = null!;
+
     private User? _currentUser;
     private HashSet<string>? _visibleFeatures;
 
@@ -2492,160 +2330,166 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 ● クラス KikanSession
 　目的: 1 回の要求 (リクエスト) の間だけ使う、業務サービスの入れ物。 WinForms 版の Session と同じ組み立てをする。違いは寿命だけで、 WinForms 版は起動中ずっと 1 つを使い回すが、Web 版は要求のたびに Cookie に入っている「会社コード」と「利用者 ID」から作り直す。 こうすると、利用者の無効化・権限の変更が次の要求からすぐ効く。 サービスは会社のデータベースを指す  を受け取るだけの軽い オブジェクトなので、要求ごとに作っても負担にならない。
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
-　場所: 17 行目 〜 225 行目
-　メンバー: コンストラクター 1 件、メソッド 7 件、プロパティ 61 件、フィールド 5 件
+　場所: 17 行目 〜 239 行目
+　メンバー: コンストラクター 1 件、メソッド 7 件、プロパティ 64 件、フィールド 5 件
 　　- フィールド ClaimUserId（19 行目）… この型が内部で持つ値
 　　- フィールド ClaimCompany（20 行目）… この型が内部で持つ値
 　　- コンストラクター KikanSession（22 行目）… この型を new したときに 1 回だけ動く初期化処理
 　　- メソッド Restore（37 行目）… Cookie の内容から、会社と利用者を復元する。失敗したら false。
 　　- メソッド BuildServices（61 行目）… 業務サービスを、いま選ばれている会社のデータベースで作り直す。
-　　- メソッド SwitchCompany（115 行目）… 会社を切り替える。接続を差し替えてサービスをすべて作り直す。
-　　- プロパティ Settings（127 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Db（128 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Companies（130 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Provisioner（131 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Cluster（132 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Mail（133 行目）… この型が持つ値の出し入れ口
-　　- プロパティ CurrentCompany（136 行目）… いま開いている会社。単独のデータベースで動かしているときは null。
-　　- プロパティ IsParentCompany（139 行目）… この会社が連結の頂点 (親会社) か。連結メニューの出し分けに使う。
-　　- プロパティ CompanyLabel（141 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Audit（143 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Master（144 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Notes（145 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DueSchedule（146 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DetailSearch（147 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Auth（148 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Expense（149 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Journal（150 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ExpenseJournal（151 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Report（152 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Payment（153 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Closing（154 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Features（155 行目）… この型が持つ値の出し入れ口
-　　- プロパティ General（156 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Evidence（157 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Quotation（158 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Order（159 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Invoice（160 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Receipt（161 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Edi（162 行目）… この型が持つ値の出し入れ口
-　　- プロパティ TaxReturn（163 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Product（164 行目）… この型が持つ値の出し入れ口
-　　- プロパティ SalesQuote（165 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Projects（166 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectBudget（167 行目）… この型が持つ値の出し入れ口
-　　- プロパティ ProjectLabor（168 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Allocation（169 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Inventory（170 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Manufacturing（171 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Bulletin（172 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Tasks（173 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Employees（174 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Payroll（175 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Assignments（176 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Budgets（177 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Management（178 行目）… この型が持つ値の出し入れ口
-　　- プロパティ BiExport（179 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Layouts（180 行目）… この型が持つ値の出し入れ口
-　　- プロパティ EbImport（181 行目）… この型が持つ値の出し入れ口
-　　- プロパティ DbStat（182 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Consolidation（183 行目）… この型が持つ値の出し入れ口
-　　- プロパティ GroupBi（184 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Keishin（185 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Estimates（186 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Acceptance（187 行目）… この型が持つ値の出し入れ口
-　　- プロパティ Production（188 行目）… この型が持つ値の出し入れ口
-　　- フィールド _currentUser（190 行目）… この型が内部で持つ値
-　　- フィールド _visibleFeatures（191 行目）… この型が内部で持つ値
-　　- プロパティ CurrentUser（194 行目）… ログイン中の利用者。未ログインの状態で参照すると例外。
-　　- プロパティ IsLoggedIn（197 行目）… その状態に当てはまるかどうかを true / false で表す値
-　　- メソッド SetUser（199 行目）… この型が提供する処理
-　　- プロパティ VisibleFeatures（206 行目）… ログイン中の利用者に表示する機能キー。
-　　- メソッド CanSee（209 行目）… できるかどうかを true / false で返す処理
-　　- メソッド ReloadFeatures（211 行目）… この型が提供する処理
-　　- フィールド _config（213 行目）… この型が内部で持つ値
-　　- プロパティ Config（215 行目）… この型が持つ値の出し入れ口
-　　- メソッド ReloadConfig（217 行目）… この型が提供する処理
-　　- プロパティ CompanyName（219 行目）… この型が持つ値の出し入れ口
-　　- プロパティ CurrentFiscalYear（221 行目）… この型が持つ値の出し入れ口
+　　- メソッド SwitchCompany（120 行目）… 会社を切り替える。接続を差し替えてサービスをすべて作り直す。
+　　- プロパティ Settings（132 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Db（133 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Companies（135 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Provisioner（136 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Cluster（137 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Mail（138 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CurrentCompany（141 行目）… いま開いている会社。単独のデータベースで動かしているときは null。
+　　- プロパティ IsParentCompany（144 行目）… この会社が連結の頂点 (親会社) か。連結メニューの出し分けに使う。
+　　- プロパティ CompanyLabel（146 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Audit（148 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Master（149 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Notes（150 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DueSchedule（151 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DetailSearch（152 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Auth（153 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Expense（154 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Journal（155 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ExpenseJournal（156 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Report（157 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Payment（158 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Closing（159 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Features（160 行目）… この型が持つ値の出し入れ口
+　　- プロパティ General（161 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Evidence（162 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Quotation（163 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Order（164 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Invoice（165 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Receipt（166 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Edi（167 行目）… この型が持つ値の出し入れ口
+　　- プロパティ TaxReturn（168 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Product（169 行目）… この型が持つ値の出し入れ口
+　　- プロパティ SalesQuote（170 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Projects（171 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectBudget（172 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ProjectLabor（173 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Allocation（174 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Inventory（175 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Manufacturing（176 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Bulletin（177 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tasks（178 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Employees（179 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Payroll（180 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Assignments（181 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Budgets（182 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Management（183 行目）… この型が持つ値の出し入れ口
+　　- プロパティ BiExport（184 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Layouts（185 行目）… この型が持つ値の出し入れ口
+　　- プロパティ EbImport（186 行目）… この型が持つ値の出し入れ口
+　　- プロパティ DbStat（187 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Consolidation（188 行目）… この型が持つ値の出し入れ口
+　　- プロパティ GroupBi（189 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keishin（190 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Estimates（191 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Acceptance（192 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Production（193 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Spa（196 行目）… 製造小売 (SPA)。店舗・店舗在庫・販売計画・消化率。
+　　- プロパティ Opening（199 行目）… 導入開始前の残高登録。
+　　- プロパティ DemoData（202 行目）… デモデータの切替。
+　　- フィールド _currentUser（204 行目）… この型が内部で持つ値
+　　- フィールド _visibleFeatures（205 行目）… この型が内部で持つ値
+　　- プロパティ CurrentUser（208 行目）… ログイン中の利用者。未ログインの状態で参照すると例外。
+　　- プロパティ IsLoggedIn（211 行目）… その状態に当てはまるかどうかを true / false で表す値
+　　- メソッド SetUser（213 行目）… この型が提供する処理
+　　- プロパティ VisibleFeatures（220 行目）… ログイン中の利用者に表示する機能キー。
+　　- メソッド CanSee（223 行目）… できるかどうかを true / false で返す処理
+　　- メソッド ReloadFeatures（225 行目）… この型が提供する処理
+　　- フィールド _config（227 行目）… この型が内部で持つ値
+　　- プロパティ Config（229 行目）… この型が持つ値の出し入れ口
+　　- メソッド ReloadConfig（231 行目）… この型が提供する処理
+　　- プロパティ CompanyName（233 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CurrentFiscalYear（235 行目）… この型が持つ値の出し入れ口
 
 ■ 行ごとの読み進め方
 ・1 〜 2 行目あたり: using の並び。使う道具を宣言している部分です。
-・17 〜 225 行目: クラス KikanSession … 1 回の要求 (リクエスト) の間だけ使う、業務サービスの入れ物。 WinForms 版の Session と同じ組み立てをする。違いは寿命だけで、 WinForms 版は起動中ずっと 1 つを使い回すが、Web 版は要求のたびに Cookie に入っている「会社コード」と「利用者 ID」から作り直す。 こうすると、利用者の無効化・権限の変更が次の要求からすぐ効く。 サービスは会社のデータベースを指す  を受け取るだけの軽い オブジェクトなので、要求ごとに作っても負担にならない。
+・17 〜 239 行目: クラス KikanSession … 1 回の要求 (リクエスト) の間だけ使う、業務サービスの入れ物。 WinForms 版の Session と同じ組み立てをする。違いは寿命だけで、 WinForms 版は起動中ずっと 1 つを使い回すが、Web 版は要求のたびに Cookie に入っている「会社コード」と「利用者 ID」から作り直す。 こうすると、利用者の無効化・権限の変更が次の要求からすぐ効く。 サービスは会社のデータベースを指す  を受け取るだけの軽い オブジェクトなので、要求ごとに作っても負担にならない。
 ・19 行目: フィールド ClaimUserId … この型が内部で持つ値
 ・20 行目: フィールド ClaimCompany … この型が内部で持つ値
 ・22 〜 34 行目: コンストラクター KikanSession … この型を new したときに 1 回だけ動く初期化処理
 ・37 〜 58 行目: メソッド Restore … Cookie の内容から、会社と利用者を復元する。失敗したら false。
-・61 〜 112 行目: メソッド BuildServices … 業務サービスを、いま選ばれている会社のデータベースで作り直す。
-・115 〜 125 行目: メソッド SwitchCompany … 会社を切り替える。接続を差し替えてサービスをすべて作り直す。
-・127 行目: プロパティ Settings … この型が持つ値の出し入れ口
-・128 行目: プロパティ Db … この型が持つ値の出し入れ口
-・130 行目: プロパティ Companies … この型が持つ値の出し入れ口
-・131 行目: プロパティ Provisioner … この型が持つ値の出し入れ口
-・132 行目: プロパティ Cluster … この型が持つ値の出し入れ口
-・133 行目: プロパティ Mail … この型が持つ値の出し入れ口
-・136 行目: プロパティ CurrentCompany … いま開いている会社。単独のデータベースで動かしているときは null。
-・139 行目: プロパティ IsParentCompany … この会社が連結の頂点 (親会社) か。連結メニューの出し分けに使う。
-・141 行目: プロパティ CompanyLabel … この型が持つ値の出し入れ口
-・143 行目: プロパティ Audit … この型が持つ値の出し入れ口
-・144 行目: プロパティ Master … この型が持つ値の出し入れ口
-・145 行目: プロパティ Notes … この型が持つ値の出し入れ口
-・146 行目: プロパティ DueSchedule … この型が持つ値の出し入れ口
-・147 行目: プロパティ DetailSearch … この型が持つ値の出し入れ口
-・148 行目: プロパティ Auth … この型が持つ値の出し入れ口
-・149 行目: プロパティ Expense … この型が持つ値の出し入れ口
-・150 行目: プロパティ Journal … この型が持つ値の出し入れ口
-・151 行目: プロパティ ExpenseJournal … この型が持つ値の出し入れ口
-・152 行目: プロパティ Report … この型が持つ値の出し入れ口
-・153 行目: プロパティ Payment … この型が持つ値の出し入れ口
-・154 行目: プロパティ Closing … この型が持つ値の出し入れ口
-・155 行目: プロパティ Features … この型が持つ値の出し入れ口
-・156 行目: プロパティ General … この型が持つ値の出し入れ口
-・157 行目: プロパティ Evidence … この型が持つ値の出し入れ口
-・158 行目: プロパティ Quotation … この型が持つ値の出し入れ口
-・159 行目: プロパティ Order … この型が持つ値の出し入れ口
-・160 行目: プロパティ Invoice … この型が持つ値の出し入れ口
-・161 行目: プロパティ Receipt … この型が持つ値の出し入れ口
-・162 行目: プロパティ Edi … この型が持つ値の出し入れ口
-・163 行目: プロパティ TaxReturn … この型が持つ値の出し入れ口
-・164 行目: プロパティ Product … この型が持つ値の出し入れ口
-・165 行目: プロパティ SalesQuote … この型が持つ値の出し入れ口
-・166 行目: プロパティ Projects … この型が持つ値の出し入れ口
-・167 行目: プロパティ ProjectBudget … この型が持つ値の出し入れ口
-・168 行目: プロパティ ProjectLabor … この型が持つ値の出し入れ口
-・169 行目: プロパティ Allocation … この型が持つ値の出し入れ口
-・170 行目: プロパティ Inventory … この型が持つ値の出し入れ口
-・171 行目: プロパティ Manufacturing … この型が持つ値の出し入れ口
-・172 行目: プロパティ Bulletin … この型が持つ値の出し入れ口
-・173 行目: プロパティ Tasks … この型が持つ値の出し入れ口
-・174 行目: プロパティ Employees … この型が持つ値の出し入れ口
-・175 行目: プロパティ Payroll … この型が持つ値の出し入れ口
-・176 行目: プロパティ Assignments … この型が持つ値の出し入れ口
-・177 行目: プロパティ Budgets … この型が持つ値の出し入れ口
-・178 行目: プロパティ Management … この型が持つ値の出し入れ口
-・179 行目: プロパティ BiExport … この型が持つ値の出し入れ口
-・180 行目: プロパティ Layouts … この型が持つ値の出し入れ口
-・181 行目: プロパティ EbImport … この型が持つ値の出し入れ口
-・182 行目: プロパティ DbStat … この型が持つ値の出し入れ口
-・183 行目: プロパティ Consolidation … この型が持つ値の出し入れ口
-・184 行目: プロパティ GroupBi … この型が持つ値の出し入れ口
-・185 行目: プロパティ Keishin … この型が持つ値の出し入れ口
-・186 行目: プロパティ Estimates … この型が持つ値の出し入れ口
-・187 行目: プロパティ Acceptance … この型が持つ値の出し入れ口
-・188 行目: プロパティ Production … この型が持つ値の出し入れ口
-・190 行目: フィールド _currentUser … この型が内部で持つ値
-・191 行目: フィールド _visibleFeatures … この型が内部で持つ値
-・194 〜 195 行目: プロパティ CurrentUser … ログイン中の利用者。未ログインの状態で参照すると例外。
-・197 行目: プロパティ IsLoggedIn … その状態に当てはまるかどうかを true / false で表す値
-・199 〜 203 行目: メソッド SetUser … この型が提供する処理
-・206 〜 207 行目: プロパティ VisibleFeatures … ログイン中の利用者に表示する機能キー。
-・209 行目: メソッド CanSee … できるかどうかを true / false で返す処理
-・211 行目: メソッド ReloadFeatures … この型が提供する処理
-・213 行目: フィールド _config … この型が内部で持つ値
-・215 行目: プロパティ Config … この型が持つ値の出し入れ口
-・217 行目: メソッド ReloadConfig … この型が提供する処理
-・219 行目: プロパティ CompanyName … この型が持つ値の出し入れ口
-・221 〜 224 行目: プロパティ CurrentFiscalYear … この型が持つ値の出し入れ口
+・61 〜 117 行目: メソッド BuildServices … 業務サービスを、いま選ばれている会社のデータベースで作り直す。
+・120 〜 130 行目: メソッド SwitchCompany … 会社を切り替える。接続を差し替えてサービスをすべて作り直す。
+・132 行目: プロパティ Settings … この型が持つ値の出し入れ口
+・133 行目: プロパティ Db … この型が持つ値の出し入れ口
+・135 行目: プロパティ Companies … この型が持つ値の出し入れ口
+・136 行目: プロパティ Provisioner … この型が持つ値の出し入れ口
+・137 行目: プロパティ Cluster … この型が持つ値の出し入れ口
+・138 行目: プロパティ Mail … この型が持つ値の出し入れ口
+・141 行目: プロパティ CurrentCompany … いま開いている会社。単独のデータベースで動かしているときは null。
+・144 行目: プロパティ IsParentCompany … この会社が連結の頂点 (親会社) か。連結メニューの出し分けに使う。
+・146 行目: プロパティ CompanyLabel … この型が持つ値の出し入れ口
+・148 行目: プロパティ Audit … この型が持つ値の出し入れ口
+・149 行目: プロパティ Master … この型が持つ値の出し入れ口
+・150 行目: プロパティ Notes … この型が持つ値の出し入れ口
+・151 行目: プロパティ DueSchedule … この型が持つ値の出し入れ口
+・152 行目: プロパティ DetailSearch … この型が持つ値の出し入れ口
+・153 行目: プロパティ Auth … この型が持つ値の出し入れ口
+・154 行目: プロパティ Expense … この型が持つ値の出し入れ口
+・155 行目: プロパティ Journal … この型が持つ値の出し入れ口
+・156 行目: プロパティ ExpenseJournal … この型が持つ値の出し入れ口
+・157 行目: プロパティ Report … この型が持つ値の出し入れ口
+・158 行目: プロパティ Payment … この型が持つ値の出し入れ口
+・159 行目: プロパティ Closing … この型が持つ値の出し入れ口
+・160 行目: プロパティ Features … この型が持つ値の出し入れ口
+・161 行目: プロパティ General … この型が持つ値の出し入れ口
+・162 行目: プロパティ Evidence … この型が持つ値の出し入れ口
+・163 行目: プロパティ Quotation … この型が持つ値の出し入れ口
+・164 行目: プロパティ Order … この型が持つ値の出し入れ口
+・165 行目: プロパティ Invoice … この型が持つ値の出し入れ口
+・166 行目: プロパティ Receipt … この型が持つ値の出し入れ口
+・167 行目: プロパティ Edi … この型が持つ値の出し入れ口
+・168 行目: プロパティ TaxReturn … この型が持つ値の出し入れ口
+・169 行目: プロパティ Product … この型が持つ値の出し入れ口
+・170 行目: プロパティ SalesQuote … この型が持つ値の出し入れ口
+・171 行目: プロパティ Projects … この型が持つ値の出し入れ口
+・172 行目: プロパティ ProjectBudget … この型が持つ値の出し入れ口
+・173 行目: プロパティ ProjectLabor … この型が持つ値の出し入れ口
+・174 行目: プロパティ Allocation … この型が持つ値の出し入れ口
+・175 行目: プロパティ Inventory … この型が持つ値の出し入れ口
+・176 行目: プロパティ Manufacturing … この型が持つ値の出し入れ口
+・177 行目: プロパティ Bulletin … この型が持つ値の出し入れ口
+・178 行目: プロパティ Tasks … この型が持つ値の出し入れ口
+・179 行目: プロパティ Employees … この型が持つ値の出し入れ口
+・180 行目: プロパティ Payroll … この型が持つ値の出し入れ口
+・181 行目: プロパティ Assignments … この型が持つ値の出し入れ口
+・182 行目: プロパティ Budgets … この型が持つ値の出し入れ口
+・183 行目: プロパティ Management … この型が持つ値の出し入れ口
+・184 行目: プロパティ BiExport … この型が持つ値の出し入れ口
+・185 行目: プロパティ Layouts … この型が持つ値の出し入れ口
+・186 行目: プロパティ EbImport … この型が持つ値の出し入れ口
+・187 行目: プロパティ DbStat … この型が持つ値の出し入れ口
+・188 行目: プロパティ Consolidation … この型が持つ値の出し入れ口
+・189 行目: プロパティ GroupBi … この型が持つ値の出し入れ口
+・190 行目: プロパティ Keishin … この型が持つ値の出し入れ口
+・191 行目: プロパティ Estimates … この型が持つ値の出し入れ口
+・192 行目: プロパティ Acceptance … この型が持つ値の出し入れ口
+・193 行目: プロパティ Production … この型が持つ値の出し入れ口
+・196 行目: プロパティ Spa … 製造小売 (SPA)。店舗・店舗在庫・販売計画・消化率。
+・199 行目: プロパティ Opening … 導入開始前の残高登録。
+・202 行目: プロパティ DemoData … デモデータの切替。
+・204 行目: フィールド _currentUser … この型が内部で持つ値
+・205 行目: フィールド _visibleFeatures … この型が内部で持つ値
+・208 〜 209 行目: プロパティ CurrentUser … ログイン中の利用者。未ログインの状態で参照すると例外。
+・211 行目: プロパティ IsLoggedIn … その状態に当てはまるかどうかを true / false で表す値
+・213 〜 217 行目: メソッド SetUser … この型が提供する処理
+・220 〜 221 行目: プロパティ VisibleFeatures … ログイン中の利用者に表示する機能キー。
+・223 行目: メソッド CanSee … できるかどうかを true / false で返す処理
+・225 行目: メソッド ReloadFeatures … この型が提供する処理
+・227 行目: フィールド _config … この型が内部で持つ値
+・229 行目: プロパティ Config … この型が持つ値の出し入れ口
+・231 行目: メソッド ReloadConfig … この型が提供する処理
+・233 行目: プロパティ CompanyName … この型が持つ値の出し入れ口
+・235 〜 238 行目: プロパティ CurrentFiscalYear … この型が持つ値の出し入れ口
 
 ■ このファイルに出てくる C# の書き方
 ・Task　… 「あとで終わる処理」を表す型。Task<T> は結果が T 型になる。await すると終わるまで待つ。
@@ -2672,7 +2516,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 26　Infrastructure\EdiSchedulerService.cs を作る
+### 手順 25　Infrastructure\EdiSchedulerService.cs を作る
 
 **ねらい**　クラス EdiSchedulerService — EDI 連携のスケジュール実行。WinForms 版の MainForm にあった 1 分ごとのタイマーに当たる。 会社ごとに  を呼ぶ。実行対象は DB 側で UPDATE TOP(1) ... OUTPUT により 1 件ずつ確保するので、WinForms 版や EdiRunner が 同時に動いていても二重に処理しない。 失敗しても止めない (次の 1 分でまた見る)。結果は最後の状態として持ち、画面の下端に出す。
 
@@ -2844,7 +2688,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 27　Infrastructure\Settings.cs を作る
+### 手順 26　Infrastructure\Settings.cs を作る
 
 **ねらい**　クラス WebSettings、クラス KikanSettings — Web 版だけの設定 (appsettings.json の "web" セクション)。 業務の設定 (接続先など) は WinForms 版と同じ形で "kikan" セクションに置く。
 
@@ -2997,7 +2841,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 28　Infrastructure\EntraAuth.cs を作る
+### 手順 27　Infrastructure\EntraAuth.cs を作る
 
 **ねらい**　クラス EntraAuth — ログインの確定 (Cookie の発行) と、Entra ID の受け口。
 
@@ -3155,7 +2999,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 29　Infrastructure\EvidenceBox.cs を作る
+### 手順 28　Infrastructure\EvidenceBox.cs を作る
 
 **ねらい**　レコード EvidenceBox — _Evidence (証憑の一覧と操作) に渡すもの。 EvidenceSource の値 (EXPENSE_REQUEST など)。 申請・見積などの ID。 追加・登録解除をさせない (詳細画面・編集できない状態)。 操作のあとに戻る画面。
 
@@ -3225,7 +3069,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 30　Infrastructure\EvidenceUpload.cs を作る
+### 手順 29　Infrastructure\EvidenceUpload.cs を作る
 
 **ねらい**　クラス EvidenceUpload — ブラウザから送られた証憑ファイルを EvidenceService に渡す。 EvidenceService.Register はファイルのパスを受け取る作り (WinForms 版はローカルのファイルを選ぶ) なので、 いったん一時フォルダに元の名前で置いてから「保管フォルダへ取込 (COPY)」で登録し、一時ファイルは消す。 登録後のファイル名・SHA-256・保管場所は WinForms 版で添付したものと同じ規則になる。
 
@@ -3233,7 +3077,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanSession.cs を使います。
-逆に、このファイルは Evidence.cshtml.cs、Edit.cshtml.cs、QuotationEdit.cshtml.cs、OrderEdit.cshtml.cs、InvoiceEdit.cshtml.cs から使われます。
+逆に、このファイルは Evidence.cshtml.cs、Edit.cshtml.cs、OrderEdit.cshtml.cs、QuotationEdit.cshtml.cs、InvoiceEdit.cshtml.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -3328,7 +3172,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 31　Infrastructure\FeatureRoutes.cs を作る
+### 手順 30　Infrastructure\FeatureRoutes.cs を作る
 
 **ねらい**　クラス FeatureRoutes — 機能キー (m_feature.FeatureKey) と画面の URL の対応。 WinForms 版の MainForm.CreateView に当たる。メニューはここを引いて作るので、 画面を足したらここに 1 行足す。対応が無い機能はメニューに出さない (押しても何も起きないボタンを作らないため)。
 
@@ -3336,13 +3180,13 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは SlipLinks.cs、Dashboard.cshtml.cs、OrderEdit.cshtml.cs から使われます。
+逆に、このファイルは Dashboard.cshtml.cs、OrderEdit.cshtml.cs、SlipLinks.cs から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
 置き場所: Infrastructure
 ファイル名: FeatureRoutes.cs
-行数: 96 行
+行数: 104 行
 
 **Visual Studio での操作**
 
@@ -3446,6 +3290,14 @@ public static class FeatureRoutes
         [Codes.Features.ClusterMonitor] = "/System/Cluster",
         [Codes.Features.SysDbLoad] = "/System/DbLoad",
         [Codes.Features.SysDbUsage] = "/System/DbUsage",
+        [Codes.Features.SysDemoData] = "/System/DemoData",
+
+        /*--- 製造小売 (SPA) ---*/
+        [Codes.Features.SpaStore] = "/Spa/Stores",
+        [Codes.Features.SpaSalesPlan] = "/Spa/SalesPlan",
+        [Codes.Features.SpaSellThrough] = "/Spa/SellThrough",
+
+        [Codes.Features.AccOpening] = "/Accounting/Opening",
     };
 
     public static string? PathOf(string featureKey) =>
@@ -3465,15 +3317,15 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 ● クラス FeatureRoutes
 　目的: 機能キー (m_feature.FeatureKey) と画面の URL の対応。 WinForms 版の MainForm.CreateView に当たる。メニューはここを引いて作るので、 画面を足したらここに 1 行足す。対応が無い機能はメニューに出さない (押しても何も起きないボタンを作らないため)。
 　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
-　場所: 10 行目 〜 95 行目
+　場所: 10 行目 〜 103 行目
 　メンバー: メソッド 1 件、フィールド 1 件
 　　- フィールド Paths（12 行目）… この型が内部で持つ値
-　　- メソッド PathOf（93 行目）… この型が提供する処理
+　　- メソッド PathOf（101 行目）… この型が提供する処理
 
 ■ 行ごとの読み進め方
-・10 〜 95 行目: クラス FeatureRoutes … 機能キー (m_feature.FeatureKey) と画面の URL の対応。 WinForms 版の MainForm.CreateView に当たる。メニューはここを引いて作るので、 画面を足したらここに 1 行足す。対応が無い機能はメニューに出さない (押しても何も起きないボタンを作らないため)。
-・12 〜 91 行目: フィールド Paths … この型が内部で持つ値
-・93 〜 94 行目: メソッド PathOf … この型が提供する処理
+・10 〜 103 行目: クラス FeatureRoutes … 機能キー (m_feature.FeatureKey) と画面の URL の対応。 WinForms 版の MainForm.CreateView に当たる。メニューはここを引いて作るので、 画面を足したらここに 1 行足す。対応が無い機能はメニューに出さない (押しても何も起きないボタンを作らないため)。
+・12 〜 99 行目: フィールド Paths … この型が内部で持つ値
+・101 〜 102 行目: メソッド PathOf … この型が提供する処理
 
 ■ このファイルに出てくる C# の書き方
 ・Task　… 「あとで終わる処理」を表す型。Task<T> は結果が T 型になる。await すると終わるまで待つ。
@@ -3498,7 +3350,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 32　Infrastructure\GridModel.cs を作る
+### 手順 31　Infrastructure\GridModel.cs を作る
 
 **ねらい**　列挙型 GridKind、クラス GridColumn、クラス GridRow ほか 1 件 — 列の値の出し方。
 
@@ -3506,7 +3358,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
-逆に、このファイルは ReportExport.cs、KikanPageModel.cs、DueSchedule.cshtml.cs、Journalize.cshtml.cs、JournalPreview.cshtml.cs、Journals.cshtml.cs ほか 64 件 から使われます。
+逆に、このファイルは KikanPageModel.cs、ReportExport.cs、DueSchedule.cshtml.cs、Journalize.cshtml.cs、JournalPreview.cshtml.cs、Journals.cshtml.cs ほか 69 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -3829,7 +3681,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 33　Infrastructure\ReportExport.cs を作る
+### 手順 32　Infrastructure\ReportExport.cs を作る
 
 **ねらい**　レコード PrintModel、クラス ReportExport — 印刷用の文書に渡すもの。
 
@@ -4002,7 +3854,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 34　Infrastructure\KikanPageModel.cs を作る
+### 手順 33　Infrastructure\KikanPageModel.cs を作る
 
 **ねらい**　クラス FeatureAttribute、クラス AnonymousPageAttribute、レコード ReportSource ほか 1 件
 
@@ -4010,7 +3862,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った GridModel.cs、KikanSession.cs、ReportExport.cs を使います。
-逆に、このファイルは KikanPageFilter.cs、LayoutEditorBase.cs、DueSchedule.cshtml.cs、JournalEdit.cshtml.cs、Journalize.cshtml.cs、JournalPreview.cshtml.cs ほか 98 件 から使われます。
+逆に、このファイルは KikanPageFilter.cs、DueSchedule.cshtml.cs、JournalEdit.cshtml.cs、Journalize.cshtml.cs、JournalPreview.cshtml.cs、Journals.cshtml.cs ほか 103 件 から使われます。
 
 ■ 追加のしかた
 テンプレート: クラス　（[C#] > [コード] > [クラス]）
@@ -4373,7 +4225,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 35　Infrastructure\KikanPageFilter.cs を作る
+### 手順 34　Infrastructure\KikanPageFilter.cs を作る
 
 **ねらい**　クラス KikanPageFilter — すべての画面の前に動く。 1. Cookie から会社と利用者を復元する (無効化された利用者はここで締め出す) 2. 画面の [Feature] と、利用者に見えている機能 (m_feature × m_user_feature) を突き合わせる
 
@@ -4518,7 +4370,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 36　Infrastructure\ReportButtons.cs を作る
+### 手順 35　Infrastructure\ReportButtons.cs を作る
 
 **ねらい**　レコード ReportButtons — _ReportButtons に渡すもの。 帳票の種類 (ReportCatalog のキー)。レイアウト画面を開くのに使う。 1 つの画面に表が複数あるとき、どの表か (GetReport の引数になる)。
 
@@ -4587,7 +4439,7 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 37　Infrastructure\StatusBar.cs を作る
+### 手順 36　Infrastructure\StatusBar.cs を作る
 
 **ねらい**　クラス StatusBar — 画面下端の状態表示。WinForms 版 MainForm.UpdateStatus と同じ内容。
 
@@ -4700,6 +4552,200 @@ namespace ExpenseAccounting.Web.Infrastructure … このファイルの型は�
 
 - [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
 - [ ] 宣言されている型: StatusBar。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 37　Pages\Accounting\AccountingUi.cs を作る
+
+**ねらい**　レコード CodeItem、クラス AccountingUi — コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
+
+**対象ファイル**　`Pages\Accounting\AccountingUi.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanSession.cs を使います。
+逆に、このファイルは JournalEdit.cshtml.cs、Voucher.cshtml.cs から使われます。
+
+■ 追加のしかた
+テンプレート: クラス　（[C#] > [コード] > [クラス]）
+置き場所: Pages\Accounting
+ファイル名: AccountingUi.cs
+行数: 86 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Accounting フォルダー を右クリックし、[追加] > [新しい項目] を選ぶ（ショートカットは Ctrl+Shift+A）。
+2. 左の一覧から [C#] > [コード] > [クラス] を選ぶ。
+3. [名前] に AccountingUi.cs と入力して [追加] を押す。
+4. 自動で入っているひな形（namespace や class の枠）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+5. Ctrl+S で保存する。
+    ※ ファイル名を「クラス名.cs」にすると、クラス名が自動で入る。
+
+**入力するコード**
+
+```csharp
+namespace ExpenseAccounting.Web.Pages.Accounting;
+
+/// <summary>コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。</summary>
+public sealed record CodeItem(string Code, string Name, string? Kana = null)
+{
+    public string Display => $"{Code}  {Name}";
+
+    /// <summary>datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。</summary>
+    public string Label => string.IsNullOrEmpty(Kana) ? Name : $"{Name} {Kana}";
+
+    public static CodeItem From(Account a) => new(a.AccountCode, a.AccountName, a.AccountKana);
+    public static CodeItem From(Department d) => new(d.DeptCode, d.DeptName);
+    public static CodeItem From(Partner p) => new(p.PartnerCode, p.PartnerName, p.PartnerKana);
+    public static CodeItem From(TaxClass t) => new(t.TaxCode, t.TaxName);
+}
+
+/// <summary>会計の画面で共通に使う小さな処理。</summary>
+public static class AccountingUi
+{
+    /// <summary>
+    /// 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。
+    /// ・コードの完全一致
+    /// ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの
+    /// 決まらなければ null。
+    /// </summary>
+    public static string? Resolve(IReadOnlyList<CodeItem> source, string? text)
+    {
+        var t = text?.Trim() ?? "";
+        if (t.Length == 0) return null;
+
+        /* 「6210  旅費交通費」のように名称まで入っていたら、先頭のコードだけ見る */
+        var sp = t.IndexOf(' ');
+        if (sp > 0 && source.Any(x => string.Equals(x.Code, t[..sp], StringComparison.OrdinalIgnoreCase))) t = t[..sp];
+
+        var exact = source.FirstOrDefault(x => string.Equals(x.Code, t, StringComparison.OrdinalIgnoreCase));
+        if (exact is not null) return exact.Code;
+
+        var matches = Filter(source, t);
+        return matches.Count == 1 ? matches[0].Code : null;
+    }
+
+    /// <summary>候補の絞り込み (WinForms 版 CodePickerBox.Filter)。</summary>
+    public static List<CodeItem> Filter(IReadOnlyList<CodeItem> source, string text)
+    {
+        var t = text.Trim();
+        if (t.Length == 0) return source.ToList();
+
+        if (t.All(char.IsAsciiDigit))
+        {
+            var byCode = source.Where(x => x.Code.StartsWith(t, StringComparison.OrdinalIgnoreCase)).ToList();
+            if (byCode.Count > 0) return byCode;
+        }
+
+        return source.Where(x =>
+            x.Code.StartsWith(t, StringComparison.OrdinalIgnoreCase)
+            || x.Name.Contains(t, StringComparison.OrdinalIgnoreCase)
+            || (x.Kana is not null && x.Kana.Contains(t, StringComparison.OrdinalIgnoreCase))).ToList();
+    }
+
+    /// <summary>計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。</summary>
+    public static (string Text, bool Bad) PeriodInfo(KikanSession s, DateTime date)
+    {
+        var period = s.Master.FindPeriodByDate(date.Date);
+        if (period is null) return ("この日付を含む会計期間が登録されていません。", true);
+        return ($"{period.DisplayName} : {(period.IsClosed ? "締め済み" : "オープン")}", period.IsClosed);
+    }
+
+    /// <summary>種別の選択肢 (WinForms 版の _type と同じ並び)。</summary>
+    public static readonly (string Code, string Name)[] JournalTypes =
+    {
+        (Codes.JnlNormal, "通常仕訳"), (Codes.JnlAdjust, "決算整理"), (Codes.JnlExpense, "経費精算"),
+        (Codes.JnlPayment, "支払"), (Codes.JnlTransfer, "損益振替"), (Codes.JnlCarry, "次期繰越"),
+    };
+
+    public static string NormalizeType(string? code) =>
+        JournalTypes.Any(t => t.Code == code) ? code! : Codes.JnlNormal;
+
+    /// <summary>状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。</summary>
+    public static string StatusCss(string status) => status switch
+    {
+        Codes.JnlPosted => "text-accent",
+        Codes.JnlReversed => "text-danger",
+        _ => "text-warning",
+    };
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Accounting\AccountingUi.cs は「画面の部品・土台」にあたるソースコードです。 関連する型を 2 件（CodeItem、AccountingUi）まとめて宣言しています。関係の近い型を 1 ファイルにまとめると、後から探しやすくなります。
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● レコード CodeItem
+　目的: コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　場所: 4 行目 〜 15 行目
+　メンバー: メソッド 4 件、プロパティ 2 件
+　　- プロパティ Display（6 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Label（9 行目）… datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。
+　　- メソッド From（11 行目）… 別の形から作る処理
+　　- メソッド From（12 行目）… 別の形から作る処理
+　　- メソッド From（13 行目）… 別の形から作る処理
+　　- メソッド From（14 行目）… 別の形から作る処理
+
+● クラス AccountingUi
+　目的: 会計の画面で共通に使う小さな処理。
+　修飾子: public static　… どこからでも使える／インスタンスを作らずに使う
+　場所: 18 行目 〜 85 行目
+　メンバー: メソッド 6 件
+　　- メソッド Resolve（26 行目）… 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。 ・コードの完全一致 ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの 決まらなければ null。
+　　- メソッド Filter（43 行目）… 候補の絞り込み (WinForms 版 CodePickerBox.Filter)。
+　　- メソッド static（61 行目）… 計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。
+　　- メソッド readonly（69 行目）… 種別の選択肢 (WinForms 版の _type と同じ並び)。
+　　- メソッド NormalizeType（75 行目）… この型が提供する処理
+　　- メソッド StatusCss（79 行目）… 状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。
+
+■ 行ごとの読み進め方
+・4 〜 15 行目: レコード CodeItem … コード付きマスタの 1 件 (WinForms 版 Controls.CodeItem と同じ)。
+・6 行目: プロパティ Display … この型が持つ値の出し入れ口
+・9 行目: プロパティ Label … datalist の label (名称とカナ。ブラウザの候補の絞り込みにも使われる)。
+・11 行目: メソッド From … 別の形から作る処理
+・12 行目: メソッド From … 別の形から作る処理
+・13 行目: メソッド From … 別の形から作る処理
+・14 行目: メソッド From … 別の形から作る処理
+・18 〜 85 行目: クラス AccountingUi … 会計の画面で共通に使う小さな処理。
+・26 〜 40 行目: メソッド Resolve … 入力された文字からコードを決める (WinForms 版 CodePickerBox.ResolveOnLeave と同じ考え方)。 ・コードの完全一致 ・数字だけならコードの前方一致、それ以外はコード前方一致・名称/カナの部分一致で、1 件に絞れたもの 決まらなければ null。
+・43 〜 58 行目: メソッド Filter … 候補の絞り込み (WinForms 版 CodePickerBox.Filter)。
+・61 〜 66 行目: メソッド static … 計上日を含む会計期間の表示 (WinForms 版 UpdatePeriodInfo)。
+・69 〜 73 行目: メソッド readonly … 種別の選択肢 (WinForms 版の _type と同じ並び)。
+・75 〜 76 行目: メソッド NormalizeType … この型が提供する処理
+・79 〜 84 行目: メソッド StatusCss … 状態の色 (転記済=緑 / 取消済=赤 / 未転記=橙)。
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・レコード型　… record で宣言する、値を持ち運ぶことに特化した型。等価比較やコピー（with 式）が自動で用意される。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・KikanSession（Infrastructure\KikanSession.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: CodeItem、AccountingUi。ファイル名と主な型の名前が一致していることを確認する。
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 **つまずきやすい点**
@@ -8242,7 +8288,56 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 64　Pages\System\_ViewImports.cshtml を作る
+### 手順 64　Pages\Spa\_ViewImports.cshtml を作る
+
+**ねらい**　全ページ共通の @using とタグヘルパーの登録
+
+**対象ファイル**　`Pages\Spa\_ViewImports.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは、ほかの自作クラスに依存していません。単独でビルドできるので、最初のほうで作ります。
+
+■ 追加のしかた
+テンプレート: Razor レイアウト　（[C#] > [ASP.NET Core] > [Web] > [Razor レイアウト]）
+置き場所: Pages\Spa
+ファイル名: _ViewImports.cshtml
+行数: 2 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Spa フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ビューのインポート] を選ぶ。
+3. [名前] に _ViewImports.cshtml と入力して [追加] を押す（テンプレートが作成済みなら、そのファイルを開く）。
+4. 中身をすべて選択（Ctrl+A）して削除し、下の内容を貼り付けて Ctrl+S で保存する。
+    ※ _ViewStart は [Razor ビューの開始]、_ViewImports は [Razor ビューのインポート] を選ぶ。
+
+**入力するコード**
+
+```cshtml
+@namespace ExpenseAccounting.Web.Pages.Spa
+```
+
+**コードの解説**
+
+■ このファイルの役割
+すべてのページに共通で適用する @using とタグヘルパーの登録を書くファイルです。ここに書いておくと、各ページで毎回書かなくて済みます。
+
+■ 先頭の指示（ディレクティブ）
+・@namespace ExpenseAccounting.Web.Pages.Spa
+　　生成されるクラスの名前空間。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+
+### 手順 65　Pages\System\_ViewImports.cshtml を作る
 
 **ねらい**　全ページ共通の @using とタグヘルパーの登録
 
@@ -8300,7 +8395,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 65　Pages\_ViewImports.cshtml を作る
+### 手順 66　Pages\_ViewImports.cshtml を作る
 
 **ねらい**　全ページ共通の @using とタグヘルパーの登録
 
@@ -8358,7 +8453,7 @@ else
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 66　Pages\_ViewStart.cshtml を作る
+### 手順 67　Pages\_ViewStart.cshtml を作る
 
 **ねらい**　全ページに適用するレイアウトの指定
 
@@ -8409,7 +8504,7 @@ else
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 67　wwwroot\css\site.css を作る
+### 手順 68　wwwroot\css\site.css を作る
 
 **ねらい**　静的ファイル（wwwroot）
 
@@ -8786,7 +8881,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 68　wwwroot\js\site.js を作る
+### 手順 69　wwwroot\js\site.js を作る
 
 **ねらい**　関数 selectRow、関数 selectedRow、関数 sortBy ほか 10 件
 
@@ -9177,7 +9272,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 
 ## 第 9 章　画面（Razor ページ）を作る
 
-### 手順 69　この章で作るファイル（120 件）
+### 手順 70　この章で作るファイル（125 件）
 
 **ねらい**　ブラウザーで開く画面を作る。1 ページは .cshtml（見た目）と .cshtml.cs（処理）の 2 枚 1 組。
 
@@ -9197,6 +9292,8 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteEditModel — セクション Scripts — タグヘルパー 1 種
 ・Pages\Accounting\Notes.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NotesModel — セクション Scripts — タグヘルパー 3 種
+・Pages\Accounting\Opening.cshtml
+　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.OpeningModel — セクション Scripts — タグヘルパー 2 種
 ・Pages\Accounting\Payables.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.PayablesModel — セクション Scripts — タグヘルパー 3 種
 ・Pages\Accounting\Voucher.cshtml
@@ -9407,12 +9504,20 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptEditModel — セクション Scripts — タグヘルパー 3 種
 ・Pages\Sales\Receipts.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptsModel — セクション Scripts — タグヘルパー 3 種
+・Pages\Spa\SalesPlan.cshtml
+　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SalesPlanModel — セクション Scripts — タグヘルパー 2 種
+・Pages\Spa\SellThrough.cshtml
+　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SellThroughModel — セクション Scripts — タグヘルパー 3 種
+・Pages\Spa\Stores.cshtml
+　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.StoresModel — セクション Scripts — タグヘルパー 3 種
 ・Pages\System\Cluster.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.ClusterModel — セクション Scripts — タグヘルパー 3 種
 ・Pages\System\DbLoad.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbLoadModel — セクション Scripts — タグヘルパー 3 種
 ・Pages\System\DbUsage.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbUsageModel — タグヘルパー 3 種
+・Pages\System\DemoData.cshtml
+　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel — セクション Scripts — タグヘルパー 2 種
 ・Pages\Tasks\Assign.cshtml
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.AssignModel — タグヘルパー 1 種
 ・Pages\Tasks\Edit.cshtml
@@ -9423,7 +9528,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 　　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.ProgressModel — セクション Scripts — タグヘルパー 1 種
 
 
-### 手順 70　Pages\Accounting\DueSchedule.cshtml を作る
+### 手順 71　Pages\Accounting\DueSchedule.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.DueScheduleModel — セクション Scripts — タグヘルパー 2 種
 
@@ -9613,7 +9718,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 71　Pages\Accounting\DueSchedule.cshtml.cs を作る
+### 手順 72　Pages\Accounting\DueSchedule.cshtml.cs を作る
 
 **ねらい**　レコード DueDetailView、クラス DueScheduleModel — 内訳の表と、その見出し (_DueDetail に渡す)。
 
@@ -9621,7 +9726,7 @@ JavaScript 側で import './styles.css' のように読み込むと、ページ�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った GridModel.cs、KikanPageModel.cs を使います。
-逆に、このファイルは _DueDetail.cshtml、DueSchedule.cshtml から使われます。
+逆に、このファイルは DueSchedule.cshtml、_DueDetail.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -10034,7 +10139,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 72　Pages\Accounting\JournalEdit.cshtml を作る
+### 手順 73　Pages\Accounting\JournalEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -10330,7 +10435,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 73　Pages\Accounting\JournalEdit.cshtml.cs を作る
+### 手順 74　Pages\Accounting\JournalEdit.cshtml.cs を作る
 
 **ねらい**　クラス JournalEditModel、クラス LineInput
 
@@ -10696,7 +10801,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 74　Pages\Accounting\Journalize.cshtml を作る
+### 手順 75　Pages\Accounting\Journalize.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalizeModel — セクション Scripts — タグヘルパー 3 種
 
@@ -10848,7 +10953,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 75　Pages\Accounting\Journalize.cshtml.cs を作る
+### 手順 76　Pages\Accounting\Journalize.cshtml.cs を作る
 
 **ねらい**　クラス JournalizeModel
 
@@ -11159,7 +11264,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 76　Pages\Accounting\JournalPreview.cshtml を作る
+### 手順 77　Pages\Accounting\JournalPreview.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalPreviewModel — タグヘルパー 2 種
 
@@ -11254,7 +11359,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 77　Pages\Accounting\JournalPreview.cshtml.cs を作る
+### 手順 78　Pages\Accounting\JournalPreview.cshtml.cs を作る
 
 **ねらい**　クラス JournalPreviewModel
 
@@ -11444,7 +11549,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 78　Pages\Accounting\Journals.cshtml を作る
+### 手順 79　Pages\Accounting\Journals.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.JournalsModel — セクション Scripts — タグヘルパー 3 種
 
@@ -11639,7 +11744,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 79　Pages\Accounting\Journals.cshtml.cs を作る
+### 手順 80　Pages\Accounting\Journals.cshtml.cs を作る
 
 **ねらい**　クラス JournalsModel
 
@@ -11995,7 +12100,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 80　Pages\Accounting\NoteAction.cshtml を作る
+### 手順 81　Pages\Accounting\NoteAction.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteActionModel — セクション Scripts — タグヘルパー 1 種
 
@@ -12164,7 +12269,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 81　Pages\Accounting\NoteAction.cshtml.cs を作る
+### 手順 82　Pages\Accounting\NoteAction.cshtml.cs を作る
 
 **ねらい**　クラス NoteActionModel、列挙型 ActionMode
 
@@ -12474,7 +12579,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 82　Pages\Accounting\NoteEdit.cshtml を作る
+### 手順 83　Pages\Accounting\NoteEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -12688,7 +12793,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 83　Pages\Accounting\NoteEdit.cshtml.cs を作る
+### 手順 84　Pages\Accounting\NoteEdit.cshtml.cs を作る
 
 **ねらい**　クラス NoteEditModel、クラス ApplyInput
 
@@ -12978,7 +13083,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 84　Pages\Accounting\Notes.cshtml を作る
+### 手順 85　Pages\Accounting\Notes.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NotesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -13161,7 +13266,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 85　Pages\Accounting\Notes.cshtml.cs を作る
+### 手順 86　Pages\Accounting\Notes.cshtml.cs を作る
 
 **ねらい**　クラス NotesModel
 
@@ -13463,7 +13568,1088 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 86　Pages\Accounting\Payables.cshtml を作る
+### 手順 87　Pages\Accounting\Opening.cshtml を作る
+
+**ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.OpeningModel — セクション Scripts — タグヘルパー 2 種
+
+**対象ファイル**　`Pages\Accounting\Opening.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは見た目（HTML）です。処理を書く Opening.cshtml.cs は、同時に作られるので、次の手順で続けて書きます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Accounting
+ファイル名: Opening.cshtml
+行数: 432 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Accounting フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。
+3. [名前] に Opening と入力して [追加] を押す。
+4. Opening.cshtml と Opening.cshtml.cs の 2 つが同時に作られる。前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。
+5. まず Opening.cshtml を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。
+6. 続けて、次の手順で Opening.cshtml.cs を書く。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。
+
+**入力するコード**
+
+```cshtml
+@page
+@model ExpenseAccounting.Web.Pages.Accounting.OpeningModel
+@using ExpenseAccounting.Web.Pages.Accounting
+@{
+    ViewData["Title"] = "導入残高登録";
+    var sel = Model.Selected?.OpeningId ?? 0;
+    var tab = Model.CurrentTab;
+    var editable = Model.Editable;
+
+    // 明細の入力欄は「入っている行 + 空行 1 つ」。行を足す JavaScript が最後の行を複製する
+    Func<int, int> rowCount = n => Math.Max(n + 1, 1);
+}
+<div class="page-header">
+    <h1>導入残高登録</h1>
+    <p>使い始める前の残高を入れます。科目 × 部門の残高と、売掛・買掛・在庫・手形・工事・仕掛の補助明細を突き合わせてから確定してください。</p>
+</div>
+
+@if (Model.ShowCreate)
+{
+    <form method="post" class="card" style="border-color:var(--primary)">
+        <h2>導入残高の登録</h2>
+        <div class="form-grid">
+            <label>名称</label>
+            <input name="title" value="@DateTime.Today.Year 年度 導入残高" class="w-xl" maxlength="120" required />
+            <label>年度 / 基準日</label>
+            <div>
+                <input name="fiscalYear" value="@DateTime.Today.Year" class="number w-s" />
+                <span class="text-sub" style="margin-left:16px">基準日</span>
+                <input type="date" name="openingDate"
+                       value="@(new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1).AddDays(-1).ToString("yyyy-MM-dd"))"
+                       class="w-m" />
+                <span class="hint" style="margin-left:16px">使い始める日の前日にしてください。</span>
+            </div>
+            <label>備考</label>
+            <input name="remarks" class="w-xl" maxlength="400" />
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Create">作成</button>
+            <a class="btn" href="?sel=@sel">キャンセル</a>
+        </div>
+        <p class="hint">確定できる導入残高は、1 つの年度につき 1 本だけです。</p>
+    </form>
+}
+
+@if (Model.ShowUnfix && Model.Selected is { } unfixTarget)
+{
+    <form method="post" class="card" style="border-color:var(--warning)">
+        <h2>確定の取消 - @unfixTarget.OpeningNo</h2>
+        <p class="text-warning">
+            期首残高は消しますが、在庫への反映は戻しません。<br />
+            使い始めたあとの入出庫が乗っているため、戻すと帳簿と現物が合わなくなります。
+        </p>
+        <input type="hidden" name="openingId" value="@unfixTarget.OpeningId" />
+        <div class="form-grid">
+            <label>取消の理由</label>
+            <input name="reason" class="w-xl" maxlength="200" required />
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Unfix">実行</button>
+            <a class="btn" href="?sel=@sel">キャンセル</a>
+        </div>
+    </form>
+}
+
+<div class="card">
+    <h2>導入残高</h2>
+    <partial name="_Grid" model="Model.Grid" />
+</div>
+
+<div class="toolbar">
+    <a class="btn primary" href="?create=true&sel=@sel">新規作成</a>
+    <form method="post" style="display:inline">
+        <input type="hidden" name="openingId" value="@sel" />
+        <button type="submit" class="btn" asp-page-handler="Fix"
+                data-confirm="確定します。\n\n・その年度の期首残高として試算表に出ます\n・在庫の明細を在庫数量に反映します\n\nよろしいですか。">確定</button>
+        <button type="submit" class="btn danger" asp-page-handler="Delete"
+                data-confirm="この導入残高を削除しますか。明細もすべて消えます。">削除</button>
+    </form>
+    <a class="btn" href="?sel=@sel&unfix=true">確定を取消</a>
+    <span class="spacer"></span>
+    <a class="btn" href="@Model.HandlerUrl("Csv")">検算を CSV 出力</a>
+    <span class="bold text-primary">@Model.Summary</span>
+</div>
+
+@if (Model.Selected is not null)
+{
+    <div class="card">
+        <nav class="tabs">
+            @foreach (var (key, label) in OpeningModel.Tabs)
+            {
+                var count = key switch
+                {
+                    Codes.OpeningAccount => Model.Detail.Accounts.Count,
+                    Codes.OpeningAr => Model.Detail.Receivables.Count,
+                    Codes.OpeningAp => Model.Detail.Payables.Count,
+                    Codes.OpeningStock => Model.Detail.Stocks.Count,
+                    Codes.OpeningNote => Model.Detail.Notes.Count,
+                    Codes.OpeningProject => Model.Detail.Projects.Count,
+                    _ => Model.Detail.Lots.Count,
+                };
+                <a class="tab @(tab == key ? "current" : "")" href="?sel=@sel&Tab=@key">@label (@count)</a>
+            }
+        </nav>
+
+        @if (!editable)
+        {
+            <p class="text-warning">確定した導入残高は変更できません。</p>
+        }
+
+        <form method="post" id="line-form">
+            <input type="hidden" name="openingId" value="@sel" />
+
+            @if (tab == Codes.OpeningAccount)
+            {
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:240px">科目</th><th style="width:200px">部門</th>
+                        <th style="width:150px" class="right">借方</th><th style="width:150px" class="right">貸方</th>
+                        <th style="width:260px">備考</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(Model.Detail.Accounts.Count); i++)
+                    {
+                        var l = i < Model.Detail.Accounts.Count ? Model.Detail.Accounts[i] : new OpeningAccountLine();
+                        <tr>
+                            <td>@Html.Raw(Select("account", Model.Accounts.Select(a => ($"{a.AccountCode}", $"{a.AccountCode} {a.AccountName}")), l.AccountCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input name="debit" value="@Num(l.DebitAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="credit" value="@Num(l.CreditAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="remarks" value="@l.Remarks" class="w-l" maxlength="200" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <p class="hint">借方と貸方は、どちらか一方だけに入れてください。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SaveAccounts" disabled="@(!editable)">この表を保存</button>
+                </div>
+            }
+            else if (tab == Codes.OpeningAr || tab == Codes.OpeningAp)
+            {
+                var isAr = tab == Codes.OpeningAr;
+                var lines = isAr ? Model.Detail.Receivables : Model.Detail.Payables;
+                <input type="hidden" name="section" value="@tab" />
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:200px">取引先</th><th style="width:190px">科目</th><th style="width:170px">部門</th>
+                        <th style="width:140px">@(isAr ? "請求番号" : "仕入番号")</th>
+                        <th style="width:130px">@(isAr ? "請求日" : "仕入日")</th>
+                        <th style="width:130px">期日</th>
+                        <th style="width:150px" class="right">金額</th>
+                        <th style="width:200px">備考</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(lines.Count); i++)
+                    {
+                        var l = i < lines.Count ? lines[i] : new OpeningPartnerLine { AccountCode = isAr ? "1140" : "2110" };
+                        <tr>
+                            <td>@Html.Raw(Select("partner", Model.Partners.Select(p => (p.PartnerCode, $"{p.PartnerCode} {p.PartnerName}")), l.PartnerCode, editable))</td>
+                            <td>@Html.Raw(Select("account", Model.Accounts.Select(a => (a.AccountCode, $"{a.AccountCode} {a.AccountName}")), l.AccountCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input name="docNo" value="@l.DocumentNo" class="w-m" maxlength="40" disabled="@(!editable)" /></td>
+                            <td><input type="date" name="docDate" value="@(l.DocumentDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input type="date" name="due" value="@(l.DueDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input name="amount" value="@Num(l.Amount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="remarks" value="@l.Remarks" class="w-l" maxlength="200" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <p class="hint">前のシステムでの番号を入れておくと、移行後の入金消込で突き合わせられます。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SavePartners" disabled="@(!editable)">この表を保存</button>
+                </div>
+            }
+            else if (tab == Codes.OpeningStock)
+            {
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:260px">品目</th><th style="width:120px">状態</th><th style="width:170px">置き場所</th>
+                        <th style="width:170px">科目</th><th style="width:160px">部門</th>
+                        <th style="width:110px" class="right">数量</th><th style="width:120px" class="right">単価</th>
+                        <th style="width:150px" class="right">金額</th>
+                        <th style="width:180px">備考</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(Model.Detail.Stocks.Count); i++)
+                    {
+                        var l = i < Model.Detail.Stocks.Count ? Model.Detail.Stocks[i] : new OpeningStockLine { AccountCode = "1350" };
+                        <tr>
+                            <td>@Html.Raw(Select("product", Model.Products.Select(p => (p.ProductCode, $"{p.ProductCode} {p.ProductName}")), l.ProductCode, editable))</td>
+                            <td>@Html.Raw(Select("state", OpeningModel.StockStates, l.StockState, editable, empty: false))</td>
+                            <td>@Html.Raw(Select("store", Model.Stores.Select(s => (s.StoreCode, $"{s.StoreCode} {s.StoreName}")), l.StoreCode, editable, emptyLabel: "本部"))</td>
+                            <td>@Html.Raw(Select("account", Model.Accounts.Select(a => (a.AccountCode, $"{a.AccountCode} {a.AccountName}")), l.AccountCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input name="qty" value="@Num(l.Quantity)" class="number w-s" disabled="@(!editable)" /></td>
+                            <td><input name="cost" value="@Num(l.UnitCost)" class="number w-s" disabled="@(!editable)" /></td>
+                            <td><input name="amount" value="@Num(l.Amount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="remarks" value="@l.Remarks" class="w-m" maxlength="200" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <p class="hint">金額を空にすると、数量 × 単価で埋めます。置き場所を選ぶと、その店舗の在庫として確定時に反映します。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SaveStocks" disabled="@(!editable)">この表を保存</button>
+                </div>
+            }
+            else if (tab == Codes.OpeningNote)
+            {
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:100px">受取/支払</th><th style="width:140px">種類</th><th style="width:160px">証書番号</th>
+                        <th style="width:190px">取引先</th><th style="width:180px">科目</th><th style="width:160px">部門</th>
+                        <th style="width:130px">振出日</th><th style="width:130px">期日</th>
+                        <th style="width:150px">銀行</th><th style="width:150px" class="right">金額</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(Model.Detail.Notes.Count); i++)
+                    {
+                        var l = i < Model.Detail.Notes.Count
+                            ? Model.Detail.Notes[i]
+                            : new OpeningNoteLine { AccountCode = "1145", DueDate = Model.Selected.OpeningDate.AddMonths(2) };
+                        <tr>
+                            <td>@Html.Raw(Select("direction", OpeningModel.NoteDirections, l.NoteDirection, editable, empty: false))</td>
+                            <td>@Html.Raw(Select("noteType", OpeningModel.NoteTypes, l.NoteType, editable, empty: false))</td>
+                            <td><input name="noteNo" value="@l.NoteNo" class="w-m" maxlength="40" disabled="@(!editable)" /></td>
+                            <td>@Html.Raw(Select("partner", Model.Partners.Select(p => (p.PartnerCode, $"{p.PartnerCode} {p.PartnerName}")), l.PartnerCode, editable))</td>
+                            <td>@Html.Raw(Select("account", Model.Accounts.Select(a => (a.AccountCode, $"{a.AccountCode} {a.AccountName}")), l.AccountCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input type="date" name="issue" value="@(l.IssueDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input type="date" name="due" value="@l.DueDate.ToString("yyyy-MM-dd")" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input name="bank" value="@l.BankName" class="w-m" maxlength="80" disabled="@(!editable)" /></td>
+                            <td><input name="amount" value="@Num(l.Amount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <input type="hidden" name="remarks" value="" />
+                <p class="hint">期日は資金繰り表が読みます。基準日より前の期日は入れられません (決済済みか不渡りのはずです)。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SaveNotes" disabled="@(!editable)">この表を保存</button>
+                </div>
+            }
+            else if (tab == Codes.OpeningProject)
+            {
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:140px">工事コード</th><th style="width:240px">工事名</th>
+                        <th style="width:180px">発注者</th><th style="width:180px">業種</th><th style="width:160px">部門</th>
+                        <th style="width:130px">着工</th><th style="width:130px">完成予定</th>
+                        <th style="width:150px" class="right">受注金額</th><th style="width:150px" class="right">実行予算</th>
+                        <th style="width:150px" class="right">累計原価</th><th style="width:150px" class="right">計上済出来高</th>
+                        <th style="width:150px" class="right">うち請求済</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(Model.Detail.Projects.Count); i++)
+                    {
+                        var l = i < Model.Detail.Projects.Count ? Model.Detail.Projects[i] : new OpeningProjectLine();
+                        <tr>
+                            <td><input name="code" value="@l.ProjectCode" class="w-m" maxlength="40" disabled="@(!editable)" /></td>
+                            <td><input name="name" value="@l.ProjectName" class="w-l" maxlength="200" disabled="@(!editable)" /></td>
+                            <td>@Html.Raw(Select("partner", Model.Partners.Select(p => (p.PartnerCode, $"{p.PartnerCode} {p.PartnerName}")), l.PartnerCode, editable))</td>
+                            <td>@Html.Raw(Select("constType", ConstructionDemoPresets.All.Select(t => (t.ConstTypeCode, $"{t.ConstTypeCode} {t.ConstTypeName}")), l.ConstTypeCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input type="date" name="start" value="@(l.StartDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input type="date" name="end" value="@(l.EndDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td><input name="contract" value="@Num(l.ContractAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="budget" value="@Num(l.BudgetAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="cost" value="@Num(l.CostToDate)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="progress" value="@Num(l.ProgressAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="billed" value="@Num(l.BilledAmount)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <input type="hidden" name="remarks" value="" />
+                <p class="hint">受注・実行予算・累計原価・出来高の 4 つが揃って、移行後の原価管理と出来高査定が動きます。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SaveProjects" disabled="@(!editable)">この表を保存</button>
+                </div>
+
+                @if (Model.Detail.Projects.Count > 0)
+                {
+                    <table class="grid" style="margin-top:12px">
+                        <thead><tr><th>工事</th><th class="right">原価の進み</th><th class="right">出来高の進み</th><th class="right">未請求</th><th>見かた</th></tr></thead>
+                        <tbody>
+                        @foreach (var p in Model.Detail.Projects)
+                        {
+                            <tr class="@(p.IsCostAhead ? "" : "")">
+                                <td>@p.ProjectCode @p.ProjectName</td>
+                                <td class="right">@p.CostRate.ToString("0.0")%</td>
+                                <td class="right">@p.ProgressRate.ToString("0.0")%</td>
+                                <td class="right">@GridModel.Yen(p.UnbilledAmount)</td>
+                                <td class="@(p.IsCostAhead ? "text-warning" : "text-sub")">
+                                    @(p.IsCostAhead ? "原価が出来高より先に進んでいます" : "")
+                                </td>
+                            </tr>
+                        }
+                        </tbody>
+                    </table>
+                }
+            }
+            else
+            {
+                <table class="grid" id="line-table">
+                    <thead><tr>
+                        <th style="width:160px">ロット番号</th><th style="width:260px">品目</th><th style="width:160px">部門</th>
+                        <th style="width:110px" class="right">計画数</th><th style="width:110px" class="right">完成数</th>
+                        <th style="width:140px" class="right">材料費</th><th style="width:140px" class="right">労務費</th>
+                        <th style="width:140px" class="right">経費</th>
+                        <th style="width:130px">着手日</th><th style="width:40px"></th>
+                    </tr></thead>
+                    <tbody>
+                    @for (var i = 0; i < rowCount(Model.Detail.Lots.Count); i++)
+                    {
+                        var l = i < Model.Detail.Lots.Count ? Model.Detail.Lots[i] : new OpeningLotLine();
+                        <tr>
+                            <td><input name="lotNo" value="@l.LotNo" class="w-m" maxlength="40" disabled="@(!editable)" /></td>
+                            <td>@Html.Raw(Select("product", Model.Products.Select(p => (p.ProductCode, $"{p.ProductCode} {p.ProductName}")), l.ProductCode, editable))</td>
+                            <td>@Html.Raw(Select("dept", Model.Departments.Select(d => (d.DeptCode, $"{d.DeptCode} {d.DeptName}")), l.DeptCode, editable))</td>
+                            <td><input name="planned" value="@Num(l.PlannedQty)" class="number w-s" disabled="@(!editable)" /></td>
+                            <td><input name="completed" value="@Num(l.CompletedQty)" class="number w-s" disabled="@(!editable)" /></td>
+                            <td><input name="material" value="@Num(l.MaterialCost)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="labor" value="@Num(l.LaborCost)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input name="overhead" value="@Num(l.OverheadCost)" class="money w-s" disabled="@(!editable)" /></td>
+                            <td><input type="date" name="start" value="@(l.StartDate?.ToString("yyyy-MM-dd"))" class="w-m" disabled="@(!editable)" /></td>
+                            <td>@RemoveButton(editable)</td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                <input type="hidden" name="remarks" value="" />
+                <p class="hint">材料費・労務費・経費の内訳が無いと、完成したときの原価が作れません。</p>
+                <div class="toolbar">
+                    @AddButton(editable)
+                    <span class="spacer"></span>
+                    <button type="submit" class="btn primary" asp-page-handler="SaveLots" disabled="@(!editable)">この表を保存</button>
+                </div>
+            }
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>検算 (科目残高と補助明細の突き合わせ)</h2>
+        <partial name="_Grid" model="Model.Check" />
+        <p class="@(Model.CheckResult?.CanFix == true ? "text-accent" : "text-danger")">@Model.CheckNote</p>
+    </div>
+}
+
+@functions {
+    static string Num(decimal value) => value == 0 ? "" : value.ToString("0.####");
+
+    /// <summary>行の入力欄になる選択肢。名前は行ごとに同じで、配列として受け取る。</summary>
+    static string Select(string name, IEnumerable<(string Value, string Label)> items,
+                         string? current, bool enabled, bool empty = true, string emptyLabel = "(指定しない)")
+    {
+        var html = new System.Text.StringBuilder();
+        html.Append($"<select name=\"{name}\" class=\"w-l\"{(enabled ? "" : " disabled")}>");
+        if (empty) html.Append($"<option value=\"\">{emptyLabel}</option>");
+
+        foreach (var (value, label) in items)
+        {
+            var selected = string.Equals(value, current, StringComparison.OrdinalIgnoreCase) ? " selected" : "";
+            html.Append($"<option value=\"{System.Net.WebUtility.HtmlEncode(value)}\"{selected}>")
+                .Append(System.Net.WebUtility.HtmlEncode(label))
+                .Append("</option>");
+        }
+
+        html.Append("</select>");
+        return html.ToString();
+    }
+
+    static Microsoft.AspNetCore.Html.IHtmlContent AddButton(bool enabled) =>
+        new Microsoft.AspNetCore.Html.HtmlString(
+            $"<button type=\"button\" class=\"btn\" id=\"add-line\"{(enabled ? "" : " disabled")}>行を追加</button>");
+
+    static Microsoft.AspNetCore.Html.IHtmlContent RemoveButton(bool enabled) =>
+        new Microsoft.AspNetCore.Html.HtmlString(
+            $"<button type=\"button\" class=\"btn small\" data-remove-row{(enabled ? "" : " disabled")}>削除</button>");
+}
+
+@section Scripts {
+<script>
+(function () {
+    /* 導入残高の行を選んだら、その登録に切り替える */
+    var grid = document.getElementById('grid');
+    if (grid) grid.addEventListener('grid-select', function (e) {
+        window.location.href = '?sel=' + encodeURIComponent(e.detail.key) + '&Tab=@tab';
+    });
+
+    var table = document.getElementById('line-table');
+    if (!table) return;
+    var body = table.tBodies[0];
+
+    function blank() {
+        var tr = body.rows[body.rows.length - 1].cloneNode(true);
+        tr.querySelectorAll('input').forEach(function (i) { i.value = ''; });
+        return tr;
+    }
+
+    var add = document.getElementById('add-line');
+    if (add) add.addEventListener('click', function () { body.appendChild(blank()); });
+
+    /* 行の削除。最後の 1 行は消さず、中身だけ空にする */
+    table.addEventListener('click', function (e) {
+        if (!e.target.matches('[data-remove-row]')) return;
+        var tr = e.target.closest('tr');
+        if (body.rows.length > 1) { tr.remove(); return; }
+        tr.querySelectorAll('input').forEach(function (i) { i.value = ''; });
+    });
+})();
+</script>
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+ブラウザーで開く画面です。URL は /Accounting/Opening になります（1 行目の @page があることで、URL から開けるページになります）。
+
+■ 先頭の指示（ディレクティブ）
+・@page
+　　このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。
+・@model ExpenseAccounting.Web.Pages.Accounting.OpeningModel
+　　このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。
+・@using ExpenseAccounting.Web.Pages.Accounting
+　　このページの中で使う名前空間。C# の using と同じ。
+・@functions {
+　　このページだけで使うメソッド・プロパティを書くところ。
+
+■ 画面が受け取るデータ
+このページは ExpenseAccounting.Web.Pages.Accounting.OpeningModel を受け取り、本文では Model という名前で使います。
+中身は Pages\Accounting\Opening.cshtml.cs に書きます（先に作っていなければ、次の手順で作ります）。
+
+■ セクション
+・@section Scripts　… レイアウト側の @RenderSection("Scripts", …) の位置に差し込まれます。
+
+■ 使っているタグヘルパー
+タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。
+・<partial>　… 別の .cshtml をこの場所に差し込む
+・asp-page-handler　… 押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する
+
+■ 埋め込みの C#
+@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。
+処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 432 行と長いので、貼り付けは一度に行い、途中でビルドしないこと。打ち込む場合は、クラスの枠 → フィールド → メソッドの順に埋めると混乱しにくい。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 88　Pages\Accounting\Opening.cshtml.cs を作る
+
+**ねらい**　クラス OpeningModel
+
+**対象ファイル**　`Pages\Accounting\Opening.cshtml.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanPageModel.cs、GridModel.cs を使います。
+逆に、このファイルは Opening.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Accounting
+ファイル名: Opening.cshtml.cs
+行数: 394 行
+
+**Visual Studio での操作**
+
+1. 前の手順で Opening.cshtml と一緒に作られた Opening.cshtml.cs を、[ソリューション エクスプローラー] で開く（Opening.cshtml の左の ▶ をクリックすると下に出てくる）。
+2. 自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+3. Ctrl+S で保存する。
+    ※ .cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。
+
+**入力するコード**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+
+namespace ExpenseAccounting.Web.Pages.Accounting;
+
+/// <summary>
+/// 導入残高登録 (WinForms 版 OpeningView + OpeningCreateForm)。
+///
+/// 前のシステムから移ってくるとき、使い始める日の朝の残高を入れる。
+/// 科目 × 部門の残高だけでは足りないので、その下に補助明細を置く。
+///
+///   売掛金 1,000 万円 ── 誰にいくら請求中なのか
+///   在庫   500 万円   ── 何がいくつあるのか
+///   手形   300 万円   ── いつ期日が来るのか
+///   工事              ── 受注・実行予算・累計原価・出来高の 4 つ
+///   製造ロット        ── 材料費・労務費・経費の内訳
+///
+/// 入れ終わったら検算で、科目残高と補助明細の合計が一致しているかを見る。
+/// 合わないまま確定すると、移行後に原因を探すことになる。
+///
+/// WinForms 版はタブだった。Web 版は ?tab= で切り替える。
+/// 明細は行ごとの入力欄にして、表ごとにまとめて保存する。
+/// </summary>
+[Feature(Codes.Features.AccOpening)]
+public sealed class OpeningModel : KikanPageModel
+{
+    [BindProperty(SupportsGet = true, Name = "sel")] public int Sel { get; set; }
+
+    /// <summary>開いているタブ (ACCOUNT / AR / AP / STOCK / NOTE / PROJECT / LOT)。</summary>
+    [BindProperty(SupportsGet = true)] public string? Tab { get; set; }
+
+    /// <summary>新規作成の入力枠を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "create")] public bool ShowCreate { get; set; }
+
+    /// <summary>確定の取消 (理由の入力) を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "unfix")] public bool ShowUnfix { get; set; }
+
+    public GridModel Grid { get; } = new() { MaxHeight = 220 };
+    public GridModel Check { get; } = new("check") { Selectable = false };
+
+    public List<OpeningBatch> Batches { get; private set; } = new();
+    public OpeningBatch? Selected { get; private set; }
+    public OpeningDetail Detail { get; private set; } = new();
+    public OpeningCheckResult? CheckResult { get; private set; }
+
+    public List<Account> Accounts { get; private set; } = new();
+    public List<Department> Departments { get; private set; } = new();
+    public List<Partner> Partners { get; private set; } = new();
+    public List<Product> Products { get; private set; } = new();
+    public List<Store> Stores { get; private set; } = new();
+
+    public string Summary { get; private set; } = "";
+    public string CheckNote { get; private set; } = "";
+
+    /// <summary>タブの並び。WinForms 版の順番と揃える。</summary>
+    public static readonly (string Key, string Label)[] Tabs =
+    {
+        (Codes.OpeningAccount, "科目残高"),
+        (Codes.OpeningAr,      "売掛金"),
+        (Codes.OpeningAp,      "買掛金"),
+        (Codes.OpeningStock,   "在庫"),
+        (Codes.OpeningNote,    "手形・でんさい"),
+        (Codes.OpeningProject, "工事"),
+        (Codes.OpeningLot,     "製造ロット"),
+    };
+
+    public string CurrentTab => Tabs.Any(t => t.Key == Tab) ? Tab! : Codes.OpeningAccount;
+
+    public bool Editable => Selected?.IsEditable == true;
+
+    public static readonly (string Value, string Label)[] StockStates =
+    {
+        (Codes.StockMaterial, "材料"), (Codes.StockWip, "仕掛品"),
+        (Codes.StockSemi, "半製品"), (Codes.StockFinished, "製品"),
+    };
+
+    public static readonly (string Value, string Label)[] NoteDirections =
+    {
+        (Codes.NoteReceive, "受取"), (Codes.NotePay, "支払"),
+    };
+
+    public static readonly (string Value, string Label)[] NoteTypes =
+    {
+        ("PROMISSORY", "約束手形"), ("CHECK", "小切手"), ("DENSAI", "電子記録債権"),
+    };
+
+    public void OnGet() => Load();
+
+    private void Load()
+    {
+        Batches = TryGet(() => S.Opening.ListBatches()) ?? new List<OpeningBatch>();
+
+        Grid.Col("No", "登録番号", 130).Col("Title", "名称", 230).Num("Year", "年度", 70, "#,##0")
+            .Date("Date", "基準日", 100).Col("Status", "状態", 80)
+            .Date("Fixed", "確定日時", 140).Col("User", "作成者", 110);
+
+        foreach (var b in Batches)
+        {
+            var row = Grid.Add(b.OpeningId, b.OpeningNo, b.Title, b.FiscalYear, b.OpeningDate,
+                b.StatusName, b.FixedAt, b.CreatedByName ?? "");
+            row.Label = $"{b.OpeningNo} {b.Title}";
+            if (!b.IsEditable) row.Css("Status", "text-accent");
+        }
+
+        Selected = Batches.FirstOrDefault(b => b.OpeningId == Sel)
+                   ?? (Sel == 0 ? Batches.FirstOrDefault() : null);
+
+        if (Selected is null)
+        {
+            Summary = "導入残高はまだありません。[新規作成] から始めてください。";
+            return;
+        }
+
+        Grid.SelectedKey = Selected.OpeningId.ToString();
+        Detail = TryGet(() => S.Opening.GetDetail(Selected.OpeningId)) ?? new OpeningDetail();
+
+        Accounts = S.Master.ListAccounts();
+        Departments = S.Master.ListDepartments();
+        Partners = S.Master.ListPartners();
+        Products = S.Product.ListProducts();
+        Stores = TryGet(() => S.Spa.ListStores()) ?? new List<Store>();
+
+        Summary = $"{Selected.FiscalYear} 年度 ／ 基準日 {Selected.OpeningDate:yyyy/MM/dd}"
+            + $" ／ 明細 {Detail.TotalLineCount} 行 ／ {Selected.StatusName}";
+
+        RunCheck();
+    }
+
+    private void RunCheck()
+    {
+        if (Selected is null) return;
+
+        CheckResult = TryGet(() => S.Opening.Check(Selected.OpeningId));
+        if (CheckResult is null) return;
+
+        Check.Col("Section", "区分", 140).Col("Account", "科目", 200)
+             .Money("AccountAmount", "科目残高", 150).Money("DetailAmount", "補助明細の合計", 160)
+             .Num("Count", "明細数", 80, "#,##0").Money("Diff", "差", 150).Col("Judge", "判定", 100);
+
+        foreach (var r in CheckResult.Rows)
+        {
+            var matched = r.IsMatched(CheckResult.Tolerance);
+            var row = Check.Add(null, r.SectionName, r.AccountName, r.AccountAmount,
+                r.DetailAmount, r.DetailCount, r.Diff, matched ? "一致" : "不一致");
+            if (!matched) row.Css("Judge", "text-danger");
+        }
+
+        CheckNote = $"借方 {GridModel.Yen(CheckResult.TotalDebit)} ／ 貸方 {GridModel.Yen(CheckResult.TotalCredit)}"
+            + $" ／ {CheckResult.Summary}"
+            + (CheckResult.Tolerance > 0 ? $" (許容差 {CheckResult.Tolerance:N0} 円)" : "");
+    }
+
+    /*================================================================
+     * 登録のまとまり
+     *==============================================================*/
+
+    public IActionResult OnPostCreate(string? title, int fiscalYear, DateTime? openingDate, string? remarks)
+    {
+        var id = 0;
+        var ok = TryRun(() => id = S.Opening.CreateBatch(Me, fiscalYear,
+            (openingDate ?? DateTime.Today).Date, title ?? "", Trim(remarks)));
+
+        if (ok) FlashInfo = "導入残高を作りました。科目残高から入力してください。";
+        return ok ? ReturnToSelf(new { create = "", sel = id }) : ReturnToSelf(new { create = "true" });
+    }
+
+    public IActionResult OnPostFix(int openingId)
+    {
+        OpeningCheckResult? result = null;
+        if (TryRun(() => result = S.Opening.Fix(Me, openingId)))
+            FlashInfo = "確定しました。\n" + result!.Summary;
+
+        return ReturnToSelf(new { sel = openingId });
+    }
+
+    public IActionResult OnPostUnfix(int openingId, string? reason)
+    {
+        var ok = TryRun(() => S.Opening.Unfix(Me, openingId, reason ?? ""));
+        if (ok) FlashInfo = "確定を取り消しました。在庫への反映は戻していません。";
+        return ok ? ReturnToSelf(new { sel = openingId, unfix = "" })
+                  : ReturnToSelf(new { sel = openingId, unfix = "true" });
+    }
+
+    public IActionResult OnPostDelete(int openingId)
+    {
+        if (TryRun(() => S.Opening.DeleteBatch(Me, openingId)))
+            FlashInfo = "導入残高を削除しました。";
+        return ReturnToSelf(new { sel = 0 });
+    }
+
+    /*================================================================
+     * 明細の保存
+     *==============================================================*/
+
+    /// <summary>科目残高。</summary>
+    public IActionResult OnPostSaveAccounts(int openingId,
+        string[]? account, string[]? dept, string[]? debit, string[]? credit, string[]? remarks)
+    {
+        var lines = new List<OpeningAccountLine>();
+        for (var i = 0; i < (account?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(account![i])) continue;
+            lines.Add(new OpeningAccountLine
+            {
+                AccountCode = account[i],
+                DeptCode = At(dept, i) ?? "",
+                DebitAmount = Money(At(debit, i)),
+                CreditAmount = Money(At(credit, i)),
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, Codes.OpeningAccount, () => S.Opening.SaveAccounts(Me, openingId, lines));
+    }
+
+    /// <summary>売掛金 / 買掛金。</summary>
+    public IActionResult OnPostSavePartners(int openingId, string section,
+        string[]? partner, string[]? account, string[]? dept, string[]? docNo,
+        string[]? docDate, string[]? due, string[]? amount, string[]? remarks)
+    {
+        var target = section == Codes.OpeningAp ? Codes.OpeningAp : Codes.OpeningAr;
+        var lines = new List<OpeningPartnerLine>();
+
+        for (var i = 0; i < (partner?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(partner![i])) continue;
+            lines.Add(new OpeningPartnerLine
+            {
+                Section = target,
+                PartnerCode = partner[i],
+                AccountCode = At(account, i) ?? "",
+                DeptCode = At(dept, i) ?? "",
+                DocumentNo = Trim(At(docNo, i)),
+                DocumentDate = Day(At(docDate, i)),
+                DueDate = Day(At(due, i)),
+                Amount = Money(At(amount, i)),
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, target, () => S.Opening.SavePartnerLines(Me, openingId, target, lines));
+    }
+
+    /// <summary>在庫。</summary>
+    public IActionResult OnPostSaveStocks(int openingId,
+        string[]? product, string[]? state, string[]? store, string[]? account, string[]? dept,
+        string[]? qty, string[]? cost, string[]? amount, string[]? remarks)
+    {
+        var lines = new List<OpeningStockLine>();
+        for (var i = 0; i < (product?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(product![i])) continue;
+            lines.Add(new OpeningStockLine
+            {
+                ProductCode = product[i],
+                StockState = At(state, i) ?? Codes.StockFinished,
+                StoreCode = Trim(At(store, i)),
+                AccountCode = At(account, i) ?? "",
+                DeptCode = At(dept, i) ?? "",
+                Quantity = Money(At(qty, i)),
+                UnitCost = Money(At(cost, i)),
+                Amount = Money(At(amount, i)),
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, Codes.OpeningStock, () => S.Opening.SaveStocks(Me, openingId, lines));
+    }
+
+    /// <summary>手形・でんさい。</summary>
+    public IActionResult OnPostSaveNotes(int openingId,
+        string[]? direction, string[]? noteType, string[]? noteNo, string[]? partner,
+        string[]? account, string[]? dept, string[]? issue, string[]? due,
+        string[]? bank, string[]? amount, string[]? remarks)
+    {
+        var lines = new List<OpeningNoteLine>();
+        for (var i = 0; i < (noteNo?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(noteNo![i])) continue;
+            lines.Add(new OpeningNoteLine
+            {
+                NoteDirection = At(direction, i) == Codes.NotePay ? Codes.NotePay : Codes.NoteReceive,
+                NoteType = At(noteType, i) ?? "PROMISSORY",
+                NoteNo = noteNo[i].Trim(),
+                PartnerCode = At(partner, i) ?? "",
+                AccountCode = At(account, i) ?? "",
+                DeptCode = At(dept, i) ?? "",
+                IssueDate = Day(At(issue, i)),
+                DueDate = Day(At(due, i)) ?? DateTime.Today,
+                BankName = Trim(At(bank, i)),
+                Amount = Money(At(amount, i)),
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, Codes.OpeningNote, () => S.Opening.SaveNotes(Me, openingId, lines));
+    }
+
+    /// <summary>進行中の工事。</summary>
+    public IActionResult OnPostSaveProjects(int openingId,
+        string[]? code, string[]? name, string[]? partner, string[]? constType, string[]? dept,
+        string[]? start, string[]? end, string[]? contract, string[]? budget,
+        string[]? cost, string[]? progress, string[]? billed, string[]? remarks)
+    {
+        var lines = new List<OpeningProjectLine>();
+        for (var i = 0; i < (code?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(code![i])) continue;
+            lines.Add(new OpeningProjectLine
+            {
+                ProjectCode = code[i].Trim(),
+                ProjectName = (At(name, i) ?? "").Trim(),
+                PartnerCode = Trim(At(partner, i)),
+                ConstTypeCode = Trim(At(constType, i)),
+                DeptCode = At(dept, i) ?? "",
+                StartDate = Day(At(start, i)),
+                EndDate = Day(At(end, i)),
+                ContractAmount = Money(At(contract, i)),
+                BudgetAmount = Money(At(budget, i)),
+                CostToDate = Money(At(cost, i)),
+                ProgressAmount = Money(At(progress, i)),
+                BilledAmount = Money(At(billed, i)),
+                AccountCode = "1310",
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, Codes.OpeningProject, () => S.Opening.SaveProjects(Me, openingId, lines));
+    }
+
+    /// <summary>仕掛の製造ロット。</summary>
+    public IActionResult OnPostSaveLots(int openingId,
+        string[]? lotNo, string[]? product, string[]? dept, string[]? planned, string[]? completed,
+        string[]? material, string[]? labor, string[]? overhead, string[]? start, string[]? remarks)
+    {
+        var lines = new List<OpeningLotLine>();
+        for (var i = 0; i < (lotNo?.Length ?? 0); i++)
+        {
+            if (string.IsNullOrWhiteSpace(lotNo![i])) continue;
+            lines.Add(new OpeningLotLine
+            {
+                LotNo = lotNo[i].Trim(),
+                ProductCode = At(product, i) ?? "",
+                DeptCode = At(dept, i) ?? "",
+                PlannedQty = Money(At(planned, i)),
+                CompletedQty = Money(At(completed, i)),
+                MaterialCost = Money(At(material, i)),
+                LaborCost = Money(At(labor, i)),
+                OverheadCost = Money(At(overhead, i)),
+                StartDate = Day(At(start, i)),
+                AccountCode = "1330",
+                Remarks = Trim(At(remarks, i)),
+            });
+        }
+
+        return Save(openingId, Codes.OpeningLot, () => S.Opening.SaveLots(Me, openingId, lines));
+    }
+
+    private IActionResult Save(int openingId, string tab, Action action)
+    {
+        if (TryRun(action)) FlashInfo = $"{Codes.OpeningSectionName(tab)} を保存しました。";
+        return ReturnToSelf(new { sel = openingId, Tab = tab });
+    }
+
+    public IActionResult OnGetCsv()
+    {
+        Load();
+        return Check.Rows.Count == 0
+            ? WarnAndReturn("出力する検算結果がありません。")
+            : Csv(Check, "導入残高_検算");
+    }
+
+    private IActionResult WarnAndReturn(string message)
+    {
+        FlashWarn = message;
+        return ReturnToSelf();
+    }
+
+    /*----------------------------------------------------------------
+     * 入力の読み取り
+     *--------------------------------------------------------------*/
+
+    private static string? At(string[]? array, int index) =>
+        array is not null && index < array.Length ? array[index] : null;
+
+    private static string? Trim(string? text) =>
+        string.IsNullOrWhiteSpace(text) ? null : text.Trim();
+
+    private static decimal Money(string? text) =>
+        decimal.TryParse((text ?? "").Replace(",", "").Trim(), out var v) ? v : 0m;
+
+    private static DateTime? Day(string? text) =>
+        DateTime.TryParse((text ?? "").Trim(), out var d) ? d : null;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Accounting\Opening.cshtml.cs は「画面（フォーム）」にあたる画面の処理（PageModel）です。 クラス OpeningModel を 1 つ宣言しています。
+
+■ ページの処理（PageModel）の読み方
+・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。
+・OnPostSave のように名前を足すと、画面側で asp-page-handler="Save" と書いたボタンから呼べます。
+・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。
+・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。
+・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using Microsoft.AspNetCore.Mvc;　… このソリューションの中の Mvc 関連の型
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス OpeningModel
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
+　場所: 23 行目 〜 393 行目
+　メンバー: メソッド 24 件、プロパティ 19 件
+　　- プロパティ Sel（26 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Tab（29 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowCreate（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowUnfix（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Grid（37 行目）… 開いているタブ (ACCOUNT / AR / AP / STOCK / NOTE / PROJECT / LOT)。 新規作成の入力枠を出すか。 確定の取消 (理由の入力) を出すか。
+　　- プロパティ Check（38 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Batches（40 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Selected（41 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Detail（42 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CheckResult（43 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Accounts（45 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Departments（46 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Partners（47 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Products（48 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Stores（49 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Summary（51 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CheckNote（52 行目）… この型が持つ値の出し入れ口
+　　- メソッド readonly（55 行目）… タブの並び。WinForms 版の順番と揃える。
+　　- プロパティ CurrentTab（66 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Editable（68 行目）… この型が持つ値の出し入れ口
+　　- メソッド readonly（70 行目）… この型が提供する処理
+　　- メソッド readonly（76 行目）… この型が提供する処理
+　　- メソッド readonly（81 行目）… この型が提供する処理
+　　- メソッド OnGet（86 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド Load（88 行目）… 読み込む処理
+　　- メソッド RunCheck（128 行目）… 実行する処理
+　　- メソッド OnPostCreate（156 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostFix（166 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostUnfix（175 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostDelete（183 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostSaveAccounts（195 行目）… 科目残高。
+　　- メソッド OnPostSavePartners（216 行目）… 売掛金 / 買掛金。
+　　- メソッド OnPostSaveStocks（244 行目）… 在庫。
+　　- メソッド OnPostSaveNotes（270 行目）… 手形・でんさい。
+　　- メソッド OnPostSaveProjects（299 行目）… 進行中の工事。
+　　- メソッド OnPostSaveLots（331 行目）… 仕掛の製造ロット。
+　　- メソッド Save（358 行目）… 保存する処理
+　　- メソッド OnGetCsv（364 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド WarnAndReturn（372 行目）… この型が提供する処理
+　　- メソッド At（382 行目）… この型が提供する処理
+　　- メソッド Trim（385 行目）… この型が提供する処理
+　　- メソッド Money（388 行目）… この型が提供する処理
+　　- メソッド Day（391 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・23 〜 393 行目: クラス OpeningModel … クラス
+・26 行目: プロパティ Sel … この型が持つ値の出し入れ口
+・29 行目: プロパティ Tab … この型が持つ値の出し入れ口
+・32 行目: プロパティ ShowCreate … この型が持つ値の出し入れ口
+・35 行目: プロパティ ShowUnfix … この型が持つ値の出し入れ口
+・37 行目: プロパティ Grid … 開いているタブ (ACCOUNT / AR / AP / STOCK / NOTE / PROJECT / LOT)。 新規作成の入力枠を出すか。 確定の取消 (理由の入力) を出すか。
+・38 行目: プロパティ Check … この型が持つ値の出し入れ口
+・40 行目: プロパティ Batches … この型が持つ値の出し入れ口
+・41 行目: プロパティ Selected … この型が持つ値の出し入れ口
+・42 行目: プロパティ Detail … この型が持つ値の出し入れ口
+・43 行目: プロパティ CheckResult … この型が持つ値の出し入れ口
+・45 行目: プロパティ Accounts … この型が持つ値の出し入れ口
+・46 行目: プロパティ Departments … この型が持つ値の出し入れ口
+・47 行目: プロパティ Partners … この型が持つ値の出し入れ口
+・48 行目: プロパティ Products … この型が持つ値の出し入れ口
+・49 行目: プロパティ Stores … この型が持つ値の出し入れ口
+・51 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・52 行目: プロパティ CheckNote … この型が持つ値の出し入れ口
+・55 〜 64 行目: メソッド readonly … タブの並び。WinForms 版の順番と揃える。
+・66 行目: プロパティ CurrentTab … この型が持つ値の出し入れ口
+・68 行目: プロパティ Editable … この型が持つ値の出し入れ口
+・70 〜 74 行目: メソッド readonly … この型が提供する処理
+・76 〜 79 行目: メソッド readonly … この型が提供する処理
+・81 〜 84 行目: メソッド readonly … この型が提供する処理
+・86 行目: メソッド OnGet … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・88 〜 126 行目: メソッド Load … 読み込む処理
+・128 〜 150 行目: メソッド RunCheck … 実行する処理
+・156 〜 164 行目: メソッド OnPostCreate … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・166 〜 173 行目: メソッド OnPostFix … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・175 〜 181 行目: メソッド OnPostUnfix … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・183 〜 188 行目: メソッド OnPostDelete … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・195 〜 213 行目: メソッド OnPostSaveAccounts … 科目残高。
+・216 〜 241 行目: メソッド OnPostSavePartners … 売掛金 / 買掛金。
+・244 〜 267 行目: メソッド OnPostSaveStocks … 在庫。
+・270 〜 296 行目: メソッド OnPostSaveNotes … 手形・でんさい。
+・299 〜 328 行目: メソッド OnPostSaveProjects … 進行中の工事。
+・331 〜 356 行目: メソッド OnPostSaveLots … 仕掛の製造ロット。
+・358 〜 362 行目: メソッド Save … 保存する処理
+・364 〜 370 行目: メソッド OnGetCsv … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・372 〜 376 行目: メソッド WarnAndReturn … この型が提供する処理
+・382 〜 383 行目: メソッド At … この型が提供する処理
+・385 〜 386 行目: メソッド Trim … この型が提供する処理
+・388 〜 389 行目: メソッド Money … この型が提供する処理
+・391 〜 392 行目: メソッド Day … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・ハンドラー　… OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。
+・モデル バインド　… 送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・GridModel（Infrastructure\GridModel.cs）
+・KikanPageModel（Infrastructure\KikanPageModel.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: OpeningModel。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（Opening.cshtml.cs）と型名（OpeningModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 89　Pages\Accounting\Payables.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.PayablesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -13712,7 +14898,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 87　Pages\Accounting\Payables.cshtml.cs を作る
+### 手順 90　Pages\Accounting\Payables.cshtml.cs を作る
 
 **ねらい**　クラス PayablesModel
 
@@ -14173,7 +15359,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 88　Pages\Accounting\Voucher.cshtml を作る
+### 手順 91　Pages\Accounting\Voucher.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.VoucherModel — セクション Head、Scripts — タグヘルパー 3 種
 
@@ -14609,7 +15795,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 89　Pages\Accounting\Voucher.cshtml.cs を作る
+### 手順 92　Pages\Accounting\Voucher.cshtml.cs を作る
 
 **ねらい**　クラス VoucherModel、クラス RowInput
 
@@ -15272,7 +16458,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 90　Pages\Admin\Audit.cshtml を作る
+### 手順 93　Pages\Admin\Audit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.AuditModel — タグヘルパー 2 種
 
@@ -15374,7 +16560,7 @@ namespace ExpenseAccounting.Web.Pages.Accounting … このファイルの型は
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 91　Pages\Admin\Audit.cshtml.cs を作る
+### 手順 94　Pages\Admin\Audit.cshtml.cs を作る
 
 **ねらい**　クラス AuditModel
 
@@ -15545,7 +16731,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 92　Pages\Admin\Master.cshtml を作る
+### 手順 95　Pages\Admin\Master.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.MasterModel — セクション Scripts — タグヘルパー 2 種
 
@@ -15853,7 +17039,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 93　Pages\Admin\Master.cshtml.cs を作る
+### 手順 96　Pages\Admin\Master.cshtml.cs を作る
 
 **ねらい**　クラス MasterModel
 
@@ -16477,7 +17663,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 94　Pages\Admin\MasterEdit.cshtml を作る
+### 手順 97　Pages\Admin\MasterEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Admin.MasterEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -16904,7 +18090,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 95　Pages\Admin\MasterEdit.cshtml.cs を作る
+### 手順 98　Pages\Admin\MasterEdit.cshtml.cs を作る
 
 **ねらい**　クラス MasterEditModel、クラス UserInput、クラス DeptInput ほか 4 件
 
@@ -17885,7 +19071,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 96　Pages\Approval\Index.cshtml を作る
+### 手順 99　Pages\Approval\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Approval.IndexModel — セクション Scripts — タグヘルパー 2 種
 
@@ -18027,7 +19213,7 @@ namespace ExpenseAccounting.Web.Pages.Admin … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 97　Pages\Approval\Index.cshtml.cs を作る
+### 手順 100　Pages\Approval\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -18250,7 +19436,7 @@ namespace ExpenseAccounting.Web.Pages.Approval … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 98　Pages\Bi\BudgetEdit.cshtml を作る
+### 手順 101　Pages\Bi\BudgetEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.BudgetEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -18467,7 +19653,7 @@ namespace ExpenseAccounting.Web.Pages.Approval … このファイルの型は�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 99　Pages\Bi\BudgetEdit.cshtml.cs を作る
+### 手順 102　Pages\Bi\BudgetEdit.cshtml.cs を作る
 
 **ねらい**　レコード BudgetLineRow、クラス BudgetEditModel、クラス LineInput — 予算の登録・編集 (WinForms 版 BudgetEditForm)。勘定科目ごとに 12 か月分を横に並べて入力する。 年額を入れて「12 か月へ均等割り」を押すと、各月へ配分する。 WinForms 版は表を直接編集し、セルを抜けるたびに行の合計を出し直した。 Web 版も表の中で直接入力し、合計は入力中に画面で出すほか、[再計算] と保存のときに サーバーで出し直す (保存するのはサーバーで組み立て直した明細)。 均等割りは行ごとのボタンにした (WinForms 版は選んだ行に対して 1 つのボタン)。 明細 1 行を描く部分ビュー (_BudgetLine) に渡すもの。
 
@@ -18475,7 +19661,7 @@ namespace ExpenseAccounting.Web.Pages.Approval … このファイルの型は�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs を使います。
-逆に、このファイルは _BudgetLine.cshtml、BudgetEdit.cshtml から使われます。
+逆に、このファイルは BudgetEdit.cshtml、_BudgetLine.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -18948,7 +20134,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 100　Pages\Bi\Budgets.cshtml を作る
+### 手順 103　Pages\Bi\Budgets.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.BudgetsModel — セクション Scripts — タグヘルパー 2 種
 
@@ -19123,7 +20309,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 101　Pages\Bi\Budgets.cshtml.cs を作る
+### 手順 104　Pages\Bi\Budgets.cshtml.cs を作る
 
 **ねらい**　クラス BudgetsModel
 
@@ -19417,7 +20603,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 102　Pages\Bi\Dashboard.cshtml を作る
+### 手順 105　Pages\Bi\Dashboard.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.DashboardModel — セクション Head — タグヘルパー 1 種
 
@@ -19569,7 +20755,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 103　Pages\Bi\Dashboard.cshtml.cs を作る
+### 手順 106　Pages\Bi\Dashboard.cshtml.cs を作る
 
 **ねらい**　クラス DashboardModel、クラス CardView、クラス MetricData ほか 1 件
 
@@ -20029,7 +21215,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 104　Pages\Bi\DashboardLayout.cshtml を作る
+### 手順 107　Pages\Bi\DashboardLayout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.DashboardLayoutModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -20277,7 +21463,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 105　Pages\Bi\DashboardLayout.cshtml.cs を作る
+### 手順 108　Pages\Bi\DashboardLayout.cshtml.cs を作る
 
 **ねらい**　クラス DashboardLayoutModel、クラス CardInput
 
@@ -20704,7 +21890,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 106　Pages\Bi\Export.cshtml を作る
+### 手順 109　Pages\Bi\Export.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.ExportModel — セクション Scripts — タグヘルパー 2 種
 
@@ -20853,7 +22039,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 107　Pages\Bi\Export.cshtml.cs を作る
+### 手順 110　Pages\Bi\Export.cshtml.cs を作る
 
 **ねらい**　クラス ExportModel
 
@@ -21115,7 +22301,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 108　Pages\Bi\Management.cshtml を作る
+### 手順 111　Pages\Bi\Management.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.ManagementModel — タグヘルパー 1 種
 
@@ -21251,7 +22437,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 109　Pages\Bi\Management.cshtml.cs を作る
+### 手順 112　Pages\Bi\Management.cshtml.cs を作る
 
 **ねらい**　クラス ManagementModel
 
@@ -21528,7 +22714,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 110　Pages\Bi\Variance.cshtml を作る
+### 手順 113　Pages\Bi\Variance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Bi.VarianceModel — セクション Head — タグヘルパー 1 種
 
@@ -21675,7 +22861,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 111　Pages\Bi\Variance.cshtml.cs を作る
+### 手順 114　Pages\Bi\Variance.cshtml.cs を作る
 
 **ねらい**　クラス VarianceModel
 
@@ -21913,7 +23099,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 112　Pages\Board\Edit.cshtml を作る
+### 手順 115　Pages\Board\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -22116,7 +23302,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 113　Pages\Board\Edit.cshtml.cs を作る
+### 手順 116　Pages\Board\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel、クラス TargetInput、レコード TargetRow
 
@@ -22124,7 +23310,7 @@ namespace ExpenseAccounting.Web.Pages.Bi … このファイルの型は、す�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs を使います。
-逆に、このファイルは ExpenseLineRow.cs、_TargetRow.cshtml、Edit.cshtml から使われます。
+逆に、このファイルは ExpenseLineRow.cs、Edit.cshtml、_TargetRow.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -22527,7 +23713,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 114　Pages\Board\Index.cshtml を作る
+### 手順 117　Pages\Board\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.IndexModel — セクション Scripts — タグヘルパー 3 種
 
@@ -22700,7 +23886,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 115　Pages\Board\Index.cshtml.cs を作る
+### 手順 118　Pages\Board\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -22948,7 +24134,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 116　Pages\Board\Readers.cshtml を作る
+### 手順 119　Pages\Board\Readers.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Board.ReadersModel
 
@@ -23028,7 +24214,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 117　Pages\Board\Readers.cshtml.cs を作る
+### 手順 120　Pages\Board\Readers.cshtml.cs を作る
 
 **ねらい**　クラス ReadersModel
 
@@ -23178,7 +24364,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 118　Pages\ChangePassword.cshtml を作る
+### 手順 121　Pages\ChangePassword.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ChangePasswordModel — タグヘルパー 1 種
 
@@ -23273,7 +24459,7 @@ namespace ExpenseAccounting.Web.Pages.Board … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 119　Pages\ChangePassword.cshtml.cs を作る
+### 手順 122　Pages\ChangePassword.cshtml.cs を作る
 
 **ねらい**　クラス ChangePasswordModel — パスワード変更 (WinForms 版 ChangePasswordForm)。強度の判定は AuthService.ChangePassword。
 
@@ -23414,7 +24600,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 120　Pages\Closing\Index.cshtml を作る
+### 手順 123　Pages\Closing\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Closing.IndexModel — セクション Scripts — タグヘルパー 2 種
 
@@ -23626,7 +24812,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 121　Pages\Closing\Index.cshtml.cs を作る
+### 手順 124　Pages\Closing\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -24133,7 +25319,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 122　Pages\Closing\TaxReturn.cshtml を作る
+### 手順 125　Pages\Closing\TaxReturn.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Closing.TaxReturnModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -24420,7 +25606,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 123　Pages\Closing\TaxReturn.cshtml.cs を作る
+### 手順 126　Pages\Closing\TaxReturn.cshtml.cs を作る
 
 **ねらい**　クラス TaxReturnModel
 
@@ -25086,7 +26272,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 124　Pages\Construction\Acceptance.cshtml を作る
+### 手順 127　Pages\Construction\Acceptance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.AcceptanceModel — セクション Scripts — タグヘルパー 3 種
 
@@ -25298,7 +26484,7 @@ namespace ExpenseAccounting.Web.Pages.Closing … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 125　Pages\Construction\Acceptance.cshtml.cs を作る
+### 手順 128　Pages\Construction\Acceptance.cshtml.cs を作る
 
 **ねらい**　クラス AcceptanceModel
 
@@ -25697,7 +26883,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 126　Pages\Construction\Cost.cshtml を作る
+### 手順 129　Pages\Construction\Cost.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.CostModel — セクション Scripts — タグヘルパー 3 種
 
@@ -25855,7 +27041,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 127　Pages\Construction\Cost.cshtml.cs を作る
+### 手順 130　Pages\Construction\Cost.cshtml.cs を作る
 
 **ねらい**　クラス CostModel
 
@@ -26284,7 +27470,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 128　Pages\Construction\EngineerEdit.cshtml を作る
+### 手順 131　Pages\Construction\EngineerEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EngineerEditModel — タグヘルパー 2 種
 
@@ -26438,7 +27624,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 129　Pages\Construction\EngineerEdit.cshtml.cs を作る
+### 手順 132　Pages\Construction\EngineerEdit.cshtml.cs を作る
 
 **ねらい**　クラス EngineerEditModel
 
@@ -26689,7 +27875,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 130　Pages\Construction\EstimateEdit.cshtml を作る
+### 手順 133　Pages\Construction\EstimateEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EstimateEditModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -27085,7 +28271,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 131　Pages\Construction\EstimateEdit.cshtml.cs を作る
+### 手順 134　Pages\Construction\EstimateEdit.cshtml.cs を作る
 
 **ねらい**　クラス EstimateEditModel、クラス LineInput
 
@@ -27623,7 +28809,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 132　Pages\Construction\Estimates.cshtml を作る
+### 手順 135　Pages\Construction\Estimates.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.EstimatesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -27762,7 +28948,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 133　Pages\Construction\Estimates.cshtml.cs を作る
+### 手順 136　Pages\Construction\Estimates.cshtml.cs を作る
 
 **ねらい**　クラス EstimatesModel
 
@@ -28043,7 +29229,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 134　Pages\Construction\Keishin.cshtml を作る
+### 手順 137　Pages\Construction\Keishin.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.KeishinModel — セクション Scripts — タグヘルパー 3 種
 
@@ -28235,7 +29421,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 135　Pages\Construction\Keishin.cshtml.cs を作る
+### 手順 138　Pages\Construction\Keishin.cshtml.cs を作る
 
 **ねらい**　クラス KeishinModel
 
@@ -28772,7 +29958,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 136　Pages\Construction\Labor.cshtml を作る
+### 手順 139　Pages\Construction\Labor.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.LaborModel — セクション Scripts — タグヘルパー 3 種
 
@@ -28984,7 +30170,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 137　Pages\Construction\Labor.cshtml.cs を作る
+### 手順 140　Pages\Construction\Labor.cshtml.cs を作る
 
 **ねらい**　クラス LaborModel
 
@@ -29415,7 +30601,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 138　Pages\Construction\Progress.cshtml を作る
+### 手順 141　Pages\Construction\Progress.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProgressModel — セクション Scripts — タグヘルパー 3 種
 
@@ -29566,7 +30752,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 139　Pages\Construction\Progress.cshtml.cs を作る
+### 手順 142　Pages\Construction\Progress.cshtml.cs を作る
 
 **ねらい**　クラス ProgressModel
 
@@ -29932,7 +31118,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 140　Pages\Construction\ProgressEdit.cshtml を作る
+### 手順 143　Pages\Construction\ProgressEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProgressEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -30066,7 +31252,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 141　Pages\Construction\ProgressEdit.cshtml.cs を作る
+### 手順 144　Pages\Construction\ProgressEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProgressEditModel
 
@@ -30315,7 +31501,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 142　Pages\Construction\ProjectBudget.cshtml を作る
+### 手順 145　Pages\Construction\ProjectBudget.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectBudgetModel — セクション Scripts — タグヘルパー 2 種
 
@@ -30549,7 +31735,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 143　Pages\Construction\ProjectBudget.cshtml.cs を作る
+### 手順 146　Pages\Construction\ProjectBudget.cshtml.cs を作る
 
 **ねらい**　クラス ProjectBudgetModel、クラス LineInput
 
@@ -31016,7 +32202,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 144　Pages\Construction\ProjectEdit.cshtml を作る
+### 手順 147　Pages\Construction\ProjectEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -31274,7 +32460,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 145　Pages\Construction\ProjectEdit.cshtml.cs を作る
+### 手順 148　Pages\Construction\ProjectEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProjectEditModel、クラス JvInput
 
@@ -31722,7 +32908,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 146　Pages\Construction\Projects.cshtml を作る
+### 手順 149　Pages\Construction\Projects.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Construction.ProjectsModel — タグヘルパー 3 種
 
@@ -31858,7 +33044,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 147　Pages\Construction\Projects.cshtml.cs を作る
+### 手順 150　Pages\Construction\Projects.cshtml.cs を作る
 
 **ねらい**　クラス ProjectsModel
 
@@ -32234,7 +33420,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 148　Pages\Dashboard.cshtml を作る
+### 手順 151　Pages\Dashboard.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル DashboardModel — タグヘルパー 1 種
 
@@ -32344,7 +33530,7 @@ namespace ExpenseAccounting.Web.Pages.Construction … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 149　Pages\Dashboard.cshtml.cs を作る
+### 手順 152　Pages\Dashboard.cshtml.cs を作る
 
 **ねらい**　クラス DashboardModel、レコード Tile
 
@@ -32520,7 +33706,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 150　Pages\Denied.cshtml を作る
+### 手順 153　Pages\Denied.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル DeniedModel
 
@@ -32596,7 +33782,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 151　Pages\Denied.cshtml.cs を作る
+### 手順 154　Pages\Denied.cshtml.cs を作る
 
 **ねらい**　クラス DeniedModel
 
@@ -32674,7 +33860,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - ファイル名（Denied.cshtml.cs）と型名（DeniedModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
 
 
-### 手順 152　Pages\EntraLink.cshtml を作る
+### 手順 155　Pages\EntraLink.cshtml を作る
 
 **ねらい**　Razor ページ（@page "/EntraLink/{handler?}"） — モデル EntraLinkModel — タグヘルパー 2 種
 
@@ -32784,7 +33970,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 153　Pages\EntraLink.cshtml.cs を作る
+### 手順 156　Pages\EntraLink.cshtml.cs を作る
 
 **ねらい**　クラス EntraLinkModel
 
@@ -33022,7 +34208,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 154　Pages\Error.cshtml を作る
+### 手順 157　Pages\Error.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ErrorModel
 
@@ -33101,7 +34287,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 155　Pages\Error.cshtml.cs を作る
+### 手順 158　Pages\Error.cshtml.cs を作る
 
 **ねらい**　クラス ErrorModel
 
@@ -33199,7 +34385,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - ファイル名（Error.cshtml.cs）と型名（ErrorModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
 
 
-### 手順 156　Pages\Evidence.cshtml を作る
+### 手順 159　Pages\Evidence.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル EvidenceModel
 
@@ -33258,7 +34444,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 157　Pages\Evidence.cshtml.cs を作る
+### 手順 160　Pages\Evidence.cshtml.cs を作る
 
 **ねらい**　クラス EvidenceModel — 証憑の操作 (WinForms 版 EvidencePanel の各ボタン)。画面は持たず、処理して戻り先へ返す。 権限の判定 (ロック解除は経理・管理者のみ、など) は EvidenceService が行う。
 
@@ -33483,7 +34669,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 158　Pages\Expense\Detail.cshtml を作る
+### 手順 161　Pages\Expense\Detail.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.DetailModel — タグヘルパー 2 種
 
@@ -33605,7 +34791,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 159　Pages\Expense\Detail.cshtml.cs を作る
+### 手順 162　Pages\Expense\Detail.cshtml.cs を作る
 
 **ねらい**　クラス DetailModel
 
@@ -33884,7 +35070,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 160　Pages\Expense\Edit.cshtml を作る
+### 手順 163　Pages\Expense\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -34197,7 +35383,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 161　Pages\Expense\Edit.cshtml.cs を作る
+### 手順 164　Pages\Expense\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel、クラス LineInput
 
@@ -34844,7 +36030,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 162　Pages\Expense\Index.cshtml を作る
+### 手順 165　Pages\Expense\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Expense.IndexModel — タグヘルパー 3 種
 
@@ -34966,7 +36152,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 163　Pages\Expense\Index.cshtml.cs を作る
+### 手順 166　Pages\Expense\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -35205,7 +36391,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 164　Pages\General\Detail.cshtml を作る
+### 手順 167　Pages\General\Detail.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.DetailModel — タグヘルパー 2 種
 
@@ -35332,7 +36518,7 @@ namespace ExpenseAccounting.Web.Pages.Expense … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 165　Pages\General\Detail.cshtml.cs を作る
+### 手順 168　Pages\General\Detail.cshtml.cs を作る
 
 **ねらい**　クラス DetailModel
 
@@ -35612,7 +36798,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 166　Pages\General\Edit.cshtml を作る
+### 手順 169　Pages\General\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.EditModel — セクション Scripts — タグヘルパー 4 種
 
@@ -35886,7 +37072,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 167　Pages\General\Edit.cshtml.cs を作る
+### 手順 170　Pages\General\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel
 
@@ -36390,7 +37576,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 168　Pages\General\Index.cshtml を作る
+### 手順 171　Pages\General\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.IndexModel — タグヘルパー 3 種
 
@@ -36519,7 +37705,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 169　Pages\General\Index.cshtml.cs を作る
+### 手順 172　Pages\General\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -36757,7 +37943,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 170　Pages\General\New.cshtml を作る
+### 手順 173　Pages\General\New.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.General.NewModel — セクション Scripts
 
@@ -36899,7 +38085,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 171　Pages\General\New.cshtml.cs を作る
+### 手順 174　Pages\General\New.cshtml.cs を作る
 
 **ねらい**　クラス NewModel
 
@@ -37072,7 +38258,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 172　Pages\Group\Bi.cshtml を作る
+### 手順 175　Pages\Group\Bi.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.BiModel — タグヘルパー 2 種
 
@@ -37183,7 +38369,7 @@ namespace ExpenseAccounting.Web.Pages.General … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 173　Pages\Group\Bi.cshtml.cs を作る
+### 手順 176　Pages\Group\Bi.cshtml.cs を作る
 
 **ねらい**　クラス BiModel
 
@@ -37372,7 +38558,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 174　Pages\Group\Companies.cshtml を作る
+### 手順 177　Pages\Group\Companies.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.CompaniesModel — タグヘルパー 1 種
 
@@ -37465,7 +38651,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 175　Pages\Group\Companies.cshtml.cs を作る
+### 手順 178　Pages\Group\Companies.cshtml.cs を作る
 
 **ねらい**　クラス CompaniesModel
 
@@ -37612,7 +38798,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 176　Pages\Group\CompanyEdit.cshtml を作る
+### 手順 179　Pages\Group\CompanyEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.CompanyEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -37833,7 +39019,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 177　Pages\Group\CompanyEdit.cshtml.cs を作る
+### 手順 180　Pages\Group\CompanyEdit.cshtml.cs を作る
 
 **ねらい**　クラス CompanyEditModel
 
@@ -38274,7 +39460,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 178　Pages\Group\Consolidation.cshtml を作る
+### 手順 181　Pages\Group\Consolidation.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.ConsolidationModel — セクション Scripts — タグヘルパー 3 種
 
@@ -38451,7 +39637,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 179　Pages\Group\Consolidation.cshtml.cs を作る
+### 手順 182　Pages\Group\Consolidation.cshtml.cs を作る
 
 **ねらい**　クラス ConsolidationModel
 
@@ -38887,7 +40073,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 180　Pages\Group\Elimination.cshtml を作る
+### 手順 183　Pages\Group\Elimination.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.EliminationModel — セクション Scripts — タグヘルパー 2 種
 
@@ -39078,7 +40264,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 181　Pages\Group\Elimination.cshtml.cs を作る
+### 手順 184　Pages\Group\Elimination.cshtml.cs を作る
 
 **ねらい**　クラス EliminationModel、クラス LineInput
 
@@ -39383,7 +40569,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 182　Pages\Group\Tax.cshtml を作る
+### 手順 185　Pages\Group\Tax.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.TaxModel — タグヘルパー 2 種
 
@@ -39493,7 +40679,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 183　Pages\Group\Tax.cshtml.cs を作る
+### 手順 186　Pages\Group\Tax.cshtml.cs を作る
 
 **ねらい**　クラス TaxModel
 
@@ -39683,7 +40869,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 184　Pages\Group\Worksheet.cshtml を作る
+### 手順 187　Pages\Group\Worksheet.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.WorksheetModel — タグヘルパー 2 種
 
@@ -39797,7 +40983,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 185　Pages\Group\Worksheet.cshtml.cs を作る
+### 手順 188　Pages\Group\Worksheet.cshtml.cs を作る
 
 **ねらい**　クラス WorksheetModel
 
@@ -40037,7 +41223,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 186　Pages\Hr\AssignmentEdit.cshtml を作る
+### 手順 189　Pages\Hr\AssignmentEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -40253,7 +41439,7 @@ namespace ExpenseAccounting.Web.Pages.Group … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 187　Pages\Hr\AssignmentEdit.cshtml.cs を作る
+### 手順 190　Pages\Hr\AssignmentEdit.cshtml.cs を作る
 
 **ねらい**　クラス AssignmentEditModel
 
@@ -40600,7 +41786,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 188　Pages\Hr\Assignments.cshtml を作る
+### 手順 191　Pages\Hr\Assignments.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentsModel — セクション Head — タグヘルパー 3 種
 
@@ -40736,7 +41922,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 189　Pages\Hr\Assignments.cshtml.cs を作る
+### 手順 192　Pages\Hr\Assignments.cshtml.cs を作る
 
 **ねらい**　クラス AssignmentsModel
 
@@ -41016,7 +42202,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 190　Pages\Hr\EmployeeEdit.cshtml を作る
+### 手順 193　Pages\Hr\EmployeeEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeeEditModel — セクション Scripts — タグヘルパー 4 種
 
@@ -41298,7 +42484,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 191　Pages\Hr\EmployeeEdit.cshtml.cs を作る
+### 手順 194　Pages\Hr\EmployeeEdit.cshtml.cs を作る
 
 **ねらい**　クラス EmployeeEditModel、クラス PayInput、レコード PayRow
 
@@ -41306,7 +42492,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs を使います。
-逆に、このファイルは _PayRow.cshtml、EmployeeEdit.cshtml から使われます。
+逆に、このファイルは EmployeeEdit.cshtml、_PayRow.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -41785,7 +42971,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 192　Pages\Hr\EmployeeHistory.cshtml を作る
+### 手順 195　Pages\Hr\EmployeeHistory.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeeHistoryModel — セクション Scripts — タグヘルパー 2 種
 
@@ -41931,7 +43117,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 193　Pages\Hr\EmployeeHistory.cshtml.cs を作る
+### 手順 196　Pages\Hr\EmployeeHistory.cshtml.cs を作る
 
 **ねらい**　クラス EmployeeHistoryModel
 
@@ -42153,7 +43339,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 194　Pages\Hr\Employees.cshtml を作る
+### 手順 197　Pages\Hr\Employees.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.EmployeesModel — セクション Scripts — タグヘルパー 2 種
 
@@ -42304,7 +43490,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 195　Pages\Hr\Employees.cshtml.cs を作る
+### 手順 198　Pages\Hr\Employees.cshtml.cs を作る
 
 **ねらい**　クラス EmployeesModel
 
@@ -42553,7 +43739,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 196　Pages\Hr\Payroll.cshtml を作る
+### 手順 199　Pages\Hr\Payroll.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PayrollModel — セクション Scripts — タグヘルパー 3 種
 
@@ -42760,7 +43946,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 197　Pages\Hr\Payroll.cshtml.cs を作る
+### 手順 200　Pages\Hr\Payroll.cshtml.cs を作る
 
 **ねらい**　クラス PayrollModel
 
@@ -43106,7 +44292,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 198　Pages\Hr\PayrollInput.cshtml を作る
+### 手順 201　Pages\Hr\PayrollInput.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PayrollInputModel — タグヘルパー 1 種
 
@@ -43213,7 +44399,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 199　Pages\Hr\PayrollInput.cshtml.cs を作る
+### 手順 202　Pages\Hr\PayrollInput.cshtml.cs を作る
 
 **ねらい**　クラス PayrollInputModel
 
@@ -43416,7 +44602,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 200　Pages\Hr\PaySlip.cshtml を作る
+### 手順 203　Pages\Hr\PaySlip.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.PaySlipModel — セクション Head — タグヘルパー 1 種
 
@@ -43568,7 +44754,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 201　Pages\Hr\PaySlip.cshtml.cs を作る
+### 手順 204　Pages\Hr\PaySlip.cshtml.cs を作る
 
 **ねらい**　クラス PaySlipModel
 
@@ -43723,7 +44909,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 202　Pages\Hr\Withholding.cshtml を作る
+### 手順 205　Pages\Hr\Withholding.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.WithholdingModel — セクション Scripts — タグヘルパー 2 種
 
@@ -43854,7 +45040,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 203　Pages\Hr\Withholding.cshtml.cs を作る
+### 手順 206　Pages\Hr\Withholding.cshtml.cs を作る
 
 **ねらい**　クラス WithholdingModel
 
@@ -44070,7 +45256,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 204　Pages\Hr\WithholdingSlip.cshtml を作る
+### 手順 207　Pages\Hr\WithholdingSlip.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.WithholdingSlipModel — セクション Head — タグヘルパー 1 種
 
@@ -44203,7 +45389,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 205　Pages\Hr\WithholdingSlip.cshtml.cs を作る
+### 手順 208　Pages\Hr\WithholdingSlip.cshtml.cs を作る
 
 **ねらい**　クラス WithholdingSlipModel
 
@@ -44355,7 +45541,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 206　Pages\Login.cshtml を作る
+### 手順 209　Pages\Login.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル LoginModel — セクション Scripts — タグヘルパー 1 種
 
@@ -44511,7 +45697,7 @@ namespace ExpenseAccounting.Web.Pages.Hr … このファイルの型は、す�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 207　Pages\Login.cshtml.cs を作る
+### 手順 210　Pages\Login.cshtml.cs を作る
 
 **ねらい**　クラス LoginModel
 
@@ -44770,7 +45956,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 208　Pages\Logout.cshtml を作る
+### 手順 211　Pages\Logout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル LogoutModel
 
@@ -44829,7 +46015,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
 
 
-### 手順 209　Pages\Logout.cshtml.cs を作る
+### 手順 212　Pages\Logout.cshtml.cs を作る
 
 **ねらい**　クラス LogoutModel — ログアウト。監査ログに残してからログイン画面へ戻す (WinForms 版 MainForm.Logout)。
 
@@ -44941,7 +46127,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 210　Pages\Manufacturing\Inventory.cshtml を作る
+### 手順 213　Pages\Manufacturing\Inventory.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.InventoryModel — セクション Scripts — タグヘルパー 3 種
 
@@ -45151,7 +46337,7 @@ namespace ExpenseAccounting.Web.Pages … このファイルの型は、すべ�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 211　Pages\Manufacturing\Inventory.cshtml.cs を作る
+### 手順 214　Pages\Manufacturing\Inventory.cshtml.cs を作る
 
 **ねらい**　クラス InventoryModel
 
@@ -45455,7 +46641,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 212　Pages\Manufacturing\Load.cshtml を作る
+### 手順 215　Pages\Manufacturing\Load.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LoadModel — セクション Scripts — タグヘルパー 2 種
 
@@ -45591,7 +46777,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 213　Pages\Manufacturing\Load.cshtml.cs を作る
+### 手順 216　Pages\Manufacturing\Load.cshtml.cs を作る
 
 **ねらい**　クラス LoadModel
 
@@ -45838,7 +47024,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 214　Pages\Manufacturing\LotEdit.cshtml を作る
+### 手順 217　Pages\Manufacturing\LotEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LotEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -46126,7 +47312,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 215　Pages\Manufacturing\LotEdit.cshtml.cs を作る
+### 手順 218　Pages\Manufacturing\LotEdit.cshtml.cs を作る
 
 **ねらい**　クラス LotEditModel
 
@@ -46679,7 +47865,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 216　Pages\Manufacturing\Lots.cshtml を作る
+### 手順 219　Pages\Manufacturing\Lots.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.LotsModel — タグヘルパー 3 種
 
@@ -46799,7 +47985,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 217　Pages\Manufacturing\Lots.cshtml.cs を作る
+### 手順 220　Pages\Manufacturing\Lots.cshtml.cs を作る
 
 **ねらい**　クラス LotsModel
 
@@ -47038,7 +48224,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 218　Pages\Manufacturing\Mrp.cshtml を作る
+### 手順 221　Pages\Manufacturing\Mrp.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.MrpModel — セクション Scripts — タグヘルパー 2 種
 
@@ -47169,7 +48355,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 219　Pages\Manufacturing\Mrp.cshtml.cs を作る
+### 手順 222　Pages\Manufacturing\Mrp.cshtml.cs を作る
 
 **ねらい**　クラス MrpModel
 
@@ -47511,7 +48697,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 220　Pages\Manufacturing\Plan.cshtml を作る
+### 手順 223　Pages\Manufacturing\Plan.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.PlanModel — セクション Scripts — タグヘルパー 2 種
 
@@ -47642,7 +48828,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 221　Pages\Manufacturing\Plan.cshtml.cs を作る
+### 手順 224　Pages\Manufacturing\Plan.cshtml.cs を作る
 
 **ねらい**　クラス PlanModel
 
@@ -47909,7 +49095,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 222　Pages\Manufacturing\PlanEdit.cshtml を作る
+### 手順 225　Pages\Manufacturing\PlanEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.PlanEditModel — タグヘルパー 2 種
 
@@ -48057,7 +49243,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 223　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
+### 手順 226　Pages\Manufacturing\PlanEdit.cshtml.cs を作る
 
 **ねらい**　クラス PlanEditModel、クラス LineInput
 
@@ -48378,7 +49564,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 224　Pages\Manufacturing\ProcessEdit.cshtml を作る
+### 手順 227　Pages\Manufacturing\ProcessEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.ProcessEditModel — セクション Scripts — タグヘルパー 1 種
 
@@ -48539,7 +49725,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 225　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
+### 手順 228　Pages\Manufacturing\ProcessEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProcessEditModel
 
@@ -48763,7 +49949,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 226　Pages\Manufacturing\Processes.cshtml を作る
+### 手順 229　Pages\Manufacturing\Processes.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.ProcessesModel — セクション Scripts — タグヘルパー 3 種
 
@@ -48959,7 +50145,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 227　Pages\Manufacturing\Processes.cshtml.cs を作る
+### 手順 230　Pages\Manufacturing\Processes.cshtml.cs を作る
 
 **ねらい**　クラス ProcessesModel、クラス RouteInput
 
@@ -49199,7 +50385,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 228　Pages\Manufacturing\Subcontract.cshtml を作る
+### 手順 231　Pages\Manufacturing\Subcontract.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractModel — セクション Scripts — タグヘルパー 2 種
 
@@ -49350,7 +50536,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 229　Pages\Manufacturing\Subcontract.cshtml.cs を作る
+### 手順 232　Pages\Manufacturing\Subcontract.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractModel
 
@@ -49659,7 +50845,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 230　Pages\Manufacturing\SubcontractEdit.cshtml を作る
+### 手順 233　Pages\Manufacturing\SubcontractEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -49908,7 +51094,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 231　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
+### 手順 234　Pages\Manufacturing\SubcontractEdit.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractEditModel、クラス LineInput
 
@@ -50261,7 +51447,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 232　Pages\Manufacturing\SubcontractReceive.cshtml を作る
+### 手順 235　Pages\Manufacturing\SubcontractReceive.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Manufacturing.SubcontractReceiveModel — タグヘルパー 2 種
 
@@ -50366,7 +51552,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 233　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
+### 手順 236　Pages\Manufacturing\SubcontractReceive.cshtml.cs を作る
 
 **ねらい**　クラス SubcontractReceiveModel
 
@@ -50563,7 +51749,7 @@ namespace ExpenseAccounting.Web.Pages.Manufacturing … このファイルの型
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 234　Pages\Procurement\Edi.cshtml を作る
+### 手順 237　Pages\Procurement\Edi.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiModel — タグヘルパー 3 種
 
@@ -50703,7 +51889,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 235　Pages\Procurement\Edi.cshtml.cs を作る
+### 手順 238　Pages\Procurement\Edi.cshtml.cs を作る
 
 **ねらい**　クラス EdiModel
 
@@ -51079,7 +52265,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 236　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
+### 手順 239　Pages\Procurement\EdiInterfaceEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiInterfaceEditModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -51477,7 +52663,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 237　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
+### 手順 240　Pages\Procurement\EdiInterfaceEdit.cshtml.cs を作る
 
 **ねらい**　クラス EdiInterfaceEditModel、クラス FieldInput、レコード EdiFieldRow
 
@@ -51485,7 +52671,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs を使います。
-逆に、このファイルは _EdiField.cshtml、EdiInterfaceEdit.cshtml から使われます。
+逆に、このファイルは EdiInterfaceEdit.cshtml、_EdiField.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -52113,7 +53299,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 238　Pages\Procurement\EdiJob.cshtml を作る
+### 手順 241　Pages\Procurement\EdiJob.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.EdiJobModel — セクション Scripts — タグヘルパー 2 種
 
@@ -52255,7 +53441,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 239　Pages\Procurement\EdiJob.cshtml.cs を作る
+### 手順 242　Pages\Procurement\EdiJob.cshtml.cs を作る
 
 **ねらい**　クラス EdiJobModel
 
@@ -52510,7 +53696,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 240　Pages\Procurement\OrderEdit.cshtml を作る
+### 手順 243　Pages\Procurement\OrderEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.OrderEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -52815,7 +54001,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 241　Pages\Procurement\OrderEdit.cshtml.cs を作る
+### 手順 244　Pages\Procurement\OrderEdit.cshtml.cs を作る
 
 **ねらい**　クラス OrderEditModel、クラス LineInput、レコード OrderLineRow
 
@@ -52823,7 +54009,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs、FeatureRoutes.cs、QuotationEdit.cshtml.cs、EvidenceUpload.cs を使います。
-逆に、このファイルは _OrderLine.cshtml、OrderEdit.cshtml から使われます。
+逆に、このファイルは OrderEdit.cshtml、_OrderLine.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -53462,7 +54648,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 242　Pages\Procurement\Orders.cshtml を作る
+### 手順 245　Pages\Procurement\Orders.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.OrdersModel — タグヘルパー 3 種
 
@@ -53590,7 +54776,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 243　Pages\Procurement\Orders.cshtml.cs を作る
+### 手順 246　Pages\Procurement\Orders.cshtml.cs を作る
 
 **ねらい**　クラス OrdersModel
 
@@ -53857,7 +55043,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 244　Pages\Procurement\QuotationEdit.cshtml を作る
+### 手順 247　Pages\Procurement\QuotationEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.QuotationEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -54126,7 +55312,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 245　Pages\Procurement\QuotationEdit.cshtml.cs を作る
+### 手順 248　Pages\Procurement\QuotationEdit.cshtml.cs を作る
 
 **ねらい**　クラス QuotationEditModel、クラス LineInput、レコード QuotationLineRow
 
@@ -54134,7 +55320,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs、EvidenceUpload.cs を使います。
-逆に、このファイルは OrderEdit.cshtml.cs、_QuotationLine.cshtml、QuotationEdit.cshtml から使われます。
+逆に、このファイルは OrderEdit.cshtml.cs、QuotationEdit.cshtml、_QuotationLine.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -54680,7 +55866,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 246　Pages\Procurement\Quotations.cshtml を作る
+### 手順 249　Pages\Procurement\Quotations.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.QuotationsModel — タグヘルパー 3 種
 
@@ -54814,7 +56000,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 247　Pages\Procurement\Quotations.cshtml.cs を作る
+### 手順 250　Pages\Procurement\Quotations.cshtml.cs を作る
 
 **ねらい**　クラス QuotationsModel
 
@@ -55143,7 +56329,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 248　Pages\Procurement\Receive.cshtml を作る
+### 手順 251　Pages\Procurement\Receive.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Procurement.ReceiveModel — タグヘルパー 2 種
 
@@ -55265,7 +56451,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 249　Pages\Procurement\Receive.cshtml.cs を作る
+### 手順 252　Pages\Procurement\Receive.cshtml.cs を作る
 
 **ねらい**　クラス ReceiveModel
 
@@ -55487,7 +56673,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 250　Pages\Reports\DetailDrill.cshtml を作る
+### 手順 253　Pages\Reports\DetailDrill.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.DetailDrillModel — タグヘルパー 1 種
 
@@ -55584,7 +56770,7 @@ namespace ExpenseAccounting.Web.Pages.Procurement … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 251　Pages\Reports\DetailDrill.cshtml.cs を作る
+### 手順 254　Pages\Reports\DetailDrill.cshtml.cs を作る
 
 **ねらい**　クラス DetailDrillModel
 
@@ -55801,8 +56987,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 ● クラス DetailDrillModel
 　修飾子: public sealed　… どこからでも使える／これ以上継承させない
 　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
-　場所: 20 行目 〜 151 行目
-　メンバー: メソッド 5 件、プロパティ 16 件、フィールド 2 件
+　場所: 20 行目 〜 164 行目
+　メンバー: メソッド 6 件、プロパティ 16 件、フィールド 1 件
 　　- プロパティ FiscalYear（23 行目）… この型が持つ値の出し入れ口
 　　- プロパティ FromPeriod（24 行目）… この型が持つ値の出し入れ口
 　　- プロパティ ToPeriod（25 行目）… この型が持つ値の出し入れ口
@@ -55825,11 +57011,11 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 　　- メソッド LoadRows（67 行目）… 読み込む処理
 　　- メソッド OnGetCsv（117 行目）… CSV 出力。WinForms 版と同じく、画面に無い科目コード・消費税も含めて Shift_JIS で書き出す。
 　　- メソッド CsvItem（145 行目）… CSV の 1 項目。区切りや引用符が入っていたら囲む。
-　　- フィールド s（149 行目）… この型が内部で持つ値
+　　- メソッド ToggleUrl（154 行目）… 「すべての伝票を見る」を切り替えた URL。
 
 ■ 行ごとの読み進め方
 ・1 〜 3 行目あたり: using の並び。使う道具を宣言している部分です。
-・20 〜 151 行目: クラス DetailDrillModel … クラス
+・20 〜 164 行目: クラス DetailDrillModel … クラス
 ・23 行目: プロパティ FiscalYear … この型が持つ値の出し入れ口
 ・24 行目: プロパティ FromPeriod … この型が持つ値の出し入れ口
 ・25 行目: プロパティ ToPeriod … この型が持つ値の出し入れ口
@@ -55851,8 +57037,8 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 ・54 〜 65 行目: メソッド Filter … この型が提供する処理
 ・67 〜 112 行目: メソッド LoadRows … 読み込む処理
 ・117 〜 142 行目: メソッド OnGetCsv … CSV 出力。WinForms 版と同じく、画面に無い科目コード・消費税も含めて Shift_JIS で書き出す。
-・145 〜 149 行目: メソッド CsvItem … CSV の 1 項目。区切りや引用符が入っていたら囲む。
-・149 〜 150 行目: フィールド s … この型が内部で持つ値
+・145 〜 151 行目: メソッド CsvItem … CSV の 1 項目。区切りや引用符が入っていたら囲む。
+・154 〜 163 行目: メソッド ToggleUrl … 「すべての伝票を見る」を切り替えた URL。
 
 ■ このファイルに出てくる C# の書き方
 ・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
@@ -55891,7 +57077,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 252　Pages\Reports\DetailSearch.cshtml を作る
+### 手順 255　Pages\Reports\DetailSearch.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.DetailSearchModel — セクション Head、Scripts — タグヘルパー 2 種
 
@@ -56103,7 +57289,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 253　Pages\Reports\DetailSearch.cshtml.cs を作る
+### 手順 256　Pages\Reports\DetailSearch.cshtml.cs を作る
 
 **ねらい**　クラス DetailSearchModel
 
@@ -56481,7 +57667,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 254　Pages\Reports\ExpenseSummary.cshtml を作る
+### 手順 257　Pages\Reports\ExpenseSummary.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.ExpenseSummaryModel — タグヘルパー 2 種
 
@@ -56582,7 +57768,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 255　Pages\Reports\ExpenseSummary.cshtml.cs を作る
+### 手順 258　Pages\Reports\ExpenseSummary.cshtml.cs を作る
 
 **ねらい**　クラス ExpenseSummaryModel
 
@@ -56793,7 +57979,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 256　Pages\Reports\Layout.cshtml を作る
+### 手順 259　Pages\Reports\Layout.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutModel — タグヘルパー 1 種
 
@@ -56873,7 +58059,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 257　Pages\Reports\Layout.cshtml.cs を作る
+### 手順 260　Pages\Reports\Layout.cshtml.cs を作る
 
 **ねらい**　クラス LayoutModel
 
@@ -56965,7 +58151,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 258　Pages\Reports\LayoutEdit.cshtml を作る
+### 手順 261　Pages\Reports\LayoutEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LayoutEditModel — タグヘルパー 1 種
 
@@ -57046,7 +58232,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 259　Pages\Reports\LayoutEdit.cshtml.cs を作る
+### 手順 262　Pages\Reports\LayoutEdit.cshtml.cs を作る
 
 **ねらい**　クラス LayoutEditModel — 帳票レイアウトの設定 (帳票の画面から開くほう。WinForms 版 ReportLayoutForm)。 開いた画面の帳票に固定して出すので、帳票の選択は動かせない。 共通の [レイアウト] ボタン (_ReportButtons) の行き先 : /Reports/LayoutEdit?key=帳票のキー&amp;returnUrl=戻り先。 帳票を出せる画面ならどこからでも開くので、機能 (メニュー) による制限は掛けない (ログインしていれば開ける)。 全社の設定として保存できるかどうかは、WinForms 版と同じくサービス (LayoutService) が判定する。
 
@@ -57161,7 +58347,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 260　Pages\Reports\Ledger.cshtml を作る
+### 手順 263　Pages\Reports\Ledger.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.LedgerModel — セクション Scripts — タグヘルパー 1 種
 
@@ -57310,7 +58496,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 261　Pages\Reports\Ledger.cshtml.cs を作る
+### 手順 264　Pages\Reports\Ledger.cshtml.cs を作る
 
 **ねらい**　クラス LedgerModel
 
@@ -57580,7 +58766,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 262　Pages\Reports\Statement.cshtml を作る
+### 手順 265　Pages\Reports\Statement.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.StatementModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -57726,7 +58912,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 263　Pages\Reports\Statement.cshtml.cs を作る
+### 手順 266　Pages\Reports\Statement.cshtml.cs を作る
 
 **ねらい**　クラス StatementModel
 
@@ -58026,7 +59212,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 264　Pages\Reports\TrialBalance.cshtml を作る
+### 手順 267　Pages\Reports\TrialBalance.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Reports.TrialBalanceModel — セクション Scripts — タグヘルパー 1 種
 
@@ -58169,7 +59355,7 @@ document.querySelectorAll('[data-reset-on-change]').forEach(function (el) {
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 265　Pages\Reports\TrialBalance.cshtml.cs を作る
+### 手順 268　Pages\Reports\TrialBalance.cshtml.cs を作る
 
 **ねらい**　クラス TrialBalanceModel
 
@@ -58523,7 +59709,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 266　Pages\Sales\EbAccountEdit.cshtml を作る
+### 手順 269　Pages\Sales\EbAccountEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbAccountEditModel — セクション Scripts
 
@@ -58668,7 +59854,7 @@ namespace ExpenseAccounting.Web.Pages.Reports … このファイルの型は、
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 267　Pages\Sales\EbAccountEdit.cshtml.cs を作る
+### 手順 270　Pages\Sales\EbAccountEdit.cshtml.cs を作る
 
 **ねらい**　クラス EbAccountEditModel
 
@@ -58900,7 +60086,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 268　Pages\Sales\EbCandidate.cshtml を作る
+### 手順 271　Pages\Sales\EbCandidate.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbCandidateModel — セクション Scripts — タグヘルパー 1 種
 
@@ -59050,7 +60236,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 269　Pages\Sales\EbCandidate.cshtml.cs を作る
+### 手順 272　Pages\Sales\EbCandidate.cshtml.cs を作る
 
 **ねらい**　クラス EbCandidateModel
 
@@ -59277,7 +60463,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 270　Pages\Sales\EbFormat.cshtml を作る
+### 手順 273　Pages\Sales\EbFormat.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbFormatModel — タグヘルパー 2 種
 
@@ -59372,7 +60558,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 271　Pages\Sales\EbFormat.cshtml.cs を作る
+### 手順 274　Pages\Sales\EbFormat.cshtml.cs を作る
 
 **ねらい**　クラス EbFormatModel
 
@@ -59531,7 +60717,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 272　Pages\Sales\EbFormatEdit.cshtml を作る
+### 手順 275　Pages\Sales\EbFormatEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbFormatEditModel — セクション Head、Scripts — タグヘルパー 1 種
 
@@ -59846,7 +61032,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 273　Pages\Sales\EbFormatEdit.cshtml.cs を作る
+### 手順 276　Pages\Sales\EbFormatEdit.cshtml.cs を作る
 
 **ねらい**　レコード EbFieldRow、クラス EbFormatEditModel、クラス FieldInput — 取込形式 1 つの編集 (WinForms 版 EbFormatEditForm)。 上にファイルの読み方、下に項目の一覧を置く。 固定長なら「開始位置 + 長さ」、CSV なら「列の位置」を入れる。 ?code=     既存の形式を編集 ?copyFrom= 既存の形式を写して新規 (WinForms 版の [複製]) どちらも無し 新規作成 (勘定日・取引金額・振込依頼人名の 3 項目を入れて始める) 項目 1 行を描く部分ビュー (_EbField) に渡すもの。
 
@@ -59854,7 +61040,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs を使います。
-逆に、このファイルは _EbField.cshtml、EbFormatEdit.cshtml から使われます。
+逆に、このファイルは EbFormatEdit.cshtml、_EbField.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -60356,7 +61542,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 274　Pages\Sales\EbImport.cshtml を作る
+### 手順 277　Pages\Sales\EbImport.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.EbImportModel — セクション Scripts — タグヘルパー 2 種
 
@@ -60611,7 +61797,7 @@ else
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 275　Pages\Sales\EbImport.cshtml.cs を作る
+### 手順 278　Pages\Sales\EbImport.cshtml.cs を作る
 
 **ねらい**　クラス EbImportModel
 
@@ -61138,7 +62324,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 276　Pages\Sales\InvoiceEdit.cshtml を作る
+### 手順 279　Pages\Sales\InvoiceEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoiceEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -61460,7 +62646,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 277　Pages\Sales\InvoiceEdit.cshtml.cs を作る
+### 手順 280　Pages\Sales\InvoiceEdit.cshtml.cs を作る
 
 **ねらい**　クラス InvoiceEditModel、クラス LineInput
 
@@ -62111,7 +63297,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 278　Pages\Sales\InvoiceIssue.cshtml を作る
+### 手順 281　Pages\Sales\InvoiceIssue.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoiceIssueModel — タグヘルパー 2 種
 
@@ -62219,7 +63405,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 279　Pages\Sales\InvoiceIssue.cshtml.cs を作る
+### 手順 282　Pages\Sales\InvoiceIssue.cshtml.cs を作る
 
 **ねらい**　クラス InvoiceIssueModel
 
@@ -62438,7 +63624,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 280　Pages\Sales\Invoices.cshtml を作る
+### 手順 283　Pages\Sales\Invoices.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.InvoicesModel — タグヘルパー 3 種
 
@@ -62565,7 +63751,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 281　Pages\Sales\Invoices.cshtml.cs を作る
+### 手順 284　Pages\Sales\Invoices.cshtml.cs を作る
 
 **ねらい**　クラス InvoicesModel
 
@@ -62836,7 +64022,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 282　Pages\Sales\ProductEdit.cshtml を作る
+### 手順 285　Pages\Sales\ProductEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProductEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -63259,7 +64445,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 283　Pages\Sales\ProductEdit.cshtml.cs を作る
+### 手順 286　Pages\Sales\ProductEdit.cshtml.cs を作る
 
 **ねらい**　クラス ProductEditModel、クラス SupplierInput、クラス ComponentInput
 
@@ -63903,7 +65089,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 284　Pages\Sales\Products.cshtml を作る
+### 手順 287　Pages\Sales\Products.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProductsModel — タグヘルパー 3 種
 
@@ -64023,7 +65209,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 285　Pages\Sales\Products.cshtml.cs を作る
+### 手順 288　Pages\Sales\Products.cshtml.cs を作る
 
 **ねらい**　クラス ProductsModel
 
@@ -64337,7 +65523,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 286　Pages\Sales\Profit.cshtml を作る
+### 手順 289　Pages\Sales\Profit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ProfitModel — タグヘルパー 2 種
 
@@ -64450,7 +65636,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 287　Pages\Sales\Profit.cshtml.cs を作る
+### 手順 290　Pages\Sales\Profit.cshtml.cs を作る
 
 **ねらい**　クラス ProfitModel
 
@@ -64692,7 +65878,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 288　Pages\Sales\QuotationEdit.cshtml を作る
+### 手順 291　Pages\Sales\QuotationEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.QuotationEditModel — セクション Scripts — タグヘルパー 2 種
 
@@ -65089,7 +66275,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 289　Pages\Sales\QuotationEdit.cshtml.cs を作る
+### 手順 292　Pages\Sales\QuotationEdit.cshtml.cs を作る
 
 **ねらい**　クラス QuotationEditModel、クラス LineInput
 
@@ -65889,7 +67075,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 290　Pages\Sales\Quotations.cshtml を作る
+### 手順 293　Pages\Sales\Quotations.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.QuotationsModel — タグヘルパー 3 種
 
@@ -66010,7 +67196,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 291　Pages\Sales\Quotations.cshtml.cs を作る
+### 手順 294　Pages\Sales\Quotations.cshtml.cs を作る
 
 **ねらい**　クラス QuotationsModel
 
@@ -66246,7 +67432,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 292　Pages\Sales\ReceiptEdit.cshtml を作る
+### 手順 295　Pages\Sales\ReceiptEdit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptEditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -66484,7 +67670,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 293　Pages\Sales\ReceiptEdit.cshtml.cs を作る
+### 手順 296　Pages\Sales\ReceiptEdit.cshtml.cs を作る
 
 **ねらい**　クラス ReceiptEditModel、クラス DetailInput、クラス DetailRow
 
@@ -66492,7 +67678,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 
 ■ なぜ、この順番で作るのか
 このファイルは、すでに作った KikanPageModel.cs、GridModel.cs を使います。
-逆に、このファイルは SlipLinks.cs、DetailDrill.cshtml.cs、ReceiptEdit.cshtml から使われます。
+逆に、このファイルは DetailDrill.cshtml.cs、SlipLinks.cs、ReceiptEdit.cshtml から使われます。
 
 ■ 追加のしかた
 テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
@@ -67162,7 +68348,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 294　Pages\Sales\Receipts.cshtml を作る
+### 手順 297　Pages\Sales\Receipts.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Sales.ReceiptsModel — セクション Scripts — タグヘルパー 3 種
 
@@ -67312,7 +68498,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 295　Pages\Sales\Receipts.cshtml.cs を作る
+### 手順 298　Pages\Sales\Receipts.cshtml.cs を作る
 
 **ねらい**　クラス ReceiptsModel
 
@@ -67602,7 +68788,2150 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 296　Pages\System\Cluster.cshtml を作る
+### 手順 299　Pages\Spa\SalesPlan.cshtml を作る
+
+**ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SalesPlanModel — セクション Scripts — タグヘルパー 2 種
+
+**対象ファイル**　`Pages\Spa\SalesPlan.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは見た目（HTML）です。処理を書く SalesPlan.cshtml.cs は、同時に作られるので、次の手順で続けて書きます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: SalesPlan.cshtml
+行数: 217 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Spa フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。
+3. [名前] に SalesPlan と入力して [追加] を押す。
+4. SalesPlan.cshtml と SalesPlan.cshtml.cs の 2 つが同時に作られる。前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。
+5. まず SalesPlan.cshtml を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。
+6. 続けて、次の手順で SalesPlan.cshtml.cs を書く。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。
+
+**入力するコード**
+
+```cshtml
+@page
+@model ExpenseAccounting.Web.Pages.Spa.SalesPlanModel
+@using ExpenseAccounting.Web.Pages.Spa
+@{
+    ViewData["Title"] = "販売計画";
+    var selQuery = $"?sel={Model.Selected?.PlanId ?? 0}";
+}
+<div class="page-header">
+    <h1>販売計画</h1>
+    <p>店舗 × 商品 × 月の販売計画を立てます。[生産計画へ展開] を押すと、在庫を差し引いた正味の所要量で生産計画を作ります。</p>
+</div>
+
+@if (Model.Editing is { } plan)
+{
+    <form method="post" class="card" style="border-color:var(--primary)" id="plan-form">
+        <h2>@(plan.PlanId == 0 ? "販売計画の作成" : $"販売計画 - {plan.PlanNo}")</h2>
+        <input type="hidden" name="planId" value="@plan.PlanId" />
+        <div class="form-grid">
+            <label>名称</label>
+            <input name="title" value="@plan.Title" class="w-xl" maxlength="120" required />
+
+            <label>期間</label>
+            <div>
+                <input type="date" name="planFrom" value="@plan.PlanFrom.ToString("yyyy-MM-dd")" class="w-m" />
+                <span class="text-sub" style="margin:0 8px">〜</span>
+                <input type="date" name="planTo" value="@plan.PlanTo.ToString("yyyy-MM-dd")" class="w-m" />
+            </div>
+
+            <label>備考</label>
+            <input name="remarks" value="@plan.Remarks" class="w-xl" maxlength="400" />
+        </div>
+
+        <h3 style="margin-top:16px">明細 (店舗 × 商品 × 月)</h3>
+        <table class="grid" id="line-table">
+            <thead>
+                <tr>
+                    <th style="width:200px">店舗 (空なら全店)</th>
+                    <th style="width:300px">商品</th>
+                    <th style="width:130px">対象月 (yyyy-MM)</th>
+                    <th style="width:110px" class="right">計画数</th>
+                    <th style="width:120px" class="right">計画売価</th>
+                    <th style="width:220px">備考</th>
+                    <th style="width:40px"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    var rows = plan.Lines.Count > 0
+                        ? plan.Lines
+                        : new List<SalesPlanLine> { new() { TargetMonth = plan.PlanFrom.ToString("yyyy-MM") } };
+                }
+                @foreach (var l in rows)
+                {
+                    <tr>
+                        <td>
+                            <select name="lineStore" class="w-l">
+                                <option value="">(全店)</option>
+                                @foreach (var s in Model.Stores)
+                                {
+                                    <option value="@s.StoreCode" selected="@(l.StoreCode == s.StoreCode)">@s.StoreCode @s.StoreName</option>
+                                }
+                            </select>
+                        </td>
+                        <td>
+                            <select name="lineProduct" class="w-xl">
+                                <option value=""></option>
+                                @foreach (var p in Model.Products)
+                                {
+                                    <option value="@p.ProductCode" selected="@(l.ProductCode == p.ProductCode)">@p.ProductCode @p.ProductName</option>
+                                }
+                            </select>
+                        </td>
+                        <td><input name="lineMonth" value="@l.TargetMonth" class="w-s" maxlength="7" placeholder="2026-10" /></td>
+                        <td><input name="lineQty" value="@(l.PlanQty == 0 ? "" : l.PlanQty.ToString("0.###"))" class="number w-s" /></td>
+                        <td><input name="linePrice" value="@(l.PlanPrice == 0 ? "" : l.PlanPrice.ToString("0"))" class="money w-s" /></td>
+                        <td><input name="lineRemarks" value="@l.Remarks" class="w-l" maxlength="200" /></td>
+                        <td><button type="button" class="btn small" data-remove-row>削除</button></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="toolbar">
+            <button type="button" class="btn" id="add-line">行を追加</button>
+            <button type="button" class="btn" id="expand-stores">店舗ごとに展開</button>
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Save">保存</button>
+            <a class="btn" href="@selQuery">キャンセル</a>
+        </div>
+        <p class="hint">「店舗ごとに展開」は、店舗を空にした行を全店舗へ均等に割り振ります。端数は 1 店目に寄せます。</p>
+    </form>
+}
+
+@if (Model.ShowRelease && Model.Selected is { } target)
+{
+    <form method="post" class="card" style="border-color:var(--primary)">
+        <h2>生産計画へ展開 - @target.PlanNo @target.Title</h2>
+        <input type="hidden" name="planId" value="@target.PlanId" />
+        <p class="@(target.Status == Codes.PlanFixed && !target.IsReleased ? "text-sub" : "text-warning")">@Model.ReleaseNote</p>
+        <div class="form-grid">
+            <label>作る部門</label>
+            <select name="deptCode" class="w-l">
+                @foreach (var d in Model.Departments)
+                {
+                    <option value="@d.DeptCode">@d.DeptCode @d.DeptName</option>
+                }
+            </select>
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Release"
+                    data-confirm="正味所要量の行で生産計画を作ります。よろしいですか。">生産計画を作る</button>
+            <a class="btn" href="@selQuery">キャンセル</a>
+        </div>
+    </form>
+}
+
+<div class="card" id="plan-card">
+    <h2>販売計画</h2>
+    <partial name="_Grid" model="Model.Grid" />
+</div>
+
+<div class="toolbar">
+    <a class="btn primary" href="?edit=0">新規作成</a>
+    <a class="btn" data-grid="grid" data-need-select="編集する計画を選択してください。"
+       data-nav="?sel={id}&edit={id}">編集</a>
+    <form method="post" style="display:inline">
+        <input type="hidden" name="planId" value="@(Model.Selected?.PlanId ?? 0)" />
+        <button type="submit" class="btn" asp-page-handler="Fix"
+                data-confirm="確定すると明細は変更できません。よろしいですか。">確定</button>
+        <button type="submit" class="btn danger" asp-page-handler="Delete"
+                data-confirm="この販売計画を削除しますか。">削除</button>
+    </form>
+    <a class="btn primary" href="@selQuery&release=true">生産計画へ展開</a>
+    <span class="spacer"></span>
+    <a class="btn" href="@Model.HandlerUrl("Csv")">CSV 出力</a>
+    <span class="bold text-primary">@Model.Summary</span>
+</div>
+
+<div class="split" style="grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)">
+    <div class="card">
+        <h2>明細@(Model.Selected is null ? "" : $" - {Model.Selected.PlanNo}")</h2>
+        <partial name="_Grid" model="Model.Lines" />
+    </div>
+    <div class="card">
+        <h2>正味所要量 (この数で生産計画を作ります)</h2>
+        <partial name="_Grid" model="Model.Net" />
+        <p class="hint">@Model.NetNote</p>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+(function () {
+    /* 計画の行を選んだら、その計画の明細と正味所要量に切り替える */
+    var grid = document.getElementById('grid');
+    if (grid) grid.addEventListener('grid-select', function (e) {
+        window.location.href = '?sel=' + encodeURIComponent(e.detail.key);
+    });
+
+    var table = document.getElementById('line-table');
+    if (!table) return;
+    var body = table.tBodies[0];
+
+    function blankRow() {
+        var tr = body.rows[0].cloneNode(true);
+        tr.querySelectorAll('input').forEach(function (i) { i.value = ''; });
+        tr.querySelectorAll('select').forEach(function (s) { s.selectedIndex = 0; });
+        return tr;
+    }
+
+    document.getElementById('add-line').addEventListener('click', function () {
+        body.appendChild(blankRow());
+    });
+
+    /* 行の削除。最後の 1 行は消さず、中身だけ空にする */
+    table.addEventListener('click', function (e) {
+        if (!e.target.matches('[data-remove-row]')) return;
+        var tr = e.target.closest('tr');
+        if (body.rows.length > 1) { tr.remove(); return; }
+        tr.querySelectorAll('input').forEach(function (i) { i.value = ''; });
+        tr.querySelectorAll('select').forEach(function (s) { s.selectedIndex = 0; });
+    });
+
+    /* 全店ぶんの行を、店舗ごとの行へ均等に割り振る (WinForms 版 ExpandToStores) */
+    document.getElementById('expand-stores').addEventListener('click', function () {
+        var storeOptions = Array.from(body.rows[0].querySelector('select[name=lineStore]').options)
+            .filter(function (o) { return o.value !== ''; });
+        if (storeOptions.length === 0) { alert('先に店舗を登録してください。'); return; }
+
+        var targets = Array.from(body.rows).filter(function (tr) {
+            return tr.querySelector('select[name=lineStore]').value === ''
+                && tr.querySelector('select[name=lineProduct]').value !== '';
+        });
+        if (targets.length === 0) { alert('全店ぶんの行がありません。店舗を空にした行を作ってから押してください。'); return; }
+        if (!confirm('全店ぶんの ' + targets.length + ' 行を、' + storeOptions.length + ' 店舗へ均等に割り振ります。よろしいですか。')) return;
+
+        targets.forEach(function (tr) {
+            var qty = kikan.num(tr.querySelector('input[name=lineQty]').value);
+            var each = Math.floor(qty / storeOptions.length);
+            var rest = qty - each * storeOptions.length;
+
+            storeOptions.forEach(function (opt, i) {
+                var value = each + (i === 0 ? rest : 0);
+                if (value <= 0) return;
+                var copy = tr.cloneNode(true);
+                copy.querySelector('select[name=lineStore]').value = opt.value;
+                copy.querySelector('input[name=lineQty]').value = value;
+                body.appendChild(copy);
+            });
+            tr.remove();
+        });
+    });
+})();
+</script>
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+ブラウザーで開く画面です。URL は /Spa/SalesPlan になります（1 行目の @page があることで、URL から開けるページになります）。
+
+■ 先頭の指示（ディレクティブ）
+・@page
+　　このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。
+・@model ExpenseAccounting.Web.Pages.Spa.SalesPlanModel
+　　このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。
+・@using ExpenseAccounting.Web.Pages.Spa
+　　このページの中で使う名前空間。C# の using と同じ。
+
+■ 画面が受け取るデータ
+このページは ExpenseAccounting.Web.Pages.Spa.SalesPlanModel を受け取り、本文では Model という名前で使います。
+中身は Pages\Spa\SalesPlan.cshtml.cs に書きます（先に作っていなければ、次の手順で作ります）。
+
+■ セクション
+・@section Scripts　… レイアウト側の @RenderSection("Scripts", …) の位置に差し込まれます。
+
+■ 使っているタグヘルパー
+タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。
+・<partial>　… 別の .cshtml をこの場所に差し込む
+・asp-page-handler　… 押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する
+
+■ 埋め込みの C#
+@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。
+処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 300　Pages\Spa\SalesPlan.cshtml.cs を作る
+
+**ねらい**　クラス SalesPlanModel
+
+**対象ファイル**　`Pages\Spa\SalesPlan.cshtml.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanPageModel.cs、GridModel.cs を使います。
+逆に、このファイルは SalesPlan.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: SalesPlan.cshtml.cs
+行数: 271 行
+
+**Visual Studio での操作**
+
+1. 前の手順で SalesPlan.cshtml と一緒に作られた SalesPlan.cshtml.cs を、[ソリューション エクスプローラー] で開く（SalesPlan.cshtml の左の ▶ をクリックすると下に出てくる）。
+2. 自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+3. Ctrl+S で保存する。
+    ※ .cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。
+
+**入力するコード**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+
+namespace ExpenseAccounting.Web.Pages.Spa;
+
+/// <summary>
+/// 販売計画 (WinForms 版 SalesPlanView + SalesPlanEditForm + SalesPlanReleaseForm)。
+///
+/// 店舗 × 商品 × 月で「いくつ売るつもりか」を立て、
+/// そこからいくつ作ればよいかを出して生産計画へ渡す。
+///
+/// 計画数をそのまま作ると作りすぎになる。
+/// いま持っている在庫 (本部と店舗の合計) を引き、安全在庫を足したものが正味の所要量になる。
+/// その内訳を出さないと、なぜその数なのかが誰にも分からない。
+///
+/// WinForms 版の明細は直接入力する表だった。
+/// Web 版は明細を行ごとの入力欄 (name="lineStore[]" など) にして、まとめて保存する。
+/// </summary>
+[Feature(Codes.Features.SpaSalesPlan)]
+public sealed class SalesPlanModel : KikanPageModel
+{
+    /// <summary>選んでいる計画。</summary>
+    [BindProperty(SupportsGet = true, Name = "sel")] public int Sel { get; set; }
+
+    /// <summary>編集中の計画。0 なら新規。null なら編集していない。</summary>
+    [BindProperty(SupportsGet = true, Name = "edit")] public int? Edit { get; set; }
+
+    /// <summary>生産計画へ展開する画面を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "release")] public bool ShowRelease { get; set; }
+
+    public GridModel Grid { get; } = new() { MaxHeight = 280 };
+    public GridModel Lines { get; } = new("lines") { Selectable = false };
+    public GridModel Net { get; } = new("net") { Selectable = false };
+
+    public List<SalesPlan> Plans { get; private set; } = new();
+    public SalesPlan? Selected { get; private set; }
+    public List<SalesPlanNetLine> NetLines { get; private set; } = new();
+
+    public List<Store> Stores { get; private set; } = new();
+    public List<Product> Products { get; private set; } = new();
+    public List<Department> Departments { get; private set; } = new();
+
+    /// <summary>編集中の計画 (新規なら既定値入り)。</summary>
+    public SalesPlan? Editing { get; private set; }
+
+    public string Summary { get; private set; } = "";
+    public string NetNote { get; private set; } = "";
+    public string ReleaseNote { get; private set; } = "";
+
+    public void OnGet()
+    {
+        Load();
+
+        if (Edit is { } editId)
+        {
+            Stores = S.Spa.ListStores();
+            Products = S.Product.ListProducts();
+
+            if (editId == 0)
+            {
+                var first = new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1);
+                Editing = new SalesPlan { PlanFrom = first, PlanTo = first.AddMonths(3).AddDays(-1) };
+            }
+            else
+            {
+                Editing = TryGet(() => S.Spa.GetPlan(editId));
+                if (Editing is null) { FlashWarn = "販売計画が見つかりません。"; Edit = null; }
+                else if (!Editing.IsEditable) { FlashWarn = "確定した計画は変更できません。"; Edit = null; Editing = null; }
+            }
+        }
+
+        if (ShowRelease)
+        {
+            if (Selected is null) { FlashWarn = "計画を選んでください。"; ShowRelease = false; }
+            else Departments = S.Master.ListDepartments();
+        }
+    }
+
+    private void Load()
+    {
+        Plans = TryGet(() => S.Spa.ListPlans()) ?? new List<SalesPlan>();
+        foreach (var p in Plans) p.Lines = S.Spa.ListPlanLines(p.PlanId);
+
+        Grid.Col("No", "計画番号", 130).Col("Title", "名称", 240)
+            .Date("From", "開始", 100).Date("To", "終了", 100).Col("Status", "状態", 80)
+            .Num("Lines", "明細", 70, "#,##0").Num("Qty", "計画数", 100, "#,##0.###")
+            .Money("Amount", "計画金額", 130)
+            .Col("Mps", "展開先の生産計画", 160).Col("Created", "作成者", 110);
+
+        foreach (var p in Plans)
+        {
+            var row = Grid.Add(p.PlanId,
+                p.PlanNo, p.Title, p.PlanFrom, p.PlanTo, p.StatusName,
+                p.Lines.Count, p.TotalQty, p.TotalAmount,
+                p.ProductionPlanNo ?? "", p.CreatedByName ?? "");
+            row.Label = $"{p.PlanNo} {p.Title}";
+            if (p.IsReleased) row.Css("Mps", "text-accent");
+        }
+
+        // WinForms 版は読み込み直後に先頭行が選ばれた状態になる
+        Selected = Plans.FirstOrDefault(p => p.PlanId == Sel) ?? (Sel == 0 ? Plans.FirstOrDefault() : null);
+        if (Selected is not null) Grid.SelectedKey = Selected.PlanId.ToString();
+
+        Summary = $"計画 {Plans.Count} 本 ／ 確定 {Plans.Count(p => p.Status == Codes.PlanFixed)} 本"
+            + $" ／ 展開済 {Plans.Count(p => p.IsReleased)} 本";
+
+        FillLines();
+        FillNet();
+    }
+
+    private void FillLines()
+    {
+        Lines.Num("No", "行", 50, "#,##0").Col("Store", "店舗", 160)
+             .Col("Code", "商品コード", 110).Col("Name", "商品名", 240).Col("Month", "対象月", 90)
+             .Num("Qty", "計画数", 100, "#,##0.###").Num("Price", "計画売価", 110, "#,##0")
+             .Money("Amount", "計画金額", 130).Num("Released", "展開数", 100, "#,##0.###")
+             .Col("Remarks", "備考", 220);
+
+        if (Selected is null) return;
+
+        foreach (var l in Selected.Lines)
+        {
+            Lines.Add(null, l.LineNo, l.StoreLabel, l.ProductCode, l.ProductName ?? "", l.TargetMonth,
+                l.PlanQty, l.PlanPrice, l.PlanAmount, l.ReleasedQty, l.Remarks ?? "");
+        }
+    }
+
+    private void FillNet()
+    {
+        Net.Col("Code", "商品コード", 110).Col("Name", "商品名", 220).Col("Month", "対象月", 90)
+           .Num("Plan", "計画数", 100, "#,##0.###")
+           .Num("Warehouse", "本部在庫", 100, "#,##0.###").Num("Store", "店舗在庫", 100, "#,##0.###")
+           .Num("Safety", "安全在庫", 100, "#,##0.###").Num("Lot", "ロット単位", 100, "#,##0.###")
+           .Num("Net", "作る数", 100, "#,##0.###").Col("Reason", "計算の内訳", 320);
+
+        if (Selected is null) return;
+
+        NetLines = TryGet(() => S.Spa.CalculateNet(Selected.PlanId)) ?? new List<SalesPlanNetLine>();
+
+        foreach (var n in NetLines)
+        {
+            var row = Net.Add(null, n.ProductCode, n.ProductName ?? "", n.TargetMonth,
+                n.PlanQty, n.WarehouseQty, n.StoreQty, n.SafetyStock, n.LotSize, n.NetQty, n.Reason);
+
+            // 作らなくてよい行は薄く出す
+            if (n.IsCovered) row.RowClass = "muted";
+        }
+
+        var make = NetLines.Count(n => !n.IsCovered);
+        var useSafety = TryGet(() => S.Spa.UseSafetyStock);
+        NetNote = useSafety == true
+            ? $"作る行 {make} / 全 {NetLines.Count} 行。安全在庫を上乗せしています (設定 SPA_PLAN_USE_SAFETY)。"
+            : $"作る行 {make} / 全 {NetLines.Count} 行。安全在庫は上乗せしていません。";
+
+        ReleaseNote = Selected.Status != Codes.PlanFixed
+            ? "この計画はまだ確定していません。確定してから展開してください。"
+            : Selected.IsReleased
+                ? $"この計画は既に生産計画 {Selected.ProductionPlanNo} へ展開済みです。"
+                : "在庫でまかなえる行 (薄い行) は生産計画に入りません。";
+    }
+
+    /*================================================================
+     * 操作
+     *==============================================================*/
+
+    /// <summary>明細ごと保存する。行の入力欄は同じ名前で並んでいる。</summary>
+    public IActionResult OnPostSave(int planId, string? title, DateTime? planFrom, DateTime? planTo,
+        string? remarks, string[]? lineStore, string[]? lineProduct, string[]? lineMonth,
+        string[]? lineQty, string[]? linePrice, string[]? lineRemarks)
+    {
+        var plan = new SalesPlan
+        {
+            PlanId = planId,
+            Title = title?.Trim() ?? "",
+            PlanFrom = (planFrom ?? DateTime.Today).Date,
+            PlanTo = (planTo ?? DateTime.Today).Date,
+            Remarks = string.IsNullOrWhiteSpace(remarks) ? null : remarks.Trim(),
+        };
+
+        var count = lineProduct?.Length ?? 0;
+        for (var i = 0; i < count; i++)
+        {
+            var product = lineProduct![i];
+            if (string.IsNullOrWhiteSpace(product)) continue;
+
+            var qty = ParseDecimal(At(lineQty, i));
+            var price = ParseDecimal(At(linePrice, i));
+
+            plan.Lines.Add(new SalesPlanLine
+            {
+                StoreCode = string.IsNullOrWhiteSpace(At(lineStore, i)) ? null : At(lineStore, i),
+                ProductCode = product,
+                TargetMonth = (At(lineMonth, i) ?? "").Trim(),
+                PlanQty = qty,
+                PlanPrice = price,
+                PlanAmount = decimal.Round(qty * price, 0, MidpointRounding.AwayFromZero),
+                Remarks = string.IsNullOrWhiteSpace(At(lineRemarks, i)) ? null : At(lineRemarks, i),
+            });
+        }
+
+        if (plan.Lines.Count == 0)
+        {
+            FlashWarn = "明細を 1 行以上入力してください。";
+            return ReturnToSelf(new { edit = planId });
+        }
+
+        var newId = 0;
+        var ok = TryRun(() => newId = S.Spa.SavePlan(Me, plan));
+        if (!ok) return ReturnToSelf(new { edit = planId });
+
+        FlashInfo = "販売計画を保存しました。";
+        return ReturnToSelf(new { edit = "", sel = newId });
+    }
+
+    public IActionResult OnPostFix(int planId)
+    {
+        if (TryRun(() => S.Spa.FixPlan(Me, planId)))
+            FlashInfo = "販売計画を確定しました。生産計画へ展開できます。";
+        return ReturnToSelf(new { sel = planId });
+    }
+
+    public IActionResult OnPostDelete(int planId)
+    {
+        if (TryRun(() => S.Spa.DeletePlan(Me, planId)))
+            FlashInfo = "販売計画を削除しました。";
+        return ReturnToSelf(new { sel = 0 });
+    }
+
+    public IActionResult OnPostRelease(int planId, string? deptCode)
+    {
+        if (string.IsNullOrWhiteSpace(deptCode))
+        {
+            FlashWarn = "作る部門を選んでください。";
+            return ReturnToSelf(new { sel = planId, release = "true" });
+        }
+
+        SalesPlanReleaseResult? result = null;
+        var ok = TryRun(() => result = S.Spa.ReleaseToProduction(Me, planId, deptCode));
+
+        if (ok)
+        {
+            FlashInfo = $"生産計画 {result!.ProductionPlanNo} を作りました。\n"
+                + $"作る行 {result.CreatedLineCount} 件 / 在庫でまかなえた行 {result.SkippedLineCount} 件"
+                + $" / 合計 {result.TotalQty:N0} 個\n"
+                + "作った生産計画は「生産計画」の画面で確認し、確定してください。";
+        }
+
+        return ok ? ReturnToSelf(new { sel = planId, release = "" })
+                  : ReturnToSelf(new { sel = planId, release = "true" });
+    }
+
+    public IActionResult OnGetCsv()
+    {
+        Load();
+        return Lines.Rows.Count == 0
+            ? WarnAndReturn("出力する明細がありません。")
+            : Csv(Lines, "販売計画");
+    }
+
+    private IActionResult WarnAndReturn(string message)
+    {
+        FlashWarn = message;
+        return ReturnToSelf();
+    }
+
+    private static string? At(string[]? array, int index) =>
+        array is not null && index < array.Length ? array[index] : null;
+
+    public static decimal ParseDecimal(string? s) =>
+        decimal.TryParse((s ?? "").Replace(",", "").Trim(), out var v) ? v : 0m;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Spa\SalesPlan.cshtml.cs は「画面（フォーム）」にあたる画面の処理（PageModel）です。 クラス SalesPlanModel を 1 つ宣言しています。
+
+■ ページの処理（PageModel）の読み方
+・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。
+・OnPostSave のように名前を足すと、画面側で asp-page-handler="Save" と書いたボタンから呼べます。
+・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。
+・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。
+・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using Microsoft.AspNetCore.Mvc;　… このソリューションの中の Mvc 関連の型
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス SalesPlanModel
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
+　場所: 18 行目 〜 270 行目
+　メンバー: メソッド 12 件、プロパティ 16 件
+　　- プロパティ Sel（22 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Edit（25 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowRelease（28 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Grid（30 行目）… 選んでいる計画。 編集中の計画。0 なら新規。null なら編集していない。 生産計画へ展開する画面を出すか。
+　　- プロパティ Lines（31 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Net（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Plans（34 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Selected（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ NetLines（36 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Stores（38 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Products（39 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Departments（40 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Editing（43 行目）… 編集中の計画 (新規なら既定値入り)。
+　　- プロパティ Summary（45 行目）… この型が持つ値の出し入れ口
+　　- プロパティ NetNote（46 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ReleaseNote（47 行目）… この型が持つ値の出し入れ口
+　　- メソッド OnGet（49 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド Load（78 行目）… 読み込む処理
+　　- メソッド FillLines（110 行目）… この型が提供する処理
+　　- メソッド FillNet（127 行目）… この型が提供する処理
+　　- メソッド OnPostSave（166 行目）… 明細ごと保存する。行の入力欄は同じ名前で並んでいる。
+　　- メソッド OnPostFix（214 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostDelete（221 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostRelease（228 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnGetCsv（251 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド WarnAndReturn（259 行目）… この型が提供する処理
+　　- メソッド At（265 行目）… この型が提供する処理
+　　- メソッド ParseDecimal（268 行目）… 文字列を解析して構造にする処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・18 〜 270 行目: クラス SalesPlanModel … クラス
+・22 行目: プロパティ Sel … この型が持つ値の出し入れ口
+・25 行目: プロパティ Edit … この型が持つ値の出し入れ口
+・28 行目: プロパティ ShowRelease … この型が持つ値の出し入れ口
+・30 行目: プロパティ Grid … 選んでいる計画。 編集中の計画。0 なら新規。null なら編集していない。 生産計画へ展開する画面を出すか。
+・31 行目: プロパティ Lines … この型が持つ値の出し入れ口
+・32 行目: プロパティ Net … この型が持つ値の出し入れ口
+・34 行目: プロパティ Plans … この型が持つ値の出し入れ口
+・35 行目: プロパティ Selected … この型が持つ値の出し入れ口
+・36 行目: プロパティ NetLines … この型が持つ値の出し入れ口
+・38 行目: プロパティ Stores … この型が持つ値の出し入れ口
+・39 行目: プロパティ Products … この型が持つ値の出し入れ口
+・40 行目: プロパティ Departments … この型が持つ値の出し入れ口
+・43 行目: プロパティ Editing … 編集中の計画 (新規なら既定値入り)。
+・45 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・46 行目: プロパティ NetNote … この型が持つ値の出し入れ口
+・47 行目: プロパティ ReleaseNote … この型が持つ値の出し入れ口
+・49 〜 76 行目: メソッド OnGet … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・78 〜 108 行目: メソッド Load … 読み込む処理
+・110 〜 125 行目: メソッド FillLines … この型が提供する処理
+・127 〜 159 行目: メソッド FillNet … この型が提供する処理
+・166 〜 212 行目: メソッド OnPostSave … 明細ごと保存する。行の入力欄は同じ名前で並んでいる。
+・214 〜 219 行目: メソッド OnPostFix … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・221 〜 226 行目: メソッド OnPostDelete … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・228 〜 249 行目: メソッド OnPostRelease … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・251 〜 257 行目: メソッド OnGetCsv … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・259 〜 263 行目: メソッド WarnAndReturn … この型が提供する処理
+・265 〜 266 行目: メソッド At … この型が提供する処理
+・268 〜 269 行目: メソッド ParseDecimal … 文字列を解析して構造にする処理
+
+■ このファイルに出てくる C# の書き方
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・ハンドラー　… OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。
+・モデル バインド　… 送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・GridModel（Infrastructure\GridModel.cs）
+・KikanPageModel（Infrastructure\KikanPageModel.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: SalesPlanModel。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（SalesPlan.cshtml.cs）と型名（SalesPlanModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 301　Pages\Spa\SellThrough.cshtml を作る
+
+**ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.SellThroughModel — セクション Scripts — タグヘルパー 3 種
+
+**対象ファイル**　`Pages\Spa\SellThrough.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは見た目（HTML）です。処理を書く SellThrough.cshtml.cs は、同時に作られるので、次の手順で続けて書きます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: SellThrough.cshtml
+行数: 174 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Spa フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。
+3. [名前] に SellThrough と入力して [追加] を押す。
+4. SellThrough.cshtml と SellThrough.cshtml.cs の 2 つが同時に作られる。前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。
+5. まず SellThrough.cshtml を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。
+6. 続けて、次の手順で SellThrough.cshtml.cs を書く。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。
+
+**入力するコード**
+
+```cshtml
+@page
+@model ExpenseAccounting.Web.Pages.Spa.SellThroughModel
+@using ExpenseAccounting.Web.Pages.Spa
+@{
+    ViewData["Title"] = "店舗売上・消化率";
+    var baseQuery = $"?From={Model.From:yyyy-MM-dd}&To={Model.To:yyyy-MM-dd}&Store={Uri.EscapeDataString(Model.Store ?? "")}";
+}
+<div class="page-header">
+    <h1>店舗売上・消化率</h1>
+    <p>店頭売上を登録し、店舗別・商品別の売上と粗利、消化率 (店に入れた数のうち売れた割合) を見ます。売上・粗利は期間のぶん、投入数・販売数・消化率は期末までの累計です。</p>
+</div>
+
+@if (Model.ShowSell)
+{
+    <form method="post" class="card" style="border-color:var(--primary)" id="sell-form">
+        <h2>店頭売上の登録</h2>
+        <div class="form-grid">
+            <label>店舗</label>
+            <select name="storeCode" class="w-l">
+                @foreach (var s in Model.Stores)
+                {
+                    <option value="@s.StoreCode" selected="@(Model.Store == s.StoreCode)">@s.StoreCode @s.StoreName</option>
+                }
+            </select>
+
+            <label>商品</label>
+            <select name="productCode" id="sell-product" class="w-xl">
+                @foreach (var p in Model.Products)
+                {
+                    <option value="@p.ProductCode" data-price="@p.StandardPrice">@p.ProductCode @p.ProductName</option>
+                }
+            </select>
+
+            <label>販売数 / 売価</label>
+            <div>
+                <input name="qty" id="sell-qty" value="1" class="number w-s" />
+                <span class="text-sub" style="margin-left:16px">売価 (1 点)</span>
+                <input name="salePrice" id="sell-price" class="money w-m" />
+                <span class="text-sub" style="margin-left:16px">日付</span>
+                <input type="date" name="date" value="@DateTime.Today.ToString("yyyy-MM-dd")" class="w-m" />
+            </div>
+
+            <label></label>
+            <div class="text-sub" id="sell-info">売上 0 円</div>
+
+            <label>備考</label>
+            <input name="remarks" class="w-xl" maxlength="200" />
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Sell">登録</button>
+            <a class="btn" href="@baseQuery">キャンセル</a>
+        </div>
+        <p class="hint">売価は実際に売れた値を入れてください。値引きしたぶんは粗利と消化率にそのまま出ます。</p>
+    </form>
+}
+
+@if (Model.ShowCost)
+{
+    <div class="card" style="border-color:var(--primary)">
+        <h2>製造原価を商品原価へ反映</h2>
+        <form method="get" class="filter">
+            <input type="hidden" name="From" value="@Model.From?.ToString("yyyy-MM-dd")" />
+            <input type="hidden" name="To" value="@Model.To?.ToString("yyyy-MM-dd")" />
+            <input type="hidden" name="Store" value="@Model.Store" />
+            <input type="hidden" name="cost" value="true" />
+            <label>引き継ぎ方
+                <select asp-for="Method" class="w-m" data-autosubmit>
+                    @foreach (var (value, label) in ExpenseAccounting.Web.Pages.Spa.SellThroughModel.Methods)
+                    {
+                        <option value="@value">@label</option>
+                    }
+                </select>
+            </label>
+            <span class="text-sub">@Model.CostNote</span>
+        </form>
+
+        <partial name="_Grid" model="Model.Candidates" />
+
+        <div class="toolbar">
+            <form method="post" style="display:inline" id="cost-form">
+                <input type="hidden" name="method" value="@Model.MethodValue" />
+                @* data-grid が、選んだ行のキーを productCode という名前で送る (_Grid の data-select-name) *@
+                <button type="submit" class="btn primary" asp-page-handler="ApplyCost"
+                        data-grid="candidates" data-need-select="商品を選択してください。">反映する</button>
+                <button type="submit" class="btn" asp-page-handler="ApplyAllCost"
+                        data-confirm="一覧のすべての標準原価を書き換えます。よろしいですか。">すべて反映</button>
+            </form>
+            <span class="spacer"></span>
+            <a class="btn" href="@baseQuery">閉じる</a>
+        </div>
+
+        <h3 style="margin-top:16px">これまでの反映</h3>
+        <partial name="_Grid" model="Model.History" />
+        <p class="hint">
+            直近ロット = いちばん新しいロットの単価をそのまま使う (材料費の動きに追いつく) /
+            加重平均 = 完成したロット全体の平均を使う (1 本の特異なロットに振り回されない)
+        </p>
+    </div>
+}
+
+<form method="get" class="filter">
+    <label>期間 <input type="date" asp-for="From" class="w-m" data-autosubmit /></label>
+    <label>〜 <input type="date" asp-for="To" class="w-m" data-autosubmit /></label>
+    <label>店舗
+        <select asp-for="Store" class="w-l" data-autosubmit>
+            <option value="">すべて</option>
+            @foreach (var s in Model.Stores)
+            {
+                <option value="@s.StoreCode">@s.StoreCode @s.StoreName</option>
+            }
+        </select>
+    </label>
+    <button type="submit" class="btn primary">検索</button>
+    <span class="spacer"></span>
+    <span class="bold text-primary">@Model.Summary</span>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.SlowNote))
+{
+    <p class="text-warning" style="font-size:12px">@Model.SlowNote</p>
+}
+
+<div class="toolbar">
+    <a class="btn primary" href="@baseQuery&sell=true">店頭売上を登録</a>
+    <a class="btn" href="@baseQuery&cost=true">製造原価を反映</a>
+    <span class="spacer"></span>
+    <a class="btn" href="@Model.HandlerUrl("Csv")">CSV 出力</a>
+</div>
+
+<div class="split" style="grid-template-columns: minmax(0, 1fr) 420px">
+    <div class="card">
+        <h2>店舗別</h2>
+        <partial name="_Grid" model="Model.ByStore" />
+    </div>
+    <div class="card">
+        <h2>消化率の低い商品</h2>
+        @Model.Chart.Render()
+    </div>
+</div>
+
+<div class="card">
+    <h2>商品別</h2>
+    <partial name="_Grid" model="Model.ByProduct" />
+</div>
+
+@section Scripts {
+<script>
+(function () {
+    /* 売上 = 販売数 × 売価。商品を変えたら標準売価を初期値にする (直せる) */
+    var product = document.getElementById('sell-product');
+    var qty = document.getElementById('sell-qty');
+    var price = document.getElementById('sell-price');
+    if (!product || !qty || !price) return;
+
+    function update() {
+        var v = kikan.num(qty.value) * kikan.num(price.value);
+        document.getElementById('sell-info').textContent =
+            '売上 ' + Math.round(v).toLocaleString('ja-JP') + ' 円';
+    }
+
+    product.addEventListener('change', function () {
+        price.value = product.selectedOptions[0].dataset.price || '';
+        update();
+    });
+    qty.addEventListener('input', update);
+    price.addEventListener('input', update);
+
+    if (!price.value && product.selectedOptions[0]) price.value = product.selectedOptions[0].dataset.price || '';
+    update();
+})();
+</script>
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+ブラウザーで開く画面です。URL は /Spa/SellThrough になります（1 行目の @page があることで、URL から開けるページになります）。
+
+■ 先頭の指示（ディレクティブ）
+・@page
+　　このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。
+・@model ExpenseAccounting.Web.Pages.Spa.SellThroughModel
+　　このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。
+・@using ExpenseAccounting.Web.Pages.Spa
+　　このページの中で使う名前空間。C# の using と同じ。
+
+■ 画面が受け取るデータ
+このページは ExpenseAccounting.Web.Pages.Spa.SellThroughModel を受け取り、本文では Model という名前で使います。
+中身は Pages\Spa\SellThrough.cshtml.cs に書きます（先に作っていなければ、次の手順で作ります）。
+
+■ セクション
+・@section Scripts　… レイアウト側の @RenderSection("Scripts", …) の位置に差し込まれます。
+
+■ 使っているタグヘルパー
+タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。
+・<partial>　… 別の .cshtml をこの場所に差し込む
+・asp-for　… モデルのどのプロパティと結び付けるか。入力欄の name / id と検証属性が自動で付く
+・asp-page-handler　… 押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する
+
+■ 埋め込みの C#
+@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。
+処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 302　Pages\Spa\SellThrough.cshtml.cs を作る
+
+**ねらい**　クラス SellThroughModel
+
+**対象ファイル**　`Pages\Spa\SellThrough.cshtml.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanPageModel.cs、GridModel.cs、ChartSvg.cs を使います。
+逆に、このファイルは SellThrough.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: SellThrough.cshtml.cs
+行数: 295 行
+
+**Visual Studio での操作**
+
+1. 前の手順で SellThrough.cshtml と一緒に作られた SellThrough.cshtml.cs を、[ソリューション エクスプローラー] で開く（SellThrough.cshtml の左の ▶ をクリックすると下に出てくる）。
+2. 自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+3. Ctrl+S で保存する。
+    ※ .cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。
+
+**入力するコード**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+
+namespace ExpenseAccounting.Web.Pages.Spa;
+
+/// <summary>
+/// 店舗売上・消化率 (WinForms 版 SellThroughView + StoreSaleForm + ProductCostForm)。
+///
+/// 店頭で売れたぶんを登録し、店舗別・商品別の売上と粗利、
+/// そして消化率 (店に入れた数のうち、いくつ売れたか) を見る。
+///
+/// 消化率が低い商品は、作りすぎているか、置く店を間違えている。
+/// どちらも次の販売計画・生産計画で直せる。
+/// 売上と粗利だけ見ていると、在庫として残っているぶんが見えない。
+///
+/// 製造ロットの原価を商品原価へ引き継ぐ操作もここに置いてある。
+/// 原価が古いままだと、この画面の粗利そのものが間違った数字になるため。
+/// </summary>
+[Feature(Codes.Features.SpaSellThrough)]
+public sealed class SellThroughModel : KikanPageModel
+{
+    [BindProperty(SupportsGet = true)] public DateTime? From { get; set; }
+    [BindProperty(SupportsGet = true)] public DateTime? To { get; set; }
+    [BindProperty(SupportsGet = true)] public string? Store { get; set; }
+
+    /// <summary>店頭売上の入力枠を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "sell")] public bool ShowSell { get; set; }
+
+    /// <summary>製造原価の反映を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "cost")] public bool ShowCost { get; set; }
+
+    /// <summary>引き継ぎ方 (LATEST / AVERAGE)。</summary>
+    [BindProperty(SupportsGet = true)] public string? Method { get; set; }
+
+    public GridModel ByStore { get; } = new("bystore") { Selectable = false };
+    public GridModel ByProduct { get; } = new("byproduct") { Selectable = false };
+    public GridModel Candidates { get; } = new("candidates") { SelectName = "productCode" };
+    public GridModel History { get; } = new("history") { Selectable = false };
+
+    public ChartSvg Chart { get; } = new()
+    {
+        Kind = ChartKind.HorizontalBar, Title = "消化率 (商品)", ValueSuffix = "%",
+        ShowLegend = false, ShowValues = true, Width = 420, Height = 250,
+    };
+
+    public SellThroughResult Result { get; private set; } = new();
+    public List<Store> Stores { get; private set; } = new();
+    public List<Product> Products { get; private set; } = new();
+    public List<ProductCostCandidate> CostCandidates { get; private set; } = new();
+
+    public string Summary { get; private set; } = "";
+    public string SlowNote { get; private set; } = "";
+    public string CostNote { get; private set; } = "";
+
+    public string MethodValue =>
+        Method is Codes.CostMethodAverage ? Codes.CostMethodAverage : Codes.CostMethodLatest;
+
+    public static readonly (string Value, string Label)[] Methods =
+    {
+        (Codes.CostMethodLatest,  "直近ロット"),
+        (Codes.CostMethodAverage, "加重平均"),
+    };
+
+    public void OnGet()
+    {
+        Load();
+
+        if (ShowSell) Products = S.Product.ListProducts();
+        if (ShowCost) LoadCost();
+    }
+
+    private (DateTime From, DateTime To) Period()
+    {
+        var first = new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1);
+        return ((From ?? first).Date, (To ?? first.AddMonths(1).AddDays(-1)).Date);
+    }
+
+    private void Load()
+    {
+        Stores = TryGet(() => S.Spa.ListStores()) ?? new List<Store>();
+
+        var (from, to) = Period();
+        From = from;
+        To = to;
+
+        Result = TryGet(() => S.Spa.SellThrough(from, to, string.IsNullOrEmpty(Store) ? null : Store))
+                 ?? new SellThroughResult();
+
+        FillStores();
+        FillProducts();
+
+        Summary = $"売上 {GridModel.Yen(Result.TotalSales)} 円 ／ 粗利 {GridModel.Yen(Result.TotalProfit)} 円"
+            + $" ({Result.TotalMarginRate:0.0}%) ／ 消化率 {Result.TotalSellThrough:0.0}%";
+
+        var slow = Result.SlowProducts;
+        SlowNote = slow.Count == 0
+            ? ""
+            : $"消化率が {Result.WarnPercent:0}% を下回る商品が {slow.Count} 件あります : "
+              + string.Join(" / ", slow.Take(5).Select(r => $"{r.Label} {r.SellThroughRate:0.0}%"));
+    }
+
+    private void FillStores()
+    {
+        ByStore.Col("Store", "店舗", 180).Col("Area", "エリア", 110)
+               .Num("Recv", "投入数 (累計)", 110, "#,##0.###").Num("Sold", "販売数 (累計)", 110, "#,##0.###")
+               .Num("Remain", "残り", 90, "#,##0.###").Col("Rate", "消化率", 80, rightAlign: true)
+               .Money("Sales", "売上", 130).Money("Cost", "原価", 130).Money("Profit", "粗利", 130)
+               .Col("Margin", "粗利率", 80, rightAlign: true).Money("Stock", "在庫金額", 130);
+
+        foreach (var r in Result.ByStore.OrderByDescending(x => x.SalesAmount))
+        {
+            var row = ByStore.Add(null, r.Label, r.SubLabel ?? "", r.ReceivedQty, r.SoldQty, r.RemainQty,
+                r.ReceivedQty == 0 ? "—" : $"{r.SellThroughRate:0.0}%",
+                r.SalesAmount, r.CostAmount, r.GrossProfit,
+                r.SalesAmount == 0 ? "—" : $"{r.GrossMarginRate:0.0}%", r.StockAmount);
+
+            if (r.IsWarning(Result.WarnPercent)) row.Css("Rate", "text-warning");
+        }
+    }
+
+    private void FillProducts()
+    {
+        ByProduct.Col("Product", "商品", 250).Col("Category", "分類", 140)
+                 .Num("Recv", "投入数 (累計)", 110, "#,##0.###").Num("Sold", "販売数 (累計)", 110, "#,##0.###")
+                 .Num("Remain", "残り", 90, "#,##0.###").Col("Rate", "消化率", 80, rightAlign: true)
+                 .Money("Sales", "売上", 130).Money("Cost", "原価", 130).Money("Profit", "粗利", 130)
+                 .Col("Margin", "粗利率", 80, rightAlign: true).Money("Stock", "在庫金額", 130)
+                 .Col("Judge", "見かた", 220);
+
+        foreach (var r in Result.ByProduct.OrderByDescending(x => x.SalesAmount))
+        {
+            var row = ByProduct.Add(null, r.Label, r.SubLabel ?? "", r.ReceivedQty, r.SoldQty, r.RemainQty,
+                r.ReceivedQty == 0 ? "—" : $"{r.SellThroughRate:0.0}%",
+                r.SalesAmount, r.CostAmount, r.GrossProfit,
+                r.SalesAmount == 0 ? "—" : $"{r.GrossMarginRate:0.0}%", r.StockAmount,
+                Judge(r));
+
+            if (r.IsWarning(Result.WarnPercent)) row.Css("Rate", "text-warning");
+        }
+
+        /*--- グラフは消化率の低い順に 10 件 ---*/
+        var low = Result.ByProduct.Where(r => r.ReceivedQty > 0)
+            .OrderBy(r => r.SellThroughRate).Take(10).ToList();
+
+        Chart.SetData(low.Select(r => r.Label),
+            new ChartSeries("消化率", ChartSvg.PaletteAt(1), low.Select(r => r.SellThroughRate)));
+    }
+
+    /// <summary>数字の読みかたを一言で添える。並んだ数字だけでは何をすべきか伝わらない。</summary>
+    private string Judge(SellThroughRow r)
+    {
+        if (r.ReceivedQty == 0) return "まだ店に入れていません";
+        if (r.SellThroughRate >= 90m) return "ほぼ売り切り。次は増やせます";
+        if (r.IsWarning(Result.WarnPercent)) return $"売れ残り {r.RemainQty:N0} 点。次の計画で減らす候補";
+        if (r.GrossMarginRate < 10m && r.SalesAmount > 0) return "粗利が薄いので売価か原価を見直し";
+        return "";
+    }
+
+    /*================================================================
+     * 製造原価の反映
+     *==============================================================*/
+
+    private void LoadCost()
+    {
+        var method = MethodValue;
+        CostCandidates = TryGet(() => S.Spa.ListCostCandidates(method)) ?? new List<ProductCostCandidate>();
+
+        Candidates.Col("Code", "商品コード", 110).Col("Name", "商品名", 240)
+                  .Num("Lots", "完成ロット", 90, "#,##0").Num("Qty", "完成数", 100, "#,##0.###")
+                  .Num("Before", "いまの原価", 110, "#,##0.00").Num("After", "引き継ぎ後", 110, "#,##0.00")
+                  .Num("Diff", "差", 110, "#,##0.00").Col("Rate", "変化率", 80, rightAlign: true)
+                  .Col("Lot", "直近ロット", 130).Date("Finish", "完成日", 100);
+
+        foreach (var c in CostCandidates)
+        {
+            var after = c.NewCostFor(method);
+            var diff = c.DiffFor(method);
+            var rate = c.StandardCost == 0 ? 0 : Math.Round(diff * 100m / c.StandardCost, 1);
+
+            var row = Candidates.Add(c.ProductCode,
+                c.ProductCode, c.ProductName, c.LotCount, c.CompletedQty,
+                c.StandardCost, after, diff,
+                c.StandardCost == 0 ? "—" : $"{rate:0.0}%",
+                c.LatestLotNo ?? "", c.LatestFinishDate);
+            row.Label = c.ProductName;
+
+            // 原価が上がる (粗利が減る) 行は目立たせる
+            if (diff > 0) row.Css("Diff", "text-danger");
+        }
+
+        CostNote = CostCandidates.Count == 0
+            ? "引き継ぐものはありません。完成したロットが無いか、既に同じ原価になっています。"
+            : $"{CostCandidates.Count} 件の商品で、いまの標準原価と完成ロットの単価が違います。";
+
+        History.Date("At", "反映日時", 140).Col("Name", "商品", 240)
+               .Num("Before", "前の原価", 110, "#,##0.00").Num("After", "後の原価", 110, "#,##0.00")
+               .Col("Rate", "変化率", 80, rightAlign: true).Col("Method", "引き継ぎ方", 110)
+               .Col("Lot", "もとのロット", 130).Col("User", "実施者", 110);
+
+        foreach (var h in TryGet(() => S.Spa.ListCostHistory()) ?? new List<ProductCostApply>())
+        {
+            History.Add(null, h.AppliedAt, h.ProductName ?? h.ProductCode,
+                h.BeforeCost, h.AfterCost,
+                h.BeforeCost == 0 ? "—" : $"{h.DiffRate:0.0}%",
+                h.MethodName, h.LotNo ?? "", h.AppliedByName ?? "");
+        }
+    }
+
+    /*================================================================
+     * 操作
+     *==============================================================*/
+
+    public IActionResult OnGetCsv()
+    {
+        Load();
+        if (ByProduct.Rows.Count == 0)
+        {
+            FlashWarn = "出力する売上がありません。";
+            return ReturnToSelf();
+        }
+        return Csv(ByProduct, "店舗売上_商品別");
+    }
+
+    /// <summary>店頭売上の登録 (WinForms 版 StoreSaleForm)。</summary>
+    public IActionResult OnPostSell(string? storeCode, string? productCode, string? qty,
+        string? salePrice, DateTime? date, string? remarks)
+    {
+        if (string.IsNullOrEmpty(storeCode)) return Back("店舗を選んでください。", sell: true);
+        if (string.IsNullOrEmpty(productCode)) return Back("商品を選んでください。", sell: true);
+
+        decimal profit = 0;
+        var ok = TryRun(() => profit = S.Spa.RegisterSale(Me, storeCode, productCode,
+            ParseDecimal(qty), ParseDecimal(salePrice), (date ?? DateTime.Today).Date,
+            string.IsNullOrWhiteSpace(remarks) ? null : remarks.Trim()));
+
+        if (ok) FlashInfo = $"店頭売上を登録しました。粗利 {profit:N0} 円";
+        return ok ? ReturnToSelf(new { sell = "" }) : ReturnToSelf(new { sell = "true" });
+    }
+
+    /// <summary>製造ロットの原価を商品原価へ引き継ぐ。</summary>
+    public IActionResult OnPostApplyCost(string? productCode, string? method)
+    {
+        if (string.IsNullOrEmpty(productCode)) return Back("商品を選んでください。", cost: true);
+
+        var m = method is Codes.CostMethodAverage ? Codes.CostMethodAverage : Codes.CostMethodLatest;
+
+        ProductCostApply? applied = null;
+        var ok = TryRun(() => applied = S.Spa.ApplyCost(Me, productCode, m));
+
+        if (ok)
+            FlashInfo = $"{applied!.ProductName} の標準原価を {applied.BeforeCost:N2} → {applied.AfterCost:N2} に変えました。";
+
+        return ReturnToSelf(new { cost = "true", Method = m });
+    }
+
+    /// <summary>候補をまとめて反映する。1 件で止めず、失敗したものだけ知らせる。</summary>
+    public IActionResult OnPostApplyAllCost(string? method)
+    {
+        var m = method is Codes.CostMethodAverage ? Codes.CostMethodAverage : Codes.CostMethodLatest;
+        Method = m;
+        LoadCost();
+
+        if (CostCandidates.Count == 0) return Back("引き継ぐものがありません。", cost: true);
+
+        var failed = new List<string>();
+        var done = 0;
+
+        foreach (var c in CostCandidates.ToList())
+        {
+            try
+            {
+                S.Spa.ApplyCost(Me, c.ProductCode, m);
+                done++;
+            }
+            catch (BusinessException ex)
+            {
+                failed.Add($"{c.ProductName} : {ex.Message}");
+            }
+        }
+
+        FlashInfo = $"{done} 件の標準原価を反映しました。";
+        if (failed.Count > 0) FlashWarn = "反映できなかったもの\n" + string.Join("\n", failed);
+
+        return ReturnToSelf(new { cost = "true", Method = m });
+    }
+
+    private IActionResult Back(string message, bool sell = false, bool cost = false)
+    {
+        FlashWarn = message;
+        return ReturnToSelf(new { sell = sell ? "true" : "", cost = cost ? "true" : "" });
+    }
+
+    public static decimal ParseDecimal(string? s) =>
+        decimal.TryParse((s ?? "").Replace(",", "").Trim(), out var v) ? v : 0m;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Spa\SellThrough.cshtml.cs は「画面（フォーム）」にあたる画面の処理（PageModel）です。 クラス SellThroughModel を 1 つ宣言しています。
+
+■ ページの処理（PageModel）の読み方
+・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。
+・OnPostSave のように名前を足すと、画面側で asp-page-handler="Save" と書いたボタンから呼べます。
+・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。
+・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。
+・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using Microsoft.AspNetCore.Mvc;　… このソリューションの中の Mvc 関連の型
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス SellThroughModel
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
+　場所: 18 行目 〜 294 行目
+　メンバー: メソッド 14 件、プロパティ 19 件
+　　- プロパティ From（21 行目）… この型が持つ値の出し入れ口
+　　- プロパティ To（22 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Store（23 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowSell（26 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowCost（29 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Method（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ByStore（34 行目）… 店頭売上の入力枠を出すか。 製造原価の反映を出すか。 引き継ぎ方 (LATEST / AVERAGE)。
+　　- プロパティ ByProduct（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Candidates（36 行目）… この型が持つ値の出し入れ口
+　　- プロパティ History（37 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Chart（39 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Result（45 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Stores（46 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Products（47 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CostCandidates（48 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Summary（50 行目）… この型が持つ値の出し入れ口
+　　- プロパティ SlowNote（51 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CostNote（52 行目）… この型が持つ値の出し入れ口
+　　- プロパティ MethodValue（54 行目）… この型が持つ値の出し入れ口
+　　- メソッド readonly（57 行目）… この型が提供する処理
+　　- メソッド OnGet（63 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド private（71 行目）… この型が提供する処理
+　　- メソッド Load（77 行目）… 読み込む処理
+　　- メソッド FillStores（101 行目）… この型が提供する処理
+　　- メソッド FillProducts（120 行目）… この型が提供する処理
+　　- メソッド Judge（149 行目）… 数字の読みかたを一言で添える。並んだ数字だけでは何をすべきか伝わらない。
+　　- メソッド LoadCost（162 行目）… 読み込む処理
+　　- メソッド OnGetCsv（212 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド OnPostSell（224 行目）… 店頭売上の登録 (WinForms 版 StoreSaleForm)。
+　　- メソッド OnPostApplyCost（240 行目）… 製造ロットの原価を商品原価へ引き継ぐ。
+　　- メソッド OnPostApplyAllCost（256 行目）… 候補をまとめて反映する。1 件で止めず、失敗したものだけ知らせる。
+　　- メソッド Back（286 行目）… この型が提供する処理
+　　- メソッド ParseDecimal（292 行目）… 文字列を解析して構造にする処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・18 〜 294 行目: クラス SellThroughModel … クラス
+・21 行目: プロパティ From … この型が持つ値の出し入れ口
+・22 行目: プロパティ To … この型が持つ値の出し入れ口
+・23 行目: プロパティ Store … この型が持つ値の出し入れ口
+・26 行目: プロパティ ShowSell … この型が持つ値の出し入れ口
+・29 行目: プロパティ ShowCost … この型が持つ値の出し入れ口
+・32 行目: プロパティ Method … この型が持つ値の出し入れ口
+・34 行目: プロパティ ByStore … 店頭売上の入力枠を出すか。 製造原価の反映を出すか。 引き継ぎ方 (LATEST / AVERAGE)。
+・35 行目: プロパティ ByProduct … この型が持つ値の出し入れ口
+・36 行目: プロパティ Candidates … この型が持つ値の出し入れ口
+・37 行目: プロパティ History … この型が持つ値の出し入れ口
+・39 行目: プロパティ Chart … この型が持つ値の出し入れ口
+・45 行目: プロパティ Result … この型が持つ値の出し入れ口
+・46 行目: プロパティ Stores … この型が持つ値の出し入れ口
+・47 行目: プロパティ Products … この型が持つ値の出し入れ口
+・48 行目: プロパティ CostCandidates … この型が持つ値の出し入れ口
+・50 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・51 行目: プロパティ SlowNote … この型が持つ値の出し入れ口
+・52 行目: プロパティ CostNote … この型が持つ値の出し入れ口
+・54 〜 55 行目: プロパティ MethodValue … この型が持つ値の出し入れ口
+・57 〜 61 行目: メソッド readonly … この型が提供する処理
+・63 〜 69 行目: メソッド OnGet … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・71 〜 75 行目: メソッド private … この型が提供する処理
+・77 〜 99 行目: メソッド Load … 読み込む処理
+・101 〜 118 行目: メソッド FillStores … この型が提供する処理
+・120 〜 146 行目: メソッド FillProducts … この型が提供する処理
+・149 〜 156 行目: メソッド Judge … 数字の読みかたを一言で添える。並んだ数字だけでは何をすべきか伝わらない。
+・162 〜 206 行目: メソッド LoadCost … 読み込む処理
+・212 〜 221 行目: メソッド OnGetCsv … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・224 〜 237 行目: メソッド OnPostSell … 店頭売上の登録 (WinForms 版 StoreSaleForm)。
+・240 〜 253 行目: メソッド OnPostApplyCost … 製造ロットの原価を商品原価へ引き継ぐ。
+・256 〜 284 行目: メソッド OnPostApplyAllCost … 候補をまとめて反映する。1 件で止めず、失敗したものだけ知らせる。
+・286 〜 290 行目: メソッド Back … この型が提供する処理
+・292 〜 293 行目: メソッド ParseDecimal … 文字列を解析して構造にする処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・ハンドラー　… OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。
+・モデル バインド　… 送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+・例外処理　… try / catch / finally。異常が起きたときに catch で受け止め、finally で必ず後片付けをする。
+
+■ このファイルが使っている、自分で作った型
+・ChartSvg（Infrastructure\ChartSvg.cs）
+・GridModel（Infrastructure\GridModel.cs）
+・KikanPageModel（Infrastructure\KikanPageModel.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: SellThroughModel。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（SellThrough.cshtml.cs）と型名（SellThroughModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 303　Pages\Spa\Stores.cshtml を作る
+
+**ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Spa.StoresModel — セクション Scripts — タグヘルパー 3 種
+
+**対象ファイル**　`Pages\Spa\Stores.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは見た目（HTML）です。処理を書く Stores.cshtml.cs は、同時に作られるので、次の手順で続けて書きます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: Stores.cshtml
+行数: 210 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\Spa フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。
+3. [名前] に Stores と入力して [追加] を押す。
+4. Stores.cshtml と Stores.cshtml.cs の 2 つが同時に作られる。前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。
+5. まず Stores.cshtml を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。
+6. 続けて、次の手順で Stores.cshtml.cs を書く。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。
+
+**入力するコード**
+
+```cshtml
+@page
+@model ExpenseAccounting.Web.Pages.Spa.StoresModel
+@using ExpenseAccounting.Web.Pages.Spa
+@{
+    ViewData["Title"] = "店舗・店舗在庫";
+    var baseQuery = $"?Store={Uri.EscapeDataString(Model.Store ?? "")}&Keyword={Uri.EscapeDataString(Model.Keyword ?? "")}&HideZero={Model.HideZero}";
+}
+<div class="page-header">
+    <h1>店舗・店舗在庫</h1>
+    <p>店舗を登録し、本部から店舗への出荷・店舗間の移動と、店舗ごとの在庫を見ます。出荷すると本部の在庫が減り、その単価のまま店舗の在庫になります。</p>
+</div>
+
+@if (Model.Editing is { } store)
+{
+    <form method="post" class="card" style="border-color:var(--primary)">
+        <h2>@(Model.IsNewStore ? "店舗の登録" : $"店舗の修正 - {store.StoreName}")</h2>
+        <input type="hidden" name="isNew" value="@Model.IsNewStore.ToString().ToLowerInvariant()" />
+        <div class="form-grid">
+            <label>店舗コード</label>
+            <div>
+                @if (Model.IsNewStore)
+                {
+                    <input name="code" class="w-s" maxlength="20" required />
+                }
+                else
+                {
+                    @* コードを変えると過去の在庫と切れてしまうので修正させない *@
+                    <input type="hidden" name="code" value="@store.StoreCode" />
+                    <span class="bold">@store.StoreCode</span>
+                }
+                <span class="text-sub" style="margin-left:24px">種類</span>
+                <select name="storeType" class="w-m">
+                    @foreach (var (value, label) in Codes.StoreTypes)
+                    {
+                        <option value="@value" selected="@(store.StoreType == value)">@label</option>
+                    }
+                </select>
+            </div>
+
+            <label>店舗名</label>
+            <input name="name" value="@store.StoreName" class="w-xl" maxlength="80" required />
+
+            <label>店舗名カナ</label>
+            <input name="kana" value="@store.StoreKana" class="w-xl" maxlength="80" />
+
+            <label>部門</label>
+            <div>
+                <select name="deptCode" class="w-l">
+                    <option value="">(指定しない)</option>
+                    @foreach (var d in Model.Departments)
+                    {
+                        <option value="@d.DeptCode" selected="@(store.DeptCode == d.DeptCode)">@d.DeptCode @d.DeptName</option>
+                    }
+                </select>
+                <span class="text-sub" style="margin-left:24px">エリア</span>
+                <input name="area" value="@store.AreaName" class="w-m" maxlength="40" />
+            </div>
+
+            <label>売場面積 (㎡)</label>
+            <div>
+                <input name="floor" value="@(store.FloorSpace?.ToString("0.##"))" class="number w-s" />
+                <span class="text-sub" style="margin-left:24px">表示順</span>
+                <input name="displayOrder" value="@store.DisplayOrder" class="number w-s" />
+            </div>
+
+            <label>開店日 / 閉店日</label>
+            <div>
+                <input type="date" name="openDate" value="@(store.OpenDate?.ToString("yyyy-MM-dd"))" class="w-m" />
+                <span class="text-sub" style="margin:0 8px">〜</span>
+                <input type="date" name="closeDate" value="@(store.CloseDate?.ToString("yyyy-MM-dd"))" class="w-m" />
+                <span class="hint" style="margin-left:16px">閉店した店舗は削除せず、閉店日を入れて残します。</span>
+            </div>
+
+            <label>備考</label>
+            <input name="remarks" value="@store.Remarks" class="w-xl" maxlength="400" />
+
+            <label>使う</label>
+            <div><input type="checkbox" name="isActive" value="true" checked="@store.IsActive" /></div>
+        </div>
+        <div class="toolbar">
+            @if (!Model.IsNewStore)
+            {
+                <button type="submit" class="btn danger" asp-page-handler="DeleteStore"
+                        data-confirm="@store.StoreName を削除しますか。">削除</button>
+            }
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="SaveStore">保存</button>
+            <a class="btn" href="@baseQuery">キャンセル</a>
+        </div>
+    </form>
+}
+
+@if (Model.MoveType is { Length: > 0 })
+{
+    var needFrom = Model.MoveType != Codes.SMoveShip;
+    var needTo = Model.MoveType is Codes.SMoveShip or Codes.SMoveTransfer;
+
+    <form method="post" class="card" style="border-color:var(--primary)">
+        <h2>店舗在庫を動かす - @Model.MoveTypeLabel</h2>
+        <input type="hidden" name="moveType" value="@Model.MoveType" />
+        <div class="form-grid">
+            @if (needFrom)
+            {
+                <label>@(Model.MoveType == Codes.SMoveTransfer ? "移動元の店舗" : "店舗")</label>
+                <select name="fromStore" class="w-l">
+                    @foreach (var s in Model.Stores.Where(s => s.IsActive))
+                    {
+                        <option value="@s.StoreCode" selected="@(Model.Store == s.StoreCode)">@s.StoreCode @s.StoreName</option>
+                    }
+                </select>
+            }
+            @if (needTo)
+            {
+                <label>@(Model.MoveType == Codes.SMoveShip ? "出荷先の店舗" : "移動先の店舗")</label>
+                <select name="toStore" class="w-l">
+                    @foreach (var s in Model.Stores.Where(s => s.IsActive))
+                    {
+                        <option value="@s.StoreCode" selected="@(Model.Store == s.StoreCode)">@s.StoreCode @s.StoreName</option>
+                    }
+                </select>
+            }
+
+            <label>商品</label>
+            <select name="productCode" class="w-xl">
+                @foreach (var p in Model.Products)
+                {
+                    <option value="@p.ProductCode">@p.ProductCode @p.ProductName</option>
+                }
+            </select>
+
+            <label>@(Model.MoveType == Codes.SMoveAdjust ? "数えた数" : "数量")</label>
+            <div>
+                <input name="qty" value="1" class="number w-s" />
+                <span class="text-sub" style="margin-left:24px">日付</span>
+                <input type="date" name="date" value="@DateTime.Today.ToString("yyyy-MM-dd")" class="w-m" />
+                @if (Model.MoveType == Codes.SMoveAdjust)
+                {
+                    <span class="hint" style="margin-left:16px">増減ではなく、数えた結果を入れてください。</span>
+                }
+            </div>
+
+            <label>内容・理由</label>
+            <input name="description" class="w-xl" maxlength="200" />
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn primary" asp-page-handler="Move">実行</button>
+            <a class="btn" href="@baseQuery">キャンセル</a>
+        </div>
+    </form>
+}
+
+<form method="get" class="filter">
+    <label>店舗
+        <select asp-for="Store" class="w-l" data-autosubmit>
+            <option value="">すべて</option>
+            @foreach (var s in Model.Stores)
+            {
+                <option value="@s.StoreCode">@s.StoreCode @s.StoreName</option>
+            }
+        </select>
+    </label>
+    <label>商品 <input asp-for="Keyword" placeholder="商品コード・商品名" class="w-l" /></label>
+    <label class="inline"><input asp-for="HideZero" data-autosubmit /> 在庫 0 は隠す</label>
+    <button type="submit" class="btn primary">検索</button>
+    <span class="spacer"></span>
+    <span class="bold text-primary">@Model.Summary</span>
+</form>
+
+<div class="card" id="store-card" data-base="@baseQuery">
+    <h2>店舗 (行を選ぶと、その店の在庫だけになります)</h2>
+    <partial name="_Grid" model="Model.Grid" />
+</div>
+
+<div class="toolbar">
+    <a class="btn primary" href="@baseQuery&edit=new">店舗を登録</a>
+    <a class="btn" data-grid="grid" data-need-select="修正する店舗を選択してください。"
+       data-nav="@(baseQuery)&Store={id}&edit={id}">店舗を修正</a>
+    <a class="btn primary" href="@baseQuery&move=@Codes.SMoveShip">本部から出荷</a>
+    <a class="btn" href="@baseQuery&move=@Codes.SMoveTransfer">店舗間の移動</a>
+    <a class="btn" href="@baseQuery&move=@Codes.SMoveReturn">本部へ返品</a>
+    <a class="btn" href="@baseQuery&move=@Codes.SMoveAdjust">棚卸調整</a>
+    <span class="spacer"></span>
+    <a class="btn" href="@Model.HandlerUrl("Csv")">CSV 出力</a>
+</div>
+
+<div class="card">
+    <h2>店舗ごとの在庫</h2>
+    <partial name="_Grid" model="Model.Stock" />
+    <p class="hint">消化率 = 販売数 ÷ 投入数。@Model.WarnPercent.ToString("0")% を下回る行は色を変えています。</p>
+</div>
+
+<div class="card">
+    <h2>直近 3 か月の動き</h2>
+    <partial name="_Grid" model="Model.Moves" />
+</div>
+
+@section Scripts {
+<script>
+(function () {
+    /* 店舗の行を選んだら、その店の在庫だけにする (WinForms 版 CellClick と同じ) */
+    var card = document.getElementById('store-card');
+    var grid = document.getElementById('grid');
+    if (grid) grid.addEventListener('grid-select', function (e) {
+        window.location.href = card.dataset.base.replace(/Store=[^&]*/, 'Store=' + encodeURIComponent(e.detail.key));
+    });
+})();
+</script>
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+ブラウザーで開く画面です。URL は /Spa/Stores になります（1 行目の @page があることで、URL から開けるページになります）。
+
+■ 先頭の指示（ディレクティブ）
+・@page
+　　このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。
+・@model ExpenseAccounting.Web.Pages.Spa.StoresModel
+　　このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。
+・@using ExpenseAccounting.Web.Pages.Spa
+　　このページの中で使う名前空間。C# の using と同じ。
+
+■ 画面が受け取るデータ
+このページは ExpenseAccounting.Web.Pages.Spa.StoresModel を受け取り、本文では Model という名前で使います。
+中身は Pages\Spa\Stores.cshtml.cs に書きます（先に作っていなければ、次の手順で作ります）。
+
+■ セクション
+・@section Scripts　… レイアウト側の @RenderSection("Scripts", …) の位置に差し込まれます。
+
+■ 使っているタグヘルパー
+タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。
+・<partial>　… 別の .cshtml をこの場所に差し込む
+・asp-for　… モデルのどのプロパティと結び付けるか。入力欄の name / id と検証属性が自動で付く
+・asp-page-handler　… 押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する
+
+■ 埋め込みの C#
+@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。
+処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 304　Pages\Spa\Stores.cshtml.cs を作る
+
+**ねらい**　クラス StoresModel
+
+**対象ファイル**　`Pages\Spa\Stores.cshtml.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanPageModel.cs、GridModel.cs を使います。
+逆に、このファイルは Stores.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\Spa
+ファイル名: Stores.cshtml.cs
+行数: 287 行
+
+**Visual Studio での操作**
+
+1. 前の手順で Stores.cshtml と一緒に作られた Stores.cshtml.cs を、[ソリューション エクスプローラー] で開く（Stores.cshtml の左の ▶ をクリックすると下に出てくる）。
+2. 自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+3. Ctrl+S で保存する。
+    ※ .cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。
+
+**入力するコード**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+
+namespace ExpenseAccounting.Web.Pages.Spa;
+
+/// <summary>
+/// 店舗・店舗在庫 (WinForms 版 StoreView + StoreEditForm + StoreMoveForm)。
+///
+/// 作ったものを自分の店で売る形 (製造小売) のうち、
+/// 店をどこに持っていて、どの店に何がいくつあるかを扱う。
+///
+/// 本部 (倉庫) の在庫は「在庫管理」が持っている。
+/// ここから出荷すると、本部の在庫が減って店舗の在庫が増える。
+/// 片方だけ動くことが無いよう、出荷は 1 つの処理としてまとめてある。
+///
+/// WinForms 版のダイアログ (店舗の登録・在庫を動かす) は、
+/// 同じ画面の中の入力枠 (?edit=コード / ?move=種類) にした。
+/// </summary>
+[Feature(Codes.Features.SpaStore)]
+public sealed class StoresModel : KikanPageModel
+{
+    [BindProperty(SupportsGet = true)] public string? Store { get; set; }
+    [BindProperty(SupportsGet = true)] public string? Keyword { get; set; }
+    [BindProperty(SupportsGet = true)] public bool HideZero { get; set; }
+
+    /// <summary>登録・修正する店舗コード。"new" なら新規。</summary>
+    [BindProperty(SupportsGet = true, Name = "edit")] public string? Edit { get; set; }
+
+    /// <summary>動かす種類 (SHIP / TRANSFER / RETURN / ADJUST)。</summary>
+    [BindProperty(SupportsGet = true, Name = "move")] public string? MoveType { get; set; }
+
+    public GridModel Grid { get; } = new() { MaxHeight = 300 };
+    public GridModel Stock { get; } = new("stock") { Selectable = false, MaxHeight = 420 };
+    public GridModel Moves { get; } = new("moves") { Selectable = false };
+
+    public List<Store> Stores { get; private set; } = new();
+    public List<StoreStock> StockRows { get; private set; } = new();
+    public List<Department> Departments { get; private set; } = new();
+    public List<Product> Products { get; private set; } = new();
+
+    /// <summary>修正する店舗。新規のときは既定値の入った空の店舗。</summary>
+    public Store? Editing { get; private set; }
+    public bool IsNewStore { get; private set; }
+
+    public string Summary { get; private set; } = "";
+    public decimal WarnPercent { get; private set; } = 60m;
+
+    public static readonly (string Value, string Label)[] MoveTypes =
+    {
+        (Codes.SMoveShip,     "本部から出荷"),
+        (Codes.SMoveTransfer, "店舗間の移動"),
+        (Codes.SMoveReturn,   "本部へ返品"),
+        (Codes.SMoveAdjust,   "棚卸調整"),
+    };
+
+    public string MoveTypeLabel =>
+        MoveTypes.FirstOrDefault(t => t.Value == MoveType).Label ?? "";
+
+    public void OnGet()
+    {
+        Load();
+
+        if (Edit is { Length: > 0 })
+        {
+            Departments = S.Master.ListDepartments();
+            IsNewStore = Edit == "new";
+            Editing = IsNewStore
+                ? new Store { IsActive = true }
+                : Stores.FirstOrDefault(s => s.StoreCode == Edit);
+
+            if (Editing is null) { FlashWarn = "店舗が見つかりません。"; Edit = null; }
+        }
+
+        if (MoveType is { Length: > 0 })
+        {
+            if (!MoveTypes.Any(t => t.Value == MoveType)) MoveType = null;
+            else Products = S.Product.ListProducts();
+        }
+    }
+
+    private void Load()
+    {
+        Stores = TryGet(() => S.Spa.ListStores(activeOnly: false)) ?? new List<Store>();
+        StockRows = TryGet(() => S.Spa.ListStoreStock()) ?? new List<StoreStock>();
+        WarnPercent = TryGet(() => S.Spa.WarnPercent) is { } w && w > 0 ? w : 60m;
+
+        FillStores();
+        FillStock();
+        FillMoves();
+    }
+
+    private void FillStores()
+    {
+        Grid.Col("Code", "コード", 80).Col("Name", "店舗名", 180).Col("Type", "種類", 110)
+            .Col("Area", "エリア", 100).Col("Dept", "部門", 120)
+            .Num("Floor", "売場面積", 90, "#,##0.0").Num("Items", "品目", 70, "#,##0")
+            .Money("Stock", "在庫金額", 120)
+            .Date("Open", "開店", 100).Date("Close", "閉店", 100).Col("State", "状態", 80);
+
+        foreach (var s in Stores)
+        {
+            var mine = StockRows.Where(k => k.StoreCode == s.StoreCode).ToList();
+            var state = !s.IsActive ? "無効" : s.IsClosedOn(DateTime.Today) ? "閉店" : "営業中";
+
+            var row = Grid.Add(s.StoreCode,
+                s.StoreCode, s.StoreName, s.StoreTypeName, s.AreaName ?? "", s.DeptName ?? "",
+                s.FloorSpace, mine.Count(k => k.Quantity != 0), mine.Sum(k => k.Amount),
+                s.OpenDate, s.CloseDate, state);
+
+            row.Label = s.StoreName;
+            if (state != "営業中") row.RowClass = "muted";
+        }
+
+        Grid.SelectedKey = Store;
+
+        Summary = $"店舗 {Stores.Count(s => s.IsActive)} 店 ／ 在庫 {GridModel.Yen(StockRows.Sum(k => k.Amount))} 円";
+    }
+
+    private void FillStock()
+    {
+        Stock.Col("Store", "店舗", 150).Col("Code", "商品コード", 110).Col("Name", "商品名", 220)
+             .Col("Category", "分類", 120)
+             .Num("Qty", "在庫", 90, "#,##0.###").Num("Cost", "単価", 100, "#,##0.00")
+             .Money("Amount", "在庫金額", 120)
+             .Num("Recv", "投入数", 90, "#,##0.###").Num("Sold", "販売数", 90, "#,##0.###")
+             .Col("Rate", "消化率", 80, rightAlign: true)
+             .Money("Sales", "売上", 120).Money("Profit", "粗利", 120)
+             .Date("Last", "最終販売", 100);
+
+        var text = Keyword?.Trim() ?? "";
+
+        var rows = StockRows.Where(k =>
+            (string.IsNullOrEmpty(Store) || k.StoreCode == Store)
+            && (text.Length == 0
+                || k.ProductCode.Contains(text, StringComparison.OrdinalIgnoreCase)
+                || (k.ProductName ?? "").Contains(text, StringComparison.OrdinalIgnoreCase))
+            && (!HideZero || k.Quantity != 0));
+
+        foreach (var k in rows)
+        {
+            var row = Stock.Add(null,
+                k.StoreName ?? k.StoreCode, k.ProductCode, k.ProductName ?? "", k.CategoryName ?? "",
+                k.Quantity, k.UnitCost, k.Amount, k.ReceivedQty, k.SoldQty,
+                k.ReceivedQty == 0 ? "—" : $"{k.SellThroughRate:0.0}%",
+                k.SalesAmount, k.GrossProfit, k.LastSoldAt);
+
+            // 売れ残っている行は色を変える。次の生産計画で減らす対象になる
+            if (k.ReceivedQty > 0 && k.SellThroughRate < WarnPercent) row.Css("Rate", "text-warning");
+        }
+    }
+
+    private void FillMoves()
+    {
+        Moves.Date("Date", "日付", 100).Col("Type", "種類", 110)
+             .Col("From", "移動元", 140).Col("To", "移動先", 140).Col("Name", "商品", 220)
+             .Num("Qty", "数量", 90, "#,##0.###").Num("Cost", "単価", 100, "#,##0.00")
+             .Money("Amount", "原価", 110).Money("Sale", "売上", 110)
+             .Col("Desc", "内容", 240).Col("User", "登録者", 110);
+
+        var to = DateTime.Today;
+        var from = to.AddMonths(-3);
+        var moves = TryGet(() => S.Spa.ListMoves(from, to, string.IsNullOrEmpty(Store) ? null : Store, max: 300))
+                    ?? new List<StoreMove>();
+
+        foreach (var m in moves)
+        {
+            var row = Moves.Add(null,
+                m.MoveDate, m.MoveTypeName,
+                m.FromStoreName ?? (m.MoveType == Codes.SMoveShip ? "本部" : ""),
+                m.ToStoreName ?? (m.MoveType == Codes.SMoveReturn ? "本部" : ""),
+                m.ProductName ?? m.ProductCode, m.Quantity, m.UnitCost, m.Amount,
+                m.SaleAmount ?? 0m, m.Description ?? "", m.CreatedByName ?? "");
+
+            row.Css("Type", m.MoveType switch
+            {
+                Codes.SMoveShip => "text-accent",
+                Codes.SMoveSale => "text-primary",
+                Codes.SMoveAdjust => "text-warning",
+                _ => "",
+            });
+        }
+    }
+
+    /*================================================================
+     * 操作
+     *==============================================================*/
+
+    public IActionResult OnGetCsv()
+    {
+        Load();
+        return Stock.Rows.Count == 0 ? Warn("出力する在庫がありません。") : Csv(Stock, "店舗在庫");
+    }
+
+    private IActionResult Warn(string message)
+    {
+        FlashWarn = message;
+        return ReturnToSelf();
+    }
+
+    /// <summary>店舗の登録・修正。</summary>
+    public IActionResult OnPostSaveStore(string? code, string? name, string? kana, string? storeType,
+        string? deptCode, string? area, string? floor, DateTime? openDate, DateTime? closeDate,
+        string? remarks, string? displayOrder, bool isActive, bool isNew)
+    {
+        var store = new Store
+        {
+            StoreCode = code?.Trim() ?? "",
+            StoreName = name?.Trim() ?? "",
+            StoreKana = Empty(kana),
+            StoreType = Codes.StoreTypes.Any(t => t.Value == storeType) ? storeType! : Codes.StoreDirect,
+            DeptCode = Empty(deptCode),
+            AreaName = Empty(area),
+            FloorSpace = string.IsNullOrWhiteSpace(floor) ? null : ParseDecimal(floor),
+            OpenDate = openDate?.Date,
+            CloseDate = closeDate?.Date,
+            Remarks = Empty(remarks),
+            DisplayOrder = int.TryParse(displayOrder, out var order) ? order : 0,
+            IsActive = isActive,
+        };
+
+        var ok = TryRun(() => S.Spa.SaveStore(Me, store, isNew));
+        if (ok) FlashInfo = $"{store.StoreName} を保存しました。";
+
+        return ok ? ReturnToSelf(new { edit = "" }) : ReturnToSelf(new { edit = isNew ? "new" : store.StoreCode });
+    }
+
+    public IActionResult OnPostDeleteStore(string? code)
+    {
+        if (string.IsNullOrEmpty(code)) return Warn("店舗を選んでください。");
+
+        var ok = TryRun(() => S.Spa.DeleteStore(Me, code));
+        if (ok) FlashInfo = "店舗を削除しました。";
+        return ReturnToSelf(new { edit = "" });
+    }
+
+    /// <summary>店舗在庫を動かす (出荷・移動・返品・棚卸調整)。</summary>
+    public IActionResult OnPostMove(string? moveType, string? fromStore, string? toStore,
+        string? productCode, string? qty, DateTime? date, string? description)
+    {
+        if (string.IsNullOrEmpty(productCode)) return Warn("商品を選んでください。");
+
+        var quantity = ParseDecimal(qty);
+        var day = (date ?? DateTime.Today).Date;
+        var note = Empty(description);
+
+        var ok = TryRun(() =>
+        {
+            switch (moveType)
+            {
+                case Codes.SMoveShip:
+                    S.Spa.ShipToStore(Me, Need(toStore, "出荷先の店舗"), productCode, quantity, day,
+                        description: note);
+                    break;
+
+                case Codes.SMoveTransfer:
+                    S.Spa.TransferBetweenStores(Me, Need(fromStore, "移動元の店舗"), Need(toStore, "移動先の店舗"),
+                        productCode, quantity, day, note);
+                    break;
+
+                case Codes.SMoveReturn:
+                    S.Spa.ReturnToWarehouse(Me, Need(fromStore, "返品する店舗"), productCode, quantity, day,
+                        description: note);
+                    break;
+
+                case Codes.SMoveAdjust:
+                    S.Spa.AdjustStoreStock(Me, Need(fromStore, "店舗"), productCode, quantity, day,
+                        note ?? "棚卸");
+                    break;
+
+                default:
+                    throw new BusinessException("動かす種類を選んでください。");
+            }
+        });
+
+        if (ok) FlashInfo = "店舗在庫を動かしました。";
+        return ok ? ReturnToSelf(new { move = "" }) : ReturnToSelf(new { move = moveType });
+    }
+
+    private static string Need(string? value, string label) =>
+        string.IsNullOrWhiteSpace(value) ? throw new BusinessException($"{label} を選んでください。") : value;
+
+    private static string? Empty(string? text) =>
+        string.IsNullOrWhiteSpace(text) ? null : text.Trim();
+
+    public static decimal ParseDecimal(string? s) =>
+        decimal.TryParse((s ?? "").Replace(",", "").Trim(), out var v) ? v : 0m;
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\Spa\Stores.cshtml.cs は「画面（フォーム）」にあたる画面の処理（PageModel）です。 クラス StoresModel を 1 つ宣言しています。
+
+■ ページの処理（PageModel）の読み方
+・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。
+・OnPostSave のように名前を足すと、画面側で asp-page-handler="Save" と書いたボタンから呼べます。
+・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。
+・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。
+・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using Microsoft.AspNetCore.Mvc;　… このソリューションの中の Mvc 関連の型
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.Spa … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス StoresModel
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
+　場所: 18 行目 〜 286 行目
+　メンバー: メソッド 14 件、プロパティ 17 件
+　　- プロパティ Store（21 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Keyword（22 行目）… この型が持つ値の出し入れ口
+　　- プロパティ HideZero（23 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Edit（26 行目）… この型が持つ値の出し入れ口
+　　- プロパティ MoveType（29 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Grid（31 行目）… 登録・修正する店舗コード。"new" なら新規。 動かす種類 (SHIP / TRANSFER / RETURN / ADJUST)。
+　　- プロパティ Stock（32 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Moves（33 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Stores（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ StockRows（36 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Departments（37 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Products（38 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Editing（41 行目）… 修正する店舗。新規のときは既定値の入った空の店舗。
+　　- プロパティ IsNewStore（42 行目）… その状態に当てはまるかどうかを true / false で表す値
+　　- プロパティ Summary（44 行目）… この型が持つ値の出し入れ口
+　　- プロパティ WarnPercent（45 行目）… この型が持つ値の出し入れ口
+　　- メソッド readonly（47 行目）… この型が提供する処理
+　　- プロパティ MoveTypeLabel（55 行目）… この型が持つ値の出し入れ口
+　　- メソッド OnGet（58 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド Load（80 行目）… 読み込む処理
+　　- メソッド FillStores（91 行目）… この型が提供する処理
+　　- メソッド FillStock（118 行目）… この型が提供する処理
+　　- メソッド FillMoves（151 行目）… この型が提供する処理
+　　- メソッド OnGetCsv（187 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド Warn（193 行目）… この型が提供する処理
+　　- メソッド OnPostSaveStore（200 行目）… 店舗の登録・修正。
+　　- メソッド OnPostDeleteStore（226 行目）… フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+　　- メソッド OnPostMove（236 行目）… 店舗在庫を動かす (出荷・移動・返品・棚卸調整)。
+　　- メソッド Need（278 行目）… この型が提供する処理
+　　- メソッド Empty（281 行目）… この型が提供する処理
+　　- メソッド ParseDecimal（284 行目）… 文字列を解析して構造にする処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・18 〜 286 行目: クラス StoresModel … クラス
+・21 行目: プロパティ Store … この型が持つ値の出し入れ口
+・22 行目: プロパティ Keyword … この型が持つ値の出し入れ口
+・23 行目: プロパティ HideZero … この型が持つ値の出し入れ口
+・26 行目: プロパティ Edit … この型が持つ値の出し入れ口
+・29 行目: プロパティ MoveType … この型が持つ値の出し入れ口
+・31 行目: プロパティ Grid … 登録・修正する店舗コード。"new" なら新規。 動かす種類 (SHIP / TRANSFER / RETURN / ADJUST)。
+・32 行目: プロパティ Stock … この型が持つ値の出し入れ口
+・33 行目: プロパティ Moves … この型が持つ値の出し入れ口
+・35 行目: プロパティ Stores … この型が持つ値の出し入れ口
+・36 行目: プロパティ StockRows … この型が持つ値の出し入れ口
+・37 行目: プロパティ Departments … この型が持つ値の出し入れ口
+・38 行目: プロパティ Products … この型が持つ値の出し入れ口
+・41 行目: プロパティ Editing … 修正する店舗。新規のときは既定値の入った空の店舗。
+・42 行目: プロパティ IsNewStore … その状態に当てはまるかどうかを true / false で表す値
+・44 行目: プロパティ Summary … この型が持つ値の出し入れ口
+・45 行目: プロパティ WarnPercent … この型が持つ値の出し入れ口
+・47 〜 53 行目: メソッド readonly … この型が提供する処理
+・55 〜 56 行目: プロパティ MoveTypeLabel … この型が持つ値の出し入れ口
+・58 〜 78 行目: メソッド OnGet … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・80 〜 89 行目: メソッド Load … 読み込む処理
+・91 〜 116 行目: メソッド FillStores … この型が提供する処理
+・118 〜 149 行目: メソッド FillStock … この型が提供する処理
+・151 〜 181 行目: メソッド FillMoves … この型が提供する処理
+・187 〜 191 行目: メソッド OnGetCsv … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・193 〜 197 行目: メソッド Warn … この型が提供する処理
+・200 〜 224 行目: メソッド OnPostSaveStore … 店舗の登録・修正。
+・226 〜 233 行目: メソッド OnPostDeleteStore … フォームを送信したとき（POST）に呼ばれる処理。入力を受け取って保存・遷移する
+・236 〜 276 行目: メソッド OnPostMove … 店舗在庫を動かす (出荷・移動・返品・棚卸調整)。
+・278 〜 279 行目: メソッド Need … この型が提供する処理
+・281 〜 282 行目: メソッド Empty … この型が提供する処理
+・284 〜 285 行目: メソッド ParseDecimal … 文字列を解析して構造にする処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・ハンドラー　… OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。
+・モデル バインド　… 送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。
+・フック　… use で始まる React の関数。部品の中の決まった場所（先頭）でだけ呼べる。自分で作るものはカスタムフックと呼ぶ。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・null 条件演算子　… a?.B と書くと「a が null でなければ B を取る、null ならそのまま null」という意味になる。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・パターンマッチング　… is や switch 式で「型や値の形」を判定する書き方。switch { A => 1, _ => 0 } のように短く書ける。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・読み取り専用　… readonly を付けたフィールドはコンストラクターまででしか代入できない。後から書き換わらないので事故が減る。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・GridModel（Infrastructure\GridModel.cs）
+・KikanPageModel（Infrastructure\KikanPageModel.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: StoresModel。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- ファイル名（Stores.cshtml.cs）と型名（StoresModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 305　Pages\System\Cluster.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.ClusterModel — セクション Scripts — タグヘルパー 3 種
 
@@ -67790,7 +71119,7 @@ namespace ExpenseAccounting.Web.Pages.Sales … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 297　Pages\System\Cluster.cshtml.cs を作る
+### 手順 306　Pages\System\Cluster.cshtml.cs を作る
 
 **ねらい**　クラス ClusterModel
 
@@ -68192,7 +71521,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 298　Pages\System\DbLoad.cshtml を作る
+### 手順 307　Pages\System\DbLoad.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbLoadModel — セクション Scripts — タグヘルパー 3 種
 
@@ -68349,7 +71678,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 299　Pages\System\DbLoad.cshtml.cs を作る
+### 手順 308　Pages\System\DbLoad.cshtml.cs を作る
 
 **ねらい**　クラス DbLoadModel
 
@@ -68688,7 +72017,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 300　Pages\System\DbUsage.cshtml を作る
+### 手順 309　Pages\System\DbUsage.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DbUsageModel — タグヘルパー 3 種
 
@@ -68834,7 +72163,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 301　Pages\System\DbUsage.cshtml.cs を作る
+### 手順 310　Pages\System\DbUsage.cshtml.cs を作る
 
 **ねらい**　クラス DbUsageModel
 
@@ -69224,7 +72553,478 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 302　Pages\Tasks\Assign.cshtml を作る
+### 手順 311　Pages\System\DemoData.cshtml を作る
+
+**ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel — セクション Scripts — タグヘルパー 2 種
+
+**対象ファイル**　`Pages\System\DemoData.cshtml`
+
+■ なぜ、この順番で作るのか
+このファイルは見た目（HTML）です。処理を書く DemoData.cshtml.cs は、同時に作られるので、次の手順で続けて書きます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\System
+ファイル名: DemoData.cshtml
+行数: 116 行
+
+**Visual Studio での操作**
+
+1. [ソリューション エクスプローラー] で ExpenseAccounting.Web の Pages\System フォルダー を右クリックし、[追加] > [新しい項目]（Ctrl+Shift+A）を選ぶ。
+2. 左の一覧から [C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空] を選ぶ。
+3. [名前] に DemoData と入力して [追加] を押す。
+4. DemoData.cshtml と DemoData.cshtml.cs の 2 つが同時に作られる。前者が「見た目（HTML）」、後者が「処理（PageModel）」で、必ず対になる。
+5. まず DemoData.cshtml を開き、中身をすべて選択（Ctrl+A）して削除してから、下の内容を貼り付ける。
+6. 続けて、次の手順で DemoData.cshtml.cs を書く。
+7. Ctrl+S で保存する。
+    ※ 追加すると .cshtml と .cshtml.cs の 2 ファイルが同時に作られる。
+
+**入力するコード**
+
+```cshtml
+@page
+@model ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel
+@{
+    ViewData["Title"] = "デモデータ切替";
+}
+<div class="page-header">
+    <h1>デモデータ切替</h1>
+    <p>建設業 29 業種から選んでデモを入れ替えます。データ無し (本番開始) への切替もここで行います。マスタは消しません。</p>
+</div>
+
+@if (!Model.CanSwitch)
+{
+    <div class="flash warn" role="alert">デモデータの切替はシステム管理者だけが行えます。</div>
+}
+
+@if (Model.ShowClear)
+{
+    <form method="post" class="card" style="border-color:var(--danger)" id="clear-form">
+        <h2>伝票データを消す</h2>
+        <p class="text-danger">
+            伝票データ @Model.State.TransactionRows.ToString("N0") 行を消します。元に戻すことはできません。<br />
+            続ける場合は、下の欄に「@Model.ClearKeyword」と入力してください。
+        </p>
+        <div class="form-grid">
+            <label>確認</label>
+            <div>
+                <input name="confirmation" id="clear-input" class="w-m" autocomplete="off"
+                       data-keyword="@Model.ClearKeyword" />
+                <span class="text-sub" style="margin-left:16px">「@Model.ClearKeyword」と入力すると押せるようになります</span>
+            </div>
+            <label>メモ</label>
+            <input name="note" class="w-xl" maxlength="400" placeholder="なぜ消すのか (記録に残ります)" />
+            <label>監査ログ</label>
+            <div>
+                <label class="inline"><input type="checkbox" name="clearAuditLog" value="true" /> 監査ログも消す (通常は残します)</label>
+            </div>
+        </div>
+        <div class="toolbar">
+            <span class="spacer"></span>
+            <button type="submit" class="btn danger" id="clear-button" asp-page-handler="Clear" disabled>消す</button>
+            <a class="btn" href="?">やめる</a>
+        </div>
+        <p class="hint">マスタ (科目・部門・取引先・商品・利用者) と、監査ログ・データベース使用状況の記録は残します。</p>
+    </form>
+}
+
+<form method="get" class="filter">
+    <span class="bold text-primary">@Model.State.Label</span>
+    <span class="text-sub">
+        @if (Model.State.IsEmpty)
+        {
+            <text>伝票データはありません (本番として使い始められます)</text>
+        }
+        else
+        {
+            <text>伝票データ @Model.State.TransactionRows.ToString("N0") 行</text>
+            @if (Model.State.LastAppliedAt is { } at)
+            {
+                <text> ／ 最終切替 @at.ToString("yyyy/MM/dd HH:mm")</text>
+            }
+        }
+    </span>
+</form>
+
+<div class="split" style="grid-template-columns: minmax(0, 1fr) 560px">
+    <div class="card">
+        <h2>建設業 29 業種 (建設業法の許可業種)</h2>
+        <partial name="_Grid" model="Model.Types" />
+    </div>
+    <div class="card">
+        <h2>いま入っている伝票データ</h2>
+        @if (Model.Counts.Rows.Count == 0)
+        {
+            <p class="text-sub">伝票データはありません。</p>
+        }
+        else
+        {
+            <partial name="_Grid" model="Model.Counts" />
+            <p class="hint">切り替えると、ここに出ている行が消えます。</p>
+        }
+    </div>
+</div>
+
+<div class="toolbar">
+    <form method="post" style="display:inline">
+        <label class="inline">メモ <input name="note" class="w-l" maxlength="400" placeholder="切替の理由 (記録に残ります)" /></label>
+        <button type="submit" class="btn primary" asp-page-handler="Apply"
+                data-grid="grid" data-need-select="業種を選択してください。"
+                data-confirm="デモデータを「{label}」に入れ替えます。\n\n・いま入っている伝票データを消します\n・その業種の工事・実行予算・原価・出来高を作ります\n\n元に戻すことはできません。よろしいですか。"
+                disabled="@(!Model.CanSwitch)">この業種のデモにする</button>
+    </form>
+    <a class="btn danger" href="?clear=true">データ無しにする</a>
+    <span class="spacer"></span>
+    <span class="text-warning" style="font-size:12px">切り替えると、いま入っている伝票データは消えます。元に戻すことはできません。</span>
+</div>
+
+<div class="card">
+    <h2>切り替えた記録</h2>
+    <partial name="_Grid" model="Model.History" />
+</div>
+
+@section Scripts {
+<script>
+(function () {
+    /* 決められた語を入力するまで [消す] を押せないようにする (WinForms 版 DemoClearForm と同じ) */
+    var input = document.getElementById('clear-input');
+    var button = document.getElementById('clear-button');
+    if (!input || !button) return;
+
+    function check() { button.disabled = input.value.trim() !== input.dataset.keyword; }
+    input.addEventListener('input', check);
+    check();
+})();
+</script>
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+ブラウザーで開く画面です。URL は /System/DemoData になります（1 行目の @page があることで、URL から開けるページになります）。
+
+■ 先頭の指示（ディレクティブ）
+・@page
+　　このファイルを「URL から開けるページ」にする。Razor Pages では必ず 1 行目に書く。
+・@model ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel
+　　このページが受け取るデータの型。ここで指定した型が、本文で Model として使える。
+
+■ 画面が受け取るデータ
+このページは ExpenseAccounting.Web.Pages.SystemPages.DemoDataModel を受け取り、本文では Model という名前で使います。
+中身は Pages\System\DemoData.cshtml.cs に書きます（先に作っていなければ、次の手順で作ります）。
+
+■ セクション
+・@section Scripts　… レイアウト側の @RenderSection("Scripts", …) の位置に差し込まれます。
+
+■ 使っているタグヘルパー
+タグヘルパーは「HTML のタグに属性を足すと、ASP.NET が中身を組み立ててくれる」仕組みです。
+・<partial>　… 別の .cshtml をこの場所に差し込む
+・asp-page-handler　… 押したときに呼ばれるハンドラー名（OnPostXxx の Xxx）を指定する
+
+■ 埋め込みの C#
+@{ … } の中は C# として実行されます。表示の直前に値を整えるときに使います。
+処理が長くなるときは .cshtml.cs 側（PageModel）へ移すと読みやすくなります。
+
+■ 書き方のポイント
+・@ の後ろに書いたものは C# として扱われる。メールアドレスなど「@ をそのまま出したい」ところは @@ と 2 つ重ねる。
+・HTML の中で C# の変数を出すときは @Model.Name のように書く。複数行の処理は @{ … } で囲む。
+・画面に出す値は自動で HTML エスケープされる（< が &lt; になる）。そのまま HTML として出したいときだけ @Html.Raw を使う。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 312　Pages\System\DemoData.cshtml.cs を作る
+
+**ねらい**　クラス DemoDataModel
+
+**対象ファイル**　`Pages\System\DemoData.cshtml.cs`
+
+■ なぜ、この順番で作るのか
+このファイルは、すでに作った KikanPageModel.cs、GridModel.cs を使います。
+逆に、このファイルは DemoData.cshtml から使われます。
+
+■ 追加のしかた
+テンプレート: Razor ページ - 空　（[C#] > [ASP.NET Core] > [Web] > [Razor ページ - 空]）
+置き場所: Pages\System
+ファイル名: DemoData.cshtml.cs
+行数: 152 行
+
+**Visual Studio での操作**
+
+1. 前の手順で DemoData.cshtml と一緒に作られた DemoData.cshtml.cs を、[ソリューション エクスプローラー] で開く（DemoData.cshtml の左の ▶ をクリックすると下に出てくる）。
+2. 自動で入っているひな形（class と OnGet）をすべて選択（Ctrl+A）して削除し、下のコードを貼り付ける。
+3. Ctrl+S で保存する。
+    ※ .cshtml を追加したときに一緒に作られる「処理側」。単独では追加しない。
+
+**入力するコード**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+
+namespace ExpenseAccounting.Web.Pages.SystemPages;
+
+/// <summary>
+/// デモデータ切替 (WinForms 版 DemoDataView + DemoClearForm)。
+///
+/// できることは 2 つ。
+///   ・建設業 29 業種から選んで、その業種のデモに入れ替える
+///   ・伝票データを全部消して、本番として使い始める状態にする
+///
+/// 消す操作は取り返しがつかないので、
+///   1. 何がどれだけ消えるかを先に一覧で見せる
+///   2. 決められた語を入力させる
+/// の 2 段にしてある。確認のダイアログだけでは、押し慣れた人ほど素通りする。
+///
+/// マスタ (科目・部門・取引先・商品・利用者) は消さない。
+/// 消してしまうと、次にデモを入れることも本番を始めることもできなくなる。
+/// </summary>
+[Feature(Codes.Features.SysDemoData)]
+public sealed class DemoDataModel : KikanPageModel
+{
+    /// <summary>選んでいる業種。</summary>
+    [BindProperty(SupportsGet = true, Name = "sel")] public string? Sel { get; set; }
+
+    /// <summary>消す前の確認を出すか。</summary>
+    [BindProperty(SupportsGet = true, Name = "clear")] public bool ShowClear { get; set; }
+
+    public GridModel Types { get; } = new() { MaxHeight = 420 };
+    public GridModel Counts { get; } = new("counts") { Selectable = false, MaxHeight = 420 };
+    public GridModel History { get; } = new("history") { Selectable = false };
+
+    public DemoState State { get; private set; } = new();
+    public List<(ConstructionDemoPreset Preset, bool HasMaster)> Presets { get; private set; } = new();
+    public ConstructionDemoPreset? Selected { get; private set; }
+
+    public string ClearKeyword { get; private set; } = "削除";
+    public bool CanSwitch => Me.IsAdmin;
+
+    public void OnGet() => Load();
+
+    private void Load()
+    {
+        State = TryGet(() => S.DemoData.GetState()) ?? new DemoState();
+        Presets = TryGet(() => S.DemoData.ListConstructionTypes())
+                  ?? new List<(ConstructionDemoPreset, bool)>();
+
+        ClearKeyword = TryGet(() => S.Master.LoadConfig()) is { } config
+            && config.TryGetValue(Codes.CfgDemoClearKeyword, out var k) && k.Length > 0 ? k : "削除";
+
+        FillTypes();
+        FillCounts();
+        FillHistory();
+    }
+
+    private void FillTypes()
+    {
+        Types.Col("Code", "業種", 60).Col("Name", "業種名", 220)
+             .Num("Projects", "工事", 60, "#,##0").Money("Contract", "受注金額の合計", 150)
+             .Col("Sample", "作る工事の例", 320).Col("Master", "マスタ", 80);
+
+        foreach (var (preset, hasMaster) in Presets)
+        {
+            var row = Types.Add(preset.ConstTypeCode,
+                preset.ConstTypeCode, preset.ConstTypeName, preset.Projects.Length,
+                preset.TotalContract,
+                string.Join(" / ", preset.Projects.Take(2).Select(p => p.Name)),
+                hasMaster ? "あり" : "なし");
+            row.Label = preset.ConstTypeName;
+
+            // マスタに無い業種はデモを入れられない
+            if (!hasMaster) row.Css("Master", "text-danger");
+            if (preset.ConstTypeCode == State.ConstTypeCode) row.RowClass = "row-current";
+        }
+
+        Selected = Presets.FirstOrDefault(p => p.Preset.ConstTypeCode == Sel).Preset
+                   ?? Presets.FirstOrDefault(p => p.Preset.ConstTypeCode == State.ConstTypeCode).Preset;
+        if (Selected is not null) Types.SelectedKey = Selected.ConstTypeCode;
+    }
+
+    private void FillCounts()
+    {
+        Counts.Col("Feature", "機能", 220).Col("Table", "テーブル", 200).Num("Rows", "行数", 110, "#,##0");
+
+        foreach (var c in State.Counts.Where(c => c.RowCount > 0))
+            Counts.Add(null, c.FeatureName, c.TableName, c.RowCount);
+    }
+
+    private void FillHistory()
+    {
+        History.Date("At", "日時", 140).Col("Action", "操作", 70).Col("Mode", "内容", 160)
+               .Col("Type", "業種", 180)
+               .Num("Deleted", "削除", 100, "#,##0").Num("Inserted", "投入", 100, "#,##0")
+               .Col("Note", "メモ", 260).Col("User", "実施者", 110);
+
+        foreach (var h in TryGet(() => S.DemoData.ListHistory()) ?? new List<DemoHistory>())
+        {
+            var row = History.Add(null, h.AppliedAt, h.ActionName, h.ModeName, h.ConstTypeName ?? "",
+                h.DeletedRows, h.InsertedRows, h.Note ?? "", h.AppliedByName ?? "");
+            if (h.Action == Codes.DemoActionClear) row.Css("Action", "text-danger");
+        }
+    }
+
+    /*================================================================
+     * 切替
+     *==============================================================*/
+
+    /// <summary>選んだ業種のデモに入れ替える。</summary>
+    public IActionResult OnPostApply(string? id, string? note)
+    {
+        if (string.IsNullOrEmpty(id))
+        {
+            FlashWarn = "業種を選んでください。";
+            return ReturnToSelf();
+        }
+
+        DemoSwitchResult? result = null;
+        var ok = TryRun(() => result = S.DemoData.ApplyConstruction(Me, id, Trim(note)));
+
+        if (ok) FlashInfo = Describe(result!, $"「{result!.ConstTypeName}」のデモに入れ替えました。");
+        return ReturnToSelf(new { sel = id });
+    }
+
+    /// <summary>伝票データを全部消す。</summary>
+    public IActionResult OnPostClear(string? confirmation, string? note, bool clearAuditLog)
+    {
+        DemoSwitchResult? result = null;
+        var ok = TryRun(() => result = S.DemoData.Clear(Me, confirmation ?? "", Trim(note), clearAuditLog));
+
+        if (ok)
+            FlashInfo = Describe(result!, "伝票データを消しました。本番として使い始められます。");
+
+        return ok ? ReturnToSelf(new { clear = "" }) : ReturnToSelf(new { clear = "true" });
+    }
+
+    private static string Describe(DemoSwitchResult result, string title)
+    {
+        var text = title + "\n" + result.Summary;
+
+        if (result.Created.Count > 0)
+            text += "\n\n作ったもの\n" + string.Join("\n", result.Created.Take(10));
+
+        if (result.Warnings.Count > 0)
+            text += "\n\n注意\n" + string.Join("\n", result.Warnings.Take(10));
+
+        return text;
+    }
+
+    private static string? Trim(string? text) =>
+        string.IsNullOrWhiteSpace(text) ? null : text.Trim();
+}
+```
+
+**コードの解説**
+
+■ このファイルの役割
+Pages\System\DemoData.cshtml.cs は「画面（フォーム）」にあたる画面の処理（PageModel）です。 クラス DemoDataModel を 1 つ宣言しています。
+
+■ ページの処理（PageModel）の読み方
+・メソッドの名前で、いつ呼ばれるかが決まります。OnGet は画面を開いたとき、OnPost はフォームを送ったときです。
+・OnPostSave のように名前を足すと、画面側で asp-page-handler="Save" と書いたボタンから呼べます。
+・public なプロパティは、画面（.cshtml）から Model.名前 で参照できます。
+・[BindProperty] を付けたプロパティには、送信された入力値が自動で入ります。
+・戻り値の Page() は「同じ画面をもう一度表示」、RedirectToPage(...) は「別のページへ移動」です。
+
+■ 先頭の using（使う道具の宣言）
+ファイルの先頭に書く using は「この名前空間の型を、前置きなしで書けるようにする」という宣言です。
+・using Microsoft.AspNetCore.Mvc;　… このソリューションの中の Mvc 関連の型
+
+■ 名前空間
+namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型は、すべてこの名前空間の中に置かれます。末尾が ; の「ファイルスコープ名前空間」という新しい書き方です（{ } でくるむ必要がありません）。
+
+■ 宣言している型
+● クラス DemoDataModel
+　修飾子: public sealed　… どこからでも使える／これ以上継承させない
+　継承・実装: KikanPageModel　… KikanPageModel の機能を受け継ぐ
+　場所: 20 行目 〜 151 行目
+　メンバー: メソッド 9 件、プロパティ 10 件
+　　- プロパティ Sel（24 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ShowClear（27 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Types（29 行目）… 選んでいる業種。 消す前の確認を出すか。
+　　- プロパティ Counts（30 行目）… この型が持つ値の出し入れ口
+　　- プロパティ History（31 行目）… この型が持つ値の出し入れ口
+　　- プロパティ State（33 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Presets（34 行目）… この型が持つ値の出し入れ口
+　　- プロパティ Selected（35 行目）… この型が持つ値の出し入れ口
+　　- プロパティ ClearKeyword（37 行目）… この型が持つ値の出し入れ口
+　　- プロパティ CanSwitch（38 行目）… その状態に当てはまるかどうかを true / false で表す値
+　　- メソッド OnGet（40 行目）… この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+　　- メソッド Load（42 行目）… 読み込む処理
+　　- メソッド FillTypes（56 行目）… この型が提供する処理
+　　- メソッド FillCounts（81 行目）… この型が提供する処理
+　　- メソッド FillHistory（89 行目）… この型が提供する処理
+　　- メソッド OnPostApply（109 行目）… 選んだ業種のデモに入れ替える。
+　　- メソッド OnPostClear（125 行目）… 伝票データを全部消す。
+　　- メソッド Describe（136 行目）… 説明用の文字列を返す処理
+　　- メソッド Trim（149 行目）… この型が提供する処理
+
+■ 行ごとの読み進め方
+・1 〜 1 行目あたり: using の並び。使う道具を宣言している部分です。
+・20 〜 151 行目: クラス DemoDataModel … クラス
+・24 行目: プロパティ Sel … この型が持つ値の出し入れ口
+・27 行目: プロパティ ShowClear … この型が持つ値の出し入れ口
+・29 行目: プロパティ Types … 選んでいる業種。 消す前の確認を出すか。
+・30 行目: プロパティ Counts … この型が持つ値の出し入れ口
+・31 行目: プロパティ History … この型が持つ値の出し入れ口
+・33 行目: プロパティ State … この型が持つ値の出し入れ口
+・34 行目: プロパティ Presets … この型が持つ値の出し入れ口
+・35 行目: プロパティ Selected … この型が持つ値の出し入れ口
+・37 行目: プロパティ ClearKeyword … この型が持つ値の出し入れ口
+・38 行目: プロパティ CanSwitch … その状態に当てはまるかどうかを true / false で表す値
+・40 行目: メソッド OnGet … この画面を開いたとき（GET）に呼ばれる処理。表示するデータをここで用意する
+・42 〜 54 行目: メソッド Load … 読み込む処理
+・56 〜 79 行目: メソッド FillTypes … この型が提供する処理
+・81 〜 87 行目: メソッド FillCounts … この型が提供する処理
+・89 〜 102 行目: メソッド FillHistory … この型が提供する処理
+・109 〜 122 行目: メソッド OnPostApply … 選んだ業種のデモに入れ替える。
+・125 〜 134 行目: メソッド OnPostClear … 伝票データを全部消す。
+・136 〜 147 行目: メソッド Describe … 説明用の文字列を返す処理
+・149 〜 150 行目: メソッド Trim … この型が提供する処理
+
+■ このファイルに出てくる C# の書き方
+・LINQ　… 一覧データを絞り込む・並べ替える・集計する書き方。Where / Select / OrderBy / GroupBy などをつないで使う。
+・イベント　… ボタンが押されたなどの「出来事」を通知する仕組み。+= でメソッドを登録すると、出来事が起きたときに呼ばれる。
+・コレクション　… 複数の値をまとめて持つ型。List<T> は順番付きの一覧、Dictionary<K,V> はキーで引く辞書。
+・PageModel　… .cshtml.cs に書くクラス。OnGet は画面を開いたとき、OnPost はフォームを送ったときに呼ばれる。public なプロパティが画面から Model として見える。
+・ハンドラー　… OnGet / OnPost のように、呼ばれ方が名前で決まるメソッド。OnPostSave のように名前を足すと asp-page-handler="Save" から呼べる。
+・モデル バインド　… 送信されたフォームの値や URL の値を、プロパティ・引数へ自動で入れる仕組み。[BindProperty] を付けると対象になる。
+・null 許容参照型　… string? のように ? を付けると「null が入るかもしれない」という意味になる。付けない型に null を入れるとコンパイラが警告する。
+・null 合体演算子　… a ?? b と書くと「a が null なら b を使う」という意味になる。??= は「null のときだけ代入」。
+・using ディレクティブ　… ファイル先頭の using System; などのこと。名前空間を省略して書けるようにする宣言。
+・アロー関数　… (a) => a + 1 のように書く短い関数。function と違って this を自分で持たないので、コールバックに向く。
+・クラス　… データ（フィールド・プロパティ）と処理（メソッド）をひとまとめにした設計図。class で宣言し、new で実体（インスタンス）を作る。
+・プロパティ　… 値の出し入れに使う窓口。{ get; set; } と書くと読み書きでき、{ get; } や { get; init; } にすると後から変更できない。
+・ラムダ式　… x => x.Name のような short な関数の書き方。=> の左が引数、右が処理。LINQ やイベント登録でよく使う。
+・静的メンバー　… static を付けたメンバー。インスタンスを作らずに「クラス名.メンバー名」で使える。共通の計算や定数置き場に使う。
+・分割代入　… const { a, b } = obj のように、まとめて取り出す書き方。React の props でよく使う。
+・名前空間　… クラスをしまうフォルダのようなもの。同じ名前のクラスがぶつからないように区切る。namespace で宣言する。
+
+■ このファイルが使っている、自分で作った型
+・GridModel（Infrastructure\GridModel.cs）
+・KikanPageModel（Infrastructure\KikanPageModel.cs）
+これらは、この手順より前に作成済みです。まだ作っていない型を使うと、ビルド時に「型または名前空間の名前が見つかりません」と出ます。
+
+**確認**
+
+- [ ] Ctrl+S で保存する。赤い波線が残っていないかを確認する。
+- [ ] 宣言されている型: DemoDataModel。ファイル名と主な型の名前が一致していることを確認する。
+- [ ] ここで Ctrl+Shift+B（ビルド）が通る。通らない場合は、直前に貼ったコードの打ち間違いを疑う。
+
+**つまずきやすい点**
+
+- 新しい項目を追加すると namespace は自動で ExpenseAccounting.Web.Pages.System になるが、このファイルは ExpenseAccounting.Web.Pages.SystemPages である。貼り付けたあとに namespace 行がコードのとおりになっているかを確認する。
+- ファイル名（DemoData.cshtml.cs）と型名（DemoDataModel）が違う。C# では一致していなくてもビルドできるが、追加ダイアログで入れた名前がそのままクラス名になるので、貼り付け後にクラス名を確認する。
+- 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
+
+
+### 手順 313　Pages\Tasks\Assign.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.AssignModel — タグヘルパー 1 種
 
@@ -69328,7 +73128,7 @@ namespace ExpenseAccounting.Web.Pages.SystemPages … このファイルの型�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 303　Pages\Tasks\Assign.cshtml.cs を作る
+### 手順 314　Pages\Tasks\Assign.cshtml.cs を作る
 
 **ねらい**　クラス AssignModel
 
@@ -69488,7 +73288,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 304　Pages\Tasks\Edit.cshtml を作る
+### 手順 315　Pages\Tasks\Edit.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.EditModel — セクション Scripts — タグヘルパー 3 種
 
@@ -69726,7 +73526,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 305　Pages\Tasks\Edit.cshtml.cs を作る
+### 手順 316　Pages\Tasks\Edit.cshtml.cs を作る
 
 **ねらい**　クラス EditModel
 
@@ -70179,7 +73979,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 306　Pages\Tasks\Index.cshtml を作る
+### 手順 317　Pages\Tasks\Index.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.IndexModel — タグヘルパー 3 種
 
@@ -70313,7 +74113,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 307　Pages\Tasks\Index.cshtml.cs を作る
+### 手順 318　Pages\Tasks\Index.cshtml.cs を作る
 
 **ねらい**　クラス IndexModel
 
@@ -70602,7 +74402,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 308　Pages\Tasks\Progress.cshtml を作る
+### 手順 319　Pages\Tasks\Progress.cshtml を作る
 
 **ねらい**　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Tasks.ProgressModel — セクション Scripts — タグヘルパー 1 種
 
@@ -70740,7 +74540,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 - 日本語のコメントが含まれる。保存時の文字コードは UTF-8 にする（[ファイル] > [名前を付けて保存] > [エンコード付きで保存]）。
 
 
-### 手順 309　Pages\Tasks\Progress.cshtml.cs を作る
+### 手順 320　Pages\Tasks\Progress.cshtml.cs を作る
 
 **ねらい**　クラス ProgressModel
 
@@ -70917,7 +74717,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 
 ## 第 10 章　起動処理（Program.cs）を作る
 
-### 手順 310　この章で作るファイル（1 件）
+### 手順 321　この章で作るファイル（1 件）
 
 **ねらい**　使う機能の登録（DI）と、要求の通り道（ミドルウェア）を決める。ここが Web アプリの起点になる。
 
@@ -70925,7 +74725,7 @@ namespace ExpenseAccounting.Web.Pages.Tasks … このファイルの型は、�
 　　クラス Program — 統合テストから WebApplicationFactory で起動するため。
 
 
-### 手順 311　Program.cs を作る
+### 手順 322　Program.cs を作る
 
 **ねらい**　クラス Program — 統合テストから WebApplicationFactory で起動するため。
 
@@ -71163,7 +74963,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 
 ## 第 11 章　ビルドで自動生成されるファイル（作らなくてよいもの）
 
-### 手順 312　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
+### 手順 323　何が自動で作られるのかを知る　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　「自分で書くファイル」と「勝手に増えるファイル」を区別できるようにする。
 
@@ -71204,7 +75004,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - 挙動が怪しいときは obj と bin を削除してからビルドし直すと直ることがある（[ビルド] > [ソリューションのクリーン]）。
 
 
-### 手順 313　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
+### 手順 324　読み込んだソースに含まれていた自動生成ファイル（1 件）　〔このファイルは自動生成／手で作らない〕
 
 **ねらい**　元のソースツリーに入っていた生成物。作成手順は不要。
 
@@ -71214,7 +75014,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 
 ## 第 12 章　ビルドする
 
-### 手順 314　ソリューション全体をビルドする
+### 手順 325　ソリューション全体をビルドする
 
 **ねらい**　書いたコードが、実行できる形になるかを確かめる。
 
@@ -71237,7 +75037,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 - [ ] bin フォルダーに .exe（または .dll）ができている。
 
 
-### 手順 315　ビルドエラーが出たときの読み方
+### 手順 326　ビルドエラーが出たときの読み方
 
 **ねらい**　エラーメッセージから原因を特定できるようにする。
 
@@ -71278,7 +75078,7 @@ Program.cs は「起動処理」にあたる起動ファイルです。 クラ�
 
 ## 第 13 章　実行してブラウザーで確かめる
 
-### 手順 316　実行する（F5）
+### 手順 327　実行する（F5）
 
 **ねらい**　ブラウザーでアプリを開く。ここまでの手順が正しければ、トップページが表示される。
 
@@ -71316,7 +75116,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - ブラウザーを閉じてもアプリは動いたまま。必ず Shift+F5 で止める（止めないと次の実行でポートが使用中になる）。
 
 
-### 手順 317　画面ごとの動作確認（120 ページ）
+### 手順 328　画面ごとの動作確認（125 ページ）
 
 **ねらい**　作ったページが、想定どおりの URL で開くかを 1 つずつ確かめる。
 
@@ -71339,6 +75139,8 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　　Pages\Accounting\NoteEdit.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NoteEditModel — セクション Scripts — タグヘルパー 1 種
 ・http://localhost:5190/Accounting/Notes
 　　Pages\Accounting\Notes.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.NotesModel — セクション Scripts — タグヘルパー 3 種
+・http://localhost:5190/Accounting/Opening
+　　Pages\Accounting\Opening.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.OpeningModel — セクション Scripts — タグヘルパー 2 種
 ・http://localhost:5190/Accounting/Payables
 　　Pages\Accounting\Payables.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Accounting.PayablesModel — セクション Scripts — タグヘルパー 3 種
 ・http://localhost:5190/Accounting/Voucher
@@ -71441,9 +75243,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　　Pages\Group\Worksheet.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Group.WorksheetModel — タグヘルパー 2 種
 ・http://localhost:5190/Hr/AssignmentEdit
 　　Pages\Hr\AssignmentEdit.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentEditModel — セクション Scripts — タグヘルパー 3 種
-・http://localhost:5190/Hr/Assignments
-　　Pages\Hr\Assignments.cshtml　Razor ページ（URL はファイルの場所で決まる） — モデル ExpenseAccounting.Web.Pages.Hr.AssignmentsModel — セクション Head — タグヘルパー 3 種
-　… ほか 60 ページ
+　… ほか 65 ページ
 
 **確認**
 
@@ -71454,7 +75254,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - 404 になるページは、.cshtml の 1 行目に @page が無いか、ファイルの場所が違う。
 
 
-### 手順 318　うまく動かないときの調べ方
+### 手順 329　うまく動かないときの調べ方
 
 **ねらい**　Web アプリ特有のつまずきを切り分ける。
 
@@ -71502,7 +75302,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 
 ## 第 14 章　用語集
 
-### 手順 319　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
+### 手順 330　このソースで使っている C# / ASP.NET Core のキーワード・API（97 語）
 
 **ねらい**　コードに出てくる語の一覧。分からない語は公式の説明ページで確かめられる。
 
@@ -71621,7 +75421,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 - [ ] 知らない語があれば、URL を開いて公式の説明を読む。
 
 
-### 手順 320　VS操作（4 語）
+### 手順 331　VS操作（4 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -71638,7 +75438,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　1 つの成果物（exe や dll）を作る単位。拡張子は .csproj で、対象の .NET バージョンや使う外部部品（NuGet）が書かれている。
 
 
-### 手順 321　言語文法（25 語）
+### 手順 332　言語文法（25 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -71718,7 +75518,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　時間のかかる処理（通信・ファイル）を待つ書き方。async を付けた関数の中でだけ await が使える。await を忘れると、結果が入る前に次へ進んでしまう。
 
 
-### 手順 322　.NET（6 語）
+### 手順 333　.NET（6 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -71741,7 +75541,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　メソッドそのものを変数のように渡す型。Action は戻り値なし、Func<T> は戻り値あり。
 
 
-### 手順 323　SQL（1 語）
+### 手順 334　SQL（1 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -71749,7 +75549,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　SQL に値を直接埋め込まず @名前 で渡す書き方。SQL インジェクションを防ぐ基本。
 
 
-### 手順 324　設計（2 語）
+### 手順 335　設計（2 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
@@ -71760,7 +75560,7 @@ Properties\launchSettings.json に、起動のしかたが書かれています�
 　必要な相手をコンストラクターで受け取る作り方。テスト時に差し替えられるようになる。
 
 
-### 手順 325　ASP.NET（13 語）
+### 手順 336　ASP.NET（13 語）
 
 **ねらい**　このソースに出てくる言葉の意味。分からない語が出たらここへ戻る。
 
