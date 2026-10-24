@@ -15,6 +15,12 @@ BEGIN
 END
 GO
 
+/* SQL Server Express は新しい DB を AUTO_CLOSE ON で作る。使っていない間に DB が閉じ、
+   アプリを起動するたびに開き直して数秒遅れるので OFF にする（既にある DB にも効く） */
+IF EXISTS (SELECT 1 FROM sys.databases WHERE name = N'SourceTutorDb' AND is_auto_close_on = 1)
+    ALTER DATABASE [SourceTutorDb] SET AUTO_CLOSE OFF;
+GO
+
 ALTER DATABASE SourceTutorDb SET RECOVERY SIMPLE;
 GO
 
