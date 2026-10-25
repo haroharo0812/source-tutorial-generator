@@ -1,0 +1,3583 @@
+{
+ "system": "ソースコード解説手順書ジェネレーター",
+ "doc": "システム仕様書",
+ "subtitle": "ソースコードを読み込んで、そのプログラムをゼロから作り直す手順書を自動生成する Windows アプリ (C# 版)",
+ "out": "../システム仕様書.pdf",
+ "cover": [
+  [
+   "版数",
+   "第 1.0 版"
+  ],
+  [
+   "発行日",
+   "2026-10-25"
+  ],
+  [
+   "対象",
+   "ソースコード解説手順書ジェネレーター (C# 版) SourceTutor.App / SourceTutor.Core 1.0 (.NET 10)"
+  ],
+  [
+   "動作環境",
+   "Windows 10 / 11、.NET 10、SQL Server 2022 Express (.\\SQLEXPRESS / SourceTutorDb)"
+  ]
+ ],
+ "history": [
+  [
+   "第 1.0 版",
+   "2026-10-25",
+   "初版"
+  ]
+ ],
+ "chapters": [
+  {
+   "title": "システム概要",
+   "sections": [
+    {
+     "title": "目的",
+     "blocks": [
+      {
+       "p": "指定フォルダーのソースコードを読み込んで登録し、そのプログラムをゼロベースの初心者がもう一度ゼロから作るための手順書 (Visual Studio の操作を含む) を自動生成する。手順書には環境準備・ソリューション / プロジェクト作成・NuGet・フォルダー・データベース・ソースファイルごとの追加操作とコード全文と解説・自動生成ファイル・ビルド・実行・テスト・用語集が入る。"
+      }
+     ]
+    },
+    {
+     "title": "対象業務と利用者",
+     "blocks": [
+      {
+       "items": [
+        [
+         "対象業務",
+         "既存ソースの学習教材化、引き継ぎ資料作成、作り直しの手順化"
+        ],
+        [
+         "利用者",
+         "本アプリを操作する 1 名 (ローカル PC の Windows 利用者)。利用者管理・権限の区別は無い"
+        ],
+        [
+         "手順書の読者",
+         "プログラミング初心者 (ゼロベース) から経験者まで (解説の細かさを 3 段階で選ぶ)"
+        ]
+       ],
+       "head": "項目"
+      }
+     ]
+    },
+    {
+     "title": "範囲",
+     "blocks": [
+      {
+       "h3": "対象"
+      },
+      {
+       "ul": [
+        "C# / .NET (WinForms・コンソール・クラスライブラリ・テスト)",
+        "ASP.NET Core (Razor Pages・MVC・Blazor・Web API・Minimal API の判定)",
+        "JavaScript / TypeScript (React・Vue・素の JS)、Node.js サーバー、両方を含む構成",
+        "SQL Server の .sql スクリプト (テーブル・列・制約)",
+        "公式ドキュメント 17 か所からの定義取得 (差分確認つき)"
+       ]
+      },
+      {
+       "h3": "対象外"
+      },
+      {
+       "ul": [
+        "VB.NET / F# の構造解析 (ファイルは登録できるが構造は取り出さない)",
+        "TypeScript の interface / type 宣言の構造化",
+        "Angular / Svelte / Next.js / Nuxt の個別判定 (素の JavaScript として扱う)",
+        "画面レイアウトの再現手順 (コード全文を貼る案内にする)",
+        "MVC の MapControllerRoute / [Route] 属性からの URL 組み立て",
+        "業務的な背景の説明",
+        "複数利用者・認証・ネットワーク越しの利用"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "前提",
+     "blocks": [
+      {
+       "ul": [
+        "SQL Server 2022 Express の .\\SQLEXPRESS が動いており、Windows 統合認証で接続できる。",
+        "build\\setup-database.ps1 で SourceTutorDb が作られている。",
+        "⑦ を使うときはインターネット (raw.githubusercontent.com) に HTTPS で接続できる。"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "システム構成",
+   "sections": [
+    {
+     "title": "構成図",
+     "blocks": [
+      {
+       "diagram": "<svg xmlns='http://www.w3.org/2000/svg' width='680' height='330' viewBox='0 0 680 330' font-family='Yu Gothic UI, Meiryo' font-size='12'>\n<defs><marker id='b' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 z' fill='#52606d'/></marker></defs>\n<rect x='10' y='10' width='440' height='310' rx='8' fill='#f4f6f8' stroke='#9aa5b1'/><text x='20' y='30' fill='#52606d'>利用者の Windows PC</text>\n<rect x='30' y='45' width='190' height='120' rx='6' fill='#e6edf7' stroke='#1b7a5a'/><text x='125' y='65' text-anchor='middle' font-weight='bold'>SourceTutor.App</text>\n<text x='125' y='83' text-anchor='middle' font-size='11'>WinForms (net10.0-windows)</text><text x='125' y='103' text-anchor='middle' font-size='11'>MainForm + 7 タブ (Views)</text>\n<text x='125' y='121' text-anchor='middle' font-size='11'>BulkRegisterForm</text><text x='125' y='139' text-anchor='middle' font-size='11'>ResetDatabaseForm</text>\n<rect x='240' y='45' width='190' height='170' rx='6' fill='#e6edf7' stroke='#1b7a5a'/><text x='335' y='65' text-anchor='middle' font-weight='bold'>SourceTutor.Core</text>\n<text x='335' y='83' text-anchor='middle' font-size='11'>net10.0 クラスライブラリ</text><text x='335' y='101' text-anchor='middle' font-size='11'>Services (画面の入口)</text>\n<text x='335' y='119' text-anchor='middle' font-size='11'>Analysis / Generation / Export</text><text x='335' y='137' text-anchor='middle' font-size='11'>Definitions (公式の解析)</text>\n<text x='335' y='155' text-anchor='middle' font-size='11'>Repositories / Data (ADO.NET)</text><text x='335' y='173' text-anchor='middle' font-size='11'>Models</text>\n<rect x='240' y='240' width='190' height='65' rx='6' fill='#fff8e1' stroke='#b08800'/><text x='335' y='262' text-anchor='middle' font-weight='bold'>SQL Server 2022 Express</text>\n<text x='335' y='280' text-anchor='middle' font-size='11'>.\\SQLEXPRESS / SourceTutorDb (16 表)</text>\n<rect x='30' y='190' width='190' height='55' rx='6' fill='#ffffff' stroke='#9aa5b1'/><text x='125' y='212' text-anchor='middle'>読み込むソースのフォルダー</text><text x='125' y='230' text-anchor='middle' font-size='11'>(読むだけ)</text>\n<rect x='30' y='260' width='190' height='50' rx='6' fill='#ffffff' stroke='#9aa5b1'/><text x='125' y='282' text-anchor='middle'>書き出し先フォルダー</text><text x='125' y='298' text-anchor='middle' font-size='11'>.md / .html / .txt</text>\n<rect x='480' y='60' width='190' height='120' rx='6' fill='#ffffff' stroke='#9aa5b1'/><text x='575' y='82' text-anchor='middle' font-weight='bold'>公式ドキュメント原典</text>\n<text x='575' y='102' text-anchor='middle' font-size='11'>raw.githubusercontent.com</text><text x='575' y='120' text-anchor='middle' font-size='11'>dotnet / mdn / tc39 / nodejs</text>\n<text x='575' y='138' text-anchor='middle' font-size='11'>reactjs / vuejs / AspNetCore.Docs</text><text x='575' y='156' text-anchor='middle' font-size='11'>(HTTPS GET・⑦ の操作時のみ)</text>\n<g stroke='#52606d' fill='none' stroke-width='1.3' marker-end='url(#b)'><path d='M220,105 L240,105'/><path d='M335,215 L335,240'/><path d='M240,200 L220,215'/><path d='M240,205 L220,280'/><path d='M430,120 L480,120'/></g>\n</svg>",
+       "cap": "システム構成",
+       "desc": "画面 (App) は Core の Services だけを呼び、SQL は Core の Repositories に閉じる。ソースのフォルダーは読むだけで、書き込むのは DB と書き出し先だけである。インターネットへは ⑦ の操作時だけ接続する。"
+      }
+     ]
+    },
+    {
+     "title": "技術スタックと版",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容",
+         "版"
+        ],
+        "widths": [
+         "35mm",
+         "",
+         "40mm"
+        ],
+        "rows": [
+         [
+          "言語",
+          "C# (LangVersion latest、Nullable 有効、ImplicitUsings 有効)",
+          ".NET 10 SDK"
+         ],
+         [
+          "画面",
+          "Windows フォーム (Designer.cs を持たずコードで構築)、既定フォント Yu Gothic UI 9pt、PerMonitorV2",
+          "net10.0-windows"
+         ],
+         [
+          "ライブラリ",
+          "SourceTutor.Core",
+          "net10.0"
+         ],
+         [
+          "DB アクセス",
+          "Microsoft.Data.SqlClient (ADO.NET 直書き)",
+          "7.1.0"
+         ],
+         [
+          "推移依存の上書き",
+          "System.Security.Cryptography.Pkcs (既知の脆弱性の修正版を直接指定)",
+          "10.0.13"
+         ],
+         [
+          "DB",
+          "SQL Server 2022 Express",
+          "-"
+         ],
+         [
+          "テスト",
+          "xUnit / xunit.runner.visualstudio / Microsoft.NET.Test.Sdk",
+          "2.9.3 / 3.1.4 / 17.14.1"
+         ],
+         [
+          "補助スクリプト",
+          "Windows PowerShell (setup-database / run-app / create-shortcut / capture-screens)、sqlcmd",
+          "-"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "ソリューション・フォルダー構成",
+     "blocks": [
+      {
+       "code": "source-tutorial-generator/\n├─ SourceTutorialGenerator.sln\n├─ db/            01_schema.sql (16 表) / 02_seed_master.sql (マスタ初期データ)\n├─ build/         setup-database.ps1 / run-app.ps1 / create-shortcut.ps1 / capture-screens.ps1 / screenshots/\n├─ docs/          設計書.md / 利用手順書.md / 機能説明書.pdf / システム仕様書.pdf\n├─ samples/       生成した手順書の実物 4 種 × (md / html / txt)\n├─ src/\n│  ├─ SourceTutor.Core/   Models / Analysis / Generation / Export / Definitions / Data / Repositories / Services\n│  └─ SourceTutor.App/    Program.cs / UiTheme.cs / AppIcon.ico / appsettings.json / Forms / Views / Controls\n└─ tests/SourceTutor.Tests/   xUnit"
+      },
+      {
+       "p": "依存の向きは App → Core → Microsoft.Data.SqlClient → SQL Server。画面は SQL を書かず、Services (RegistrationService / BulkRegistrationService / TutorialService / LanguageDefinitionService / MaintenanceService) を呼ぶ。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "機能仕様",
+   "sections": [
+    {
+     "title": "機能一覧",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "機能 ID",
+         "機能",
+         "画面・操作",
+         "主な処理"
+        ],
+        "widths": [
+         "16mm",
+         "40mm",
+         "45mm",
+         ""
+        ],
+        "rows": [
+         [
+          "F-01",
+          "ソースの読み込み・解析",
+          "①［読み込んで解析］",
+          "RegistrationService.ScanAndAnalyze"
+         ],
+         [
+          "F-02",
+          "ソースの登録",
+          "①［データベースへ登録］",
+          "ProjectRepository.Save"
+         ],
+         [
+          "F-03",
+          "登録の削除",
+          "①［選択を削除］",
+          "ProjectRepository.DeleteProject"
+         ],
+         [
+          "F-04",
+          "一括登録 (候補の探索)",
+          "一括登録［候補を探す］",
+          "BulkRegistrationService.FindCandidates"
+         ],
+         [
+          "F-05",
+          "一括登録 (登録)",
+          "一括登録［選択した○件を一括登録］",
+          "BulkRegistrationService.RegisterAll"
+         ],
+         [
+          "F-06",
+          "ソース閲覧・絞り込み",
+          "②",
+          "ProjectRepository.GetFiles / GetElements"
+         ],
+         [
+          "F-07",
+          "再解析・解析結果表示",
+          "③",
+          "RegistrationService.RebuildFromDatabase"
+         ],
+         [
+          "F-08",
+          "手順書の生成・保存",
+          "④［手順書を生成する］",
+          "TutorialService.GenerateAndSave / TutorialBuilder"
+         ],
+         [
+          "F-09",
+          "手順書の閲覧・検索",
+          "⑤",
+          "TutorialService.List / Load"
+         ],
+         [
+          "F-10",
+          "手順書の書き出し",
+          "⑥［書き出す］",
+          "TutorialService.Export / *Exporter"
+         ],
+         [
+          "F-11",
+          "手順書の削除",
+          "⑥［この手順書を削除］",
+          "TutorialService.Delete"
+         ],
+         [
+          "F-12",
+          "定義の取得と差分",
+          "⑦ STEP 1",
+          "LanguageDefinitionService.FetchAsync"
+         ],
+         [
+          "F-13",
+          "定義の反映",
+          "⑦ STEP 2",
+          "LanguageDefinitionService.Apply"
+         ],
+         [
+          "F-14",
+          "登録データの全消去",
+          "①［すべて消して初期状態に戻す…］/［ツール］",
+          "MaintenanceService.GetContents / ResetAll"
+         ],
+         [
+          "F-15",
+          "接続の確認・接続情報",
+          "［ツール］メニュー / 起動時",
+          "SqlDatabase.TryConnect / DescribeTarget"
+         ],
+         [
+          "F-16",
+          "ヘルプ表示",
+          "［ヘルプ］メニュー",
+          "MainForm.ShowUsage / ShowShortcuts / VisualStudioGuide.Shortcuts"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "機能ごとの処理概要",
+     "break": true,
+     "blocks": [
+      {
+       "h3": "F-01 ソースの読み込み・解析"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "対象フォルダー、プロジェクト名、読み込む拡張子、除外フォルダー、本文を保存する上限 (KB)、obj / bin も読むか"
+         ],
+         [
+          "処理",
+          "SourceScanner が配下を走査 (除外フォルダーを飛ばす)、BOM で文字コードを判定 (BOM 無しは UTF-8 → 不正なら CP932)、SHA-256 を計算、上限超過は本文を保存しない。SolutionAnalyzer が CSharpParser / JavaScriptParser / RazorParser / SqlScriptParser / ProjectFileParser / PackageJsonParser / LaunchSettingsParser で構造を取り出し、FileClassifier で言語・役割・自動生成・層を判定、DependencyAnalyzer で依存と作る順番を決める。別スレッドで実行し、中止できる。"
+         ],
+         [
+          "出力",
+          "AnalysisResult (ファイル・プロジェクト・依存・用語・ログ・Stack・AspNet)。画面の一覧と概要表示。DB は変えない"
+         ],
+         [
+          "例外",
+          "フォルダー未指定はメッセージ。対象 0 件は拡張子の見直しを促す。中止は「読み込みを中止しました」。その他はエラーダイアログ"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-02 ソースの登録"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "F-01 の AnalysisResult、プロジェクト名、備考"
+         ],
+         [
+          "処理",
+          "1 トランザクションで t_project・t_source_file・t_code_element・t_file_dependency・t_project_package・t_scan_log へ書く。表示用の値は列幅に切り詰め、パスは切り詰めず分かりやすい例外にする。"
+         ],
+         [
+          "出力",
+          "プロジェクト ID。「④ へ進みますか？」の確認"
+         ],
+         [
+          "例外",
+          "失敗時はロールバックしてエラーダイアログ"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-04 / F-05 一括登録"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "親フォルダー、探索の深さ (1〜4)、備考、登録済みを飛ばすか、選んだ候補"
+         ],
+         [
+          "処理",
+          "候補判定: ① 直下に .sln / .csproj があればそこを 1 プロジェクトとし下は掘らない ② 無ければ子を先に調べ、子が候補なら親は候補にしない ③ 子が空振りなら配下に対象ファイルがあれば「ソースのみ」の候補。登録は 1 件ずつ独立したトランザクションで、失敗しても止めず理由を残す。IProgress<BulkProgress> で進捗を通知し、CancellationToken で中止できる。"
+         ],
+         [
+          "出力",
+          "候補一覧 (名前・目印・ファイル数・登録済み)、結果 (成功 / スキップ / 失敗と理由)"
+         ],
+         [
+          "例外",
+          "候補 0 件は深さ・親フォルダーの見直しを促す。中止しても登録済みの分は残る"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-07 再解析"
+      },
+      {
+       "p": "保存した本文 (t_source_file.content) から AnalysisResult を作り直す。④ の生成も同じ処理を通す。"
+      },
+      {
+       "h3": "F-08 手順書の生成・保存"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "プロジェクト ID、TutorialOptions (タイトル・解説の細かさ・各章の有無・行ごとの読み方・ドキュメント・コード上限行数)"
+         ],
+         [
+          "処理",
+          "RebuildFromDatabase → TutorialBuilder が章立てと手順を組み立てる (VisualStudioGuide / NodeGuide / AspNetGuide の操作文、ItemTemplateResolver で m_item_template を引く、CodeExplainer の解説、m_glossary と m_language_keyword の用語)。章は 概要 → 環境 → ソリューション → フォルダー → DB → 層ごとのソース → 自動生成 → ビルド → 実行 → テスト → 用語集 の順。TutorialRepository.Save で保存"
+         ],
+         [
+          "出力",
+          "TutorialDocument と手順書 ID。章の一覧と件数"
+         ],
+         [
+          "例外",
+          "プロジェクトが無いと ① への移動を尋ねる。失敗はエラーダイアログ"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-10 手順書の書き出し"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "手順書 ID、書き出し先フォルダー、形式 (Markdown / HTML / Text の 1 つ以上)"
+         ],
+         [
+          "処理",
+          "フォルダーを作り、MarkdownExporter / HtmlExporter / TextExporter で文字列を作り、BOM 付き UTF-8 で書く。ファイル名は「タイトル (不正文字は _、80 字まで)_yyyyMMdd_HHmm.拡張子」(日時は生成日時)"
+         ],
+         [
+          "出力",
+          "ファイルのパスと大きさ"
+         ],
+         [
+          "例外",
+          "形式未選択・手順書なしはメッセージ。書き込み失敗はエラーダイアログ"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-12 / F-13 定義の取得と反映"
+      },
+      {
+       "table": {
+        "head": [
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "入力",
+          "m_definition_source の有効な取得元、definition.timeout_seconds、definition.user_agent"
+         ],
+         [
+          "処理",
+          "HttpDefinitionDownloader で各 URL を GET し、MicrosoftDocsParser / JsDocsParser / AspNetDocsParser で解析。空の本文は失敗、解析 0 件も失敗 (記事構成の変更とみなす)。いまの定義と突き合わせて追加 / 変更 / 削除の差分と「解析器が知らない語」を作る (DefinitionUpdatePlan)。反映は成功した取得元だけを置き換え、取得状態 (日時・状態・ハッシュ・公式の更新日) と更新履歴を残す"
+         ],
+         [
+          "出力",
+          "差分一覧・解析器が知らない語・反映件数"
+         ],
+         [
+          "例外",
+          "全取得元が失敗したら反映不可。失敗した取得元の定義は消さない。中止は定義を変えない"
+         ]
+        ]
+       }
+      },
+      {
+       "h3": "F-14 登録データの全消去"
+      },
+      {
+       "p": "1 トランザクションで t_tutorial・t_project・t_scan_log を DELETE (子表は ON DELETE CASCADE)。定義も消す指定なら t_definition_update_log・m_language_keyword・m_language_feature を消し、m_definition_source の取得状態を NULL に戻す。最後に DBCC CHECKIDENT (RESEED, 0) で採番を 1 に戻す。マスタ (m_setting・m_item_template・m_glossary・m_definition_source) は残す。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "画面仕様",
+   "sections": [
+    {
+     "title": "画面一覧",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "画面 ID",
+         "画面",
+         "クラス / ファイル",
+         "役割"
+        ],
+        "widths": [
+         "16mm",
+         "33mm",
+         "55mm",
+         ""
+        ],
+        "rows": [
+         [
+          "S-00",
+          "メイン画面",
+          "Forms/MainForm.cs",
+          "メニュー・定義の帯・7 タブ・ステータスバー。タブ移動 (AppState.RequestTab → ShowTab)"
+         ],
+         [
+          "S-01",
+          "① ソース登録",
+          "Views/RegisterView.cs",
+          "読み込み条件・読み込み結果・登録済み一覧・削除・全消去・一括登録の呼び出し"
+         ],
+         [
+          "S-02",
+          "② ソース閲覧",
+          "Views/SourceBrowserView.cs",
+          "ファイル一覧・本文 (CodeViewer)・構造ツリー・詳細"
+         ],
+         [
+          "S-03",
+          "③ 解析結果",
+          "Views/AnalysisView.cs",
+          "概要・依存関係・NuGet・自動生成ファイル (下位タブ 4)"
+         ],
+         [
+          "S-04",
+          "④ 手順書を作る",
+          "Views/GenerateView.cs",
+          "生成オプションと生成結果"
+         ],
+         [
+          "S-05",
+          "⑤ 手順書を読む",
+          "Views/ReaderView.cs",
+          "章と手順のツリー・1 手順の内容・検索・前後移動"
+         ],
+         [
+          "S-06",
+          "⑥ 書き出し",
+          "Views/ExportView.cs",
+          "形式・書き出し先・削除"
+         ],
+         [
+          "S-07",
+          "⑦ 定義の更新",
+          "Views/DefinitionView.cs",
+          "STEP 1 / STEP 2、下位タブ 7"
+         ],
+         [
+          "S-08",
+          "一括登録",
+          "Forms/BulkRegisterForm.cs",
+          "候補探索・選択・一括登録・進み具合 (--bulk で単独)"
+         ],
+         [
+          "S-09",
+          "登録データの全消去",
+          "Forms/ResetDatabaseForm.cs",
+          "件数表示と確認チェック"
+         ],
+         [
+          "共通",
+          "タブの基底・状態",
+          "Views/ViewBase.cs (AppTab / AppState / ViewBase)",
+          "OnActivated / OnNavigatedTo / StatusChanged / ProjectSelector"
+         ],
+         [
+          "共通",
+          "部品",
+          "Controls/CodeViewer.cs、UiTheme.cs",
+          "行番号付きコード表示、色・フォント・ボタン・帯・グリッドの生成"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "画面遷移",
+     "blocks": [
+      {
+       "p": "タブ間の移動は AppState.RequestTab(AppTab) を MainForm.ShowTab が受ける。同じタブが選ばれているときは SelectedIndexChanged が起きないので OnActivated を明示的に呼ぶ。移動先では OnNavigatedTo が次に押すボタンへフォーカスを移す。遷移の組み合わせは機能説明書 2.2 の表のとおり。一括登録は ShowDialog で開き、ProceedToGenerate / TargetProjectId を ① が受けて ④ へ送る。"
+      },
+      {
+       "note": "MainForm は定義の帯を Controls.SetChildIndex(_definitionBar, 0) で最後にドッキングさせており、Fill のタブコントロールの上部に帯が重なって、タブ見出しが表示されない (実画面で確認)。② ③ へ移るボタンは無い。"
+      }
+     ]
+    },
+    {
+     "title": "入力項目の検証規則",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "画面",
+         "項目",
+         "規則"
+        ],
+        "widths": [
+         "22mm",
+         "45mm",
+         ""
+        ],
+        "rows": [
+         [
+          "①",
+          "対象フォルダー",
+          "必須 (空ならメッセージ)。存在しないフォルダーは走査時の例外として表示"
+         ],
+         [
+          "①",
+          "本文を保存する上限",
+          "NumericUpDown 16〜8192 (初期値はマスタを範囲内に丸める)"
+         ],
+         [
+          "①",
+          "読み込む拡張子・除外フォルダー",
+          "; 区切り。空要素は無視"
+         ],
+         [
+          "①",
+          "データベースへ登録",
+          "読み込み結果が 1 件以上のときだけ有効"
+         ],
+         [
+          "④",
+          "コード上限行数",
+          "50〜5000、50 刻み"
+         ],
+         [
+          "④",
+          "タイトル",
+          "空なら自動 (「プロジェクト名 を作る手順書（ゼロから作る）」)"
+         ],
+         [
+          "⑥",
+          "形式",
+          "1 つ以上必須"
+         ],
+         [
+          "⑦",
+          "差分を反映する",
+          "STEP 1 で 1 か所以上成功し、差分があるときだけ有効"
+         ],
+         [
+          "一括登録",
+          "親フォルダー",
+          "必須"
+         ],
+         [
+          "一括登録",
+          "探索の深さ",
+          "1〜4"
+         ],
+         [
+          "一括登録",
+          "一括登録ボタン",
+          "チェックが 1 件以上で有効。処理中は閉じられない"
+         ],
+         [
+          "全消去",
+          "実行ボタン",
+          "「元に戻せないことを理解しました」のチェックで有効"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "データ仕様",
+   "sections": [
+    {
+     "title": "テーブル一覧",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "No",
+         "テーブル",
+         "区分",
+         "内容"
+        ],
+        "widths": [
+         "10mm",
+         "45mm",
+         "20mm",
+         ""
+        ],
+        "rows": [
+         [
+          "1",
+          "m_setting",
+          "マスタ",
+          "スキャン条件・生成条件などの設定値 (キーと値)。"
+         ],
+         [
+          "2",
+          "m_item_template",
+          "マスタ",
+          "ファイル名・役割・拡張子から「Visual Studio でどの項目テンプレートを選ぶか」を引く表 (初期 23 行)。"
+         ],
+         [
+          "3",
+          "m_glossary",
+          "マスタ",
+          "初心者向け用語集 (初期 88 語)。detect_token がソースに現れたときだけ手順書に載せる。"
+         ],
+         [
+          "4",
+          "t_project",
+          "トランザクション",
+          "登録したソースツリー 1 件。"
+         ],
+         [
+          "5",
+          "t_source_file",
+          "トランザクション",
+          "ファイル 1 件 (本文・役割・自動生成の判定・層・作る順番)。"
+         ],
+         [
+          "6",
+          "t_code_element",
+          "トランザクション",
+          "ファイルから取り出した構造 (名前空間・型・メンバー・SQL のテーブル / 列・JS の関数・Razor のディレクティブ等)。parent_id で入れ子を表す。"
+         ],
+         [
+          "7",
+          "t_file_dependency",
+          "トランザクション",
+          "ファイル間の依存 (型の参照・プロジェクト参照・NuGet 参照・ソース共有・SQL 参照)。"
+         ],
+         [
+          "8",
+          "t_project_package",
+          "トランザクション",
+          "NuGet パッケージ参照。"
+         ],
+         [
+          "9",
+          "t_tutorial",
+          "トランザクション",
+          "生成した手順書 1 冊。"
+         ],
+         [
+          "10",
+          "t_tutorial_step",
+          "トランザクション",
+          "手順 1 件 (操作・コード・解説・確認・つまずき)。"
+         ],
+         [
+          "11",
+          "t_tutorial_term",
+          "トランザクション",
+          "その手順書に載せた用語。"
+         ],
+         [
+          "12",
+          "t_scan_log",
+          "トランザクション",
+          "読み込み時のログ。"
+         ],
+         [
+          "13",
+          "m_definition_source",
+          "マスタ",
+          "⑦ の取得元 (初期 17 か所)。URL を変えたいときはこの表を直す。"
+         ],
+         [
+          "14",
+          "m_language_keyword",
+          "マスタ",
+          "取り込んだキーワード・演算子・API。一意キーは 技術 + 分類 + 語。"
+         ],
+         [
+          "15",
+          "m_language_feature",
+          "マスタ",
+          "版ごとの追加機能・版とサポート期限。一意キーは 技術 + 版 + 機能名。"
+         ],
+         [
+          "16",
+          "t_definition_update_log",
+          "トランザクション",
+          "⑦ の反映履歴 (いつ・どこから・何件変わったか)。"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "データベース SourceTutorDb に 16 表。作成は db/01_schema.sql (無ければ作る・列幅を冪等に広げる・tech 列と operations_title 列を後から追加)、初期データは db/02_seed_master.sql (MERGE で無ければ入れる)。AUTO_CLOSE OFF、復旧モデル SIMPLE。"
+      }
+     ]
+    },
+    {
+     "title": "m_setting",
+     "blocks": [
+      {
+       "p": "スキャン条件・生成条件などの設定値 (キーと値)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "setting_key",
+          "nvarchar(100)",
+          "不可",
+          "PK",
+          "設定キー (scan.* / tutorial.* / export.* / definition.*)"
+         ],
+         [
+          "setting_value",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "設定値 (リストは ; 区切り)"
+         ],
+         [
+          "description",
+          "nvarchar(400)",
+          "可",
+          "",
+          "設定の説明"
+         ],
+         [
+          "updated_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "更新日時 (既定 SYSDATETIME())"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "m_item_template",
+     "blocks": [
+      {
+       "p": "ファイル名・役割・拡張子から「Visual Studio でどの項目テンプレートを選ぶか」を引く表 (初期 23 行)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "item_template_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "match_kind",
+          "nvarchar(20)",
+          "不可",
+          "",
+          "照合の種類 (filename / role / extension)"
+         ],
+         [
+          "match_value",
+          "nvarchar(120)",
+          "不可",
+          "",
+          "照合する値 (Program.cs、WinFormsForm、.cs など)"
+         ],
+         [
+          "language",
+          "nvarchar(30)",
+          "不可",
+          "",
+          "言語 (CSharp / Json / Sql / Razor など)"
+         ],
+         [
+          "template_name",
+          "nvarchar(120)",
+          "不可",
+          "",
+          "選ぶテンプレート名"
+         ],
+         [
+          "dialog_path",
+          "nvarchar(300)",
+          "不可",
+          "",
+          "［新しい項目の追加］での選び方"
+         ],
+         [
+          "priority",
+          "int",
+          "不可",
+          "",
+          "優先度 (小さいほど優先) (既定 100)"
+         ],
+         [
+          "remarks",
+          "nvarchar(600)",
+          "可",
+          "",
+          "手順書に添える注意"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "m_glossary",
+     "blocks": [
+      {
+       "p": "初心者向け用語集 (初期 88 語)。detect_token がソースに現れたときだけ手順書に載せる。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "glossary_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "term",
+          "nvarchar(120)",
+          "不可",
+          "UQ",
+          "用語"
+         ],
+         [
+          "reading",
+          "nvarchar(120)",
+          "可",
+          "",
+          "読み"
+         ],
+         [
+          "category",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "分類 (VS操作 / 言語文法 / .NET など)"
+         ],
+         [
+          "description",
+          "nvarchar(1200)",
+          "不可",
+          "",
+          "説明"
+         ],
+         [
+          "detect_token",
+          "nvarchar(120)",
+          "可",
+          "",
+          "ソース中で探す文字列 (NULL は常に対象)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_project",
+     "blocks": [
+      {
+       "p": "登録したソースツリー 1 件。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "project_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "プロジェクト ID"
+         ],
+         [
+          "project_name",
+          "nvarchar(200)",
+          "不可",
+          "",
+          "登録名"
+         ],
+         [
+          "root_path",
+          "nvarchar(1000)",
+          "不可",
+          "",
+          "読み込んだフォルダーの絶対パス"
+         ],
+         [
+          "note",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "備考"
+         ],
+         [
+          "detected_kind",
+          "nvarchar(300)",
+          "可",
+          "",
+          "推定した種別 (例: Windows フォーム アプリ + クラス ライブラリ)"
+         ],
+         [
+          "file_count",
+          "int",
+          "不可",
+          "",
+          "ファイル数 (既定 0)"
+         ],
+         [
+          "total_lines",
+          "int",
+          "不可",
+          "",
+          "総行数 (既定 0)"
+         ],
+         [
+          "total_bytes",
+          "bigint",
+          "不可",
+          "",
+          "総バイト数 (既定 0)"
+         ],
+         [
+          "scanned_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "読み込み日時 (既定 SYSDATETIME())"
+         ],
+         [
+          "created_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "登録日時 (既定 SYSDATETIME())"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_source_file",
+     "blocks": [
+      {
+       "p": "ファイル 1 件 (本文・役割・自動生成の判定・層・作る順番)。 複合一意制約: (project_id, relative_path)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "source_file_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "ファイル ID"
+         ],
+         [
+          "project_id",
+          "int",
+          "不可",
+          "FK→t_project (CASCADE) UQ (複合)",
+          "所属プロジェクト"
+         ],
+         [
+          "relative_path",
+          "nvarchar(800)",
+          "不可",
+          "UQ (複合)",
+          "ルートからの相対パス"
+         ],
+         [
+          "file_name",
+          "nvarchar(400)",
+          "不可",
+          "",
+          "ファイル名"
+         ],
+         [
+          "extension",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "拡張子"
+         ],
+         [
+          "language",
+          "nvarchar(30)",
+          "不可",
+          "",
+          "言語 (LanguageKind)"
+         ],
+         [
+          "file_role",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "役割 (FileRole)"
+         ],
+         [
+          "is_ide_generated",
+          "bit",
+          "不可",
+          "",
+          "IDE / ビルドが自動生成するファイルなら 1 (既定 0)"
+         ],
+         [
+          "ide_reason",
+          "nvarchar(400)",
+          "可",
+          "",
+          "自動生成と判断した理由"
+         ],
+         [
+          "owning_project",
+          "nvarchar(400)",
+          "可",
+          "",
+          "所属する .csproj / package.json のプロジェクト名"
+         ],
+         [
+          "line_count",
+          "int",
+          "不可",
+          "",
+          "行数 (既定 0)"
+         ],
+         [
+          "byte_size",
+          "bigint",
+          "不可",
+          "",
+          "バイト数 (既定 0)"
+         ],
+         [
+          "sha256",
+          "char(64)",
+          "可",
+          "",
+          "本文の SHA-256 (16 進)"
+         ],
+         [
+          "content",
+          "nvarchar(max)",
+          "可",
+          "",
+          "本文 (上限超過は NULL)"
+         ],
+         [
+          "teach_order",
+          "int",
+          "不可",
+          "",
+          "作る順番 (既定 0)"
+         ],
+         [
+          "layer",
+          "nvarchar(40)",
+          "可",
+          "",
+          "層 (CodeLayer)"
+         ],
+         [
+          "summary",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "1 行の要約"
+         ],
+         [
+          "registered_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "登録日時 (既定 SYSDATETIME())"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_code_element",
+     "blocks": [
+      {
+       "p": "ファイルから取り出した構造 (名前空間・型・メンバー・SQL のテーブル / 列・JS の関数・Razor のディレクティブ等)。parent_id で入れ子を表す。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "code_element_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "要素 ID"
+         ],
+         [
+          "source_file_id",
+          "int",
+          "不可",
+          "FK→t_source_file (CASCADE)",
+          "所属ファイル"
+         ],
+         [
+          "parent_id",
+          "int",
+          "可",
+          "",
+          "親要素 (最上位は NULL。FK 制約は無い)"
+         ],
+         [
+          "element_kind",
+          "nvarchar(30)",
+          "不可",
+          "",
+          "種類 (CodeElementKind)"
+         ],
+         [
+          "element_name",
+          "nvarchar(300)",
+          "不可",
+          "",
+          "名前"
+         ],
+         [
+          "signature",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "宣言の文字列"
+         ],
+         [
+          "modifiers",
+          "nvarchar(200)",
+          "可",
+          "",
+          "修飾子"
+         ],
+         [
+          "base_types",
+          "nvarchar(400)",
+          "可",
+          "",
+          "継承・実装"
+         ],
+         [
+          "start_line",
+          "int",
+          "不可",
+          "",
+          "開始行 (既定 0)"
+         ],
+         [
+          "end_line",
+          "int",
+          "不可",
+          "",
+          "終了行 (既定 0)"
+         ],
+         [
+          "depth",
+          "int",
+          "不可",
+          "",
+          "入れ子の深さ (既定 0)"
+         ],
+         [
+          "doc_comment",
+          "nvarchar(2000)",
+          "可",
+          "",
+          "ドキュメントコメント"
+         ],
+         [
+          "explanation",
+          "nvarchar(max)",
+          "可",
+          "",
+          "解説文"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_file_dependency",
+     "blocks": [
+      {
+       "p": "ファイル間の依存 (型の参照・プロジェクト参照・NuGet 参照・ソース共有・SQL 参照)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "file_dependency_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "project_id",
+          "int",
+          "不可",
+          "FK→t_project (CASCADE)",
+          "所属プロジェクト"
+         ],
+         [
+          "from_file_id",
+          "int",
+          "不可",
+          "",
+          "使う側のファイル ID"
+         ],
+         [
+          "to_file_id",
+          "int",
+          "可",
+          "",
+          "使われる側のファイル ID (外部なら NULL)"
+         ],
+         [
+          "dependency_kind",
+          "nvarchar(30)",
+          "不可",
+          "",
+          "種類 (DependencyKind)"
+         ],
+         [
+          "detail",
+          "nvarchar(400)",
+          "可",
+          "",
+          "内容 (型名・パッケージ名など)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_project_package",
+     "blocks": [
+      {
+       "p": "NuGet パッケージ参照。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "project_package_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "project_id",
+          "int",
+          "不可",
+          "FK→t_project (CASCADE)",
+          "所属プロジェクト"
+         ],
+         [
+          "owning_project",
+          "nvarchar(400)",
+          "不可",
+          "",
+          "参照している .csproj のプロジェクト名"
+         ],
+         [
+          "package_id",
+          "nvarchar(200)",
+          "不可",
+          "",
+          "パッケージ ID"
+         ],
+         [
+          "package_version",
+          "nvarchar(60)",
+          "可",
+          "",
+          "版"
+         ],
+         [
+          "purpose",
+          "nvarchar(600)",
+          "可",
+          "",
+          "用途の説明"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_tutorial",
+     "blocks": [
+      {
+       "p": "生成した手順書 1 冊。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "tutorial_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "手順書 ID"
+         ],
+         [
+          "project_id",
+          "int",
+          "不可",
+          "FK→t_project (CASCADE)",
+          "元のプロジェクト"
+         ],
+         [
+          "title",
+          "nvarchar(500)",
+          "不可",
+          "",
+          "タイトル"
+         ],
+         [
+          "subtitle",
+          "nvarchar(600)",
+          "可",
+          "",
+          "副題"
+         ],
+         [
+          "options_json",
+          "nvarchar(max)",
+          "可",
+          "",
+          "生成時のオプション (TutorialOptions の JSON)"
+         ],
+         [
+          "step_count",
+          "int",
+          "不可",
+          "",
+          "手順数 (既定 0)"
+         ],
+         [
+          "chapter_count",
+          "int",
+          "不可",
+          "",
+          "章数 (既定 0)"
+         ],
+         [
+          "generated_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "生成日時 (書き出しファイル名に使う) (既定 SYSDATETIME())"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_tutorial_step",
+     "blocks": [
+      {
+       "p": "手順 1 件 (操作・コード・解説・確認・つまずき)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "tutorial_step_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "tutorial_id",
+          "int",
+          "不可",
+          "FK→t_tutorial (CASCADE)",
+          "所属手順書"
+         ],
+         [
+          "chapter_no",
+          "int",
+          "不可",
+          "",
+          "章番号"
+         ],
+         [
+          "chapter_title",
+          "nvarchar(500)",
+          "不可",
+          "",
+          "章の題名"
+         ],
+         [
+          "step_no",
+          "int",
+          "不可",
+          "",
+          "手順番号 (通し)"
+         ],
+         [
+          "step_label",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "表示用ラベル (手順 12 など)"
+         ],
+         [
+          "title",
+          "nvarchar(400)",
+          "不可",
+          "",
+          "手順の題名"
+         ],
+         [
+          "step_kind",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "種類 (StepKind)"
+         ],
+         [
+          "target_path",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "作るファイルの相対パス"
+         ],
+         [
+          "source_file_id",
+          "int",
+          "可",
+          "",
+          "元ファイル ID (FK 制約は無い)"
+         ],
+         [
+          "is_ide_generated",
+          "bit",
+          "不可",
+          "",
+          "自動生成ファイルの手順なら 1 (既定 0)"
+         ],
+         [
+          "goal",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "ねらい"
+         ],
+         [
+          "operations_title",
+          "nvarchar(60)",
+          "可",
+          "",
+          "操作欄の見出し (Visual Studio での操作 / ターミナル / エディターでの操作)"
+         ],
+         [
+          "ide_operation",
+          "nvarchar(max)",
+          "可",
+          "",
+          "操作 (改行区切り)"
+         ],
+         [
+          "body",
+          "nvarchar(max)",
+          "可",
+          "",
+          "説明"
+         ],
+         [
+          "code_block",
+          "nvarchar(max)",
+          "可",
+          "",
+          "入力するコード"
+         ],
+         [
+          "code_language",
+          "nvarchar(30)",
+          "可",
+          "",
+          "コードの言語"
+         ],
+         [
+          "explanation",
+          "nvarchar(max)",
+          "可",
+          "",
+          "コードの解説"
+         ],
+         [
+          "check_point",
+          "nvarchar(max)",
+          "可",
+          "",
+          "確認 (改行区切り)"
+         ],
+         [
+          "pitfalls",
+          "nvarchar(max)",
+          "可",
+          "",
+          "つまずきやすい点 (改行区切り)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_tutorial_term",
+     "blocks": [
+      {
+       "p": "その手順書に載せた用語。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "tutorial_term_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "tutorial_id",
+          "int",
+          "不可",
+          "FK→t_tutorial (CASCADE)",
+          "所属手順書"
+         ],
+         [
+          "term",
+          "nvarchar(120)",
+          "不可",
+          "",
+          "用語"
+         ],
+         [
+          "category",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "分類"
+         ],
+         [
+          "description",
+          "nvarchar(1200)",
+          "不可",
+          "",
+          "説明"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_scan_log",
+     "blocks": [
+      {
+       "p": "読み込み時のログ。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "scan_log_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "project_id",
+          "int",
+          "可",
+          "",
+          "プロジェクト (FK 制約は無い)"
+         ],
+         [
+          "logged_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "記録日時 (既定 SYSDATETIME())"
+         ],
+         [
+          "log_level",
+          "nvarchar(20)",
+          "不可",
+          "",
+          "レベル (Info / Warn / Error)"
+         ],
+         [
+          "category",
+          "nvarchar(60)",
+          "不可",
+          "",
+          "分類"
+         ],
+         [
+          "message",
+          "nvarchar(2000)",
+          "不可",
+          "",
+          "内容"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "m_definition_source",
+     "blocks": [
+      {
+       "p": "⑦ の取得元 (初期 17 か所)。URL を変えたいときはこの表を直す。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "source_key",
+          "nvarchar(40)",
+          "不可",
+          "PK",
+          "取得元キー (csharp-keywords など)"
+         ],
+         [
+          "title",
+          "nvarchar(200)",
+          "不可",
+          "",
+          "表示名"
+         ],
+         [
+          "url",
+          "nvarchar(600)",
+          "不可",
+          "",
+          "取得する URL (原典の Markdown / JSON)"
+         ],
+         [
+          "source_kind",
+          "nvarchar(30)",
+          "不可",
+          "",
+          "種別 (Keywords / Operators / VersionHistory / ApiReference)"
+         ],
+         [
+          "is_enabled",
+          "bit",
+          "不可",
+          "",
+          "取得対象なら 1 (既定 1)"
+         ],
+         [
+          "remarks",
+          "nvarchar(600)",
+          "可",
+          "",
+          "備考"
+         ],
+         [
+          "last_fetched_at",
+          "datetime2(0)",
+          "可",
+          "",
+          "最終取得日時"
+         ],
+         [
+          "last_status",
+          "nvarchar(200)",
+          "可",
+          "",
+          "最終取得の状態"
+         ],
+         [
+          "last_content_hash",
+          "char(64)",
+          "可",
+          "",
+          "前回本文の SHA-256"
+         ],
+         [
+          "document_updated_on",
+          "nvarchar(40)",
+          "可",
+          "",
+          "公式の更新日 (記事の ms.date 等)"
+         ],
+         [
+          "tech",
+          "nvarchar(20)",
+          "不可",
+          "",
+          "技術 (CSharp / JavaScript / Node / React / Vue / AspNet) (既定 N'CSharp')"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "m_language_keyword",
+     "blocks": [
+      {
+       "p": "取り込んだキーワード・演算子・API。一意キーは 技術 + 分類 + 語。 複合一意制約: (tech, category, keyword)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "language_keyword_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "keyword",
+          "nvarchar(80)",
+          "不可",
+          "UQ (複合)",
+          "語"
+         ],
+         [
+          "category",
+          "nvarchar(30)",
+          "不可",
+          "UQ (複合)",
+          "分類 (予約語・文脈キーワード・演算子・モジュール・フック・ディレクティブ 等)"
+         ],
+         [
+          "detail",
+          "nvarchar(200)",
+          "可",
+          "",
+          "補足"
+         ],
+         [
+          "doc_url",
+          "nvarchar(600)",
+          "可",
+          "",
+          "公式の説明ページ"
+         ],
+         [
+          "source_key",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "取得元キー"
+         ],
+         [
+          "updated_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "更新日時 (既定 SYSDATETIME())"
+         ],
+         [
+          "tech",
+          "nvarchar(20)",
+          "不可",
+          "UQ (複合)",
+          "技術 (既定 N'CSharp')"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "m_language_feature",
+     "blocks": [
+      {
+       "p": "版ごとの追加機能・版とサポート期限。一意キーは 技術 + 版 + 機能名。 複合一意制約: (tech, version, feature_name)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "language_feature_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "version",
+          "nvarchar(20)",
+          "不可",
+          "UQ (複合)",
+          "版"
+         ],
+         [
+          "version_label",
+          "nvarchar(200)",
+          "可",
+          "",
+          "版の表示名"
+         ],
+         [
+          "feature_name",
+          "nvarchar(300)",
+          "不可",
+          "UQ (複合)",
+          "機能名"
+         ],
+         [
+          "description",
+          "nvarchar(1200)",
+          "可",
+          "",
+          "説明"
+         ],
+         [
+          "doc_url",
+          "nvarchar(600)",
+          "可",
+          "",
+          "説明ページ"
+         ],
+         [
+          "keywords",
+          "nvarchar(400)",
+          "可",
+          "",
+          "関係する語"
+         ],
+         [
+          "source_key",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "取得元キー"
+         ],
+         [
+          "updated_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "更新日時 (既定 SYSDATETIME())"
+         ],
+         [
+          "tech",
+          "nvarchar(20)",
+          "不可",
+          "UQ (複合)",
+          "技術 (既定 N'CSharp')"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "t_definition_update_log",
+     "blocks": [
+      {
+       "p": "⑦ の反映履歴 (いつ・どこから・何件変わったか)。"
+      },
+      {
+       "table": {
+        "head": [
+         "列名",
+         "型",
+         "NULL",
+         "キー",
+         "説明"
+        ],
+        "widths": [
+         "40mm",
+         "30mm",
+         "12mm",
+         "30mm",
+         ""
+        ],
+        "rows": [
+         [
+          "definition_update_log_id",
+          "int IDENTITY",
+          "不可",
+          "PK",
+          "連番"
+         ],
+         [
+          "updated_at",
+          "datetime2(0)",
+          "不可",
+          "",
+          "反映日時 (既定 SYSDATETIME())"
+         ],
+         [
+          "source_key",
+          "nvarchar(40)",
+          "不可",
+          "",
+          "取得元キー"
+         ],
+         [
+          "added_count",
+          "int",
+          "不可",
+          "",
+          "追加件数 (既定 0)"
+         ],
+         [
+          "changed_count",
+          "int",
+          "不可",
+          "",
+          "変更件数 (既定 0)"
+         ],
+         [
+          "removed_count",
+          "int",
+          "不可",
+          "",
+          "削除件数 (既定 0)"
+         ],
+         [
+          "message",
+          "nvarchar(1000)",
+          "可",
+          "",
+          "内容"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "インデックス",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "インデックス",
+         "テーブル (列)"
+        ],
+        "widths": [
+         "60mm",
+         ""
+        ],
+        "rows": [
+         [
+          "IX_m_item_template_match",
+          "m_item_template (match_kind, match_value)"
+         ],
+         [
+          "IX_m_glossary_token",
+          "m_glossary (detect_token)"
+         ],
+         [
+          "IX_t_project_name",
+          "t_project (project_name)"
+         ],
+         [
+          "IX_t_source_file_role",
+          "t_source_file (project_id, file_role)"
+         ],
+         [
+          "IX_t_source_file_order",
+          "t_source_file (project_id, teach_order)"
+         ],
+         [
+          "IX_t_code_element_file",
+          "t_code_element (source_file_id, start_line)"
+         ],
+         [
+          "IX_t_code_element_name",
+          "t_code_element (element_name)"
+         ],
+         [
+          "IX_t_file_dependency_from / _to",
+          "t_file_dependency (from_file_id) / (to_file_id)"
+         ],
+         [
+          "IX_t_project_package",
+          "t_project_package (project_id, owning_project)"
+         ],
+         [
+          "IX_t_tutorial_project",
+          "t_tutorial (project_id, generated_at DESC)"
+         ],
+         [
+          "IX_t_tutorial_step_order",
+          "t_tutorial_step (tutorial_id, step_no)"
+         ],
+         [
+          "IX_t_tutorial_term",
+          "t_tutorial_term (tutorial_id, term)"
+         ],
+         [
+          "IX_t_scan_log_at",
+          "t_scan_log (logged_at DESC)"
+         ],
+         [
+          "IX_m_language_keyword_name",
+          "m_language_keyword (keyword)"
+         ],
+         [
+          "IX_m_language_feature_version",
+          "m_language_feature (version)"
+         ],
+         [
+          "IX_t_definition_update_log_at",
+          "t_definition_update_log (updated_at DESC)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "ER の関係",
+     "blocks": [
+      {
+       "diagram": "<svg xmlns='http://www.w3.org/2000/svg' width='680' height='250' viewBox='0 0 680 250' font-family='Consolas, Yu Gothic UI' font-size='11'>\n<g fill='#e6edf7' stroke='#1b7a5a'><rect x='20' y='100' width='120' height='34' rx='4'/><rect x='200' y='20' width='140' height='30' rx='4'/><rect x='200' y='70' width='140' height='30' rx='4'/>\n<rect x='200' y='120' width='140' height='30' rx='4'/><rect x='200' y='170' width='140' height='30' rx='4'/><rect x='200' y='210' width='140' height='30' rx='4'/>\n<rect x='400' y='20' width='140' height='30' rx='4'/><rect x='400' y='170' width='140' height='30' rx='4'/><rect x='400' y='210' width='140' height='30' rx='4'/></g>\n<g text-anchor='middle'><text x='80' y='121'>t_project</text><text x='270' y='39'>t_source_file</text><text x='270' y='89'>t_file_dependency</text><text x='270' y='139'>t_project_package</text>\n<text x='270' y='189'>t_tutorial</text><text x='270' y='229'>t_scan_log</text><text x='470' y='39'>t_code_element</text><text x='470' y='189'>t_tutorial_step</text><text x='470' y='229'>t_tutorial_term</text></g>\n<g stroke='#52606d' fill='none'><path d='M140,110 L200,35'/><path d='M140,114 L200,85'/><path d='M140,120 L200,135'/><path d='M140,126 L200,185'/><path d='M140,130 L200,225' stroke-dasharray='4 3'/>\n<path d='M340,35 L400,35'/><path d='M340,185 L400,185'/><path d='M340,190 L400,225'/></g>\n<g fill='#52606d' font-size='10'><text x='145' y='60'>1:N CASCADE</text><text x='350' y='30'>1:N</text><text x='350' y='180'>1:N</text><text x='145' y='240'>参照のみ (FK なし)</text></g>\n<g fill='#52606d' font-size='10'><text x='560' y='60'>m_setting / m_item_template / m_glossary</text><text x='560' y='76'>m_definition_source</text><text x='560' y='92'>m_language_keyword / feature</text><text x='560' y='108'>t_definition_update_log</text><text x='560' y='124'>(独立したマスタ群)</text></g>\n</svg>",
+       "cap": "ER の関係",
+       "desc": "t_project を親に、ソース・依存・パッケージ・手順書が ON DELETE CASCADE で連なる。t_code_element.parent_id・t_tutorial_step.source_file_id・t_scan_log.project_id・t_file_dependency の from/to は FK 制約を持たない参照である。定義系の表はキー (source_key) で論理的に結び付く。"
+      }
+     ]
+    },
+    {
+     "title": "ファイル形式と保存先",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "ファイル",
+         "形式・項目",
+         "場所"
+        ],
+        "widths": [
+         "40mm",
+         "",
+         "45mm"
+        ],
+        "rows": [
+         [
+          "appsettings.json",
+          "JSON。ConnectionStrings.SourceTutor に接続文字列 (コメント・末尾カンマ可)",
+          "実行フォルダー (ビルド時にコピー)"
+         ],
+         [
+          "手順書 .md",
+          "Markdown。目次・見出し・操作・コードフェンス・確認のチェックボックス",
+          "⑥ の書き出し先 (初期値 デスクトップ\\SourceTutor)"
+         ],
+         [
+          "手順書 .html",
+          "1 枚完結 HTML。目次・絞り込み・進捗チェック (localStorage)・印刷 CSS",
+          "同上"
+         ],
+         [
+          "手順書 .txt",
+          "プレーンテキスト。行番号付きコード",
+          "同上"
+         ],
+         [
+          "options_json",
+          "TutorialOptions の JSON (Title / Depth / Include* / MaxCodeLines / IncludeLineExplanations / IncludeDocuments)",
+          "t_tutorial.options_json"
+         ],
+         [
+          "db/*.sql",
+          "BOM 無し UTF-8。sqlcmd -f 65001 で実行",
+          "リポジトリ"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "書き出しはいずれも BOM 付き UTF-8。DB の保存先は SQL Server の既定データフォルダー (CREATE DATABASE の既定)。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "外部インターフェース",
+   "sections": [
+    {
+     "title": "公式ドキュメントの取得 (⑦)",
+     "blocks": [
+      {
+       "p": "HTTP GET (HttpClient、タイムアウト definition.timeout_seconds 秒、User-Agent definition.user_agent)。認証は無い。取得するのは原典の Markdown / JSON で、本文の SHA-256 を保持する。"
+      },
+      {
+       "table": {
+        "head": [
+         "source_key",
+         "技術",
+         "URL (raw.githubusercontent.com/…)",
+         "種別"
+        ],
+        "widths": [
+         "32mm",
+         "20mm",
+         "",
+         "24mm"
+        ],
+        "rows": [
+         [
+          "csharp-keywords",
+          "C#",
+          "dotnet/docs/main/docs/csharp/language-reference/keywords/index.md",
+          "Keywords"
+         ],
+         [
+          "csharp-operators",
+          "C#",
+          "dotnet/docs/main/docs/csharp/language-reference/operators/index.md",
+          "Operators"
+         ],
+         [
+          "csharp-versions",
+          "C#",
+          "dotnet/csharplang/main/Language-Version-History.md",
+          "VersionHistory"
+         ],
+         [
+          "js-keywords",
+          "JavaScript",
+          "mdn/content/main/files/en-us/web/javascript/reference/lexical_grammar/index.md",
+          "Keywords"
+         ],
+         [
+          "js-operators",
+          "JavaScript",
+          "mdn/content/main/files/en-us/web/javascript/reference/operators/index.md",
+          "Operators"
+         ],
+         [
+          "js-versions",
+          "JavaScript",
+          "tc39/proposals/main/finished-proposals.md",
+          "VersionHistory"
+         ],
+         [
+          "node-modules",
+          "Node.js",
+          "nodejs/node/main/doc/api/index.md",
+          "ApiReference"
+         ],
+         [
+          "node-releases",
+          "Node.js",
+          "nodejs/Release/main/README.md",
+          "VersionHistory"
+         ],
+         [
+          "react-api",
+          "React",
+          "reactjs/react.dev/main/src/sidebarReference.json",
+          "ApiReference"
+         ],
+         [
+          "vue-reactivity",
+          "Vue",
+          "vuejs/docs/main/src/api/reactivity-core.md",
+          "ApiReference"
+         ],
+         [
+          "vue-lifecycle",
+          "Vue",
+          "vuejs/docs/main/src/api/composition-api-lifecycle.md",
+          "ApiReference"
+         ],
+         [
+          "vue-directives",
+          "Vue",
+          "vuejs/docs/main/src/api/built-in-directives.md",
+          "ApiReference"
+         ],
+         [
+          "vue-components",
+          "Vue",
+          "vuejs/docs/main/src/api/built-in-components.md",
+          "ApiReference"
+         ],
+         [
+          "aspnet-razor",
+          "ASP.NET Core",
+          "dotnet/AspNetCore.Docs/main/aspnetcore/mvc/views/razor.md",
+          "Keywords"
+         ],
+         [
+          "aspnet-taghelpers",
+          "ASP.NET Core",
+          "dotnet/AspNetCore.Docs/main/aspnetcore/includes/built-in-TH.md",
+          "ApiReference"
+         ],
+         [
+          "aspnet-middleware",
+          "ASP.NET Core",
+          "dotnet/AspNetCore.Docs/main/aspnetcore/fundamentals/middleware/index.md",
+          "ApiReference"
+         ],
+         [
+          "aspnet-releases",
+          "ASP.NET Core",
+          "dotnet/core/main/release-notes/releases-index.json",
+          "VersionHistory"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "コマンドライン引数・環境変数",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "種類",
+         "名前",
+         "内容"
+        ],
+        "widths": [
+         "25mm",
+         "45mm",
+         ""
+        ],
+        "rows": [
+         [
+          "引数",
+          "--bulk",
+          "メイン画面を出さず一括登録の画面だけを開く (大文字小文字を区別しない)"
+         ],
+         [
+          "環境変数",
+          "SOURCETUTOR_CONNECTION",
+          "設定すると appsettings.json より優先して接続文字列に使う"
+         ],
+         [
+          "スクリプト",
+          "build\\setup-database.ps1 -Server -Database",
+          "既定 .\\SQLEXPRESS / SourceTutorDb。01_schema.sql と 02_seed_master.sql を sqlcmd -f 65001 で実行"
+         ],
+         [
+          "スクリプト",
+          "build\\run-app.ps1 -Configuration",
+          "Debug (既定) / Release でビルドして起動"
+         ],
+         [
+          "スクリプト",
+          "build\\create-shortcut.ps1 -Configuration -Name",
+          "既定 Release / 「ソースコード解説手順書ジェネレーター」。必要ならビルドしてデスクトップに .lnk を作る"
+         ],
+         [
+          "スクリプト",
+          "build\\capture-screens.ps1 -OutputDirectory -WaitMilliseconds",
+          "ビルドして起動し、タブを順に PrintWindow で撮る (動作確認用)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "ファイルシステム",
+     "blocks": [
+      {
+       "p": "読み込むフォルダーは読むだけ (書き込まない)。書き込みは ⑥ の書き出し先だけ。［フォルダーを開く］・［取得元を開く］は ShellExecute で既定のアプリ (エクスプローラー / ブラウザー) を起動する。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "処理仕様",
+   "sections": [
+    {
+     "title": "C# の構造抽出 (CSharpParser)",
+     "blocks": [
+      {
+       "ul": [
+        "Roslyn を使わない。CodeMasker でコメント・文字列 (補間文字列の穴・生文字列を含む)・プリプロセッサ行を空白に置き換え、文字数と改行位置を保つ。",
+        "マスク済みテキストを 1 文字ずつ読み、{ } ; で区切る。{ の直前 (ヘッダー) を namespace / 型 (class・record・struct・interface・enum・delegate) / メソッド (外側に ( ) / プロパティに分類する。",
+        "; で終わるものは using / 型宣言 / イベント / 式形式メンバー / フィールド / 抽象メソッドに分類する。名前空間・型の直下でしか分類しない (if や foreach を拾わない)。",
+        "FindTopLevelChar は判定を数え上げより先に行う。FindAssignmentIndex は == => <= != += を除いた = を探す。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "JavaScript / Razor / SQL の構造抽出",
+     "blocks": [
+      {
+       "ul": [
+        "JsCodeMasker: テンプレートリテラルの ${ } と正規表現リテラルを区別してマスクする。JavaScriptParser: import / export / 関数 / クラス / React のフック・画面部品 / Express のルート / Vue SFC のブロック。宣言は最大 8 行まで連結 (; で閉じた行は連結しない)。",
+        "RazorParser: @* *@ を先にマスクし、公式一覧にあるディレクティブ・@section・asp-* タグヘルパー・@model / @inject を拾う。LaunchSettingsParser: applicationUrl・環境変数。",
+        "SqlScriptParser: CREATE TABLE・列・PK / FK / IDENTITY・GO の数。ProjectFileParser: .csproj / .sln (XML が壊れていても正規表現で拾う)。PackageJsonParser: 依存・scripts・framework (React / Vue)・ビルドツール (vite / webpack / parcel)。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "スタック判定",
+     "blocks": [
+      {
+       "ul": [
+        "JavaScript とみなす条件: package.json がある / .jsx・.tsx・.vue がある / .js・.ts が 3 つ以上。C# と両方なら Mixed。",
+        "ASP.NET Core: Sdk=\"Microsoft.NET.Sdk.Web\" または .cshtml / .razor がある。.razor → Blazor、.cshtml で Views 配下が多くコントローラーあり → Mvc、それ以外の .cshtml → RazorPages、コントローラーだけ → WebApi、どれも無い → MinimalApi。",
+        "wwwroot の .js は StaticWebAsset とし、npm の章を付けない。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "層の判定と作る順番",
+     "blocks": [
+      {
+       "p": "層 (CodeLayer) の並び: ソリューション → プロジェクト設定 → 設定ファイル → データベース → データの形 (モデル) → 共通の道具 → その他 → データベース接続 → データの出し入れ → 処理の流れ → 画面の部品・土台 → 画面 → 起動処理 → 単体テスト → 補助スクリプト → ドキュメント。"
+      },
+      {
+       "ul": [
+        "層はフォルダー名・役割・主役の型 (ファイル名と同名の型、無ければ最大の型) の語尾などから決める (DetectLayerFromMainType)。partial 分割は本体と同じ層、WinForms の残りは画面の土台、ASP.NET Core は Pages 配下の残りだけ画面の土台へ寄せる。",
+        "同じ層の中は、依存先が先になるようトポロジカルソート。循環はログに残してパス順。層をまたぐ前方参照は手順の「確認」に「この時点ではまだ無いのでエラーになる」と書く。",
+        "IDE 生成ファイル (.sln / .csproj / *.Designer.cs / *.resx / obj / bin / データ保護の鍵 keys\\key-*.xml など) は FileClassifier.IsIdeGenerated で判定し、手順に「手で作らない」と明示する。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "手順の組み立て",
+     "blocks": [
+      {
+       "ul": [
+        "1 ファイル 1 手順。手順番号は TutorialBuilder だけが採番する。章は層単位。",
+        "各手順は ねらい / 説明 / 操作 (Visual Studio かターミナル / エディター) / コード全文 / 解説 / 確認 / つまずき。コード上限行数を超えると注意を付ける。",
+        ".cshtml と .cshtml.cs は 2 枚 1 組で、.cshtml の直後に .cshtml.cs を出す。ASP.NET の実行章は launchSettings の URL と Pages からの相対パス (@page の上書き) でページごとの URL を一覧にする。",
+        "用語集はソースに detect_token が現れる m_glossary の語と、⑦ で取り込んだキーワードのうち実際にコードに出る語 (公式の分類と URL 付き)。",
+        "解説の細かさ: Beginner (初心者向け) / Standard (要点のみ) / Outline (骨格のみ)。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "定義の差分",
+     "blocks": [
+      {
+       "p": "取得元ごとに 取得 → 解析 → 件数確認 (0 件は失敗) を行い、成功した取得元のキーワード (技術 + 分類 + 語) と機能 (技術 + 版 + 機能名) をいまの定義と比べて追加・変更・削除を出す。同じ一意キーの重複は保存前に落とす。CSharpParser.ReviewedKeywords / JavaScriptParser.ReviewedKeywords / RazorParser.IsKnownDirective に無い語を「解析器が知らない語」とする。キーワードの導入版は持たない (公式から正確に取れないため)。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "非機能",
+   "sections": [
+    {
+     "title": "性能",
+     "blocks": [
+      {
+       "ul": [
+        "読み込み・登録・一括登録・定義取得は Task.Run + Progress<T> で別スレッド実行し、画面を固めない (中止可)。",
+        "一覧表示では本文を読まない (GetFiles(includeContent: false))。② だけ本文を読む。",
+        "設計書・利用者記録の実測: expense-accounting-system (518 ファイル / 216,894 行) を 15 秒で登録、19 章 562 手順を 3.3 秒で生成。HTML は大規模だと数十 MB になる。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "セキュリティ",
+     "blocks": [
+      {
+       "ul": [
+        "DB 接続は Windows 統合認証 (Trusted_Connection)。パスワードは持たない。TrustServerCertificate=True / Encrypt=False (ローカル接続前提)。",
+        "SQL はパラメーター化 (SqlDatabase の Query / Execute にパラメーターオブジェクトを渡す)。",
+        "利用者認証・権限の区別は無い (単一利用者のローカルアプリ)。",
+        "読み込んだソースの本文はそのまま DB と手順書に入る。秘密情報の伏字化は自動では行わない (samples の作成時は手作業で伏字にしている)。",
+        "外部への送信は ⑦ の HTTPS GET だけ (ソースは送らない)。HTML の外部リンクは target=\"_blank\" rel=\"noopener\"。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "ログ・エラー処理",
+     "blocks": [
+      {
+       "ul": [
+        "読み込みのログは t_scan_log、定義の反映は t_definition_update_log、⑦ と一括登録の経過は画面のログ欄に出す。ファイルへのログ出力は無い。",
+        "未処理例外は Application.ThreadException / UnhandledException で「予期しないエラーが発生しました。」を表示する。",
+        "各操作の例外はステータスバーと MessageBox (タイトル + 例外メッセージ) で示す。",
+        "登録は 1 トランザクション、一括登録は 1 件ずつのトランザクション、全消去も 1 トランザクション。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "可用性・バックアップ",
+     "blocks": [
+      {
+       "p": "ローカル単体のアプリで冗長化は無い。全消去はバックアップを取らない (確認画面で明示)。DB のバックアップは SQL Server の機能で行う (本アプリには無い)。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "設定",
+   "sections": [
+    {
+     "title": "接続設定",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "優先順",
+         "設定元",
+         "内容"
+        ],
+        "widths": [
+         "16mm",
+         "55mm",
+         ""
+        ],
+        "rows": [
+         [
+          "1",
+          "環境変数 SOURCETUTOR_CONNECTION",
+          "接続文字列"
+         ],
+         [
+          "2",
+          "実行フォルダーの appsettings.json",
+          "ConnectionStrings.SourceTutor"
+         ],
+         [
+          "3",
+          "既定値",
+          "Server=.\\SQLEXPRESS; Database=SourceTutorDb; Trusted_Connection=True; TrustServerCertificate=True; Encrypt=False; Application Name=SourceTutor"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "appsettings.json が読めないときは既定値を使い、設定元に読み込み失敗を記す。［ツール］→［データベースの場所を表示］で接続文字列と設定元を確認できる。資格情報は含まない。"
+      }
+     ]
+    },
+    {
+     "title": "マスタ設定 (m_setting)",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "キー",
+         "初期値",
+         "使われ方"
+        ],
+        "widths": [
+         "52mm",
+         "48mm",
+         ""
+        ],
+        "rows": [
+         [
+          "scan.include_extensions",
+          ".cs;.csproj;.sln;.sql;.json;.config;.xml;.resx;.settings;.md;.txt;.ps1;.bat;.cmd;.razor;.cshtml;.css;.js;.ts;.html;.jsx;.tsx;.vue;.mjs;.cjs;.scss",
+          "① の初期値、一括登録の条件"
+         ],
+         [
+          "scan.exclude_directories",
+          "bin;obj;.git;.vs;.vscode;node_modules;packages;TestResults;dist",
+          "同上"
+         ],
+         [
+          "scan.max_file_kb",
+          "512",
+          "同上 (本文を保存する上限)"
+         ],
+         [
+          "tutorial.default_title_suffix",
+          "作成手順書（ゼロから作る）",
+          "既定タイトル接尾辞"
+         ],
+         [
+          "tutorial.include_ide_generated",
+          "1",
+          "④ の初期値"
+         ],
+         [
+          "tutorial.include_glossary",
+          "1",
+          "④ の初期値"
+         ],
+         [
+          "tutorial.max_code_lines",
+          "400 (読めないときの組み込み既定 600)",
+          "④ の初期値"
+         ],
+         [
+          "export.default_folder",
+          "(空)",
+          "書き出し先の既定 (⑥ の画面はデスクトップ\\SourceTutor を初期値にする)"
+         ],
+         [
+          "definition.timeout_seconds",
+          "60",
+          "取得のタイムアウト"
+         ],
+         [
+          "definition.user_agent",
+          "SourceTutor/1.0 (+definition-updater)",
+          "取得時の User-Agent"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "マスタが読めないときは組み込みの既定値 (ScanOptions / TutorialOptions) で動く。既存環境の scan.include_extensions には、seed が足りない拡張子 (.jsx .tsx .vue .mjs .cjs .scss) だけを追記する。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ビルド・配置・運用",
+   "sections": [
+    {
+     "title": "ビルドと起動",
+     "blocks": [
+      {
+       "code": "powershell -ExecutionPolicy Bypass -File build\\setup-database.ps1     # DB 作成 (冪等)\ndotnet build SourceTutorialGenerator.sln -c Release                  # ビルド\npowershell -ExecutionPolicy Bypass -File build\\create-shortcut.ps1    # デスクトップにショートカット\npowershell -ExecutionPolicy Bypass -File build\\run-app.ps1           # ビルドして起動 (開発時)"
+      },
+      {
+       "p": "インストーラーは無い。ビルド出力 (src\\SourceTutor.App\\bin\\<構成>\\net10.0-windows) の SourceTutor.App.exe を直接起動する。EXE のアイコンは AppIcon.ico (.csproj の ApplicationIcon、16〜256px の 7 サイズ)。"
+      }
+     ]
+    },
+    {
+     "title": "運用",
+     "blocks": [
+      {
+       "ul": [
+        "試した登録の片付けは ① の［選択を削除］または全消去。",
+        "定義の更新は利用者が必要なときに ⑦ で行う (自動更新は無い)。",
+        "DB のバックアップは SQL Server の機能で行う。書き出した手順書ファイルは DB と独立しており、全消去でも消えない。"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "テスト",
+   "sections": [
+    {
+     "title": "テストの種類と件数",
+     "blocks": [
+      {
+       "p": "xUnit。dotnet test で実行する。テストケースは 508 件 (dotnet test --list-tests で数えた件数。[Fact] 394 個と [Theory] 25 個の InlineData 115 件)。"
+      },
+      {
+       "table": {
+        "head": [
+         "テストクラス",
+         "Fact",
+         "Theory",
+         "InlineData",
+         "主な確認"
+        ],
+        "widths": [
+         "45mm",
+         "12mm",
+         "13mm",
+         "17mm",
+         ""
+        ],
+        "rows": [
+         [
+          "AnalysisTests",
+          "22",
+          "1",
+          "3",
+          "解析の通し・役割・層・用語抽出・所属プロジェクト"
+         ],
+         [
+          "AspNetAnalysisTests",
+          "10",
+          "0",
+          "0",
+          "ASP.NET の役割・層・スタイル判定・wwwroot・データ保護の鍵"
+         ],
+         [
+          "AspNetDefinitionTests",
+          "13",
+          "0",
+          "0",
+          "Razor / タグヘルパー / ミドルウェア / 版の解析"
+         ],
+         [
+          "AspNetTutorialTests",
+          "12",
+          "0",
+          "0",
+          "Web アプリの章・2 枚 1 組・ページ URL"
+         ],
+         [
+          "BulkRegistrationTests",
+          "20",
+          "0",
+          "0",
+          "候補判定・一括登録・進捗・スキップ・失敗継続"
+         ],
+         [
+          "CSharpParserTests",
+          "27",
+          "2",
+          "8",
+          "名前空間・型・メンバー・誤検出しないこと"
+         ],
+         [
+          "ChapterAssignmentTests",
+          "7",
+          "2",
+          "12",
+          "章の振り分け (補間文字列・主役の型・partial)"
+         ],
+         [
+          "ClassifierTests",
+          "13",
+          "6",
+          "31",
+          "言語・IDE 生成・役割・層の判定"
+         ],
+         [
+          "CodeMaskerTests",
+          "11",
+          "1",
+          "4",
+          "コメント・各種文字列のマスク"
+         ],
+         [
+          "DefinitionTests",
+          "27",
+          "1",
+          "5",
+          "Microsoft 公式の解析・取得・差分・反映・失敗時の保護"
+         ],
+         [
+          "ExplainerDetailTests",
+          "7",
+          "2",
+          "10",
+          "解説文の細部"
+         ],
+         [
+          "ExporterTests",
+          "16",
+          "1",
+          "3",
+          "Markdown / HTML / テキストの体裁"
+         ],
+         [
+          "GenerationTests",
+          "26",
+          "4",
+          "13",
+          "生成・操作文"
+         ],
+         [
+          "JavaScriptAnalysisTests",
+          "20",
+          "2",
+          "9",
+          "JS ツリーの役割・層・スタック判定・Vue"
+         ],
+         [
+          "JavaScriptParserTests",
+          "27",
+          "2",
+          "14",
+          "import / export / 関数 / フック / ルート / SFC"
+         ],
+         [
+          "JsDefinitionTests",
+          "13",
+          "0",
+          "0",
+          "MDN / TC39 / Node / React / Vue の解析"
+         ],
+         [
+          "MaintenanceTests",
+          "7",
+          "0",
+          "0",
+          "全消去 (消える表・残るマスタ・採番)"
+         ],
+         [
+          "ParserFileTests",
+          "18",
+          "1",
+          "3",
+          ".csproj / .sln / .sql / package.json"
+         ],
+         [
+          "RazorParserTests",
+          "11",
+          "0",
+          "0",
+          ".cshtml・launchSettings"
+         ],
+         [
+          "RepositoryTests",
+          "33",
+          "0",
+          "0",
+          "DB への保存と読み戻し"
+         ],
+         [
+          "SelfScanTests",
+          "2",
+          "0",
+          "0",
+          "このリポジトリ自身を登録 → 生成 → 書き出し"
+         ],
+         [
+          "SourceScannerTests",
+          "15",
+          "0",
+          "0",
+          "走査・除外・文字コード・ハッシュ"
+         ],
+         [
+          "TutorialBuilderTests",
+          "36",
+          "0",
+          "0",
+          "章立て・手順番号・自動生成の扱い・オプション"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "DB を使うテストは db/01_schema.sql の DB 名を SourceTutorDb_Test に置き換えて作り直し、本番の SourceTutorDb には触れない (DatabaseFixture)。SQL Server に繋がらないと飛ばさずに失敗する。公式ドキュメントの解析は DefinitionFixtures の控えで確かめ、通信しない。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "制約事項・既知の課題",
+   "sections": [
+    {
+     "title": "制約事項",
+     "blocks": [
+      {
+       "ul": [
+        "C# の解析は軽量パーサーで型解決をしない。依存は名前の一致で推測する (同名の型は最初に見つかった方)。",
+        "VB.NET / F# は構造を取り出さない。TypeScript の interface / type は構造にしない。",
+        "フレームワークの判定は React と Vue だけ。ビルドツールは vite / webpack / parcel。",
+        "画面レイアウトの再現手順は生成しない。.cshtml 内の C# は解析しない。MVC のルート属性等は URL 一覧に反映しない。",
+        "手順書の文章は型に当てはめて作る。業務的な背景は書けない。",
+        "大きなソースの HTML は数十 MB になる (Markdown 推奨)。"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "既知の課題",
+     "blocks": [
+      {
+       "ul": [
+        "メイン画面の定義の帯がタブ見出しに重なり、①〜⑦ のタブ見出しが表示されない (2026-10-25 に実画面で確認)。② ③ へ移る手段がボタンには無い。",
+        "README・設計書のテスト件数 (489 件) は現行のテストコードの件数と一致しない。",
+        "設計書 6 章の表は ⑦ を「C# の定義を Microsoft 公式から取得」と書いているが、現行は 6 技術 17 か所から取得する。",
+        "m_setting の tutorial.default_title_suffix は画面のタイトル候補には使われていない (画面は「○○ を作る手順書（ゼロから作る）」を組み立てる)。",
+        "export.default_folder は ⑥ の初期値に使われていない (コード上はデスクトップ\\SourceTutor 固定)。"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ソースファイル一覧",
+   "appendix": true,
+   "sections": [
+    {
+     "title": "src 配下 (bin / obj を除く)",
+     "blocks": [
+      {
+       "p": "役割はファイル先頭のドキュメントコメント (summary) から引用した。空欄はコメントが無いもの。"
+      },
+      {
+       "table": {
+        "head": [
+         "ファイル",
+         "行数",
+         "役割"
+        ],
+        "widths": [
+         "70mm",
+         "14mm",
+         ""
+        ],
+        "rows": [
+         [
+          "SourceTutor.App\\Program.cs",
+          "59",
+          "アプリの入口。設定を読み、DB に繋がることを確かめてからメイン画面を開く。"
+         ],
+         [
+          "SourceTutor.App\\UiTheme.cs",
+          "271",
+          "画面全体で使う色とフォント、そして繰り返し使う部品の作り方をまとめる。"
+         ],
+         [
+          "SourceTutor.App\\Controls\\CodeViewer.cs",
+          "153",
+          "行番号を付けてソースコードを表示する読み取り専用ビューアー。 表示用テキストと元のテキストを別に持ち、コピー時は行番号を外せるようにしている。 "
+         ],
+         [
+          "SourceTutor.App\\Forms\\BulkRegisterForm.cs",
+          "648",
+          "一括登録の画面。 親フォルダーの下にあるプロジェクトを探し、選んだものを続けて登録する。 時間のかかる処理はバックグラウンドで動かし、進み具合をプログレスバーに出す。 "
+         ],
+         [
+          "SourceTutor.App\\Forms\\MainForm.cs",
+          "296",
+          "メイン画面。6 つのタブを左から順に進めば、登録 → 解析 → 生成 → 閲覧 → 書き出しまで完了する。 "
+         ],
+         [
+          "SourceTutor.App\\Forms\\ResetDatabaseForm.cs",
+          "128",
+          "「登録したデータを全部消して初期状態に戻す」ときの確認画面。  元に戻せない操作なので、 ・いま何件入っているか ・何が消えて、何が残るか を数字で見せてから実行する。⑦ で取り込んだ定義を残すかどうかは選べるようにしている （取り直すには"
+         ],
+         [
+          "SourceTutor.App\\Views\\AnalysisView.cs",
+          "272",
+          "③解析結果を見る。 「どのファイルがどのファイルを使っているか」「どの順番で作るか」「何が自動生成か」を確認する。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\DefinitionView.cs",
+          "811",
+          "⑦ C# の定義を更新する。  C# の仕様は版が上がるたびに増えるので、キーワード・演算子・各版の新機能を Microsoft 公式のドキュメントから取り込み直せるようにしている。 いきなり書き換えず、［公式から取得して差分を確認］→［差"
+         ],
+         [
+          "SourceTutor.App\\Views\\ExportView.cs",
+          "313",
+          "⑥手順書を書き出す。 Markdown / HTML / テキストの 3 形式で、そのまま配れるファイルにする。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\GenerateView.cs",
+          "275",
+          "④手順書を作る。 登録済みのソースから「ゼロから同じものを作る手順」を生成し、データベースへ保存する。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\ReaderView.cs",
+          "387",
+          "⑤手順書を読む。 左に章と手順、右に 1 手順の内容（ねらい・操作・コード・解説・確認・つまずき）を出す。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\RegisterView.cs",
+          "646",
+          "①ソース登録。 フォルダーを選んで読み込み、内容を確認したうえでデータベースへ登録する。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\SourceBrowserView.cs",
+          "331",
+          "②登録したソースを見る。 ファイル一覧・本文・構造（クラスとメンバー）を並べて、何が入っているかを確認する。 "
+         ],
+         [
+          "SourceTutor.App\\Views\\ViewBase.cs",
+          "154",
+          "タブの並び。ボタンから「次のタブへ進む」ときに使う。"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\CSharpParser.cs",
+          "822",
+          "1 つの .cs ファイルを読んで分かったこと。"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\CodeMasker.cs",
+          "550",
+          "コメントと文字列リテラルを空白に置き換えたテキストを作る。 文字数と改行位置は元のまま保つので、行番号や列位置がずれない。 「文字列の中の { をブロックの開始と誤認する」といった事故を防ぐための下準備。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\DependencyAnalyzer.cs",
+          "449",
+          "「このファイルは、どのファイルの型を使っているか」を求め、 その結果から「どの順番に作れば、書いた時点で相手が既にある状態になるか」を決める。 初心者向けの手順書では、この順番が一番大事なので独立したクラスにしている。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\FileClassifier.cs",
+          "892",
+          "ファイル 1 件の「言語・役割・IDE が自動生成したものか・どの層か」を判定する。 手順書は判定結果を見て、手で書く手順か、自動生成されるので触らない旨の注記かを切り替える。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\JavaScriptParser.cs",
+          "970",
+          "import / require 1 件。"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\JsCodeMasker.cs",
+          "268",
+          "JavaScript / TypeScript のコメントと文字列を空白に置き換える。 文字数と改行位置は変えないので、行番号がずれない（C# 用の <see cref=\"CodeMasker\"/> と同じ考え方）。  JavaScript"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\LaunchSettingsParser.cs",
+          "92",
+          "Properties\\launchSettings.json の 1 プロファイル。"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\PackageJsonParser.cs",
+          "260",
+          "package.json を読んで、1 つの npm プロジェクトの設定にする。 .NET 側の <see cref=\"ProjectFileParser\"/>（.csproj）と同じ位置づけで、 「どのテンプレートで作るか」「何を npm"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\ProjectFileParser.cs",
+          "252",
+          ".csproj と .sln を読んで、プロジェクトの設定（対象フレームワーク・NuGet・参照）を取り出す。 手順書の「プロジェクトを作る」「パッケージを入れる」章はここで得た情報から書く。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\RazorParser.cs",
+          "395",
+          "Razor の先頭に書く指示 1 件（@page / @model / @inject …）。"
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\SolutionAnalyzer.cs",
+          "737",
+          "読み込んだファイル群を「作り方を説明できる状態」まで解析する入口。 ここまでで、手順書生成側はファイル本文を読み直す必要がなくなる。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\SourceScanner.cs",
+          "167",
+          "指定フォルダの配下をたどってソースファイルを読み込む。 bin / obj / .git などは既定で飛ばす。読み込んだ内容はそのまま保持して、後の解析と手順書生成に使う。 "
+         ],
+         [
+          "SourceTutor.Core\\Analysis\\SqlScriptParser.cs",
+          "202",
+          ".sql から「作られる入れ物」を取り出す。手順書のデータベース章で使う。"
+         ],
+         [
+          "SourceTutor.Core\\Data\\AppConfig.cs",
+          "76",
+          "接続文字列の読み込み。 探索順は 環境変数 SOURCETUTOR_CONNECTION → 実行フォルダーの appsettings.json → 既定値。 「設定はコードに埋めない」ための入口をここ 1 か所にまとめている。 "
+         ],
+         [
+          "SourceTutor.Core\\Data\\SqlDatabase.cs",
+          "212",
+          "SQL Server への薄いアクセス層。 SQL は呼び出し側に書き、値は必ず名前付きパラメーターで渡す（SQL インジェクション対策）。 ADO.NET の定型処理（接続を開く・コマンドを作る・閉じる）をここに閉じ込める。 "
+         ],
+         [
+          "SourceTutor.Core\\Definitions\\AspNetDocsParser.cs",
+          "396",
+          "ASP.NET Core 側の公式ドキュメント（原典）を解析する。  C# の言語仕様と同じく Microsoft の一次情報だが、置き場所は別のリポジトリになる。 ・Razor の書き方（ディレクティブ）　… dotnet/AspNetC"
+         ],
+         [
+          "SourceTutor.Core\\Definitions\\DefinitionDownloader.cs",
+          "41",
+          "公式ドキュメントを取ってくる役。テストで差し替えられるように切り出してある。"
+         ],
+         [
+          "SourceTutor.Core\\Definitions\\JsDocsParser.cs",
+          "790",
+          "JavaScript 側の公式ドキュメント（原典）を解析する。  C# は Microsoft の 1 か所で済むが、JavaScript は一次情報の持ち主が分かれている。 ・言語仕様　　… TC39（tc39/proposals）… ど"
+         ],
+         [
+          "SourceTutor.Core\\Definitions\\MicrosoftDocsParser.cs",
+          "331",
+          "Microsoft 公式ドキュメント（dotnet/docs・dotnet/csharplang の Markdown 原典）から、 C# の言語定義を取り出す。  learn.microsoft.com の HTML ではなく、その元にな"
+         ],
+         [
+          "SourceTutor.Core\\Export\\HtmlExporter.cs",
+          "334",
+          "手順書を 1 枚の HTML に書き出す。 外部ファイルを読み込まないので、そのままブラウザーで開ける（社内共有もしやすい）。 左に目次、右に本文を出し、キーワード絞り込みと進捗チェックを付ける。 "
+         ],
+         [
+          "SourceTutor.Core\\Export\\MarkdownExporter.cs",
+          "167",
+          "手順書を Markdown に書き出す。GitHub や VS Code でそのまま読める形にする。"
+         ],
+         [
+          "SourceTutor.Core\\Export\\TextExporter.cs",
+          "146",
+          "手順書をプレーンテキストに書き出す。印刷やメール添付など、装飾が不要なとき用。"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\AspNetGuide.cs",
+          "236",
+          "ASP.NET Core（Web アプリ）を Visual Studio で作るときの操作を、そのまま追える文章にする。  WinForms と違うのは主に次の 4 点で、この部分だけを差し替える。 ・プロジェクトのテンプレートが「ASP."
+         ],
+         [
+          "SourceTutor.Core\\Generation\\CodeExplainer.AspNet.cs",
+          "262",
+          "解説のうち、ASP.NET Core（Razor）のファイルに関する部分。 Razor は「HTML の中に @ で C# を書く」形なので、 ふつうの HTML とも C# とも読み方が違う。そこを 1 ファイルにまとめている。 "
+         ],
+         [
+          "SourceTutor.Core\\Generation\\CodeExplainer.JavaScript.cs",
+          "461",
+          "JavaScript / TypeScript / Vue / HTML / CSS の解説部分。 C# 側と同じ順番（役割 → 読み込み → 公開するもの → 中身 → 書き方）で書く。 "
+         ],
+         [
+          "SourceTutor.Core\\Generation\\CodeExplainer.cs",
+          "708",
+          "解析結果をもとに、1 ファイル分の日本語解説を組み立てる。 「このファイルは何のためにあるか → 先頭の using → 宣言している型 → メンバー → 使われている文法」 という決まった順番で書くので、どのファイルでも同じ読み方ができる"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\ItemTemplateResolver.cs",
+          "88",
+          "「このファイルは Visual Studio のどの項目テンプレートで追加するか」を決める。 判定表はデータベース（m_item_template）に持ち、合致するものが無いときだけ既定値を使う。 "
+         ],
+         [
+          "SourceTutor.Core\\Generation\\NodeGuide.cs",
+          "401",
+          "JavaScript（Node.js / npm / Visual Studio Code）の操作を、初心者がそのまま追える文章にする。 C# 側の <see cref=\"VisualStudioGuide\"/> と同じ役割で、 「どこを開"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\TutorialBuilder.AspNet.cs",
+          "311",
+          "手順書のうち、ASP.NET Core（Web アプリ）に関する章。  同じ C# / Visual Studio でも、WinForms とは次の点が変わるので、そこだけ差し替えている。 ・プロジェクトのテンプレートが「ASP.NET C"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\TutorialBuilder.JavaScript.cs",
+          "613",
+          "手順書のうち、JavaScript（Node.js / React / Vue）のブラウザーアプリに関する章。  C# 側と違うのは主に 3 点で、この部分だけを差し替えている。 ・開発環境が Visual Studio ではなく「Node"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\TutorialBuilder.cs",
+          "1627",
+          "解析結果から「ゼロから同じものを作る手順書」を組み立てる。 章の並びは、実際に作業できる順番（環境 → ソリューション → DB → コード → ビルド → 実行）に固定している。 コードのファイルは解析で決めた TeachOrder の順"
+         ],
+         [
+          "SourceTutor.Core\\Generation\\VisualStudioGuide.cs",
+          "379",
+          "Visual Studio Community の画面操作を、初心者がそのまま追える文章にする。 「どこを右クリックして、どのメニューを選び、何を入力して、どのボタンを押すか」まで書く。 画面名・メニュー名は Visual Studio 2"
+         ],
+         [
+          "SourceTutor.Core\\Models\\BulkModels.cs",
+          "71",
+          "一括登録の候補になったフォルダー 1 件。"
+         ],
+         [
+          "SourceTutor.Core\\Models\\Enums.cs",
+          "253",
+          "ファイルの記述言語。"
+         ],
+         [
+          "SourceTutor.Core\\Models\\LanguageModels.cs",
+          "261",
+          "言語定義の取得元 1 件（Microsoft 公式ドキュメント）。"
+         ],
+         [
+          "SourceTutor.Core\\Models\\ScanModels.cs",
+          "121",
+          "フォルダを読み込むときの条件。"
+         ],
+         [
+          "SourceTutor.Core\\Models\\SourceModels.cs",
+          "323",
+          "取り込んだ 1 つのソースツリー（= 登録プロジェクト）。"
+         ],
+         [
+          "SourceTutor.Core\\Models\\TutorialModels.cs",
+          "114",
+          "手順書 1 冊。"
+         ],
+         [
+          "SourceTutor.Core\\Repositories\\LanguageDefinitionRepository.cs",
+          "221",
+          "C# 言語定義（取得元・キーワード・機能・更新履歴）の読み書き。"
+         ],
+         [
+          "SourceTutor.Core\\Repositories\\MasterRepository.cs",
+          "101",
+          "マスタ（用語集・項目テンプレート・設定）の読み書き。"
+         ],
+         [
+          "SourceTutor.Core\\Repositories\\ProjectRepository.cs",
+          "420",
+          "取り込んだソースツリー（プロジェクト・ファイル・構造・依存）の読み書き。 保存は 1 トランザクションで行い、途中で失敗したら何も残さない。 "
+         ],
+         [
+          "SourceTutor.Core\\Repositories\\TutorialRepository.cs",
+          "232",
+          "生成した手順書の保存と読み出し。"
+         ],
+         [
+          "SourceTutor.Core\\Services\\AppServices.cs",
+          "85",
+          "アプリ全体で使い回す部品をまとめて作る場所（簡易 DI）。 画面側は new AppServices(config) だけを知っていればよいようにする。 "
+         ],
+         [
+          "SourceTutor.Core\\Services\\BulkRegistrationService.cs",
+          "398",
+          "親フォルダーの下にある複数のプロジェクトを探して、まとめて登録する。 1 件ごとに独立したトランザクションで登録するので、途中で失敗しても それまでに成功した分は残り、残りの処理も続く。 "
+         ],
+         [
+          "SourceTutor.Core\\Services\\LanguageDefinitionService.cs",
+          "423",
+          "C# の言語定義を Microsoft 公式から取り込む。  流れは「取得 → 解析 → 差分の提示 → （ボタンで）反映」の 2 段階。 いきなり書き換えず差分を見せるのは、公式側の記事構成が変わったときに おかしな内容で上書きしてしまわ"
+         ],
+         [
+          "SourceTutor.Core\\Services\\MaintenanceService.cs",
+          "168",
+          "いま入っているデータの件数（消す前の確認に使う）。"
+         ],
+         [
+          "SourceTutor.Core\\Services\\RegistrationService.cs",
+          "69",
+          "フォルダーを読み込んで解析し、データベースに登録するまでの流れ。"
+         ],
+         [
+          "SourceTutor.Core\\Services\\TutorialService.cs",
+          "134",
+          "手順書の生成・保存・書き出し。"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "その他のファイル",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "ファイル",
+         "役割"
+        ],
+        "widths": [
+         "60mm",
+         ""
+        ],
+        "rows": [
+         [
+          "db/01_schema.sql",
+          "スキーマ定義 (16 表・インデックス・列幅そろえ・列追加)"
+         ],
+         [
+          "db/02_seed_master.sql",
+          "マスタ初期データ (設定 10・項目テンプレート 23・用語 88・取得元 17)"
+         ],
+         [
+          "build/setup-database.ps1",
+          "DB 作成"
+         ],
+         [
+          "build/run-app.ps1",
+          "ビルドして起動"
+         ],
+         [
+          "build/create-shortcut.ps1",
+          "デスクトップにショートカット"
+         ],
+         [
+          "build/capture-screens.ps1",
+          "全タブの撮影"
+         ],
+         [
+          "src/SourceTutor.App/appsettings.json",
+          "接続文字列"
+         ],
+         [
+          "src/SourceTutor.App/AppIcon.ico",
+          "アプリのアイコン"
+         ],
+         [
+          "tests/SourceTutor.Tests/*.cs",
+          "xUnit テスト (23 テストクラス + データ・フィクスチャ)"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "メッセージ一覧",
+   "appendix": true,
+   "sections": [
+    {
+     "title": "メッセージ",
+     "blocks": [
+      {
+       "p": "画面に出るメッセージと対処は機能説明書 13 章にまとめた。ステータスバーには処理の経過 (読み込み中… / 登録しました（ID n）/ 手順書を生成しました（ID n / n 手順）/ n 形式を書き出しました / 差分あり: … など) が出る。"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
